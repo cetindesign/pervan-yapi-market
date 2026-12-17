@@ -1772,6 +1772,377 @@
     align-items: center;
     gap: 6px;
   }
+
+/* ==========================================================================
+   PERVAN GLOBAL WHATSAPP BRANCH ROUTER (Balçova / Urla Sheet & Modal)
+   ========================================================================== */
+body.pv-wa-open {
+  overflow: hidden;
+}
+
+.pv-wa-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 12000;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0;
+  background: rgba(8, 24, 46, 0.48);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.22s ease, visibility 0.22s ease;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.pv-wa-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.pv-wa-sheet {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  max-height: 92svh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  background: #FFFFFF;
+  color: #0B1929;
+  border-radius: 22px 22px 0 0;
+  padding: 12px 20px calc(24px + env(safe-area-inset-bottom, 0px));
+  box-shadow: 0 -16px 48px rgba(8, 24, 46, 0.22);
+  box-sizing: border-box;
+  transform: translateY(28px);
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.pv-wa-backdrop.is-open .pv-wa-sheet {
+  transform: translateY(0);
+}
+
+@media screen and (min-width: 720px) {
+  .pv-wa-backdrop {
+    align-items: center;
+    padding: 24px;
+  }
+
+  .pv-wa-sheet {
+    border-radius: 20px;
+    padding: 26px 26px 28px;
+    box-shadow: 0 28px 72px rgba(8, 24, 46, 0.28);
+    transform: translateY(14px) scale(0.985);
+  }
+
+  .pv-wa-backdrop.is-open .pv-wa-sheet {
+    transform: translateY(0) scale(1);
+  }
+}
+
+.pv-wa-handle {
+  width: 40px;
+  height: 4px;
+  border-radius: 9999px;
+  background: rgba(11, 25, 41, 0.16);
+  margin: 0 auto 16px;
+}
+
+@media screen and (min-width: 720px) {
+  .pv-wa-handle {
+    display: none;
+  }
+}
+
+.pv-wa-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.pv-wa-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #4B5D73;
+  margin: 0 0 6px 0;
+}
+
+.pv-wa-eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background: #16A34A;
+  display: inline-block;
+}
+
+.pv-wa-title {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #0B1929;
+  margin: 0;
+}
+
+.pv-wa-close {
+  appearance: none;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 9999px !important;
+  border: 1px solid rgba(11, 25, 41, 0.12);
+  background: #F5F7FA;
+  color: #0B1929;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.pv-wa-close:hover,
+.pv-wa-close:focus-visible {
+  background: #E8EEF5;
+  border-color: rgba(11, 25, 41, 0.26);
+}
+
+.pv-wa-preview {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  margin: 0 0 16px 0;
+  border-radius: 10px;
+  background: #F4F7FA;
+  border: 1px solid rgba(11, 25, 41, 0.08);
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: #42546A;
+}
+
+.pv-wa-preview.is-visible {
+  display: flex;
+}
+
+.pv-wa-preview svg {
+  flex-shrink: 0;
+  color: #15803D;
+}
+
+.pv-wa-preview-text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pv-wa-branches {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.pv-wa-branch {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 15px 16px 14px;
+  border-radius: 14px;
+  background: #FFFFFF;
+  border: 1px solid rgba(11, 25, 41, 0.13);
+  color: #0B1929;
+  box-sizing: border-box;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.pv-wa-branch:hover {
+  border-color: rgba(11, 25, 41, 0.24);
+  box-shadow: 0 10px 24px -16px rgba(11, 25, 41, 0.22);
+}
+
+.pv-wa-branch-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.pv-wa-branch-name {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: #0B1929;
+}
+
+.pv-wa-branch-sub {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.pv-wa-branch-role {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: 6px;
+  background: #EEF3F8;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  color: #334861;
+  white-space: nowrap;
+}
+
+.pv-wa-branch-num {
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
+  color: #1E2F42;
+  white-space: nowrap;
+}
+
+.pv-wa-branch-meta {
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: #4B5D73;
+  margin: 0;
+}
+
+.pv-wa-branch-actions {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  margin-top: 5px;
+  padding-top: 11px;
+  border-top: 1px solid rgba(11, 25, 41, 0.08);
+}
+
+.pv-wa-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  white-space: nowrap;
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.14s ease;
+}
+
+.pv-wa-btn svg {
+  flex-shrink: 0;
+}
+
+.pv-wa-btn:active {
+  transform: scale(0.985);
+}
+
+.pv-wa-btn:focus-visible {
+  outline: 2px solid #0B1929;
+  outline-offset: 2px;
+}
+
+/* DEFAULT (WHATSAPP ENTRY): Filled architectural ink primary + Compact outline Call secondary */
+.pv-wa-btn--wa,
+.pv-wa-btn--wa:visited {
+  flex: 1 1 auto;
+  background: #0B1929;
+  border-color: #0B1929;
+  color: #FFFFFF;
+}
+
+.pv-wa-btn--wa:hover,
+.pv-wa-btn--wa:focus-visible {
+  background: #162B44;
+  border-color: #162B44;
+  color: #FFFFFF;
+}
+
+.pv-wa-btn--tel,
+.pv-wa-btn--tel:visited {
+  flex: 0 0 auto;
+  min-width: 92px;
+  background: #FFFFFF;
+  border-color: rgba(11, 25, 41, 0.2);
+  color: #0B1929;
+}
+
+.pv-wa-btn--tel:hover,
+.pv-wa-btn--tel:focus-visible {
+  background: #F4F6F8;
+  border-color: rgba(11, 25, 41, 0.38);
+  color: #0B1929;
+}
+
+/* CALL ENTRY OVERRIDES: Filled architectural ink Call primary + Compact outline WhatsApp secondary */
+.pv-wa-backdrop.is-call-mode .pv-wa-eyebrow {
+  color: #4B5D73;
+}
+
+.pv-wa-backdrop.is-call-mode .pv-wa-eyebrow-dot {
+  background: #1E3A5F;
+}
+
+.pv-wa-backdrop.is-call-mode .pv-wa-btn--tel,
+.pv-wa-backdrop.is-call-mode .pv-wa-btn--tel:visited {
+  flex: 1 1 auto;
+  min-width: 0;
+  background: #0B1929;
+  border-color: #0B1929;
+  color: #FFFFFF;
+}
+
+.pv-wa-backdrop.is-call-mode .pv-wa-btn--tel:hover,
+.pv-wa-backdrop.is-call-mode .pv-wa-btn--tel:focus-visible {
+  background: #162B44;
+  border-color: #162B44;
+  color: #FFFFFF;
+}
+
+.pv-wa-backdrop.is-call-mode .pv-wa-btn--wa,
+.pv-wa-backdrop.is-call-mode .pv-wa-btn--wa:visited {
+  flex: 0 0 auto;
+  min-width: 118px;
+  background: #FFFFFF;
+  border-color: rgba(11, 25, 41, 0.2);
+  color: #0B1929;
+}
+
+.pv-wa-backdrop.is-call-mode .pv-wa-btn--wa svg {
+  color: #15803D;
+}
+
+.pv-wa-backdrop.is-call-mode .pv-wa-btn--wa:hover,
+.pv-wa-backdrop.is-call-mode .pv-wa-btn--wa:focus-visible {
+  background: #F4F6F8;
+  border-color: rgba(11, 25, 41, 0.38);
+  color: #0B1929;
+}
 </style>
 
 <!-- Semantik Yapılandırılmış Veri (JSON-LD) -->
@@ -2317,7 +2688,7 @@
 </div>
 
 <!-- PERVAN JS ENGINE (HAMBURGER, DROPDOWN, MODAL) -->
-<script src="js/pervan.js?v=33.0.0" defer></script>
+<script src="js/pervan.js?v=37.2.0" defer></script>
 
 </body>
 </html>

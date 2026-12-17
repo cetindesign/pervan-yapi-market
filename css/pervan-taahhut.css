@@ -1,0 +1,1360 @@
+/* ==========================================================================
+   REFORM CPH ARCHITECTURAL STANDARD — TAAHHÜT & VİLLA YAPIMI
+   Danish Editorial Minimalism · Hairline Blueprint · Zero Drop Shadows
+   Pure Monolithic Typography · Underline Form Architecture
+   ========================================================================== */
+
+:root {
+  --rf-bg-page: #FFFFFF;
+  --rf-bg-canvas: #F8F8F7;
+  --rf-bg-sand: #EFECE6;
+  --rf-text-primary: #000000;
+  --rf-text-body: #111111;
+  --rf-text-muted: #666666;
+  --rf-text-light: #999999;
+  --rf-border-hairline: rgba(0, 0, 0, 0.08);
+  --rf-border-medium: rgba(0, 0, 0, 0.14);
+  --rf-border-strong: #000000;
+  --rf-font-sans: 'Calibre', Helvetica, Arial, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --rf-font-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+  --rf-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ==========================================================================
+   HEADER / TOP BANNER UNPINNED (STATIC ARCHITECTURAL STANDARD)
+   ========================================================================== */
+header,
+#pvHeader {
+  position: relative !important;
+  top: auto !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+header.header--hidden,
+#pvHeader.header--hidden {
+  transform: none !important;
+}
+
+/* Base Reset for Contracting Scope */
+.rf-arch-page {
+  background-color: var(--rf-bg-page);
+  color: var(--rf-text-primary);
+  font-family: var(--rf-font-sans);
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: 0;
+  line-height: 1.5;
+}
+
+.rf-arch-container {
+  width: 100%;
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+@media (min-width: 900px) {
+  .rf-arch-container {
+    padding: 0 64px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .rf-arch-container {
+    padding: 0 100px;
+  }
+}
+
+/* Hairline Section Divider */
+.rf-arch-section {
+  width: 100%;
+  padding: 80px 0;
+  border-bottom: 1px solid var(--rf-border-hairline);
+  box-sizing: border-box;
+}
+
+@media (min-width: 900px) {
+  .rf-arch-section {
+    padding: 120px 0;
+  }
+}
+
+.rf-arch-section.bg-canvas {
+  background-color: var(--rf-bg-canvas);
+}
+
+.rf-arch-section.bg-sand {
+  background-color: var(--rf-bg-sand);
+}
+
+/* Reform Pretitle / Eyebrow */
+.rf-eyebrow {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--rf-text-muted);
+  display: block;
+  margin-bottom: 24px;
+}
+
+/* Breadcrumb */
+.rf-arch-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--rf-text-light);
+  margin-bottom: 40px;
+}
+
+.rf-arch-breadcrumb a {
+  color: var(--rf-text-muted);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.rf-arch-breadcrumb a:hover {
+  color: var(--rf-text-primary);
+}
+
+.rf-arch-breadcrumb .sep {
+  opacity: 0.35;
+}
+
+/* ==========================================================================
+   1. EDITORIAL HEADER & HERO STATEMENT
+   ========================================================================== */
+.rf-arch-header {
+  padding-top: 48px;
+  padding-bottom: 64px;
+}
+
+@media (min-width: 900px) {
+  .rf-arch-header {
+    padding-top: 80px;
+    padding-bottom: 96px;
+  }
+}
+
+.rf-arch-headline {
+  font-size: clamp(34px, 5.2vw, 68px);
+  line-height: 1.05;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  color: var(--rf-text-primary);
+  margin: 0 0 28px 0;
+  max-width: 1040px;
+}
+
+.rf-arch-lead-row {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+@media (min-width: 900px) {
+  .rf-arch-lead-row {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 80px;
+    align-items: end;
+  }
+}
+
+.rf-arch-lead-text {
+  font-size: clamp(17px, 1.4vw, 21px);
+  line-height: 1.55;
+  color: var(--rf-text-body);
+  margin: 0;
+  font-weight: 400;
+}
+
+.rf-arch-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* ==========================================================================
+   REFORM EXACT BUTTON
+   ========================================================================== */
+.rf-arch-page .rf-btn,
+.rf-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 12px 32px;
+  font-family: var(--rf-font-sans);
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--rf-text-primary);
+  background: transparent;
+  border: 1px solid var(--rf-border-strong);
+  border-radius: 0 !important;
+  box-shadow: none;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s var(--rf-ease), color 0.2s var(--rf-ease), border-color 0.2s var(--rf-ease);
+}
+
+.rf-btn:hover {
+  background-color: var(--rf-text-primary);
+  color: var(--rf-bg-page);
+}
+
+.rf-btn.rf-btn-filled {
+  background-color: var(--rf-text-primary);
+  color: var(--rf-bg-page);
+}
+
+.rf-btn.rf-btn-filled:hover {
+  background-color: #262626;
+  border-color: #262626;
+}
+
+/* ==========================================================================
+   2. FULL-BLEED ARCHITECTURAL VISUAL ELEVATION
+   ========================================================================== */
+.rf-arch-hero-media {
+  width: 100%;
+  position: relative;
+  background-color: var(--rf-bg-sand);
+  overflow: hidden;
+}
+
+.rf-arch-hero-media img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+@media (min-width: 900px) {
+  .rf-arch-hero-media img {
+    aspect-ratio: 21 / 9;
+  }
+}
+
+.rf-arch-media-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background-color: var(--rf-bg-page);
+  border-bottom: 1px solid var(--rf-border-hairline);
+  font-size: 12px;
+  color: var(--rf-text-muted);
+  letter-spacing: 0.04em;
+  box-sizing: border-box;
+}
+
+@media (min-width: 900px) {
+  .rf-arch-media-caption {
+    padding: 18px 100px;
+  }
+}
+
+.rf-arch-media-caption strong {
+  color: var(--rf-text-primary);
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   3. ARCHITECTURAL MANIFEST (2-COLUMN MONOLITHIC SPLIT)
+   ========================================================================== */
+.rf-manifest-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+@media (min-width: 960px) {
+  .rf-manifest-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 100px;
+    align-items: start;
+  }
+}
+
+.rf-manifest-statement {
+  position: relative;
+}
+
+.rf-manifest-heading {
+  font-size: clamp(28px, 3.4vw, 44px);
+  line-height: 1.15;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  color: var(--rf-text-primary);
+  margin: 0 0 24px 0;
+}
+
+.rf-manifest-subtext {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--rf-text-muted);
+  margin: 0;
+}
+
+.rf-manifest-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--rf-border-hairline);
+}
+
+.rf-manifest-row {
+  padding: 32px 0;
+  border-bottom: 1px solid var(--rf-border-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.rf-manifest-tag {
+  font-family: var(--rf-font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--rf-text-muted);
+  text-transform: uppercase;
+}
+
+.rf-manifest-row-title {
+  font-size: 21px;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  color: var(--rf-text-primary);
+  margin: 0;
+  line-height: 1.3;
+}
+
+.rf-manifest-row-desc {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--rf-text-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   4. ARCHITECTURAL SPECIFICATION LEDGER (NO SAAS CHECKMARKS)
+   ========================================================================== */
+.rf-ledger-header {
+  margin-bottom: 56px;
+}
+
+.rf-ledger-title {
+  font-size: clamp(26px, 3.2vw, 40px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin: 0 0 16px 0;
+}
+
+.rf-ledger-desc {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--rf-text-muted);
+  max-width: 680px;
+  margin: 0;
+}
+
+.rf-ledger-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-top: 1px solid var(--rf-border-strong);
+}
+
+.rf-ledger-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 860px;
+  text-align: left;
+}
+
+.rf-ledger-table th,
+.rf-ledger-table td {
+  padding: 22px 24px;
+  border-bottom: 1px solid var(--rf-border-hairline);
+  font-size: 14px;
+  line-height: 1.5;
+  vertical-align: top;
+}
+
+.rf-ledger-table th {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--rf-text-primary);
+  background-color: var(--rf-bg-canvas);
+  border-bottom: 1px solid var(--rf-border-strong);
+}
+
+.rf-ledger-col-item {
+  width: 26%;
+  font-weight: 500;
+  color: var(--rf-text-primary);
+}
+
+.rf-ledger-col-scope {
+  width: 24.6%;
+  color: var(--rf-text-body);
+}
+
+.rf-ledger-cat-title {
+  background-color: var(--rf-bg-sand);
+  font-family: var(--rf-font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--rf-text-primary);
+  font-weight: 600;
+  padding: 14px 24px;
+}
+
+.rf-ledger-none {
+  color: var(--rf-text-light);
+}
+
+/* ==========================================================================
+   5. LINEAR PROTOCOL (4-PHASE SEQUENCE)
+   ========================================================================== */
+.rf-sequence-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  border-top: 1px solid var(--rf-border-hairline);
+}
+
+@media (min-width: 768px) {
+  .rf-sequence-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1100px) {
+  .rf-sequence-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.rf-sequence-card {
+  padding: 40px 32px;
+  border-bottom: 1px solid var(--rf-border-hairline);
+  display: flex;
+  flex-direction: column;
+  background-color: var(--rf-bg-page);
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .rf-sequence-card:nth-child(odd) {
+    border-right: 1px solid var(--rf-border-hairline);
+  }
+}
+
+@media (min-width: 1100px) {
+  .rf-sequence-card {
+    border-right: 1px solid var(--rf-border-hairline);
+  }
+  .rf-sequence-card:last-child {
+    border-right: none;
+  }
+}
+
+.rf-sequence-num {
+  font-family: var(--rf-font-mono);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: var(--rf-text-muted);
+  margin-bottom: 24px;
+}
+
+.rf-sequence-phase-title {
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: var(--rf-text-primary);
+  margin: 0 0 16px 0;
+}
+
+.rf-sequence-body {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--rf-text-muted);
+  margin: 0 0 24px 0;
+  flex-grow: 1;
+}
+
+.rf-sequence-financial {
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  color: var(--rf-text-primary);
+  border-top: 1px solid var(--rf-border-hairline);
+  padding-top: 16px;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   6. REFORM 2x2 SEAMLESS SPLIT MEDIA (MATERIAL INTELLIGENCE)
+   ========================================================================= */
+.rf-split-media-block {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 800px) {
+  .rf-split-media-block {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.rf-split-media-item {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background-color: var(--rf-bg-sand);
+  display: block;
+  text-decoration: none;
+}
+
+@media (min-width: 800px) {
+  .rf-split-media-item {
+    aspect-ratio: 8 / 9;
+  }
+}
+
+.rf-split-media-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s var(--rf-ease);
+  display: block;
+}
+
+.rf-split-media-item:hover img {
+  transform: scale(1.025);
+}
+
+.rf-split-media-content {
+  position: absolute;
+  top: 32px;
+  left: 32px;
+  right: 32px;
+  bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.rf-split-media-title {
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #000000;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 12px 18px;
+  display: inline-block;
+  align-self: flex-start;
+  margin: 0;
+}
+
+.rf-split-media-btn {
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 24px;
+  background: #FFFFFF;
+  color: #000000;
+  border: 1px solid #000000;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  pointer-events: auto;
+  align-self: flex-start;
+  transition: background-color 0.2s var(--rf-ease), color 0.2s var(--rf-ease);
+}
+
+.rf-split-media-item:hover .rf-split-media-btn {
+  background: #000000;
+  color: #FFFFFF;
+}
+
+/* ==========================================================================
+   7. REFORM CPH UNDERLINED CONSULTATION & FEASIBILITY FORM
+   ========================================================================= */
+.rf-form-wrapper {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.rf-form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  margin-top: 48px;
+}
+
+@media (min-width: 680px) {
+  .rf-form-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 48px 40px;
+  }
+}
+
+.rf-form-full {
+  grid-column: 1 / -1;
+}
+
+.rf-form-field {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.rf-form-field label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--rf-text-muted);
+  margin-bottom: 8px;
+}
+
+.rf-form-field input,
+.rf-form-field select,
+.rf-form-field textarea {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--rf-border-medium);
+  border-radius: 0;
+  padding: 12px 0;
+  font-family: var(--rf-font-sans);
+  font-size: 16px;
+  color: var(--rf-text-primary);
+  outline: none;
+  transition: border-bottom-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.rf-form-field input:focus,
+.rf-form-field select:focus,
+.rf-form-field textarea:focus {
+  border-bottom-color: var(--rf-border-strong);
+}
+
+.rf-form-field textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.rf-form-actions {
+  margin-top: 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+@media (min-width: 600px) {
+  .rf-form-actions {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.rf-form-actions .rf-btn {
+  flex: 1;
+}
+
+.rf-form-note {
+  font-size: 13px;
+  color: var(--rf-text-muted);
+  line-height: 1.5;
+  margin-top: 16px;
+}
+
+/* ==========================================================================
+   8. REFORM CPH EDITORIAL FAQ ACCORDION
+   ========================================================================= */
+.rf-faq-wrap {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.rf-faq-list {
+  border-top: 1px solid var(--rf-border-hairline);
+  margin-top: 48px;
+}
+
+.rf-faq-item {
+  border-bottom: 1px solid var(--rf-border-hairline);
+}
+
+.rf-faq-summary {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 28px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  cursor: pointer;
+  font-family: var(--rf-font-sans);
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--rf-text-primary);
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  transition: color 0.15s ease;
+}
+
+.rf-faq-summary:hover {
+  color: var(--rf-text-muted);
+}
+
+.rf-faq-icon {
+  font-size: 22px;
+  font-weight: 300;
+  color: var(--rf-text-muted);
+  margin-left: 20px;
+  flex-shrink: 0;
+  transition: transform 0.25s var(--rf-ease);
+}
+
+.rf-faq-item.active .rf-faq-icon {
+  transform: rotate(45deg);
+}
+
+.rf-faq-body {
+  display: none;
+  padding: 0 0 28px 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--rf-text-body);
+  max-width: 760px;
+}
+
+.rf-faq-item.active .rf-faq-body {
+  display: block;
+}
+
+/* ==========================================================================
+   9. REFORM CPH 6-STEP ALTERNATING PLANNING ENGINE (THE STEPS)
+   ========================================================================== */
+.rf-planning-step {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid var(--rf-border-hairline);
+}
+
+@media (min-width: 900px) {
+  .rf-planning-step {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+  }
+  .rf-planning-step.is-reversed .rf-step-media {
+    order: 2;
+  }
+  .rf-planning-step.is-reversed .rf-step-content {
+    order: 1;
+  }
+}
+
+.rf-step-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background-color: var(--rf-bg-sand);
+  overflow: hidden;
+}
+
+@media (min-width: 900px) {
+  .rf-step-media {
+    aspect-ratio: auto;
+    min-height: 520px;
+  }
+}
+
+.rf-step-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.rf-step-content {
+  padding: 48px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+@media (min-width: 900px) {
+  .rf-step-content {
+    padding: 80px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .rf-step-content {
+    padding: 100px;
+  }
+}
+
+.rf-step-counter {
+  font-family: var(--rf-font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--rf-text-muted);
+  margin-bottom: 24px;
+}
+
+.rf-step-title {
+  font-size: clamp(26px, 3.2vw, 42px);
+  line-height: 1.15;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  color: var(--rf-text-primary);
+  margin: 0 0 20px 0;
+}
+
+.rf-step-desc {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--rf-text-muted);
+  margin: 0 0 32px 0;
+  max-width: 520px;
+}
+
+.rf-step-link {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--rf-text-primary);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid var(--rf-text-primary);
+  padding-bottom: 4px;
+  align-self: flex-start;
+  transition: opacity 0.15s ease;
+}
+
+.rf-step-link:hover {
+  opacity: 0.6;
+}
+
+/* ==========================================================================
+   10. REFORM CPH COLLECTIONS / SERVICES GRID (4 VERTICALS)
+   ========================================================================== */
+.rf-services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  border-top: 1px solid var(--rf-border-hairline);
+}
+
+@media (min-width: 680px) {
+  .rf-services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.rf-service-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  border-bottom: 1px solid var(--rf-border-hairline);
+  background-color: var(--rf-bg-page);
+  box-sizing: border-box;
+}
+
+@media (min-width: 680px) {
+  .rf-service-card:nth-child(odd) {
+    border-right: 1px solid var(--rf-border-hairline);
+  }
+}
+
+.rf-service-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: var(--rf-bg-sand);
+}
+
+.rf-service-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s var(--rf-ease);
+  display: block;
+}
+
+.rf-service-card:hover .rf-service-media img {
+  transform: scale(1.025);
+}
+
+.rf-service-body {
+  padding: 32px 28px 40px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+@media (min-width: 900px) {
+  .rf-service-body {
+    padding: 40px 48px 48px;
+  }
+}
+
+.rf-service-tag {
+  font-family: var(--rf-font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--rf-text-muted);
+  margin-bottom: 12px;
+}
+
+.rf-service-title {
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  color: var(--rf-text-primary);
+  margin: 0 0 12px 0;
+}
+
+.rf-service-desc {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--rf-text-muted);
+  margin: 0 0 24px 0;
+  flex-grow: 1;
+}
+
+.rf-service-action {
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--rf-text-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ==========================================================================
+   11. REFORM CPH LOCATIONS & SHOWROOMS
+   ========================================================================== */
+.rf-locations-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  border-top: 1px solid var(--rf-border-hairline);
+}
+
+@media (min-width: 768px) {
+  .rf-locations-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.rf-location-card {
+  padding: 48px 32px;
+  border-bottom: 1px solid var(--rf-border-hairline);
+  display: flex;
+  flex-direction: column;
+  background-color: var(--rf-bg-page);
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .rf-location-card:first-child {
+    border-right: 1px solid var(--rf-border-hairline);
+  }
+}
+
+.rf-location-city {
+  font-family: var(--rf-font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--rf-text-muted);
+  margin-bottom: 16px;
+}
+
+.rf-location-name {
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  color: var(--rf-text-primary);
+  margin: 0 0 12px 0;
+}
+
+.rf-location-addr {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--rf-text-muted);
+  margin: 0 0 24px 0;
+  flex-grow: 1;
+}
+
+.rf-location-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--rf-text-primary);
+  border-top: 1px solid var(--rf-border-hairline);
+  padding-top: 20px;
+}
+
+/* ==========================================================================
+   12. REFORM CPH EXACT 1:1 PLANNING HUB ENGINE
+   Extracted from reformcph.com/en/planning & reformcph.com/en/kitchens
+   ========================================================================== */
+
+main.page-generic {
+  opacity: 1;
+  min-height: calc(100vh - 74px - 400px);
+  background-color: #FFFFFF;
+  color: #000000;
+  font-family: 'Calibre', Helvetica, Arial, sans-serif !important;
+  letter-spacing: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+.blocks {
+  width: 100%;
+}
+
+.block-container {
+  width: 100%;
+  position: relative;
+  background-color: #FFFFFF;
+}
+
+.block-sizer {
+  width: 100%;
+}
+
+.block.page-header {
+  width: 100%;
+  padding: 120px 120px 0;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+  .block.page-header {
+    padding: 60px 24px 0;
+  }
+}
+
+.block.page-header .header-title h1,
+.block.page-header .header-title p {
+  font-family: 'Calibre', Helvetica, Arial, sans-serif !important;
+  font-size: 26px !important;
+  line-height: 30px !important;
+  font-weight: 400 !important;
+  color: #000000 !important;
+  letter-spacing: 0 !important;
+  margin: 0 !important;
+  text-shadow: none !important;
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+}
+
+.block.simple-body {
+  width: 100%;
+  text-align: left;
+  padding: 32px 120px 48px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+  .block.simple-body {
+    padding: 24px 24px 40px;
+  }
+}
+
+.block.simple-body .block-text {
+  max-width: 680px;
+}
+
+.block.simple-body .text-body {
+  font-family: 'Calibre', Helvetica, Arial, sans-serif !important;
+  font-size: 18px !important;
+  line-height: 24px !important;
+  letter-spacing: 0.2px !important;
+  font-weight: 400 !important;
+  color: #000000 !important;
+  margin: 0 !important;
+  text-shadow: none !important;
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+}
+
+.block.wide-two-media {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+}
+
+@media (min-width: 769px) {
+  .block.wide-two-media {
+    flex-direction: row;
+  }
+}
+
+.block.wide-two-media .media-container {
+  position: relative;
+  width: 100%;
+  display: block;
+  text-decoration: none;
+  cursor: pointer;
+  overflow: hidden;
+  background: #EFECE6;
+}
+
+@media (min-width: 769px) {
+  .block.wide-two-media .media-container {
+    width: 50%;
+  }
+}
+
+.block.wide-two-media .media-container:after,
+.block.wide-two-media .media-container::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.001) !important;
+  pointer-events: none !important;
+  opacity: 1 !important;
+  display: block !important;
+}
+
+.media-control-size.wide {
+  width: 100%;
+  position: relative;
+}
+
+.block.wide-two-media .media-container .responsive-image-container,
+.responsive-image-container {
+  display: block;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 8 / 9 !important;
+}
+
+.block.wide-two-media .media-container .responsive-background,
+.responsive-background {
+  padding-bottom: 112.5% !important;
+  width: 100%;
+  pointer-events: none;
+}
+
+.block.wide-two-media .media-container .responsive-image-container .responsive-image,
+.block.wide-two-media .media-container .responsive-image-container .responsive-image img,
+.responsive-image-container .responsive-image,
+.responsive-image-container .responsive-image img {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom !important;
+}
+
+.responsive-image-container .responsive-image img {
+  opacity: 1;
+  transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s linear;
+}
+
+.responsive-image-container .responsive-image.image-over {
+  opacity: 0;
+  transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (hover: hover) {
+  .media-container:hover .responsive-image-container .responsive-image img {
+    transform: scale(1.025);
+  }
+  .media-container:hover .responsive-image-container .responsive-image.image-over {
+    opacity: 1;
+  }
+}
+
+.media-container .media-contents {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  width: calc(100% - 60px);
+  height: calc(100% - 60px);
+  text-align: left;
+  display: block;
+  z-index: 2;
+  pointer-events: none;
+  box-sizing: border-box;
+}
+
+.block.wide-two-media .media-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 65%;
+  height: 38%;
+  background: radial-gradient(ellipse at 0% 0%, rgba(255, 255, 255, 0.75) 0%, rgba(255, 255, 255, 0.35) 45%, transparent 85%) !important;
+  pointer-events: none !important;
+  z-index: 1 !important;
+}
+
+.media-container .media-contents .media-title {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 3px !important;
+  font-family: 'Calibre', Helvetica, Arial, sans-serif !important;
+  font-size: 26px !important;
+  line-height: 28px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+  color: #000000 !important;
+  text-shadow: none !important;
+  filter: none !important;
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+}
+
+.media-container .media-contents .media-title .brand-title,
+.media-container .media-contents .media-title p,
+.media-container .media-contents .media-title p:first-child {
+  font-family: 'Calibre', Helvetica, Arial, sans-serif !important;
+  font-size: 26px !important;
+  line-height: 28px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+  color: #000000 !important;
+  margin: 0 !important;
+  text-shadow: none !important;
+  filter: none !important;
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+}
+
+.media-container .media-contents .media-title .brand-sub {
+  font-family: 'Calibre', Helvetica, Arial, sans-serif !important;
+  font-size: 15px !important;
+  line-height: 18px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.02em !important;
+  color: rgba(0, 0, 0, 0.60) !important;
+  margin: 0 !important;
+  text-shadow: none !important;
+  filter: none !important;
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+}
+
+@media (max-width: 759px) {
+  .media-container .media-contents .media-title,
+  .media-container .media-contents .media-title .brand-title,
+  .media-container .media-contents .media-title p,
+  .media-container .media-contents .media-title p:first-child {
+    font-size: 22px !important;
+    line-height: 24px !important;
+  }
+  .media-container .media-contents .media-title .brand-sub {
+    font-size: 13px !important;
+    line-height: 16px !important;
+  }
+}
+
+.media-container .media-contents .media-button {
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 44px !important;
+  line-height: 19px !important;
+  padding: 11px 27px !important;
+  font-family: 'Calibre', Helvetica, Arial, sans-serif !important;
+  font-size: 20px !important;
+  letter-spacing: 0.2px !important;
+  color: #000000 !important;
+  border: 1px solid #000000 !important;
+  border-radius: 0 !important;
+  font-weight: 400 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  text-shadow: none !important;
+  filter: none !important;
+  box-shadow: none !important;
+  pointer-events: auto !important;
+  cursor: pointer !important;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease !important;
+  box-sizing: border-box !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+}
+
+@media (hover: hover) {
+  .media-container:hover .media-contents .media-button {
+    background-color: #000000 !important;
+    color: #FFFFFF !important;
+    border-color: #000000 !important;
+    text-shadow: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+}
+
+.block.stroke {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(0, 0, 0, 0.08);
+}
