@@ -7,3 +7,10 @@ wrangler.jsonc
 .gitignore
 prototypes
 prototypes/**
+data
+data/**
+scripts
+scripts/**
+tests
+tests/**
+pdp-slugs.js

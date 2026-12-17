@@ -1,0 +1,299 @@
+{
+  "generatedCount": 36,
+  "catalogs": [
+    "/katalog/isonem"
+  ],
+  "guides": [
+    "/uygulama/isonem"
+  ],
+  "slugs": {
+    "isonem-sb": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-sb",
+      "title": "ISONEM SB Teras ve Çatı Su Yalıtımı | İzmir Bayi Pervan"
+    },
+    "isonem-ms-polia": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-ms-polia",
+      "title": "ISONEM MS POLIA Likit Polimer Su Yalıtımı | İzmir Bayi Pervan"
+    },
+    "isonem-ms-polymer": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-ms-polymer",
+      "title": "ISONEM MS POLYMER Saf Polimer Su Yalıtımı | İzmir Bayi Pervan"
+    },
+    "isonem-m-36": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-m-36",
+      "title": "ISONEM M 36 Şok Priz Su Tıkacı Harcı | İzmir Bayi Pervan"
+    },
+    "isonem-a4": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-a4",
+      "title": "ISONEM A4 Elastik Çatlak ve Dilatasyon Mastiği | İzmir Pervan"
+    },
+    "isonem-ms-80": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-ms-80",
+      "title": "ISONEM MS 80 Şeffaf Dış Cephe Su İtici | İzmir Bayi Pervan"
+    },
+    "isonem-m-35": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-m-35",
+      "title": "ISONEM M 35 Kristalize Su Yalıtım Harcı 20 kg | İzmir Pervan"
+    },
+    "isonem-ms-20": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-ms-20",
+      "title": "ISONEM MS 20 Nem ve Tuz Kusması Önleyici Sıva | İzmir Pervan"
+    },
+    "isonem-md-28": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-md-28",
+      "title": "ISONEM MD 28 2K Tam Elastik Su Yalıtımı 30 kg | İzmir Pervan"
+    },
+    "isonem-bd": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-bd",
+      "title": "ISONEM BD Şeffaf Zemin ve Derz Yalıtımı 5 L | İzmir Pervan"
+    },
+    "isonem-m-03": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-m-03",
+      "title": "ISONEM M 03 Elyaf Takviyeli Tamir ve Pah Harcı 20 kg | İzmir Pervan"
+    },
+    "isonem-d-10-latex": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-d-10-latex",
+      "title": "ISONEM D 10 LATEX Aderans ve Harç Katkısı | İzmir Bayi Pervan"
+    },
+    "isonem-be-89": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-be-89",
+      "title": "ISONEM BE 89 Likit Kauçuk Bitüm Membran | İzmir Bayi Pervan"
+    },
+    "isonem-df-9": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-df-9",
+      "title": "ISONEM DF 9 Banyo ve Islak Hacim Su Yalıtımı | İzmir Pervan"
+    },
+    "isonem-l-seffaf-guc": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-l-seffaf-guc",
+      "title": "ISONEM L Şeffaf Güç Su Yalıtımı 1 L | İzmir Bayi Pervan"
+    },
+    "isonem-liquid-glass": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-liquid-glass",
+      "title": "ISONEM Liquid Glass Sıvı Cam 2 kg & 4 kg | İzmir Bayi Pervan"
+    },
+    "isonem-floor-2k": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-floor-2k",
+      "title": "ISONEM Floor 2K Solventsiz Epoksi Zemin Boyası | İzmir Pervan"
+    },
+    "isonem-shine-floor": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-shine-floor",
+      "title": "ISONEM Shine Floor UV Dayanımlı 2K Zemin Boyası | İzmir Pervan"
+    },
+    "isonem-liquid-marble": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-liquid-marble",
+      "title": "ISONEM Liquid Marble 3D Sıvı Mermer Kaplama | İzmir Pervan"
+    },
+    "isonem-ss-soil-hardener": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-ss-soil-hardener",
+      "title": "ISONEM SS Soil Hardener Toprak Sertleştirici | İzmir Pervan"
+    },
+    "isonem-street-paint": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-street-paint",
+      "title": "ISONEM Street Paint Asfalt, Beton ve Saha Boyası | İzmir Pervan"
+    },
+    "isonem-jelbeton": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-jelbeton",
+      "title": "ISONEM Jelbeton Self-Leveling Zemin Kaplama 20 kg | İzmir Pervan"
+    },
+    "isonem-be-99": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-be-99",
+      "title": "ISONEM BE 99 %300 Elastik Dış Cephe Boyası | İzmir Pervan"
+    },
+    "isonem-anti-sound-paint": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-anti-sound-paint",
+      "title": "ISONEM Anti Sound Paint Akustik Ses Yalıtım Boyası | İzmir Pervan"
+    },
+    "isonem-anti-rust-primer": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-anti-rust-primer",
+      "title": "ISONEM Anti Rust Primer 2K Pas Önleyici Astar 5 kg | İzmir Pervan"
+    },
+    "isonem-ep-primer": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-ep-primer",
+      "title": "ISONEM EP Primer 2K Solventsiz Epoksi Astar | İzmir Pervan"
+    },
+    "isonem-anti-fire-paint": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-anti-fire-paint",
+      "title": "ISONEM Anti Fire Paint Yangına Dayanıklı Boya | İzmir Pervan"
+    },
+    "isonem-thermal-paint": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-thermal-paint",
+      "title": "ISONEM Thermal Paint Isı Yalıtım Boyası | İzmir Bayi Pervan"
+    },
+    "isonem-ms-82": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-ms-82",
+      "title": "ISONEM MS 82 Anti-Nem ve Rutubet Boyası 1 kg & 5 kg | İzmir Pervan"
+    },
+    "isonem-universal-astar": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-universal-astar",
+      "title": "ISONEM Universal Astar 1:7 Konsantre | İzmir Bayi Pervan"
+    },
+    "isonem-pool": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-pool",
+      "title": "ISONEM Pool 2K Poliüretan Havuz Boyası 4,5 kg | İzmir Pervan"
+    },
+    "isonem-pool-transparent": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-pool-transparent",
+      "title": "ISONEM Pool Transparent Şeffaf Havuz İzolasyonu | İzmir Pervan"
+    },
+    "isonem-grass-paint": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-grass-paint",
+      "title": "ISONEM Grass Paint Organik Çim Boyası 1 kg | İzmir Pervan"
+    },
+    "isonem-soil-water-trap": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-soil-water-trap",
+      "title": "ISONEM Soil Water Trap Toprak Su Tutucu Polimer | İzmir Pervan"
+    },
+    "isonem-anti-fire-solution": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-anti-fire-solution",
+      "title": "ISONEM Anti-Fire Solution Alev Almaz Solüsyon | İzmir Pervan"
+    },
+    "isonem-anti-molotof": {
+      "brand": "İsonem",
+      "brandPage": "/isonem-yalitim",
+      "catalogPage": "/katalog/isonem",
+      "guidePage": "/uygulama/isonem",
+      "canonical": "/urun/isonem-anti-molotof",
+      "title": "ISONEM Anti Molotof Atılabilir Yangın Söndürücü 850 g | İzmir Pervan"
+    }
+  }
+}

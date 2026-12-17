@@ -1,0 +1,2580 @@
+#!/usr/bin/env node
+"use strict";
+
+const fs = require("fs");
+const path = require("path");
+
+const SITE_ORIGIN = "https://pervanyapi.com";
+const ROOT_DIR = path.resolve(__dirname, "..");
+
+// Active canonical PDP data sources (add new brands here in subsequent phases)
+const DATA_FILES = [
+  "data/isonem-products.json"
+];
+
+const REQUIRED_SPECS = [
+  ["structure", "Ürün Yapısı"],
+  ["packaging", "Ambalaj"],
+  ["consumption", "Sarfiyat"],
+  ["coverage", "Kaplama Alanı"],
+  ["color", "Renk"],
+  ["curing", "Kuruma / Ömür"],
+  ["standard", "Teknik Değerler"],
+  ["logistics", "Stok ve Teslimat"]
+];
+
+const TABLE_SPECS = REQUIRED_SPECS.filter(([key]) => key !== "logistics");
+
+const BANNED_STRINGS = [
+  "Orijinal Ambalaj",
+  "Detaylı sarfiyat tablosuna bakınız",
+  "..."
+];
+
+function escapeHtml(value) {
+  return String(value || "")
+    .replace(/&/g, "&amp;")
+    .replace(/"/g, "&quot;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+}
+
+function resolveDisplayImage(relAssetPath) {
+  const clean = String(relAssetPath || "").replace(/^\/+/, "");
+  if (!/\.(png|jpe?g)$/i.test(clean)) return clean;
+  const webpCandidate = clean.replace(/\.(png|jpe?g)$/i, ".webp");
+  if (fs.existsSync(path.join(ROOT_DIR, webpCandidate))) {
+    return webpCandidate;
+  }
+  return clean;
+}
+
+function classifySystemSteps(sys) {
+  const steps = Array.isArray(sys && sys.steps) ? sys.steps : [];
+  const primarySteps = [];
+  const altSteps = [];
+  for (const st of steps) {
+    if (/^\d+$/.test(String(st.stepNum || "").trim())) {
+      primarySteps.push(st);
+    } else {
+      altSteps.push(st);
+    }
+  }
+  return {
+    primarySteps,
+    altSteps,
+    isSequentialPackage: altSteps.length === 0 && primarySteps.length >= 2
+  };
+}
+
+function formatQtyTr(val) {
+  let rounded;
+  if (val >= 10) {
+    rounded = Math.round(val);
+  } else if (val >= 1) {
+    rounded = Math.round(val * 10) / 10;
+  } else {
+    rounded = Math.round(val * 100) / 100;
+  }
+  return rounded.toLocaleString("tr-TR", { maximumFractionDigits: 2 });
+}
+
+function formatStepQty(step, area) {
+  const rMin = Number(step.rateMin);
+  const rMax = Number(step.rateMax);
+  if (Number.isFinite(rMin) && rMin > 0) {
+    const qMin = area * rMin;
+    const qMax = Number.isFinite(rMax) && rMax > rMin ? area * rMax : qMin;
+    const unit = step.unit || "";
+    return qMax > qMin
+      ? `${formatQtyTr(qMin)} - ${formatQtyTr(qMax)} ${unit}`.trim()
+      : `${formatQtyTr(qMin)} ${unit}`.trim();
+  }
+  return step.calcNote || "";
+}
+
+function getAreaPresets(defaultArea) {
+  const d = Math.max(1, Math.round(Number(defaultArea) || 50));
+  let raw;
+  if (d <= 30) {
+    raw = [15, d, 60];
+  } else if (d <= 60) {
+    raw = [25, d, 100];
+  } else {
+    raw = [40, d, 150];
+  }
+  return [...new Set(raw)].sort((a, b) => a - b);
+}
+
+function assertCatalog(catalog, filePath) {
+  const errors = [];
+  const ids = new Set();
+
+  if (!catalog || !Array.isArray(catalog.products) || catalog.products.length === 0) {
+    throw new Error(`Invalid or empty catalog: ${filePath}`);
+  }
+
+  for (const p of catalog.products) {
+    if (!p.id || !/^[a-z0-9-]+$/.test(p.id)) {
+      errors.push(`Invalid product id: ${p.id}`);
+    }
+    if (ids.has(p.id)) {
+      errors.push(`Duplicate product id: ${p.id}`);
+    }
+    ids.add(p.id);
+  }
+
+  for (const p of catalog.products) {
+    const imgPath = path.join(ROOT_DIR, p.image || "");
+    if (!p.image || !fs.existsSync(imgPath)) {
+      errors.push(`[${p.id}] Missing image on disk: ${p.image}`);
+    }
+    if (!p.seoTitle || p.seoTitle.length > 70) {
+      errors.push(`[${p.id}] Invalid seoTitle length (${(p.seoTitle || "").length}): ${p.seoTitle}`);
+    }
+    if (p.seoTitle && !String(p.seoTitle).toLocaleLowerCase("tr-TR").includes("izmir")) {
+      errors.push(`[${p.id}] seoTitle must include İzmir for local SEO: ${p.seoTitle}`);
+    }
+    if (!p.seoDescription || p.seoDescription.length > 165) {
+      errors.push(`[${p.id}] Invalid seoDescription length (${(p.seoDescription || "").length})`);
+    }
+    if (!p.summary || p.summary.trim().length < 40) {
+      errors.push(`[${p.id}] Summary too short or missing`);
+    }
+    if (!Array.isArray(p.usageAreas) || p.usageAreas.length < 3) {
+      errors.push(`[${p.id}] Must have at least 3 usageAreas`);
+    }
+    if (!Array.isArray(p.sizes) || p.sizes.length < 2) {
+      errors.push(`[${p.id}] Must have at least 2 packaging sizes`);
+    }
+    if (!Array.isArray(p.applicationNotes) || p.applicationNotes.length < 2) {
+      errors.push(`[${p.id}] Must have at least 2 applicationNotes`);
+    }
+    for (const [key] of REQUIRED_SPECS) {
+      if (!p.specs || !p.specs[key] || !String(p.specs[key]).trim()) {
+        errors.push(`[${p.id}] Missing specs.${key}`);
+      }
+    }
+    for (const rid of p.relatedIds || []) {
+      if (rid === p.id || !ids.has(rid)) {
+        errors.push(`[${p.id}] Invalid relatedId: ${rid}`);
+      }
+    }
+    const serialized = JSON.stringify(p);
+    for (const banned of BANNED_STRINGS) {
+      if (serialized.includes(banned)) {
+        errors.push(`[${p.id}] Contains banned placeholder/truncation: "${banned}"`);
+      }
+    }
+  }
+
+  const sc = catalog.landing && catalog.landing.showcase;
+  if (sc) {
+    const eyebrowFields = ["manifestoEyebrow", "whyEyebrow", "appsEyebrow", "releasesEyebrow", "dealerEyebrow", "faqEyebrow"];
+    for (const key of eyebrowFields) {
+      const val = sc[key];
+      if (!val) continue;
+      if (String(val).length > 22 || String(val).includes("·")) {
+        errors.push(`[showcase.${key}] Eyebrow must be <= 22 chars with no middle dot ("${val}")`);
+      }
+    }
+    const titleFields = ["manifestoTitle", "appsTitle", "releasesTitle", "dealerTitle", "faqTitle"];
+    for (const key of titleFields) {
+      const val = sc[key];
+      if (!val) continue;
+      if (String(val).length > 44) {
+        errors.push(`[showcase.${key}] Section title must be <= 44 chars ("${val}", ${String(val).length})`);
+      }
+    }
+  }
+
+  const scSplits = sc && sc.splits;
+  if (Array.isArray(scSplits) && scSplits.length > 0 && catalog.catalogPage) {
+    const validDepts = new Set((catalog.landing.departments || []).map((d) => d.id));
+    for (const sp of scSplits) {
+      const prefix = `${catalog.catalogPage}#`;
+      const deptTarget = typeof sp.href === "string" && sp.href.startsWith(prefix) ? sp.href.slice(prefix.length) : "";
+      if (!deptTarget || !validDepts.has(deptTarget)) {
+        errors.push(`[showcase.splits] "${sp.title}" must target a declared product group (${prefix}<deptId>), got "${sp.href}"`);
+      }
+    }
+  }
+
+  if (catalog.guidePage && catalog.landing) {
+    const gt = catalog.landing.guideSeoTitle || "";
+    const gd = catalog.landing.guideSeoDescription || "";
+    if (!gt || gt.length > 70 || !gt.toLocaleLowerCase("tr-TR").includes("izmir")) {
+      errors.push(`[guide:${catalog.brand}] Invalid guideSeoTitle (must be <= 70 chars and include İzmir): "${gt}"`);
+    }
+    if (!gd || gd.length > 165) {
+      errors.push(`[guide:${catalog.brand}] Invalid guideSeoDescription length (${gd.length})`);
+    }
+  }
+
+  if (errors.length > 0) {
+    throw new Error(`Catalog validation failed (${filePath}):\n- ${errors.join("\n- ")}`);
+  }
+}
+
+function buildStoreEntities(catalog, withBrandSuffix) {
+  const suffix = withBrandSuffix ? ` (${catalog.brand} Yetkili Bayi)` : "";
+  return [
+    {
+      "@type": "HardwareStore",
+      "@id": `${SITE_ORIGIN}/#store-balcova`,
+      "name": `Pervan Balçova Yapı Market & Müteahhitlik${suffix}`,
+      "image": `${SITE_ORIGIN}/assets/rf-balcova-store-2026.jpg`,
+      "url": `${SITE_ORIGIN}/balcova-showroom`,
+      "hasMap": "https://maps.app.goo.gl/kzQmwcW6uG4f1mGN6",
+      "telephone": catalog.balcovaPhone,
+      "priceRange": "₺₺",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Eğitim Mah. Dalya 1 Sk. No:5/A",
+        "addressLocality": "Balçova",
+        "addressRegion": "İzmir",
+        "postalCode": "35330",
+        "addressCountry": "TR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 38.3887,
+        "longitude": 27.0425
+      },
+      "areaServed": [
+        "Balçova",
+        "Narlıdere",
+        "Güzelbahçe",
+        "Konak",
+        "Karabağlar",
+        "Bornova",
+        "Urla",
+        "İzmir"
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:30",
+          "closes": "19:30"
+        }
+      ]
+    },
+    {
+      "@type": "HardwareStore",
+      "@id": `${SITE_ORIGIN}/#depo-urla`,
+      "name": `Pervan Urla Yapı Market & Müteahhitlik${suffix}`,
+      "image": `${SITE_ORIGIN}/assets/rf-urla-depot.jpg`,
+      "url": `${SITE_ORIGIN}/urla-lojistik-depo`,
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=38.3540547,26.8064487",
+      "telephone": catalog.urlaPhone,
+      "priceRange": "₺₺",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Kalabak Mah. 3004 Sk. No:2",
+        "addressLocality": "Urla",
+        "addressRegion": "İzmir",
+        "postalCode": "35430",
+        "addressCountry": "TR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 38.3540547,
+        "longitude": 26.8064487
+      },
+      "areaServed": [
+        "Urla",
+        "Çeşme",
+        "Alaçatı",
+        "Güzelbahçe",
+        "Seferihisar",
+        "Karaburun",
+        "İzmir"
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "07:30",
+          "closes": "18:30"
+        }
+      ]
+    }
+  ];
+}
+
+function buildPdpFaqs(catalog, p) {
+  if (Array.isArray(p.faqs) && p.faqs.length > 0) {
+    return p.faqs;
+  }
+  const hasM2 = /m²/i.test((p.specs && p.specs.coverage) || "");
+  const usagePreview = (p.usageAreas || []).slice(0, 4).join("; ");
+  return [
+    {
+      q: `${p.name} İzmir, Balçova, Urla ve Çeşme'de nereden temin edilir?`,
+      a: `${p.name}, ${catalog.brand} İzmir yetkili bayisi Pervan Yapı'nın Balçova (Eğitim Mah., her gün 08:30 - 19:30, ${catalog.balcovaPhoneDisplay}) ve Urla (Kalabak Mah., Pzt - Cmt 07:30 - 18:30, ${catalog.urlaPhoneDisplay}) mağaza ve depolarında orijinal ambalajlı stoktan teslim edilir. Balçova, Narlıdere, Güzelbahçe, Urla, Seferihisar, Alaçatı ve Çeşme şantiyelerine stoklu siparişlerde aynı gün sevkiyat planlanır.`
+    },
+    {
+      q: hasM2
+        ? `${p.name} kaç m² alan kaplar ve hangi ambalajlarda satılır?`
+        : `${p.name} sarfiyatı ve ambalaj seçenekleri nelerdir?`,
+      a: `Ambalaj seçenekleri: ${p.specs.packaging}. Sarfiyat: ${p.specs.consumption}. Kaplama verisi: ${p.specs.coverage}. Uygulama alanı ölçünüzü WhatsApp üzerinden paylaşarak net ambalaj adedi hesaplatabilirsiniz.`
+    },
+    {
+      q: `${p.name} nerelerde kullanılır ve uygulama koşulları nedir?`,
+      a: `Başlıca kullanım alanları: ${usagePreview}. Kuruma ve servis bilgisi: ${p.specs.curing}.`
+    }
+  ];
+}
+
+function buildJsonLd(catalog, p, pdpFaqs) {
+  const canonicalUrl = `${SITE_ORIGIN}/urun/${p.id}`;
+  const brandUrl = `${SITE_ORIGIN}${catalog.brandPage}`;
+  const catalogUrl = catalog.catalogPage ? `${SITE_ORIGIN}${catalog.catalogPage}` : brandUrl;
+  const imageUrl = `${SITE_ORIGIN}/${p.image.replace(/^\/+/, "")}`;
+
+  const additionalProperty = REQUIRED_SPECS.map(([key, label]) => ({
+    "@type": "PropertyValue",
+    "name": label,
+    "value": p.specs[key]
+  }));
+
+  const breadcrumbItems = [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Ana Sayfa",
+      "item": `${SITE_ORIGIN}/`
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": catalog.brandFull,
+      "item": brandUrl
+    }
+  ];
+  if (catalog.catalogPage) {
+    breadcrumbItems.push({
+      "@type": "ListItem",
+      "position": 3,
+      "name": `${catalog.brand} Ürün Kataloğu`,
+      "item": catalogUrl
+    });
+  }
+  breadcrumbItems.push({
+    "@type": "ListItem",
+    "position": breadcrumbItems.length + 1,
+    "name": p.name,
+    "item": canonicalUrl
+  });
+
+  const faqs = pdpFaqs || buildPdpFaqs(catalog, p);
+
+  const graph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": `${canonicalUrl}#webpage`,
+        "url": canonicalUrl,
+        "name": p.seoTitle,
+        "description": p.seoDescription,
+        "isPartOf": {
+          "@id": catalog.catalogPage ? `${catalogUrl}#collection` : `${brandUrl}#webpage`
+        },
+        "mainEntity": {
+          "@id": `${canonicalUrl}#product`
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${canonicalUrl}#breadcrumb`,
+        "itemListElement": breadcrumbItems
+      },
+      {
+        "@type": "Product",
+        "@id": `${canonicalUrl}#product`,
+        "name": p.name,
+        "sku": p.id,
+        "description": p.summary,
+        "image": [imageUrl],
+        "category": `${p.deptLabel} > ${p.categoryLabel}`,
+        "brand": {
+          "@type": "Brand",
+          "name": catalog.brand
+        },
+        "additionalProperty": additionalProperty
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${canonicalUrl}#faq`,
+        "mainEntity": faqs.map((f) => ({
+          "@type": "Question",
+          "name": f.q,
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": f.a
+          }
+        }))
+      },
+      ...buildStoreEntities(catalog, false)
+    ]
+  };
+
+  return JSON.stringify(graph, null, 2).replace(/<\/script>/gi, "<\\/script>");
+}
+
+function renderHeader(catalog) {
+  return `<header id="pvHeader">
+ <nav class="navbar" aria-label="Ana Menü">
+  <div class="navbar-top">
+   <a class="navbar-logo" href="/">Pervan</a>
+
+   <div class="navbar-contents">
+    <div class="navbar-contents-overflow">
+     <div class="navbar-sticky-mobile">
+      <a href="https://wa.me/${catalog.whatsappNumber}?text=Merhaba,%20fiyat%20ve%20stok%20öğrenmek%20istiyorum." target="_blank" rel="noopener" class="navbar-item menu-item">
+       <span class="navbar-title">Fiyat &amp; Stok Sor</span>
+       <div class="arrow"></div>
+      </a>
+      <a href="tel:+${catalog.whatsappNumber}" class="navbar-item menu-item">
+       <span class="navbar-title">Bizi Arayın</span>
+       <div class="arrow"></div>
+      </a>
+     </div>
+
+     <div class="navbar-menu">
+      <div class="navbar-item has-dropdown menu-item">
+       <div class="navbar-title">Yetkili Bayilikler</div>
+       <div class="arrow"></div>
+       <div class="navbar-dropdown">
+        <a href="/yetkili-bayilikler" class="navbar-item">Tüm Bayilikleri Gör &rarr;</a>
+        <a href="/filli-boya-renxmatik" class="navbar-item">Filli Boya &amp; RenXMatik</a>
+        <a href="/fawori-boya" class="navbar-item">Fawori Boya &amp; Yalıtım</a>
+        <a href="/tek-boya" class="navbar-item">TEK Boya</a>
+        <a href="/marshall-boya" class="navbar-item">Marshall Boya</a>
+        <a href="/weber-yapi-kimyasallari" class="navbar-item">Saint-Gobain Weber</a>
+        <a href="/kalekim-yapi-kimyasallari" class="navbar-item">Kalekim Yapı Kimyasalları</a>
+        <a href="/cimentas-cimento" class="navbar-item">Çimentaş &amp; Çimbeton</a>
+        <a href="/bianca-stella-boya" class="navbar-item">Bianca Stella</a>
+        <a href="/isonem-yalitim" class="navbar-item">İsonem Su Yalıtımı</a>
+        <a href="/formul-plastik-pprc" class="navbar-item">Formül Plastik PPRC</a>
+       </div>
+      </div>
+
+      <div class="navbar-item has-dropdown menu-item">
+       <div class="navbar-title">Yapı Market &amp; Hırdavat</div>
+       <div class="arrow"></div>
+       <div class="navbar-dropdown">
+        <a href="/yapi-market-ve-hirdavat" class="navbar-item">Tüm Departmanları Gör &rarr;</a>
+        <a href="/kaba-yapi-cimento" class="navbar-item">Kaba Yapı &amp; Çimento</a>
+        <a href="/tesisat-altyapi" class="navbar-item">Sıhhi Tesisat &amp; Altyapı</a>
+        <a href="/elektrik-aydinlatma" class="navbar-item">Elektrik &amp; Aydınlatma</a>
+        <a href="/kilit-kapi-hirdavat" class="navbar-item">Kilit &amp; Kapı Donanımı</a>
+        <a href="/baglanti-elemanlari" class="navbar-item">Vida &amp; Bağlantı Elemanları</a>
+        <a href="/el-aletleri" class="navbar-item">El Aletleri</a>
+        <a href="/k-othrine-hasere" class="navbar-item">Haşere &amp; Çevre Sağlığı</a>
+       </div>
+      </div>
+
+      <div class="navbar-item has-dropdown menu-item">
+       <div class="navbar-title">Mimari Taahhüt</div>
+       <div class="arrow"></div>
+       <div class="navbar-dropdown">
+        <a href="/taahhut" class="navbar-item mobile-only">Tüm Projeleri Gör &rarr;</a>
+        <a href="/anahtar-teslim-insaat" class="navbar-item">Sıfırdan Villa &amp; Konut İnşaatı</a>
+        <a href="/komple-villa-tadilat" class="navbar-item">Komple Villa &amp; Konut Tadilatı</a>
+        <a href="/banyo-dusakabin" class="navbar-item">Banyo &amp; Duşakabin</a>
+        <a href="/teras-cati-yalitim" class="navbar-item">Teras &amp; Çatı Su İzolasyonu</a>
+        <a href="/nasil-calisiriz" class="navbar-item">4 Adımlı Çalışma Süreci</a>
+       </div>
+      </div>
+
+      <div class="navbar-item has-dropdown menu-item">
+       <div class="navbar-title">Merkezlerimiz</div>
+       <div class="arrow"></div>
+       <div class="navbar-dropdown">
+        <a href="/showroom" class="navbar-item mobile-only">Tüm Merkezleri Gör &rarr;</a>
+        <a href="/balcova-showroom" class="navbar-item">Balçova Yapı Market &amp; Müteahhitlik</a>
+        <a href="/urla-lojistik-depo" class="navbar-item">Urla Yapı Market &amp; Müteahhitlik</a>
+        <a href="/hakkimizda" class="navbar-item">Hakkımızda &amp; Kurumsal</a>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+
+   <div class="navbar-sticky">
+    <a href="https://wa.me/${catalog.whatsappNumber}?text=Merhaba,%20fiyat%20ve%20stok%20öğrenmek%20istiyorum." target="_blank" rel="noopener" class="navbar-item menu-item">
+     <span class="navbar-title">Fiyat &amp; Stok Sor</span>
+     <div class="arrow"></div>
+    </a>
+    <a href="tel:+${catalog.whatsappNumber}" class="navbar-item menu-item">
+     <span class="navbar-title">Bizi Arayın</span>
+     <div class="arrow"></div>
+    </a>
+   </div>
+
+   <div id="mobile-menu" class="closed" role="button" aria-label="Menüyü Aç/Kapat" tabindex="0">
+    <div class="bar bar1"></div>
+    <div class="bar bar2"></div>
+    <div class="bar bar3"></div>
+   </div>
+  </div>
+ </nav>
+</header>`;
+}
+
+function renderFooter(catalog) {
+  return `<footer class="footer">
+ <div class="footer-container">
+  <div class="footer-sizer">
+   <div>
+    <a class="footer-logo" title="PERVAN" href="/">Pervan</a>
+    <div class="copyright">&copy; 1998 &ndash; 2026 Pervan Yapı Market &amp; Taahhüt. Balçova / İzmir</div>
+   </div>
+
+   <div class="menu-container">
+    <nav class="navbar" aria-label="Alt Menü">
+     <div class="navbar-item menu-item">
+      <span class="navbar-title">Yetkili Bayilikler</span>
+      <div class="navbar-dropdown">
+       <a href="/filli-boya-renxmatik" class="navbar-item">Filli Boya &amp; RenXMatik</a>
+       <a href="/fawori-boya" class="navbar-item">Fawori Boya &amp; Yalıtım</a>
+       <a href="/tek-boya" class="navbar-item">TEK Boya Yetkili Bayi</a>
+       <a href="/marshall-boya" class="navbar-item">Marshall Boya</a>
+       <a href="/weber-yapi-kimyasallari" class="navbar-item">Saint-Gobain Weber</a>
+       <a href="/kalekim-yapi-kimyasallari" class="navbar-item">Kalekim Yapı Kimyasalları</a>
+       <a href="/cimentas-cimento" class="navbar-item">Çimentaş &amp; Çimbeton</a>
+       <a href="/bianca-stella-boya" class="navbar-item">Bianca Stella Dönüşüm</a>
+       <a href="/isonem-yalitim" class="navbar-item">İsonem Su Yalıtımı</a>
+       <a href="/formul-plastik-pprc" class="navbar-item">Formül Plastik PPRC</a>
+      </div>
+     </div>
+
+     <div class="navbar-item menu-item">
+      <span class="navbar-title">Yapı Market &amp; Hırdavat</span>
+      <div class="navbar-dropdown">
+       <a href="/kaba-yapi-cimento" class="navbar-item">Kaba Yapı &amp; Çimento</a>
+       <a href="/tesisat-altyapi" class="navbar-item">Sıhhi Tesisat</a>
+       <a href="/elektrik-aydinlatma" class="navbar-item">Elektrik &amp; Aydınlatma</a>
+       <a href="/kilit-kapi-hirdavat" class="navbar-item">Anahtar Çekimi &amp; Kilit</a>
+       <a href="/baglanti-elemanlari" class="navbar-item">Vida &amp; Bağlantı</a>
+       <a href="/el-aletleri" class="navbar-item">El Aletleri</a>
+       <a href="/k-othrine-hasere" class="navbar-item">Haşere &amp; Çevre Sağlığı</a>
+      </div>
+     </div>
+
+     <div class="navbar-item menu-item">
+      <span class="navbar-title">Mimari Taahhüt</span>
+      <div class="navbar-dropdown">
+       <a href="/anahtar-teslim-insaat" class="navbar-item">Sıfırdan Villa &amp; Konut</a>
+       <a href="/komple-villa-tadilat" class="navbar-item">Komple Villa &amp; Konut Tadilatı</a>
+       <a href="/banyo-dusakabin" class="navbar-item">Banyo &amp; Duşakabin</a>
+       <a href="/teras-cati-yalitim" class="navbar-item">Teras Su İzolasyonu</a>
+       <a href="/nasil-calisiriz" class="navbar-item">4 Adımlı Süreç</a>
+       <a href="/kesif-randevusu" class="navbar-item">Keşif Randevusu Al</a>
+      </div>
+     </div>
+
+     <div class="navbar-item menu-item">
+      <span class="navbar-title">Merkezlerimiz</span>
+      <div class="navbar-dropdown">
+       <a href="/balcova-showroom" class="navbar-item">Balçova Yapı Market &amp; Müteahhitlik</a>
+       <a href="/urla-lojistik-depo" class="navbar-item">Urla Yapı Market &amp; Müteahhitlik</a>
+       <a href="/hakkimizda" class="navbar-item">Hakkımızda</a>
+       <a href="tel:${catalog.balcovaPhone}" data-tel-direct="balcova" class="navbar-item">Balçova: ${escapeHtml(catalog.balcovaPhoneDisplay)}</a>
+       <a href="tel:${catalog.urlaPhone}" data-tel-direct="urla" class="navbar-item">Urla: ${escapeHtml(catalog.urlaPhoneDisplay)}</a>
+      </div>
+     </div>
+    </nav>
+   </div>
+  </div>
+ </div>
+</footer>`;
+}
+
+function renderPdpHtml(catalog, p, productMap) {
+  const canonicalUrl = `${SITE_ORIGIN}/urun/${p.id}`;
+  const cleanImagePath = p.image.replace(/^\/+/, "");
+  const displayImagePath = resolveDisplayImage(cleanImagePath);
+  const imageRel = `../${displayImagePath}`;
+  const imageAbs = `${SITE_ORIGIN}/${cleanImagePath}`;
+  const brandLogoRel = catalog.landing && catalog.landing.logo ? catalog.landing.logo.replace(/^\/+/, "") : "";
+  const kickerBrandHtml = brandLogoRel
+    ? `<a href="${escapeHtml(catalog.brandPage)}" class="pdp-kicker-brand" aria-label="${escapeHtml(catalog.brandFull)}"><img src="../${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="pdp-kicker-logo" width="1120" height="249" decoding="async" /></a>`
+    : `<a href="${escapeHtml(catalog.brandPage)}">${escapeHtml(catalog.brand)}</a>`;
+  const matchedSystem = ((catalog.landing && catalog.landing.systems) || []).find(
+    (sys) => Array.isArray(sys.steps) && sys.steps.some((st) => st.productId === p.id)
+  );
+  const guidePageHref = catalog.guidePage || `${catalog.brandPage}#sistem-secici`;
+  const coverageGuideHref = catalog.guidePage
+    ? (matchedSystem ? `${catalog.guidePage}#${matchedSystem.id}` : catalog.guidePage)
+    : "";
+  const coverageText = (p.specs && (p.specs.coverage || p.specs.consumption)) || "";
+  const coverageLabel = p.specs && p.specs.coverage ? "Kaplama" : "Sarfiyat";
+  const coverageLinkHtml = coverageGuideHref
+    ? ` <a href="${escapeHtml(coverageGuideHref)}" class="pdp-coverage-link">m² hesapla &rarr;</a>`
+    : "";
+  const coverageHtml = coverageText
+    ? `\n      <p class="pdp-size-coverage"><strong>${coverageLabel}:</strong> ${escapeHtml(coverageText)}${coverageLinkHtml}</p>`
+    : "";
+  const mainImgAlt = `${p.name} - ${p.tag}${p.specs && p.specs.packaging ? ` (${p.specs.packaging})` : ""}`;
+  const defaultSize = p.sizes[0] || "";
+  const sizePart = defaultSize ? ` (${defaultSize})` : "";
+  const defaultWaText = `Merhaba, ${p.name}${sizePart} için Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.\n\nÜrün: ${canonicalUrl}`;
+  const defaultWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(defaultWaText)}`;
+  const balcovaWaText = `Merhaba, ${p.name}${sizePart} için Balçova mağaza ve depo stok ve fiyat bilgisi almak istiyorum.\n\nÜrün: ${canonicalUrl}`;
+  const balcovaWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(balcovaWaText)}`;
+  const urlaWaText = `Merhaba, ${p.name}${sizePart} için Urla mağaza ve depo stok ve fiyat bilgisi almak istiyorum.\n\nÜrün: ${canonicalUrl}`;
+  const urlaWaHref = `https://wa.me/905323318763?text=${encodeURIComponent(urlaWaText)}`;
+
+  const sizeButtonsHtml = p.sizes
+    .map((size, idx) => {
+      const isActive = idx === 0;
+      return `      <button type="button" class="pdp-size-btn${isActive ? " active" : ""}" data-size-chip="${escapeHtml(size)}" aria-pressed="${isActive ? "true" : "false"}">${escapeHtml(size)}</button>`;
+    })
+    .join("\n");
+
+  const usageHtml = p.usageAreas
+    .map((area) => `      <li>${escapeHtml(area)}</li>`)
+    .join("\n");
+
+  const specsHtml = TABLE_SPECS
+    .map(([key, label]) => `      <div class="pdp-spec-row">
+       <dt>${escapeHtml(label)}</dt>
+       <dd>${escapeHtml(p.specs[key])}</dd>
+      </div>`)
+    .join("\n");
+
+  const notesHtml = p.applicationNotes
+    .map((note) => `      <div class="pdp-note">
+       <h3>${escapeHtml(note.title)}</h3>
+       <p>${escapeHtml(note.body)}</p>
+      </div>`)
+    .join("\n");
+
+  const relatedHtml = (p.relatedIds || [])
+    .map((rid) => productMap.get(rid))
+    .filter(Boolean)
+    .map((rel) => {
+      const relImg = `../${resolveDisplayImage(rel.image)}`;
+      const relImgClass = /\.jpe?g$/i.test(rel.image) ? ` class="pdp-img--jpg"` : "";
+      return `     <a href="/urun/${escapeHtml(rel.id)}" class="pdp-related-item">
+      <div class="pdp-related-img">
+       <img src="${escapeHtml(relImg)}"${relImgClass} alt="${escapeHtml(rel.name)} - ${escapeHtml(rel.tag)}" loading="lazy" decoding="async" width="240" height="240" />
+      </div>
+      <span class="pdp-related-name">${escapeHtml(rel.name)}</span>
+      <span class="pdp-related-sub">${escapeHtml(rel.tag)}</span>
+     </a>`;
+    })
+    .join("\n");
+
+  const mainImgClass = /\.jpe?g$/i.test(p.image) ? ` class="pdp-img--jpg"` : "";
+  const waIcon = `<svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>`;
+  const phoneIcon = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>`;
+  const stepArrowIcon = `<svg class="pdp-system-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>`;
+  const faqChevIcon = `<svg class="pdp-faq-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>`;
+
+  const pdpFaqs = buildPdpFaqs(catalog, p);
+  const pdpFaqsHtml = pdpFaqs
+    .map((f, idx) => `     <details class="pdp-faq-item"${idx === 0 ? " open" : ""}>
+      <summary>
+       <span>${escapeHtml(f.q)}</span>
+       ${faqChevIcon}
+      </summary>
+      <div class="pdp-faq-body">
+       <p>${escapeHtml(f.a)}</p>
+      </div>
+     </details>`)
+    .join("\n");
+
+  const systemSectionHtml = matchedSystem
+    ? (() => {
+        const sysImgRel = `../${matchedSystem.image.replace(/^\/+/, "")}`;
+        const { primarySteps, isSequentialPackage } = classifySystemSteps(matchedSystem);
+        const primaryNames = [];
+        const sysStepsHtml = matchedSystem.steps
+          .map((st) => {
+            const sp = productMap.get(st.productId);
+            if (!sp) return "";
+            if (/^\d+$/.test(String(st.stepNum || "").trim())) {
+              primaryNames.push(sp.name);
+            }
+            const spImgRel = `../${resolveDisplayImage(sp.image)}`;
+            const spImgClass = /\.jpe?g$/i.test(sp.image) ? ` class="pdp-img--jpg"` : "";
+            const isCurrent = sp.id === p.id;
+            const inner = `       <div class="pdp-system-thumb">
+        <img src="${escapeHtml(spImgRel)}"${spImgClass} alt="${escapeHtml(sp.name)}" width="48" height="48" loading="lazy" decoding="async" />
+       </div>
+       <div>
+        <div class="pdp-system-role">${escapeHtml(st.role)}</div>
+        <div class="pdp-system-name">${escapeHtml(sp.name)}</div>
+       </div>
+       ${isCurrent ? `<span class="pdp-system-pill">Bu Ürün</span>` : stepArrowIcon}`;
+            if (isCurrent) {
+              return `      <div class="pdp-system-step is-current" aria-current="true">\n${inner}\n      </div>`;
+            }
+            return `      <a href="/urun/${escapeHtml(sp.id)}" class="pdp-system-step">\n${inner}\n      </a>`;
+          })
+          .filter(Boolean)
+          .join("\n");
+        const sysEyebrow = isSequentialPackage ? "UYGULAMA PAKETİ" : "YÜZEY ÇÖZÜMÜ";
+        const sysHeading = isSequentialPackage ? `${matchedSystem.tabLabel} Sistemi` : `${matchedSystem.tabLabel} Çözümleri`;
+        const sysWaText = isSequentialPackage
+          ? `Merhaba, "${matchedSystem.tabLabel}" sistemi (${primaryNames.join(" + ")}) hakkında Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`
+          : `Merhaba, "${matchedSystem.tabLabel}" uygulaması (başta ${p.name}) için Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`;
+        const sysWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(sysWaText)}`;
+        const sysGuideLink = catalog.guidePage
+          ? `${catalog.guidePage}#${matchedSystem.id}`
+          : guidePageHref;
+        const sysGuideLabel = catalog.guidePage
+          ? "m² Sarfiyatı Hesapla &rarr;"
+          : `Tüm ${escapeHtml(catalog.brand)} Yüzey Çözümleri &rarr;`;
+        return `\n  <section class="pdp-system" aria-label="${escapeHtml(sysHeading)}">
+   <div class="pdp-system-card">
+    <div class="pdp-system-media">
+     <img src="${escapeHtml(sysImgRel)}" alt="${escapeHtml(matchedSystem.imageAlt)}" width="640" height="800" loading="lazy" decoding="async" />
+    </div>
+    <div class="pdp-system-body">
+     <div>
+      <p class="pdp-system-eyebrow">${sysEyebrow}</p>
+      <h2 class="pdp-system-title">${escapeHtml(sysHeading)}</h2>
+      <p class="pdp-system-desc">${escapeHtml(matchedSystem.desc)}</p>
+     </div>
+     <div class="pdp-system-steps">
+${sysStepsHtml}
+     </div>
+     <div class="pdp-system-foot">
+      <a href="${escapeHtml(sysGuideLink)}" class="pdp-btn pdp-btn-primary pdp-system-cta">${sysGuideLabel}</a>
+      <a href="${escapeHtml(sysWaHref)}" class="pdp-btn pdp-system-wa-btn" target="_blank" rel="noopener">${waIcon}<span>WhatsApp&#39;tan Sor</span></a>
+     </div>
+    </div>
+   </div>
+  </section>\n`;
+      })()
+    : (catalog.guidePage
+      ? (() => {
+          const surfaceList = ((catalog.landing && catalog.landing.systems) || [])
+            .map((s) => s.tabLabel)
+            .join(", ");
+          return `\n  <section class="pdp-guide-band" aria-label="${escapeHtml(catalog.brand)} Uygulama Rehberi ve m² Hesabı">
+   <div class="pdp-guide-band-inner">
+    <div>
+     <p class="pdp-system-eyebrow">UYGULAMA REHBERİ VE m² HESABI</p>
+     <h2 class="pdp-guide-band-title">Yüzeyinize göre katman sırası ve metrajı hesaplayın.</h2>
+     <p class="pdp-guide-band-desc">${escapeHtml(surfaceList)} uygulamaları için ${escapeHtml(catalog.brand)} katman reçeteleri ve canlı m² sarfiyat hesaplayıcı.</p>
+    </div>
+    <a href="${escapeHtml(catalog.guidePage)}" class="pdp-btn pdp-btn-primary pdp-guide-band-cta">Uygulama Rehberi &amp; m² Hesabı &rarr;</a>
+   </div>
+  </section>\n`;
+        })()
+      : "");
+
+  return `<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#FFFFFF" />
+
+<title>${escapeHtml(p.seoTitle)}</title>
+<meta name="description" content="${escapeHtml(p.seoDescription)}" />
+<meta name="author" content="Pervan Yapı Market &amp; Taahhüt" />
+<link rel="canonical" href="${escapeHtml(canonicalUrl)}" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="product" />
+<meta property="og:locale" content="tr_TR" />
+<meta property="og:site_name" content="Pervan Yapı Market" />
+<meta property="og:title" content="${escapeHtml(p.seoTitle)}" />
+<meta property="og:description" content="${escapeHtml(p.seoDescription)}" />
+<meta property="og:url" content="${escapeHtml(canonicalUrl)}" />
+<meta property="og:image" content="${escapeHtml(imageAbs)}" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="${escapeHtml(p.seoTitle)}" />
+<meta name="twitter:description" content="${escapeHtml(p.seoDescription)}" />
+<meta name="twitter:image" content="${escapeHtml(imageAbs)}" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
+
+<link rel="preload" as="image" href="${escapeHtml(imageRel)}" fetchpriority="high" />
+<link rel="stylesheet" href="../css/pervan.css?v=37.0.0" />
+<link rel="stylesheet" href="../css/pervan-pdp.css?v=5.5.0" />
+
+<script type="application/ld+json">
+${buildJsonLd(catalog, p, pdpFaqs)}
+</script>
+</head>
+<body class="rf-pdp-page">
+
+${renderHeader(catalog)}
+
+<main class="pdp-main" data-pdp-root data-product-name="${escapeHtml(p.name)}" data-canonical-url="${escapeHtml(canonicalUrl)}" data-whatsapp-number="${escapeHtml(catalog.whatsappNumber)}">
+
+ <div class="pdp-wrap">
+  <nav class="pdp-crumb-nav" aria-label="Sayfa Yolu">
+   <ol class="pdp-crumb">
+    <li><a href="/">Ana Sayfa</a></li>
+    <li class="pdp-crumb-sep" aria-hidden="true">/</li>
+    <li><a href="${escapeHtml(catalog.brandPage)}">${escapeHtml(catalog.brandFull)}</a></li>
+    <li class="pdp-crumb-sep" aria-hidden="true">/</li>
+    <li><a href="${escapeHtml(catalog.catalogPage || catalog.brandPage)}#${escapeHtml(p.deptId)}">${escapeHtml(p.categoryLabel)}</a></li>
+    <li class="pdp-crumb-sep" aria-hidden="true">/</li>
+    <li aria-current="page">${escapeHtml(p.name)}</li>
+   </ol>
+  </nav>
+
+  <section class="pdp-top">
+   <div class="pdp-top-grid">
+    <div class="pdp-media-stage">
+     <img src="${escapeHtml(imageRel)}"${mainImgClass} alt="${escapeHtml(mainImgAlt)}" width="560" height="560" fetchpriority="high" decoding="async" />
+    </div>
+
+    <div class="pdp-info">
+     <div class="pdp-kicker">
+      ${kickerBrandHtml}
+      <span aria-hidden="true">/</span>
+      <span>${escapeHtml(p.categoryLabel)}</span>
+     </div>
+
+     <h1 class="pdp-title">${escapeHtml(p.name)}</h1>
+     <div class="pdp-subtitle">${escapeHtml(p.tag)}</div>
+     <p class="pdp-summary">${escapeHtml(p.summary)}</p>
+
+     <div class="pdp-sizes">
+      <span class="pdp-sizes-label">Ambalaj</span>
+      <div class="pdp-size-list" role="group" aria-label="Ambalaj Seçenekleri">
+${sizeButtonsHtml}
+      </div>${coverageHtml}
+     </div>
+
+     <div class="pdp-actions">
+      <a href="${escapeHtml(defaultWaHref)}" class="pdp-btn pdp-btn-primary" data-pdp-wa target="_blank" rel="noopener">${waIcon}<span>WhatsApp Fiyat ve Stok</span></a>
+      <a href="tel:+${escapeHtml(catalog.whatsappNumber)}" class="pdp-btn pdp-btn-secondary">${phoneIcon}<span>Bizi Arayın</span></a>
+     </div>
+
+     <div class="pdp-availability-row">
+      <div class="pdp-availability">
+       <a href="/balcova-showroom">Balçova</a> ve <a href="/urla-lojistik-depo">Urla</a> mağaza ile depolarımızdan teslim.
+      </div>
+      <button type="button" id="pdpShareBtn" class="pdp-share-btn"><span id="pdpShareLabel">Paylaş</span></button>
+     </div>
+    </div>
+   </div>
+  </section>
+
+  <section class="pdp-details">
+   <div class="pdp-details-grid">
+    <div>
+     <h2 class="pdp-block-title">Kullanım Alanları</h2>
+     <ul class="pdp-usage-list">
+${usageHtml}
+     </ul>
+
+     <h2 class="pdp-block-title">Uygulama Notları</h2>
+     <div class="pdp-notes-list">
+${notesHtml}
+     </div>
+    </div>
+
+    <div>
+     <h2 class="pdp-block-title">Teknik Bilgiler</h2>
+     <dl class="pdp-spec-dl">
+${specsHtml}
+     </dl>
+
+     <div class="pdp-stores">
+      <h2 class="pdp-block-title">Mağaza ve Teslimat</h2>
+      <div class="pdp-stores-grid">
+       <div class="pdp-store">
+        <h3><a href="/balcova-showroom">Balçova Yapı Market</a></h3>
+        <p class="pdp-store-addr">Eğitim Mah. Dalya 1 Sk. No:5/A, Balçova · Her gün 08:30 - 19:30</p>
+        <div class="pdp-store-actions">
+         <a href="${escapeHtml(balcovaWaHref)}" class="pdp-store-link pdp-store-link--wa" data-pdp-wa data-wa-direct="balcova" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" target="_blank" rel="noopener">${waIcon}<span>WhatsApp &rarr;</span></a>
+         <a href="tel:${escapeHtml(catalog.balcovaPhone)}" class="pdp-store-link pdp-store-link--tel" data-tel-direct="balcova">${escapeHtml(catalog.balcovaPhoneDisplay)}</a>
+        </div>
+       </div>
+
+       <div class="pdp-store">
+        <h3><a href="/urla-lojistik-depo">Urla Yapı Market</a></h3>
+        <p class="pdp-store-addr">Kalabak Mah. 3004 Sk. No:2, Urla · Pzt - Cmt 07:30 - 18:30</p>
+        <div class="pdp-store-actions">
+         <a href="${escapeHtml(urlaWaHref)}" class="pdp-store-link pdp-store-link--wa" data-pdp-wa data-wa-direct="urla" data-wa-phone="905323318763" target="_blank" rel="noopener">${waIcon}<span>WhatsApp &rarr;</span></a>
+         <a href="tel:${escapeHtml(catalog.urlaPhone)}" class="pdp-store-link pdp-store-link--tel" data-tel-direct="urla">${escapeHtml(catalog.urlaPhoneDisplay)}</a>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+${systemSectionHtml}
+  <section class="pdp-faq" aria-label="${escapeHtml(p.name)} Sıkça Sorulan Sorular">
+   <div class="pdp-faq-grid">
+    <div>
+     <h2 class="pdp-block-title">Sıkça Sorulan Sorular</h2>
+     <p class="pdp-faq-lead">${escapeHtml(p.name)} hakkında İzmir, Balçova, Urla ve Çeşme stok, teslimat ve uygulama bilgileri.</p>
+    </div>
+    <div class="pdp-faq-list">
+${pdpFaqsHtml}
+    </div>
+   </div>
+  </section>
+
+  <section class="pdp-related">
+   <div class="pdp-related-head">
+    <h2 class="pdp-related-title">Diğer ${escapeHtml(catalog.brand)} Ürünleri</h2>
+    <div class="pdp-related-links">
+     <a href="${escapeHtml(catalog.catalogPage || catalog.brandPage)}" class="pdp-related-all">Tüm ${escapeHtml(catalog.brand)} Ürünleri</a>
+     <a href="${escapeHtml(catalog.brandPage)}" class="pdp-related-hub">${escapeHtml(catalog.brandFull)} Vitrini</a>
+    </div>
+   </div>
+   <div class="pdp-related-grid">
+${relatedHtml}
+   </div>
+  </section>
+ </div>
+
+</main>
+
+<div class="pdp-mobile-bar" aria-label="Hızlı İletişim" aria-hidden="true">
+ <a href="tel:+${escapeHtml(catalog.whatsappNumber)}" class="pdp-btn pdp-btn-secondary">${phoneIcon}<span>Ara</span></a>
+ <a href="${escapeHtml(defaultWaHref)}" class="pdp-btn pdp-btn-primary" data-pdp-wa target="_blank" rel="noopener">${waIcon}<span>WhatsApp Stok Sor</span></a>
+</div>
+
+${renderFooter(catalog)}
+
+<script src="../js/pervan.js?v=37.2.0" defer></script>
+<script src="../js/pervan-pdp.js?v=1.3.0" defer></script>
+</body>
+</html>
+`;
+}
+
+function normalizeTrSearch(str) {
+  return String(str || "")
+    .toLowerCase()
+    .replace(/ğ/g, "g")
+    .replace(/ü/g, "u")
+    .replace(/ş/g, "s")
+    .replace(/ı/g, "i")
+    .replace(/i̇/g, "i")
+    .replace(/ö/g, "o")
+    .replace(/ç/g, "c")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+function buildLandingJsonLd(catalog, featuredProducts) {
+  const landing = catalog.landing;
+  const canonicalUrl = `${SITE_ORIGIN}${catalog.brandPage}`;
+  const ogImageUrl = `${SITE_ORIGIN}/${landing.ogImage.replace(/^\/+/, "")}`;
+  const hasPart = [];
+  if (catalog.catalogPage) {
+    hasPart.push({ "@id": `${SITE_ORIGIN}${catalog.catalogPage}#collection` });
+  }
+  if (catalog.guidePage) {
+    hasPart.push({ "@id": `${SITE_ORIGIN}${catalog.guidePage}#guide` });
+  }
+
+  const graph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": `${canonicalUrl}#webpage`,
+        "url": canonicalUrl,
+        "name": landing.seoTitle,
+        "description": landing.seoDescription,
+        ...(hasPart.length > 0 ? { "hasPart": hasPart } : {})
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${canonicalUrl}#breadcrumb`,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ana Sayfa",
+            "item": `${SITE_ORIGIN}/`
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Yetkili Bayilikler",
+            "item": `${SITE_ORIGIN}/yetkili-bayilikler`
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": catalog.brandFull,
+            "item": canonicalUrl
+          }
+        ]
+      },
+      ...buildStoreEntities(catalog, true),
+      {
+        "@type": "FAQPage",
+        "@id": `${canonicalUrl}#faq`,
+        "mainEntity": (landing.faqs || []).map((f) => ({
+          "@type": "Question",
+          "name": f.q,
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": f.a
+          }
+        }))
+      },
+      {
+        "@type": "ItemList",
+        "@id": `${canonicalUrl}#featured-products`,
+        "name": landing.featuredTitle || `Öne Çıkan ${catalog.brand} Ürünleri`,
+        "image": ogImageUrl,
+        "numberOfItems": featuredProducts.length,
+        "itemListElement": featuredProducts.map((p, idx) => ({
+          "@type": "ListItem",
+          "position": idx + 1,
+          "name": p.name,
+          "url": `${SITE_ORIGIN}/urun/${p.id}`
+        }))
+      }
+    ]
+  };
+
+  return JSON.stringify(graph, null, 2).replace(/<\/script>/gi, "<\\/script>");
+}
+
+function buildCatalogJsonLd(catalog) {
+  const landing = catalog.landing;
+  const canonicalUrl = `${SITE_ORIGIN}${catalog.catalogPage}`;
+  const brandUrl = `${SITE_ORIGIN}${catalog.brandPage}`;
+  const ogImageUrl = `${SITE_ORIGIN}/${landing.ogImage.replace(/^\/+/, "")}`;
+
+  const graph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${canonicalUrl}#breadcrumb`,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ana Sayfa",
+            "item": `${SITE_ORIGIN}/`
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": catalog.brandFull,
+            "item": brandUrl
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": `${catalog.brand} Ürün Kataloğu`,
+            "item": canonicalUrl
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": `${canonicalUrl}#collection`,
+        "name": `${catalog.brand} Ürün Kataloğu`,
+        "description": landing.catalogSeoDescription || landing.seoDescription,
+        "url": canonicalUrl,
+        "isPartOf": {
+          "@type": "WebPage",
+          "@id": `${brandUrl}#webpage`
+        }
+      },
+      {
+        "@type": "ItemList",
+        "@id": `${canonicalUrl}#product-list`,
+        "name": `${catalog.brandFull} Tüm Ürünleri`,
+        "image": ogImageUrl,
+        "numberOfItems": catalog.products.length,
+        "itemListElement": catalog.products.map((p, idx) => ({
+          "@type": "ListItem",
+          "position": idx + 1,
+          "name": p.name,
+          "url": `${SITE_ORIGIN}/urun/${p.id}`
+        }))
+      },
+      ...buildStoreEntities(catalog, true)
+    ]
+  };
+
+  return JSON.stringify(graph, null, 2).replace(/<\/script>/gi, "<\\/script>");
+}
+
+function buildThemeStyleAttr(catalog) {
+  const theme = (catalog.landing && catalog.landing.showcase && catalog.landing.showcase.theme) || {};
+  const tokens = [
+    theme.mosaicDarkBg ? `--dk-mosaic-dark-bg:${theme.mosaicDarkBg}` : "",
+    theme.tileLight ? `--dk-tile-light:${theme.tileLight}` : "",
+    theme.tileLightInk ? `--dk-tile-light-ink:${theme.tileLightInk}` : "",
+    theme.tileAccent ? `--dk-tile-accent:${theme.tileAccent}` : "",
+    theme.tileAccentInk ? `--dk-tile-accent-ink:${theme.tileAccentInk}` : "",
+    theme.tileDeep ? `--dk-tile-deep:${theme.tileDeep}` : "",
+    theme.tileDeepInk ? `--dk-tile-deep-ink:${theme.tileDeepInk}` : "",
+    theme.processBg ? `--dk-process-bg:${theme.processBg}` : "",
+    theme.processBarMid ? `--dk-process-bar-mid:${theme.processBarMid}` : "",
+    theme.processInk ? `--dk-process-ink:${theme.processInk}` : "",
+    theme.surfaceTint ? `--dk-surface-tint:${theme.surfaceTint}` : "",
+    theme.primary ? `--dk-primary:${theme.primary}` : "",
+    theme.primaryHover ? `--dk-primary-hover:${theme.primaryHover}` : "",
+    theme.accent ? `--dk-accent:${theme.accent}` : "",
+    theme.ink ? `--dk-ink:${theme.ink}` : "",
+    theme.inkMuted ? `--dk-ink-muted:${theme.inkMuted}` : "",
+    theme.deepBg ? `--dk-deep-bg:${theme.deepBg}` : "",
+    theme.scrimRgb ? `--dk-scrim-rgb:${theme.scrimRgb}` : ""
+  ].filter(Boolean).join(";");
+  return tokens ? ` style="${escapeHtml(tokens)}"` : "";
+}
+
+function renderBrandLandingHtml(catalog, productMap) {
+  const landing = catalog.landing;
+  const sc = landing.showcase;
+  if (!sc) {
+    throw new Error(`[landing:${catalog.brand}] Missing landing.showcase config`);
+  }
+  const canonicalUrl = `${SITE_ORIGIN}${catalog.brandPage}`;
+  const catalogPage = catalog.catalogPage || catalog.brandPage;
+  const heroImgRel = landing.heroImage.replace(/^\/+/, "");
+  const heroImgMobileRel = landing.heroImageMobile ? landing.heroImageMobile.replace(/^\/+/, "") : "";
+  const isLightHero = sc.heroTone === "light";
+  const brandLogoRel = landing.logo ? landing.logo.replace(/^\/+/, "") : "";
+  const heroLogoRel = (isLightHero ? landing.logo : (landing.logoLight || landing.logo || "")).replace(/^\/+/, "");
+  const ogImageAbs = `${SITE_ORIGIN}/${landing.ogImage.replace(/^\/+/, "")}`;
+
+  const balcovaImgRel = "assets/rf-balcova-store-2026.jpg";
+  const urlaImgRel = "assets/rf-urla-depot.jpg";
+  const requiredAssets = [
+    heroImgRel,
+    balcovaImgRel,
+    urlaImgRel
+  ];
+  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.darkImage) {
+    requiredAssets.push(sc.mosaic.darkImage.replace(/^\/+/, ""));
+  }
+  if (sc.banner && sc.banner.image) requiredAssets.push(sc.banner.image.replace(/^\/+/, ""));
+  if (heroImgMobileRel) requiredAssets.push(heroImgMobileRel);
+  if (brandLogoRel) requiredAssets.push(brandLogoRel);
+  if (heroLogoRel) requiredAssets.push(heroLogoRel);
+  for (const sp of sc.splits || []) requiredAssets.push(sp.image.replace(/^\/+/, ""));
+  for (const sys of landing.systems || []) requiredAssets.push(sys.image.replace(/^\/+/, ""));
+  for (const rel of sc.releases || []) {
+    if (rel.sceneImage) requiredAssets.push(rel.sceneImage.replace(/^\/+/, ""));
+  }
+  for (const relAsset of requiredAssets) {
+    if (!fs.existsSync(path.join(ROOT_DIR, relAsset))) {
+      throw new Error(`[landing:${catalog.brand}] Missing asset on disk: ${relAsset}`);
+    }
+  }
+
+  const byDeptCount = new Map();
+  for (const p of catalog.products) {
+    byDeptCount.set(p.deptId, (byDeptCount.get(p.deptId) || 0) + 1);
+  }
+
+  const featuredProducts = (sc.releases || []).map((r) => {
+    const prod = productMap.get(r.productId);
+    if (!prod) {
+      throw new Error(`[landing:${catalog.brand}] showcase.releases references unknown productId "${r.productId}"`);
+    }
+    return prod;
+  });
+
+  const waHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(landing.whatsappText)}`;
+  const urlaWaHref = `https://wa.me/905323318763?text=${encodeURIComponent(`Merhaba, ${catalog.brand} ürünleri için Urla mağaza ve depo stok bilgisi almak istiyorum.`)}`;
+
+  const waIcon = `<svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>`;
+  const closeIcon = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>`;
+  const arrowRightIcon = `<svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>`;
+  const chevLeftIcon = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>`;
+  const chevRightIcon = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>`;
+  const chevDownIcon = `<svg class="dk-faq-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>`;
+
+  const manifestoParagraphsHtml = (sc.manifestoParagraphs || [])
+    .map((p) => `    <p class="dk-manifesto-copy">${escapeHtml(p)}</p>`)
+    .join("\n");
+
+  const mosaicTilesHtml = (sc.mosaic.tiles || [])
+    .map((t) => `    <article class="dk-mosaic-tile dk-mosaic-tile--${escapeHtml(t.tone)}">
+     <h3 class="dk-mosaic-tile-title">${escapeHtml(t.title)}</h3>
+     <p class="dk-mosaic-tile-body">${escapeHtml(t.body)}</p>
+    </article>`)
+    .join("\n");
+
+  const splitsHtml = (sc.splits || [])
+    .map((sp) => `  <a href="${escapeHtml(sp.href)}" class="dk-split-card">
+   <img src="${escapeHtml(sp.image.replace(/^\/+/, ""))}" alt="${escapeHtml(sp.imageAlt)}" width="960" height="720" loading="lazy" decoding="async" />
+   <div class="dk-split-top">
+    <h2 class="dk-split-title">${escapeHtml(sp.title)}</h2>
+    <div class="dk-split-formula">${escapeHtml(sp.formula)}</div>
+   </div>
+   <span class="dk-split-cta"><span>${escapeHtml(sp.ctaLabel)}</span><span class="dk-split-cta-arrow" aria-hidden="true">&rarr;</span></span>
+  </a>`)
+    .join("\n");
+
+  const whyAdvHtml = (sc.whyAdvantages || [])
+    .map((a) => `       <div>
+        <h3 class="dk-why-point-title">${escapeHtml(a.title)}</h3>
+        <p class="dk-why-point-desc">${escapeHtml(a.desc)}</p>
+       </div>`)
+    .join("\n");
+
+  const whySurfaceHtml = (sc.whySurfaceGuide || [])
+    .map((a) => `       <div>
+        <h3 class="dk-why-point-title">${escapeHtml(a.title)}</h3>
+        <p class="dk-why-point-desc">${escapeHtml(a.desc)}</p>
+       </div>`)
+    .join("\n");
+
+  const whyDeptLinksHtml = (landing.departments || [])
+    .map((dept) => {
+      const cnt = byDeptCount.get(dept.id) || 0;
+      return `       <a href="${escapeHtml(catalogPage)}#${escapeHtml(dept.id)}" class="dk-why-dept-link">
+        <span>${escapeHtml(dept.navLabel)}</span>
+        <span class="dk-why-dept-count">${cnt} ürün &rarr;</span>
+       </a>`;
+    })
+    .join("\n");
+
+  const processHtml = sc.process
+    ? (() => {
+        const processStepsHtml = (sc.process.steps || [])
+          .map((s) => {
+            const openAttr = s.sysId ? ` data-open-sys="${escapeHtml(s.sysId)}"` : "";
+            const tag = s.sysId ? "button" : "div";
+            const typeAttr = s.sysId ? ` type="button"` : "";
+            return `    <${tag}${typeAttr} class="dk-step-card"${openAttr}>
+     <div class="dk-step-top">
+      <span class="dk-step-num">${escapeHtml(s.num)}</span>
+      ${s.sysId ? `<span class="dk-step-go" aria-hidden="true">&rarr;</span>` : ""}
+     </div>
+     <div>
+      <div class="dk-step-label">${escapeHtml(s.label)}</div>
+      ${s.sub ? `<div class="dk-step-sub">${escapeHtml(s.sub)}</div>` : ""}
+     </div>
+    </${tag}>`;
+          })
+          .join("\n");
+
+        const processMetricsHtml = (sc.process.metrics || [])
+          .map((m) => `    <div>
+     <div class="dk-metric-val">${escapeHtml(m.value)}</div>
+     <h3 class="dk-metric-title">${escapeHtml(m.title)}</h3>
+     <p class="dk-metric-desc">${escapeHtml(m.desc)}</p>
+    </div>`)
+          .join("\n");
+
+        return ` <!-- 7. BRAND-TINTED PROCESS TIMELINE + 3 BIG METRICS -->
+ <section class="dk-process dk-reveal" aria-label="${escapeHtml(sc.process.title)}">
+  <div class="dk-wrap">
+   <p class="dk-eyebrow">${escapeHtml(sc.process.eyebrow)}</p>
+   <h2 class="dk-process-title">${escapeHtml(sc.process.title)}</h2>
+
+   <div class="dk-steps-track" id="dkStepsTrack">
+${processStepsHtml}
+   </div>
+
+   <div class="dk-timeline-wrap">
+    <div class="dk-timeline-bar" aria-hidden="true">
+     <div class="dk-timeline-seg--1"></div>
+     <div class="dk-timeline-seg--2"></div>
+     <div class="dk-timeline-seg--3"></div>
+    </div>
+    <div class="dk-timeline-labels">
+     <span>${escapeHtml(sc.process.barStart)}</span>
+     <span>${escapeHtml(sc.process.barMid)}</span>
+     <span>${escapeHtml(sc.process.barEnd)}</span>
+    </div>
+   </div>
+
+   <div class="dk-metrics">
+${processMetricsHtml}
+   </div>
+  </div>
+ </section>\n\n`;
+      })()
+    : "";
+
+  const hasGuidePage = Boolean(catalog.guidePage);
+  const appCardsHtml = (landing.systems || [])
+    .map((sys) => {
+      const sysImgRel = sys.image.replace(/^\/+/, "");
+      const stepCount = (sys.steps || []).length;
+      const metaText = [sys.shortSurface, `${stepCount} ürün`].filter(Boolean).join(" · ");
+      if (hasGuidePage) {
+        const targetHref = `${catalog.guidePage}#${sys.id}`;
+        return `   <a href="${escapeHtml(targetHref)}" class="dk-app-card" aria-label="${escapeHtml(sys.tabLabel)} reçetesi ve m² sarfiyat hesabı">
+    <div class="dk-app-photo">
+     <img src="${escapeHtml(sysImgRel)}" alt="${escapeHtml(sys.imageAlt)}" width="480" height="640" loading="lazy" decoding="async" />
+    </div>
+    <div class="dk-app-body">
+     <span class="dk-app-title">${escapeHtml(sys.tabLabel)}</span>
+     <span class="dk-app-meta">${escapeHtml(metaText)}</span>
+     <span class="dk-app-cta"><span>Reçete ve m² Hesabı</span><span class="dk-app-cta-arrow" aria-hidden="true">&rarr;</span></span>
+    </div>
+   </a>`;
+      }
+      return `   <button type="button" class="dk-app-card" data-open-sys="${escapeHtml(sys.id)}" aria-label="${escapeHtml(sys.tabLabel)} için ${stepCount} ürünlük çözüm setini incele">
+    <div class="dk-app-photo">
+     <img src="${escapeHtml(sysImgRel)}" alt="${escapeHtml(sys.imageAlt)}" width="480" height="640" loading="lazy" decoding="async" />
+    </div>
+    <div class="dk-app-body">
+     <span class="dk-app-title">${escapeHtml(sys.tabLabel)}</span>
+     <span class="dk-app-meta">${escapeHtml(metaText)}</span>
+     <span class="dk-app-cta"><span>Çözüm Setini İncele</span><span class="dk-app-cta-arrow" aria-hidden="true">&rarr;</span></span>
+    </div>
+   </button>`;
+    })
+    .join("\n");
+
+  const appsFootHtml = hasGuidePage
+    ? `\n  <div class="dk-wrap">
+   <div class="dk-apps-foot">
+    <p class="dk-apps-foot-note">Tüm ${(landing.systems || []).length} yüzey için katman sırası, alternatif ürün ayrımı ve canlı metraj hesabı.</p>
+    <a href="${escapeHtml(catalog.guidePage)}" class="dk-apps-foot-link"><span>${escapeHtml(catalog.brand)} Uygulama Rehberi ve m² Hesabı</span><span aria-hidden="true">&rarr;</span></a>
+   </div>
+  </div>`
+    : "";
+
+  const sheetPanelsHtml = (landing.systems || [])
+    .map((sys) => {
+      const { isSequentialPackage } = classifySystemSteps(sys);
+      const primaryNames = [];
+      const stepsHtml = (sys.steps || [])
+        .map((step) => {
+          const prod = productMap.get(step.productId);
+          if (!prod) {
+            throw new Error(`[landing:${catalog.brand}] System "${sys.id}" references unknown productId "${step.productId}"`);
+          }
+          if (/^\d+$/.test(String(step.stepNum || "").trim())) {
+            primaryNames.push(prod.name);
+          }
+          const pImgRel = resolveDisplayImage(prod.image);
+          const pImgClass = /\.jpe?g$/i.test(prod.image) ? ` class="bl-img--jpg"` : "";
+          return `     <a href="/urun/${escapeHtml(prod.id)}" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="${escapeHtml(pImgRel)}"${pImgClass} alt="${escapeHtml(prod.name)}" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">${escapeHtml(step.role)}</div>
+       <div class="bl-recipe-name">${escapeHtml(prod.name)}</div>
+       <div class="bl-recipe-note">${escapeHtml(step.note)}</div>
+      </div>
+      ${arrowRightIcon}
+     </a>`;
+        })
+        .join("\n");
+
+      const sysWaText = isSequentialPackage
+        ? `Merhaba, "${sys.tabLabel}" uygulaması için ${catalog.brand} sistemi (${primaryNames.join(" + ")}) hakkında Balçova / Urla stok ve fiyat bilgisi alabilir miyim?`
+        : `Merhaba, "${sys.tabLabel}" uygulaması için ${catalog.brand} çözümleri hakkında Balçova / Urla stok ve fiyat bilgisi alabilir miyim?`;
+      const sysWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(sysWaText)}`;
+      const sysCatHref = sys.deptTarget ? `${catalogPage}#${sys.deptTarget}` : catalogPage;
+      const sysGuideHref = catalog.guidePage ? `${catalog.guidePage}#${sys.id}` : "";
+
+      return `   <div class="bl-sheet-panel" data-sheet-panel="${escapeHtml(sys.id)}" data-title="${escapeHtml(sys.tabLabel)}" data-surface="${escapeHtml(sys.surfaceNote)}" data-wa-href="${escapeHtml(sysWaHref)}" data-cat-href="${escapeHtml(sysCatHref)}"${sysGuideHref ? ` data-guide-href="${escapeHtml(sysGuideHref)}"` : ""}>
+    <p class="bl-sheet-desc">${escapeHtml(sys.desc)}</p>
+${stepsHtml}
+   </div>`;
+    })
+    .join("\n");
+
+  const sheetDrawerHtml = hasGuidePage
+    ? ""
+    : `\n<!-- CALM RECIPE SHEET (Mobile Slide-Up / Desktop Right Drawer) -->
+<div class="bl-sheet-backdrop" id="blSheetBackdrop" aria-hidden="true">
+ <div class="bl-sheet" role="dialog" aria-modal="true" aria-labelledby="blSheetTitle">
+  <div class="bl-sheet-handle" aria-hidden="true"></div>
+  <div class="bl-sheet-head">
+   <div>
+    <h2 class="bl-sheet-title" id="blSheetTitle"></h2>
+    <p class="bl-sheet-surface" id="blSheetSurface"></p>
+   </div>
+   <button type="button" class="bl-sheet-close" id="blSheetClose" aria-label="Kapat">${closeIcon}</button>
+  </div>
+  <div class="bl-sheet-body">
+${sheetPanelsHtml}
+  </div>
+  <div class="bl-sheet-foot">
+   <a href="${escapeHtml(waHref)}" class="bl-btn bl-btn-primary" id="blSheetWa" target="_blank" rel="noopener">${waIcon}<span>Bu Çözüm İçin WhatsApp&#39;tan Sor</span></a>
+   <a href="${escapeHtml(catalogPage)}" class="bl-sheet-cat-link" id="blSheetCatLink">Bu kategorideki tüm ürünler</a>
+  </div>
+ </div>
+</div>\n`;
+
+  const relCount = (sc.releases || []).length;
+  const relCountPad = String(relCount).padStart(2, "0");
+
+  const relPanelsHtml = (sc.releases || [])
+    .map((r, idx) => {
+      const prod = productMap.get(r.productId);
+      const num = String(idx + 1).padStart(2, "0");
+      const pImgRel = resolveDisplayImage(prod.image);
+      const pImgClass = /\.jpe?g$/i.test(prod.image) ? ` class="dk-rel-pack bl-img--jpg"` : ` class="dk-rel-pack"`;
+      const specParts = String(r.tdsSpec || "").split(" · ").map((s) => s.trim()).filter(Boolean);
+      const specArea = specParts[0] || prod.badge || "";
+      const prodWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(`Merhaba, ${prod.name} için Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`)}`;
+      return `    <article class="dk-rel-panel${idx === 0 ? " is-active" : ""}" data-rel-panel="${escapeHtml(prod.id)}" data-rel-index="${idx + 1}">
+     <div class="dk-rel-card">
+      <span class="dk-rel-ghost-num" aria-hidden="true">${num}</span>
+      <div class="dk-rel-pack-wrap">
+       <img src="${escapeHtml(pImgRel)}"${pImgClass} alt="${escapeHtml(prod.name)}" width="300" height="300" loading="lazy" decoding="async" />
+       <span class="dk-rel-pack-shadow" aria-hidden="true"></span>
+      </div>
+      <div class="dk-rel-card-info">
+       <span class="dk-rel-kicker"><span class="dk-rel-dot" aria-hidden="true"></span>${escapeHtml(specArea)}</span>
+       <h3 class="dk-rel-name">${escapeHtml(prod.name)}</h3>
+       <p class="dk-rel-cap">${escapeHtml(r.sceneCaption)}</p>
+       <div class="dk-rel-actions">
+        <a href="/urun/${escapeHtml(prod.id)}" class="dk-rel-btn"><span>Ürünü İncele</span><span class="dk-rel-btn-arrow" aria-hidden="true">&rarr;</span></a>
+        <a href="${escapeHtml(prodWaHref)}" class="dk-rel-wa" target="_blank" rel="noopener">${waIcon}<span>Stok Sor</span></a>
+       </div>
+      </div>
+     </div>
+    </article>`;
+    })
+    .join("\n");
+
+  const faqsHtml = (landing.faqs || [])
+    .map((f, idx) => `    <details class="dk-faq-card"${idx === 0 ? " open" : ""}>
+     <summary>
+      <span>${escapeHtml(f.q)}</span>
+      ${chevDownIcon}
+     </summary>
+     <div class="dk-faq-body">
+      <p>${escapeHtml(f.a)}</p>
+     </div>
+    </details>`)
+    .join("\n");
+
+  const deptIdList = (landing.departments || []).map((d) => d.id).join(",");
+  const bodyThemeAttr = buildThemeStyleAttr(catalog);
+  const whyLabels = sc.whyLabels || {
+    advantages: "STANDARTLAR VE TESTLER",
+    options: "ÜRÜN DİSİPLİNLERİ",
+    surfaceGuide: "İKLİM VE YÜZEY UYUMU"
+  };
+  const floatCtaLabel = sc.floatCtaLabel || "Fiyat & Stok Sor";
+  const scrollChevIcon = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>`;
+  const bannerHtml = sc.banner
+    ? (() => {
+        const bannerCtaHref = sc.banner.ctaHref || catalogPage;
+        const bannerCtaTarget = /^https?:\/\//.test(bannerCtaHref) ? ` target="_blank" rel="noopener"` : "";
+        return ` <!-- 6. FULL-BLEED ATMOSPHERIC R&D AND MANUFACTURING BANNER -->
+ <section class="dk-banner dk-reveal" id="ar-ge" aria-label="${escapeHtml(sc.banner.eyebrow)}">
+  <img src="${escapeHtml(sc.banner.image.replace(/^\/+/, ""))}" alt="${escapeHtml(sc.banner.imageAlt)}" class="dk-banner-bg" width="1440" height="720" loading="lazy" decoding="async" />
+  <div class="dk-banner-scrim" aria-hidden="true"></div>
+  <div class="dk-wrap">
+   <div class="dk-banner-content">
+    <p class="dk-eyebrow dk-eyebrow--light">${escapeHtml(sc.banner.eyebrow)}</p>
+    <h2 class="dk-banner-title">${escapeHtml(sc.banner.title)}</h2>
+    <p class="dk-banner-body">${escapeHtml(sc.banner.body)}</p>
+    <div class="dk-banner-actions">
+     <a href="${escapeHtml(bannerCtaHref)}" class="dk-banner-link"${bannerCtaTarget}>${escapeHtml(sc.banner.ctaLabel)} &rarr;</a>
+     <a href="${escapeHtml(sc.banner.secondaryHref)}" class="dk-banner-link">${escapeHtml(sc.banner.secondaryLabel)}</a>
+    </div>
+   </div>
+  </div>
+  <div class="dk-banner-caption">${escapeHtml(sc.banner.caption)}</div>
+ </section>\n\n`;
+      })()
+    : "";
+  const themeColorMeta = "#FFFFFF";
+  const bodyHeroClass = isLightHero ? " rf-hero-light" : "";
+  const heroToneClass = isLightHero ? " dk-hero--light" : "";
+  const heroMarkHtml = heroLogoRel
+    ? `   <img src="${escapeHtml(heroLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="dk-hero-logo" width="1120" height="249" fetchpriority="high" decoding="async" />`
+    : `   <span class="dk-hero-wordmark">${escapeHtml(sc.heroWordmark)}</span>`;
+  const manifestoMarkHtml = (!isLightHero && brandLogoRel)
+    ? `    <div class="dk-manifesto-brand"><img src="${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="dk-manifesto-logo" width="1120" height="249" loading="lazy" decoding="async" /></div>`
+    : `    <p class="dk-eyebrow">${escapeHtml(sc.manifestoEyebrow)}</p>`;
+  const mosaicPhysics = sc.mosaic.physics ? String(sc.mosaic.physics) : "";
+  const mosaicPhysicsAttr = mosaicPhysics
+    ? ` data-dk-physics="${escapeHtml(mosaicPhysics)}"`
+    : "";
+  const mosaicImgRel = sc.mosaic.darkImage ? sc.mosaic.darkImage.replace(/^\/+/, "") : "";
+  const mosaicImgW = sc.mosaic.darkImageWidth || 896;
+  const mosaicImgH = sc.mosaic.darkImageHeight || 1200;
+  const mosaicDarkBodyHtml = mosaicPhysics === "hydrophobic"
+    ? `   <div class="dk-monolith-stage">
+    <canvas class="dk-physics-canvas" role="img" aria-label="${escapeHtml(sc.mosaic.darkImageAlt || sc.mosaic.darkTitle)}"></canvas>
+   </div>
+   <h2 class="dk-mosaic-dark-title">${escapeHtml(sc.mosaic.darkTitle)}</h2>
+   <div class="dk-cutaway-hud" aria-hidden="true">
+    <span class="dk-cutaway-stat dk-cutaway-stat--wet"><i class="dk-cutaway-dot"></i>Yalıtımsız: Derzden kılcal sızıntı</span>
+    <span class="dk-cutaway-stat dk-cutaway-stat--dry"><i class="dk-cutaway-dot"></i>İsonem: 0 mm su geçişi</span>
+   </div>`
+    : `   <h2 class="dk-mosaic-dark-title">${escapeHtml(sc.mosaic.darkTitle)}</h2>
+   <div class="dk-mosaic-dark-media">
+    <img src="${escapeHtml(mosaicImgRel)}" alt="${escapeHtml(sc.mosaic.darkImageAlt)}" width="${mosaicImgW}" height="${mosaicImgH}" loading="lazy" decoding="async" />
+   </div>`;
+
+  return `<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="${escapeHtml(themeColorMeta)}" />
+
+<title>${escapeHtml(landing.seoTitle)}</title>
+<meta name="description" content="${escapeHtml(landing.seoDescription)}" />
+<meta name="author" content="Pervan Yapı Market &amp; Taahhüt" />
+<link rel="canonical" href="${escapeHtml(canonicalUrl)}" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="tr_TR" />
+<meta property="og:site_name" content="Pervan Yapı Market" />
+<meta property="og:title" content="${escapeHtml(landing.seoTitle)}" />
+<meta property="og:description" content="${escapeHtml(landing.seoDescription)}" />
+<meta property="og:url" content="${escapeHtml(canonicalUrl)}" />
+<meta property="og:image" content="${escapeHtml(ogImageAbs)}" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="${escapeHtml(landing.seoTitle)}" />
+<meta name="twitter:description" content="${escapeHtml(landing.seoDescription)}" />
+<meta name="twitter:image" content="${escapeHtml(ogImageAbs)}" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
+
+${heroImgMobileRel
+  ? `<link rel="preload" as="image" href="${escapeHtml(heroImgMobileRel)}" media="(max-width: 767px)" fetchpriority="high" />\n<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" media="(min-width: 768px)" fetchpriority="high" />`
+  : `<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" fetchpriority="high" />`}
+${heroLogoRel ? `<link rel="preload" as="image" href="${escapeHtml(heroLogoRel)}" fetchpriority="high" />\n` : ""}<link rel="stylesheet" href="css/pervan.css?v=37.0.0" />
+<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.25.0" />
+
+<script type="application/ld+json">
+${buildLandingJsonLd(catalog, featuredProducts)}
+</script>
+</head>
+<body class="rf-brand-page rf-showcase-page${bodyHeroClass}" data-root-prefix="" data-catalog-url="${escapeHtml(catalogPage)}" data-dept-ids="${escapeHtml(deptIdList)}"${bodyThemeAttr}>
+
+${renderHeader(catalog)}
+
+<main class="bl-main">
+
+ <!-- 1. FULL-VIEWPORT 100SVH ARCHITECTURAL HERO (Pure visual + animated scroll cue) -->
+ <section class="dk-hero${heroToneClass}" id="dkHero" aria-label="${escapeHtml(catalog.brandFull)}">
+${heroImgMobileRel
+  ? `  <picture class="dk-hero-picture">\n   <source media="(max-width: 767px)" srcset="${escapeHtml(heroImgMobileRel)}" />\n   <img src="${escapeHtml(heroImgRel)}" alt="${escapeHtml(landing.heroImageAlt)}" class="dk-hero-bg" width="1376" height="768" fetchpriority="high" decoding="async" />\n  </picture>`
+  : `  <img src="${escapeHtml(heroImgRel)}" alt="${escapeHtml(landing.heroImageAlt)}" class="dk-hero-bg" width="1376" height="768" fetchpriority="high" decoding="async" />`}
+  <div class="dk-hero-scrim" aria-hidden="true"></div>
+  <h1 class="dk-hero-lockup">
+${heroMarkHtml}
+   <span class="dk-hero-tagline">${escapeHtml(sc.heroTagline)}</span>
+  </h1>
+  <a href="#manifesto" class="dk-hero-scroll" aria-label="Aşağı kaydır">${scrollChevIcon}</a>
+ </section>
+
+ <!-- 2. PURE WHITE EDITORIAL MANIFESTO -->
+ <section class="dk-manifesto dk-reveal" id="manifesto" aria-label="${escapeHtml(sc.manifestoEyebrow)}">
+  <div class="dk-wrap">
+   <div class="dk-manifesto-inner">
+${manifestoMarkHtml}
+    <h2 class="dk-manifesto-title">${escapeHtml(sc.manifestoTitle)}</h2>
+${manifestoParagraphsHtml}
+   </div>
+  </div>
+ </section>
+
+ <!-- 3. SIGNATURE 4-QUADRANT COLOR-BLOCK MOSAIC -->
+ <section class="dk-mosaic dk-reveal" aria-label="${escapeHtml(sc.mosaic.darkTitle)}">
+  <div class="dk-mosaic-dark"${mosaicPhysicsAttr}>
+${mosaicDarkBodyHtml}
+  </div>
+  <div class="dk-mosaic-right">
+${mosaicTilesHtml}
+  </div>
+ </section>
+
+ <!-- 4. 50/50 FULL-BLEED SPLIT FLAGSHIP WORLDS -->
+ <section class="dk-splits dk-reveal" aria-label="Öne Çıkan Sistem Aileleri">
+${splitsHtml}
+ </section>
+
+ <!-- 5. GIANT UPPERCASE TYPOGRAPHIC + ACCORDION -->
+ <section class="dk-why dk-reveal" aria-label="${escapeHtml(sc.whyEyebrow)}">
+  <div class="dk-wrap">
+   <p class="dk-eyebrow">${escapeHtml(sc.whyEyebrow)}</p>
+   <div class="dk-why-list" id="dkWhyList">
+    <details class="dk-why-item">
+     <summary>
+      <span>${escapeHtml(whyLabels.advantages)}</span>
+      <span class="dk-why-plus" aria-hidden="true"></span>
+     </summary>
+     <div class="dk-why-body">
+      <div class="dk-why-grid">
+${whyAdvHtml}
+      </div>
+     </div>
+    </details>
+
+    <details class="dk-why-item">
+     <summary>
+      <span>${escapeHtml(whyLabels.options)}</span>
+      <span class="dk-why-plus" aria-hidden="true"></span>
+     </summary>
+     <div class="dk-why-body">
+      <div class="dk-why-links">
+${whyDeptLinksHtml}
+      </div>
+     </div>
+    </details>
+
+    <details class="dk-why-item">
+     <summary>
+      <span>${escapeHtml(whyLabels.surfaceGuide || "İKLİM VE YÜZEY UYUMU")}</span>
+      <span class="dk-why-plus" aria-hidden="true"></span>
+     </summary>
+     <div class="dk-why-body">
+      <div class="dk-why-grid">
+${whySurfaceHtml}
+      </div>
+     </div>
+    </details>
+   </div>
+  </div>
+ </section>
+
+${bannerHtml}${processHtml} <!-- 8. PORTRAIT 3:4 APPLICATIONS STRIP (Tap photo -> Calm Recipe Sheet) -->
+ <section class="dk-apps dk-reveal" id="sistem-secici" aria-label="${escapeHtml(sc.appsEyebrow)}">
+  <div class="dk-wrap">
+   <div class="dk-apps-head">
+    <div>
+     <p class="dk-eyebrow">${escapeHtml(sc.appsEyebrow)}</p>
+     <h2 class="dk-section-title">${escapeHtml(sc.appsTitle)}</h2>
+    </div>
+    <div class="dk-rail-nav" id="dkAppNav">
+     <button type="button" class="dk-rail-btn" id="dkAppPrev" aria-label="Önceki yüzeyler">${chevLeftIcon}</button>
+     <button type="button" class="dk-rail-btn" id="dkAppNext" aria-label="Sonraki yüzeyler">${chevRightIcon}</button>
+    </div>
+   </div>
+  </div>
+
+  <div class="dk-app-rail" id="dkAppRail">
+${appCardsHtml}
+  </div>${appsFootHtml}
+ </section>
+
+ <!-- 9. INTERACTIVE TABBED FLAGSHIP RELEASES SHOWCASE -->
+ <section class="dk-releases dk-reveal" id="one-cikanlar" aria-label="${escapeHtml(sc.releasesTitle)}">
+  <div class="dk-wrap">
+   <div class="dk-rel-head">
+    <div>
+     <p class="dk-eyebrow">${escapeHtml(sc.releasesEyebrow)}</p>
+     <h2 class="dk-section-title">${escapeHtml(sc.releasesTitle)}</h2>
+    </div>
+   </div>
+
+   <div class="dk-rel-stage-wrap">
+    <button type="button" class="dk-rel-arrow dk-rel-arrow--prev" id="dkRelPrev" aria-label="Önceki ürün">${chevLeftIcon}</button>
+    <div class="dk-rel-stage" id="dkRelStage">
+${relPanelsHtml}
+    </div>
+    <button type="button" class="dk-rel-arrow dk-rel-arrow--next" id="dkRelNext" aria-label="Sonraki ürün">${chevRightIcon}</button>
+   </div>
+
+   <div class="dk-rel-footer">
+    <div class="dk-rel-footer-copy">
+     <h3 class="dk-rel-footer-title">${escapeHtml(landing.catalogCtaTitle)}</h3>
+     <p class="dk-rel-footer-text">${escapeHtml(landing.catalogCtaSub)}</p>
+    </div>
+    <a href="${escapeHtml(catalogPage)}" class="bl-btn dk-btn-catalog">Tüm ${catalog.products.length} Ürün Kataloğu &rarr;</a>
+   </div>
+  </div>
+ </section>
+
+ <!-- 10. PERVAN AUTHORIZED IZMIR DEALER CLOSE + BOXED WHITE-CARD FAQ -->
+ <section class="dk-faq dk-reveal" id="tedarik" aria-label="${escapeHtml(sc.dealerTitle || "İzmir Yetkili Satış ve Stok")}">
+  <div class="dk-wrap">
+   <div class="dk-dealer">
+    <p class="dk-eyebrow">${escapeHtml(sc.dealerEyebrow || "PERVAN YAPI · İZMİR YETKİLİ BAYİ")}</p>
+    <h2 class="dk-section-title">${escapeHtml(sc.dealerTitle || "İzmir'de Balçova mağaza ve Urla şantiye stoğu")}</h2>
+    <div class="dk-dealer-list">
+     <article class="dk-dealer-row">
+      <div class="dk-dealer-media">
+       <img src="${escapeHtml(balcovaImgRel)}" alt="Pervan Balçova Yapı Market" width="688" height="387" loading="lazy" decoding="async" />
+      </div>
+      <div class="dk-dealer-body">
+       <p class="dk-dealer-kicker">01 &middot; BALÇOVA &middot; MAĞAZA &amp; DEPO</p>
+       <h3 class="dk-dealer-name"><a href="/balcova-showroom">Balçova Yapı Market</a></h3>
+       <p class="dk-dealer-addr">Eğitim Mah. Dalya 1 Sk. No:5/A, Balçova</p>
+       <p class="dk-dealer-hours">Her gün 08:30 - 19:30 &middot; Pazar açık</p>
+      </div>
+      <div class="dk-dealer-cta-col">
+       <a href="${escapeHtml(waHref)}" class="dk-dealer-wa-btn" data-wa-direct="balcova" target="_blank" rel="noopener">${waIcon}<span>WhatsApp&#39;tan Yaz &rarr;</span></a>
+       <div class="dk-dealer-sublinks">
+        <a href="tel:${escapeHtml(catalog.balcovaPhone)}" class="dk-dealer-tel" data-tel-direct="balcova">${escapeHtml(catalog.balcovaPhoneDisplay)}</a>
+        <a href="https://maps.app.goo.gl/kzQmwcW6uG4f1mGN6" class="dk-dealer-map" target="_blank" rel="noopener">Yol Tarifi &#8599;</a>
+       </div>
+      </div>
+     </article>
+
+     <article class="dk-dealer-row">
+      <div class="dk-dealer-media">
+       <img src="${escapeHtml(urlaImgRel)}" alt="Pervan Urla Yapı Market" width="688" height="387" loading="lazy" decoding="async" />
+      </div>
+      <div class="dk-dealer-body">
+       <p class="dk-dealer-kicker">02 &middot; URLA &middot; MAĞAZA &amp; DEPO</p>
+       <h3 class="dk-dealer-name"><a href="/urla-lojistik-depo">Urla Yapı Market</a></h3>
+       <p class="dk-dealer-addr">Kalabak Mah. 3004 Sk. No:2, Urla</p>
+       <p class="dk-dealer-hours">Pzt - Cmt 07:30 - 18:30</p>
+      </div>
+      <div class="dk-dealer-cta-col">
+       <a href="${escapeHtml(urlaWaHref)}" class="dk-dealer-wa-btn" data-wa-direct="urla" target="_blank" rel="noopener">${waIcon}<span>WhatsApp&#39;tan Yaz &rarr;</span></a>
+       <div class="dk-dealer-sublinks">
+        <a href="tel:${escapeHtml(catalog.urlaPhone)}" class="dk-dealer-tel" data-tel-direct="urla">${escapeHtml(catalog.urlaPhoneDisplay)}</a>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=38.3540547,26.8064487" class="dk-dealer-map" target="_blank" rel="noopener">Yol Tarifi &#8599;</a>
+       </div>
+      </div>
+     </article>
+    </div>
+   </div>
+
+   <div class="dk-faq-inner" id="faq">
+    <p class="dk-eyebrow">${escapeHtml(sc.faqEyebrow || "SSS")}</p>
+    <h2 class="dk-section-title">${escapeHtml(sc.faqTitle || "En çok sorulanlar")}</h2>
+    <div class="dk-faq-stack">
+${faqsHtml}
+    </div>
+   </div>
+  </div>
+ </section>
+
+</main>
+
+<!-- QUIET POST-HERO FLOATING CORNER CTA -->
+<a href="${escapeHtml(waHref)}" class="dk-float-cta" id="dkFloatCta" target="_blank" rel="noopener" aria-label="${escapeHtml(floatCtaLabel)}">
+ ${waIcon}<span>${escapeHtml(floatCtaLabel)}</span>
+</a>
+${sheetDrawerHtml}
+${renderFooter(catalog)}
+
+<script src="js/pervan.js?v=37.2.0" defer></script>
+<script src="js/pervan-brand-landing.js?v=19.7.0" defer></script>
+</body>
+</html>
+`;
+}
+
+function renderBrandCatalogHtml(catalog) {
+  const landing = catalog.landing;
+  const canonicalUrl = `${SITE_ORIGIN}${catalog.catalogPage}`;
+  const ogImageAbs = `${SITE_ORIGIN}/${landing.ogImage.replace(/^\/+/, "")}`;
+  const brandLogoRel = landing.logo ? landing.logo.replace(/^\/+/, "") : "";
+  const bodyThemeAttr = buildThemeStyleAttr(catalog);
+
+  const byDept = new Map();
+  for (const dept of landing.departments) {
+    byDept.set(dept.id, []);
+  }
+  for (const p of catalog.products) {
+    if (!byDept.has(p.deptId)) {
+      throw new Error(`[catalog:${catalog.brand}] Product "${p.id}" references undeclared deptId "${p.deptId}"`);
+    }
+    byDept.get(p.deptId).push(p);
+  }
+
+  const waHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(landing.whatsappText)}`;
+  const waIcon = `<svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>`;
+  const searchIcon = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>`;
+
+  const filterBtnsHtml = [
+    `    <button type="button" class="bl-index-link active" role="tab" aria-selected="true" data-filter="all">Tümü</button>`,
+    ...landing.departments.map(
+      (dept) => `    <button type="button" class="bl-index-link" role="tab" aria-selected="false" data-filter="${escapeHtml(dept.id)}">${escapeHtml(dept.navLabel)}</button>`
+    )
+  ].join("\n");
+
+  const allCardsHtml = landing.departments
+    .flatMap((dept) => byDept.get(dept.id))
+    .map((p) => {
+      const imgRel = `../${resolveDisplayImage(p.image)}`;
+      const imgClass = /\.jpe?g$/i.test(p.image) ? ` class="bl-img--jpg"` : "";
+      const searchHay = normalizeTrSearch([
+        p.name,
+        p.tag,
+        p.badge,
+        p.categoryLabel,
+        p.summary,
+        (p.usageAreas || []).join(" "),
+        (p.highlights || []).join(" ")
+      ].join(" "));
+
+      return `     <a href="/urun/${escapeHtml(p.id)}" class="bl-card" data-dept="${escapeHtml(p.deptId)}" data-product-id="${escapeHtml(p.id)}" data-search="${escapeHtml(searchHay)}">
+      <div class="bl-card-stage">
+       <img src="${escapeHtml(imgRel)}"${imgClass} alt="${escapeHtml(p.name)}" width="240" height="240" loading="lazy" decoding="async" />
+      </div>
+      <h2 class="bl-card-name">${escapeHtml(p.name)}</h2>
+      <div class="bl-card-tag">${escapeHtml(p.tag)}</div>
+     </a>`;
+    })
+    .join("\n");
+
+  return `<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#FFFFFF" />
+
+<title>${escapeHtml(landing.catalogSeoTitle || `${catalog.brand} Ürün Kataloğu | Pervan Yapı`)}</title>
+<meta name="description" content="${escapeHtml(landing.catalogSeoDescription || landing.seoDescription)}" />
+<meta name="author" content="Pervan Yapı Market &amp; Taahhüt" />
+<link rel="canonical" href="${escapeHtml(canonicalUrl)}" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="tr_TR" />
+<meta property="og:site_name" content="Pervan Yapı Market" />
+<meta property="og:title" content="${escapeHtml(landing.catalogSeoTitle || `${catalog.brand} Ürün Kataloğu | Pervan Yapı`)}" />
+<meta property="og:description" content="${escapeHtml(landing.catalogSeoDescription || landing.seoDescription)}" />
+<meta property="og:url" content="${escapeHtml(canonicalUrl)}" />
+<meta property="og:image" content="${escapeHtml(ogImageAbs)}" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="${escapeHtml(landing.catalogSeoTitle || `${catalog.brand} Ürün Kataloğu | Pervan Yapı`)}" />
+<meta name="twitter:description" content="${escapeHtml(landing.catalogSeoDescription || landing.seoDescription)}" />
+<meta name="twitter:image" content="${escapeHtml(ogImageAbs)}" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
+
+<link rel="stylesheet" href="../css/pervan.css?v=37.0.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.25.0" />
+
+<script type="application/ld+json">
+${buildCatalogJsonLd(catalog)}
+</script>
+</head>
+<body class="rf-brand-page rf-catalog-page" data-root-prefix="../"${bodyThemeAttr}>
+
+${renderHeader(catalog)}
+
+<main class="bl-main">
+
+ <header class="bl-cat-hero" id="katalog">
+  <div class="bl-wrap">
+   <nav aria-label="Sayfa Yolu">
+    <ol class="bl-crumb">
+     <li><a href="/">Ana Sayfa</a></li>
+     <li aria-hidden="true">/</li>
+     <li><a href="${escapeHtml(catalog.brandPage)}">${escapeHtml(catalog.brandFull)}</a></li>
+     <li aria-hidden="true">/</li>
+     <li aria-current="page">Ürün Kataloğu</li>
+    </ol>
+   </nav>
+   <div class="bl-cat-hero-row">
+    <div>
+${brandLogoRel ? `     <div class="bl-cat-brand"><a href="${escapeHtml(catalog.brandPage)}" class="bl-cat-brand-link" aria-label="${escapeHtml(catalog.brandFull)} Vitrini"><img src="../${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="bl-cat-logo" width="1120" height="249" decoding="async" /></a></div>\n     <h1 class="bl-cat-h1"><span class="sr-only">${escapeHtml(catalog.brand)} </span>Ürün Kataloğu</h1>` : `     <h1 class="bl-cat-h1">${escapeHtml(catalog.brand)} Ürün Kataloğu</h1>`}
+     <p class="bl-chapter-sub" id="blCatalogCount">${catalog.products.length} ürün · Balçova ve Urla stoklarında</p>
+    </div>
+    <div class="bl-cat-hero-actions">
+     <a href="${escapeHtml(catalog.guidePage || `${catalog.brandPage}#sistem-secici`)}" class="bl-chapter-action">${catalog.guidePage ? "Uygulama rehberi ve m² hesabı &rarr;" : "Uygulama rehberine dön"}</a>
+    </div>
+   </div>
+  </div>
+ </header>
+
+ <nav class="bl-index" id="blIndex" aria-label="${escapeHtml(catalog.brand)} Ürün Grupları">
+  <div class="bl-wrap bl-index-inner">
+   <div class="bl-index-links" id="blIndexLinks" role="tablist" aria-label="${escapeHtml(catalog.brand)} Kategorileri">
+${filterBtnsHtml}
+   </div>
+   <button type="button" class="bl-index-search-btn" id="blIndexSearchBtn" aria-expanded="false" aria-controls="blSearchDrawer" aria-label="Ürün Ara">
+    ${searchIcon}
+    <span class="bl-index-search-label">Ara</span>
+   </button>
+  </div>
+  <div class="bl-search-drawer" id="blSearchDrawer">
+   <div class="bl-wrap bl-search-drawer-inner">
+    ${searchIcon}
+    <input type="search" id="blSearchInput" class="bl-search-input" placeholder="Ürün adı veya yüzey ara (örn: Liquid Glass, havuz, nem)" aria-label="${escapeHtml(catalog.brand)} ürünlerinde ara" autocomplete="off" spellcheck="false" />
+    <button type="button" class="bl-search-clear" id="blSearchClear">Kapat</button>
+   </div>
+  </div>
+ </nav>
+
+ <section class="bl-catalog-body" id="blCatalogBody" aria-label="${escapeHtml(catalog.brand)} Ürün Listesi">
+  <div class="bl-wrap">
+   <div class="bl-search-status" id="blSearchStatus" role="status" aria-live="polite">
+    <span id="blSearchStatusText"></span>
+    <button type="button" class="bl-search-reset" id="blSearchReset">Tüm ürünleri göster</button>
+   </div>
+
+   <div class="bl-grid" id="blCatalogGrid">
+${allCardsHtml}
+   </div>
+
+   <div class="bl-empty-state" id="blEmptyState">Seçili kategoride eşleşen ürün bulunamadı.</div>
+  </div>
+ </section>
+
+ <section class="bl-cat-foot" aria-label="Teknik Destek ve Sistem Seçimi">
+  <div class="bl-wrap bl-cat-foot-inner">
+   <div>
+    <h2 class="bl-chapter-title">Yüzeyinize uygun katman sistemini seçin</h2>
+    <p class="bl-chapter-sub">Teras, seramik üstü, havuz, temel ve rutubet reçeteleri için uygulama rehberini inceleyin veya WhatsApp'tan sorun.</p>
+   </div>
+   <div class="bl-cat-foot-actions">
+    <a href="${escapeHtml(catalog.guidePage || `${catalog.brandPage}#sistem-secici`)}" class="bl-btn bl-btn-outline">${catalog.guidePage ? "Uygulama Rehberi &amp; m² Hesabı" : "Uygulama Rehberi"}</a>
+    <a href="${escapeHtml(waHref)}" class="bl-btn bl-btn-primary" target="_blank" rel="noopener">${waIcon}<span>WhatsApp Stok Sor</span></a>
+    <a href="${escapeHtml(catalog.brandPage)}" class="bl-cat-hub-link">${escapeHtml(catalog.brandFull)} Vitrini</a>
+   </div>
+  </div>
+ </section>
+
+</main>
+
+${renderFooter(catalog)}
+
+<script src="../js/pervan.js?v=37.2.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=19.7.0" defer></script>
+</body>
+</html>
+`;
+}
+
+function buildGuideFaqs(catalog) {
+  const systems = (catalog.landing && catalog.landing.systems) || [];
+  const surfaceList = systems.map((s) => s.tabLabel).join(", ");
+  return [
+    {
+      q: `${catalog.brand} uygulama reçetelerindeki m² sarfiyat değerleri nasıl hesaplanır?`,
+      a: `Hesaplayıcı her ürünün teknik veri föyündeki (TDS) önerilen kat sayısı ve m² sarfiyat aralığını esas alır. Yüzeyin emiciliği, çatlak yoğunluğu ve eski kaplama durumuna göre net ambalaj adedi teyidi için metrajınızı Balçova (${catalog.balcovaPhoneDisplay}) veya Urla (${catalog.urlaPhoneDisplay}) ekibimizle paylaşabilirsiniz.`
+    },
+    {
+      q: `Katman sırası ile alternatif ürünler arasındaki fark nedir?`,
+      a: `01, 02, 03 olarak numaralanan ürünler aynı yüzeyde sırayla üst üste uygulanan sistem katmanlarıdır. Alternatif olarak ayrılan ürünler ise farklı yüzey koşulları içindir (örneğin parlak sıvı cam yerine mat su itici ya da yeni tadilatta seramik altı membran seçimi).`
+    },
+    {
+      q: `${catalog.brand} sistem ürünleri İzmir, Balçova, Urla ve Çeşme'ye stoktan teslim edilir mi?`,
+      a: `${surfaceList} uygulamalarına ait tüm ${catalog.brand} ürünleri Pervan Yapı'nın Balçova (her gün 08:30 - 19:30) ve Urla (Pzt - Cmt 07:30 - 18:30) mağaza ile depolarında stokludur. Balçova, Narlıdere, Güzelbahçe, Urla, Seferihisar, Alaçatı ve Çeşme şantiyelerine stoklu siparişlerde aynı gün sevkiyat planlanır.`
+    }
+  ];
+}
+
+function buildGuideJsonLd(catalog, guideFaqs) {
+  const landing = catalog.landing;
+  const canonicalUrl = `${SITE_ORIGIN}${catalog.guidePage}`;
+  const brandUrl = `${SITE_ORIGIN}${catalog.brandPage}`;
+  const ogImageUrl = `${SITE_ORIGIN}/${landing.ogImage.replace(/^\/+/, "")}`;
+  const systems = landing.systems || [];
+
+  const graph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${canonicalUrl}#breadcrumb`,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ana Sayfa",
+            "item": `${SITE_ORIGIN}/`
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": catalog.brandFull,
+            "item": brandUrl
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": `${catalog.brand} Uygulama Rehberi`,
+            "item": canonicalUrl
+          }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": `${canonicalUrl}#guide`,
+        "name": landing.guideSeoTitle || `${catalog.brand} Uygulama Rehberi ve m² Sarfiyat Hesabı`,
+        "description": landing.guideSeoDescription || landing.seoDescription,
+        "url": canonicalUrl,
+        "isPartOf": {
+          "@type": "WebPage",
+          "@id": `${brandUrl}#webpage`
+        }
+      },
+      {
+        "@type": "ItemList",
+        "@id": `${canonicalUrl}#systems`,
+        "name": `${catalog.brand} Yüzey Uygulama Çözümleri`,
+        "image": ogImageUrl,
+        "numberOfItems": systems.length,
+        "itemListElement": systems.map((sys, idx) => ({
+          "@type": "ListItem",
+          "position": idx + 1,
+          "name": sys.tabLabel,
+          "description": sys.desc,
+          "url": `${canonicalUrl}#${sys.id}`
+        }))
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${canonicalUrl}#faq`,
+        "mainEntity": guideFaqs.map((f) => ({
+          "@type": "Question",
+          "name": f.q,
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": f.a
+          }
+        }))
+      },
+      ...buildStoreEntities(catalog, true)
+    ]
+  };
+
+  return JSON.stringify(graph, null, 2).replace(/<\/script>/gi, "<\\/script>");
+}
+
+function renderBrandGuideHtml(catalog, productMap) {
+  const landing = catalog.landing;
+  const systems = landing.systems || [];
+  const canonicalUrl = `${SITE_ORIGIN}${catalog.guidePage}`;
+  const catalogPage = catalog.catalogPage || catalog.brandPage;
+  const ogImageAbs = `${SITE_ORIGIN}/${landing.ogImage.replace(/^\/+/, "")}`;
+  const brandLogoRel = landing.logo ? landing.logo.replace(/^\/+/, "") : "";
+  const bodyThemeAttr = buildThemeStyleAttr(catalog);
+
+  const waHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(landing.whatsappText)}`;
+  const waIcon = `<svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>`;
+  const chevDownIcon = `<svg class="dk-faq-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>`;
+
+  const navLinksHtml = systems
+    .map((sys, idx) => `    <button type="button" class="bl-index-link${idx === 0 ? " active" : ""}" role="tab" id="gd-tab-${escapeHtml(sys.id)}" aria-controls="${escapeHtml(sys.id)}" aria-selected="${idx === 0 ? "true" : "false"}" data-guide-tab="${escapeHtml(sys.id)}">${escapeHtml(sys.tabLabel)}</button>`)
+    .join("\n");
+
+  const sysTotalPad = String(systems.length).padStart(2, "0");
+
+  const renderStepRow = (st, area, isPrimaryGroup) => {
+    const sp = productMap.get(st.productId);
+    if (!sp) {
+      throw new Error(`[guide:${catalog.brand}] Unknown productId "${st.productId}"`);
+    }
+    const spImgRel = `../${resolveDisplayImage(sp.image)}`;
+    const spImgClass = /\.jpe?g$/i.test(sp.image) ? ` class="bl-img--jpg"` : "";
+    const isSeq = /^\d+$/.test(String(st.stepNum || "").trim());
+    const codeLabel = isSeq ? String(st.stepNum).padStart(2, "0") : "ALT";
+    const initQty = formatStepQty(st, area);
+    const hasNumericRate = Number.isFinite(Number(st.rateMin)) && Number(st.rateMin) > 0;
+    const qtyClass = hasNumericRate ? "gd-step-qty" : "gd-step-qty is-note";
+    const dataAttrs = [
+      `data-step-qty`,
+      hasNumericRate ? `data-rate-min="${escapeHtml(st.rateMin)}"` : "",
+      hasNumericRate && Number.isFinite(Number(st.rateMax)) ? `data-rate-max="${escapeHtml(st.rateMax)}"` : "",
+      st.unit ? `data-unit="${escapeHtml(st.unit)}"` : "",
+      st.calcNote ? `data-calc-note="${escapeHtml(st.calcNote)}"` : "",
+      `data-step-name="${escapeHtml(sp.name)}"`,
+      `data-step-primary="${isPrimaryGroup ? "1" : "0"}"`
+    ].filter(Boolean).join(" ");
+
+    return `       <a href="/urun/${escapeHtml(sp.id)}" class="gd-step">
+        <span class="gd-step-code">${codeLabel}</span>
+        <div class="gd-step-thumb">
+         <img src="${escapeHtml(spImgRel)}"${spImgClass} alt="${escapeHtml(sp.name)}" width="52" height="52" loading="lazy" decoding="async" />
+        </div>
+        <div class="gd-step-info">
+         <div class="gd-step-role">${escapeHtml(st.role)}</div>
+         <div class="gd-step-name">${escapeHtml(sp.name)}</div>
+         <div class="gd-step-note">${escapeHtml(st.note)}</div>
+        </div>
+        <div class="gd-step-right">
+         <span class="${qtyClass}" ${dataAttrs}>${escapeHtml(initQty)}</span>
+         <span class="gd-step-pack">${escapeHtml(sp.specs.packaging)}</span>
+        </div>
+       </a>`;
+  };
+
+  const sectionsHtml = systems
+    .map((sys, idx) => {
+      const numPad = String(idx + 1).padStart(2, "0");
+      const area = Math.max(1, Math.round(Number(sys.defaultArea) || 50));
+      const presets = getAreaPresets(area);
+      const { primarySteps, altSteps, isSequentialPackage } = classifySystemSteps(sys);
+      const typeLabel = isSequentialPackage ? "UYGULAMA PAKETİ" : "YÜZEY ÇÖZÜMÜ";
+      const sysImgRel = `../${sys.image.replace(/^\/+/, "")}`;
+
+      const presetsHtml = presets
+        .map((val) => `         <button type="button" class="gd-preset-btn${val === area ? " active" : ""}" data-area-preset="${val}" aria-pressed="${val === area ? "true" : "false"}">${val} m²</button>`)
+        .join("\n");
+
+      const primaryRowsHtml = primarySteps.map((st) => renderStepRow(st, area, true)).join("\n");
+      const altRowsHtml = altSteps.map((st) => renderStepRow(st, area, false)).join("\n");
+
+      const primaryLabel = primarySteps.length >= 2 ? "KATMAN SIRASI" : "ANA ÜRÜN";
+      const groupsHtml = [
+        `      <div class="gd-group">
+       <p class="gd-group-label">${primaryLabel}</p>
+${primaryRowsHtml}
+      </div>`,
+        altSteps.length > 0
+          ? `      <div class="gd-group">
+       <p class="gd-group-label">ALTERNATİF VE EK SEÇENEKLER</p>
+${altRowsHtml}
+      </div>`
+          : ""
+      ].filter(Boolean).join("\n");
+
+      const primarySummaryLines = primarySteps
+        .map((st) => {
+          const sp = productMap.get(st.productId);
+          const q = formatStepQty(st, area);
+          return sp && q ? `- ${sp.name}: ${q}` : "";
+        })
+        .filter(Boolean);
+      const initWaMsg = [
+        `Merhaba, "${sys.tabLabel}" (${area} m²) uygulaması için Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`,
+        primarySummaryLines.length ? `\nTahmini sarfiyat:\n${primarySummaryLines.join("\n")}` : "",
+        `\nRehber: ${canonicalUrl}#${sys.id}`
+      ].filter(Boolean).join("\n");
+      const initWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(initWaMsg)}`;
+      const catDeptHref = sys.deptTarget ? `${catalogPage}#${sys.deptTarget}` : catalogPage;
+
+      return `  <section class="gd-section${idx === 0 ? " is-active" : ""}" id="${escapeHtml(sys.id)}" role="tabpanel" aria-labelledby="gd-tab-${escapeHtml(sys.id)}" data-guide-sys="${escapeHtml(sys.id)}" data-sys-label="${escapeHtml(sys.tabLabel)}" data-default-area="${area}" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}">
+   <div class="bl-wrap">
+    <div class="gd-grid">
+     <div class="gd-media-col">
+      <p class="gd-eyebrow">${numPad} / ${sysTotalPad} &middot; ${typeLabel}</p>
+      <div class="gd-photo">
+       <img src="${escapeHtml(sysImgRel)}" alt="${escapeHtml(sys.imageAlt)}" width="640" height="480" ${idx === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" />
+      </div>
+      <p class="gd-surface-note">${escapeHtml(sys.surfaceNote)}</p>
+     </div>
+
+     <div class="gd-content-col">
+      <div>
+       <h2 class="gd-title">${escapeHtml(sys.tabLabel)}</h2>
+       <p class="gd-desc">${escapeHtml(sys.desc)}</p>
+      </div>
+
+      <div class="gd-calc" role="region" aria-label="${escapeHtml(sys.tabLabel)} m² Sarfiyat Hesaplayıcı">
+       <div class="gd-calc-left">
+        <span class="gd-calc-label">Uygulama Alanı</span>
+        <div class="gd-stepper">
+         <button type="button" class="gd-step-btn" data-area-step="-1" aria-label="Alanı azalt">&minus;</button>
+         <input type="number" class="gd-area-input" value="${area}" min="1" max="5000" inputmode="numeric" aria-label="${escapeHtml(sys.tabLabel)} uygulama alanı metrekare" />
+         <span class="gd-area-unit" aria-hidden="true">m²</span>
+         <button type="button" class="gd-step-btn" data-area-step="1" aria-label="Alanı artır">+</button>
+        </div>
+       </div>
+       <div class="gd-presets" role="group" aria-label="Hazır alan seçenekleri">
+${presetsHtml}
+       </div>
+      </div>
+
+${groupsHtml}
+
+      <div class="gd-actions">
+       <a href="${escapeHtml(initWaHref)}" class="gd-wa-btn" target="_blank" rel="noopener">${waIcon}<span class="gd-wa-label">${area} m² için WhatsApp Stok ve Fiyat Sor</span></a>
+       <a href="${escapeHtml(catDeptHref)}" class="gd-cat-link">Katalogda bu grubu gör &rarr;</a>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>`;
+    })
+    .join("\n\n");
+
+  const guideFaqs = buildGuideFaqs(catalog);
+  const guideFaqsHtml = guideFaqs
+    .map((f, idx) => `     <details class="gd-faq-item"${idx === 0 ? " open" : ""}>
+      <summary>
+       <span>${escapeHtml(f.q)}</span>
+       ${chevDownIcon}
+      </summary>
+      <div class="gd-faq-body">
+       <p>${escapeHtml(f.a)}</p>
+      </div>
+     </details>`)
+    .join("\n");
+
+  return `<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#FFFFFF" />
+
+<title>${escapeHtml(landing.guideSeoTitle || `${catalog.brand} Uygulama Rehberi ve m² Hesabı | İzmir Pervan`)}</title>
+<meta name="description" content="${escapeHtml(landing.guideSeoDescription || landing.seoDescription)}" />
+<meta name="author" content="Pervan Yapı Market &amp; Taahhüt" />
+<link rel="canonical" href="${escapeHtml(canonicalUrl)}" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="tr_TR" />
+<meta property="og:site_name" content="Pervan Yapı Market" />
+<meta property="og:title" content="${escapeHtml(landing.guideSeoTitle || `${catalog.brand} Uygulama Rehberi ve m² Hesabı | İzmir Pervan`)}" />
+<meta property="og:description" content="${escapeHtml(landing.guideSeoDescription || landing.seoDescription)}" />
+<meta property="og:url" content="${escapeHtml(canonicalUrl)}" />
+<meta property="og:image" content="${escapeHtml(ogImageAbs)}" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="${escapeHtml(landing.guideSeoTitle || `${catalog.brand} Uygulama Rehberi ve m² Hesabı | İzmir Pervan`)}" />
+<meta name="twitter:description" content="${escapeHtml(landing.guideSeoDescription || landing.seoDescription)}" />
+<meta name="twitter:image" content="${escapeHtml(ogImageAbs)}" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
+
+<link rel="stylesheet" href="../css/pervan.css?v=37.0.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.25.0" />
+
+<script type="application/ld+json">
+${buildGuideJsonLd(catalog, guideFaqs)}
+</script>
+</head>
+<body class="rf-brand-page rf-catalog-page rf-guide-page" data-root-prefix="../" data-guide-canonical="${escapeHtml(canonicalUrl)}"${bodyThemeAttr}>
+
+${renderHeader(catalog)}
+
+<main class="bl-main">
+
+ <header class="bl-cat-hero" id="uygulama-rehberi">
+  <div class="bl-wrap">
+   <nav aria-label="Sayfa Yolu">
+    <ol class="bl-crumb">
+     <li><a href="/">Ana Sayfa</a></li>
+     <li aria-hidden="true">/</li>
+     <li><a href="${escapeHtml(catalog.brandPage)}">${escapeHtml(catalog.brandFull)}</a></li>
+     <li aria-hidden="true">/</li>
+     <li aria-current="page">Uygulama Rehberi</li>
+    </ol>
+   </nav>
+   <div class="bl-cat-hero-row">
+    <div>
+${brandLogoRel ? `     <div class="bl-cat-brand"><a href="${escapeHtml(catalog.brandPage)}" class="bl-cat-brand-link" aria-label="${escapeHtml(catalog.brandFull)} Vitrini"><img src="../${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="bl-cat-logo" width="1120" height="249" decoding="async" /></a></div>\n     <h1 class="bl-cat-h1"><span class="sr-only">${escapeHtml(catalog.brand)} </span>Uygulama Rehberi ve m² Hesabı</h1>` : `     <h1 class="bl-cat-h1">${escapeHtml(catalog.brand)} Uygulama Rehberi ve m² Hesabı</h1>`}
+     <p class="bl-chapter-sub">${systems.length} yüzey çözümü · Katman sırası, canlı m² sarfiyat hesabı ve Balçova, Urla, Çeşme stok erişimi</p>
+    </div>
+    <div class="bl-cat-hero-actions">
+     <a href="${escapeHtml(catalogPage)}" class="bl-chapter-action">Tüm ${catalog.products.length} Ürün Kataloğu &rarr;</a>
+    </div>
+   </div>
+  </div>
+ </header>
+
+ <nav class="bl-index" id="blGuideNav" aria-label="${escapeHtml(catalog.brand)} Uygulama Yüzeyleri">
+  <div class="bl-wrap bl-index-inner">
+   <div class="bl-index-links" id="blGuideNavLinks" role="tablist" aria-label="${escapeHtml(catalog.brand)} Yüzey Seçici">
+${navLinksHtml}
+   </div>
+  </div>
+ </nav>
+
+ <div class="gd-body">
+${sectionsHtml}
+ </div>
+
+ <section class="gd-faq" aria-label="${escapeHtml(catalog.brand)} Uygulama Rehberi Sıkça Sorulan Sorular">
+  <div class="bl-wrap">
+   <div class="gd-faq-grid">
+    <div>
+     <h2 class="gd-faq-title">Sıkça Sorulan Sorular</h2>
+     <p class="gd-faq-lead">Sarfiyat hesabı, katman sırası ve Balçova, Urla, Çeşme şantiye teslimatı hakkında temel bilgiler.</p>
+    </div>
+    <div class="gd-faq-list">
+${guideFaqsHtml}
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="bl-cat-foot" aria-label="Katalog ve Stok Desteği">
+  <div class="bl-wrap bl-cat-foot-inner">
+   <div>
+    <h2 class="bl-chapter-title">Metrajınıza göre en uygun ambalajı birlikte netleştirelim</h2>
+    <p class="bl-chapter-sub">Tüm ${catalog.products.length} ${escapeHtml(catalog.brand)} ürününü katalogda karşılaştırın veya Balçova ve Urla ekiplerimizden stok teyidi alın.</p>
+   </div>
+   <div class="bl-cat-foot-actions">
+    <a href="${escapeHtml(catalogPage)}" class="bl-btn bl-btn-outline">Tüm ${catalog.products.length} Ürün Kataloğu</a>
+    <a href="${escapeHtml(waHref)}" class="bl-btn bl-btn-primary" target="_blank" rel="noopener">${waIcon}<span>WhatsApp Stok Sor</span></a>
+    <a href="${escapeHtml(catalog.brandPage)}" class="bl-cat-hub-link">${escapeHtml(catalog.brandFull)} Vitrini</a>
+   </div>
+  </div>
+ </section>
+
+</main>
+
+${renderFooter(catalog)}
+
+<script src="../js/pervan.js?v=37.2.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=19.7.0" defer></script>
+</body>
+</html>
+`;
+}
+
+function build() {
+  const outDir = path.join(ROOT_DIR, "urun");
+  if (!fs.existsSync(outDir)) fs.mkdirSync(outDir, { recursive: true });
+
+  const manifestEntries = {};
+  const catalogPaths = [];
+  const guidePaths = [];
+  let totalGenerated = 0;
+  let totalLandings = 0;
+  let totalCatalogs = 0;
+  let totalGuides = 0;
+
+  for (const relFile of DATA_FILES) {
+    const absFile = path.join(ROOT_DIR, relFile);
+    const catalog = JSON.parse(fs.readFileSync(absFile, "utf8"));
+    assertCatalog(catalog, relFile);
+
+    const productMap = new Map(catalog.products.map((p) => [p.id, p]));
+    const brandPagesForGraph = [];
+
+    for (const p of catalog.products) {
+      const html = renderPdpHtml(catalog, p, productMap);
+
+      // Structural guard: asset/css/js links inside /urun/ must use ../ so both file:// preview and /urun/<slug> HTTP resolve cleanly
+      if (/(?:href|src)="(?:\/)?(?:css|js|assets)\//.test(html)) {
+        throw new Error(`[${p.id}] Non-parent-relative asset path detected in generated PDP HTML`);
+      }
+
+      const pdpMain = (html.match(/<main[\s\S]*?<\/main>/) || [""])[0];
+      if (!pdpMain.includes(`href="${catalog.brandPage}"`)) {
+        throw new Error(`[${p.id}] PDP <main> missing return link to brand hub ${catalog.brandPage}`);
+      }
+      if (catalog.catalogPage && !pdpMain.includes(`href="${catalog.catalogPage}`)) {
+        throw new Error(`[${p.id}] PDP <main> missing link to catalog ${catalog.catalogPage}`);
+      }
+      if (catalog.guidePage && !pdpMain.includes(`href="${catalog.guidePage}`)) {
+        throw new Error(`[${p.id}] PDP <main> missing link to application guide ${catalog.guidePage}`);
+      }
+
+      const outPath = path.join(outDir, `${p.id}.html`);
+      fs.writeFileSync(outPath, html, "utf8");
+      brandPagesForGraph.push({ label: `pdp:${p.id}`, html });
+      totalGenerated++;
+
+      manifestEntries[p.id] = {
+        brand: catalog.brand,
+        brandPage: catalog.brandPage,
+        catalogPage: catalog.catalogPage || null,
+        guidePage: catalog.guidePage || null,
+        canonical: `/urun/${p.id}`,
+        title: p.seoTitle
+      };
+    }
+
+    if (catalog.landing && catalog.landing.outputFile) {
+      const landingHtml = renderBrandLandingHtml(catalog, productMap);
+
+      if (/pervan-catalog\.css|pv-menu-pill|pv-filter-chip|pv-subnav/.test(landingHtml)) {
+        throw new Error(`[landing:${catalog.brand}] Legacy catalog or chip navigation detected in generated landing HTML`);
+      }
+      const expectedReleases = (catalog.landing.showcase && catalog.landing.showcase.releases || []).length;
+      const releaseCount = (landingHtml.match(/class="dk-rel-panel/g) || []).length;
+      if (releaseCount !== expectedReleases) {
+        throw new Error(`[landing:${catalog.brand}] Expected ${expectedReleases} flagship release panels, got ${releaseCount}`);
+      }
+      const landingMain = (landingHtml.match(/<main[\s\S]*?<\/main>/) || [""])[0];
+      if (catalog.catalogPage && !landingMain.includes(`href="${catalog.catalogPage}"`)) {
+        throw new Error(`[landing:${catalog.brand}] Missing link to full catalog ${catalog.catalogPage}`);
+      }
+      if (catalog.guidePage) {
+        if (!landingMain.includes(`href="${catalog.guidePage}"`)) {
+          throw new Error(`[landing:${catalog.brand}] Missing root link to application guide ${catalog.guidePage} inside <main>`);
+        }
+        for (const sys of catalog.landing.systems || []) {
+          if (!landingMain.includes(`href="${catalog.guidePage}#${sys.id}"`)) {
+            throw new Error(`[landing:${catalog.brand}] Missing direct Band 6 link to ${catalog.guidePage}#${sys.id}`);
+          }
+        }
+      }
+
+      const landingOutPath = path.join(ROOT_DIR, catalog.landing.outputFile);
+      fs.writeFileSync(landingOutPath, landingHtml, "utf8");
+      brandPagesForGraph.push({ label: `landing:${catalog.brand}`, html: landingHtml });
+      totalLandings++;
+    }
+
+    if (catalog.landing && catalog.landing.catalogOutputFile && catalog.catalogPage) {
+      const catalogHtml = renderBrandCatalogHtml(catalog);
+
+      if (/pervan-catalog\.css|pv-menu-pill|pv-filter-chip|pv-subnav/.test(catalogHtml)) {
+        throw new Error(`[catalog:${catalog.brand}] Legacy catalog or chip navigation detected in generated catalog HTML`);
+      }
+      if (/(?:href|src)="(?:\/)?(?:css|js|assets)\//.test(catalogHtml)) {
+        throw new Error(`[catalog:${catalog.brand}] Non-parent-relative asset path detected in generated catalog HTML`);
+      }
+      const cardCount = (catalogHtml.match(/class="bl-card"/g) || []).length;
+      if (cardCount !== catalog.products.length) {
+        throw new Error(`[catalog:${catalog.brand}] Expected ${catalog.products.length} cards, got ${cardCount}`);
+      }
+      const catalogMain = (catalogHtml.match(/<main[\s\S]*?<\/main>/) || [""])[0];
+      if ((catalogMain.match(new RegExp(`href="${catalog.brandPage}"`, "g")) || []).length < 2) {
+        throw new Error(`[catalog:${catalog.brand}] Catalog <main> must have at least 2 return links to ${catalog.brandPage}`);
+      }
+      if (catalog.guidePage && !catalogMain.includes(`href="${catalog.guidePage}"`)) {
+        throw new Error(`[catalog:${catalog.brand}] Catalog <main> missing link to ${catalog.guidePage}`);
+      }
+
+      const catalogOutPath = path.join(ROOT_DIR, catalog.landing.catalogOutputFile);
+      fs.mkdirSync(path.dirname(catalogOutPath), { recursive: true });
+      fs.writeFileSync(catalogOutPath, catalogHtml, "utf8");
+      brandPagesForGraph.push({ label: `catalog:${catalog.brand}`, html: catalogHtml });
+      catalogPaths.push(catalog.catalogPage);
+      totalCatalogs++;
+    }
+
+    if (
+      catalog.landing &&
+      catalog.landing.guideOutputFile &&
+      catalog.guidePage &&
+      Array.isArray(catalog.landing.systems) &&
+      catalog.landing.systems.length > 0
+    ) {
+      const guideHtml = renderBrandGuideHtml(catalog, productMap);
+
+      if (/pervan-catalog\.css|pv-menu-pill|pv-filter-chip|pv-subnav/.test(guideHtml)) {
+        throw new Error(`[guide:${catalog.brand}] Legacy catalog or chip navigation detected in generated guide HTML`);
+      }
+      if (/(?:href|src)="(?:\/)?(?:css|js|assets)\//.test(guideHtml)) {
+        throw new Error(`[guide:${catalog.brand}] Non-parent-relative asset path detected in generated guide HTML`);
+      }
+      const sysSectionCount = (guideHtml.match(/class="gd-section(?:\s|")/g) || []).length;
+      if (sysSectionCount !== catalog.landing.systems.length) {
+        throw new Error(`[guide:${catalog.brand}] Expected ${catalog.landing.systems.length} guide sections, got ${sysSectionCount}`);
+      }
+      const guideMain = (guideHtml.match(/<main[\s\S]*?<\/main>/) || [""])[0];
+      if ((guideMain.match(new RegExp(`href="${catalog.brandPage}"`, "g")) || []).length < 2) {
+        throw new Error(`[guide:${catalog.brand}] Guide <main> must have at least 2 return links to ${catalog.brandPage}`);
+      }
+      if (catalog.catalogPage && !guideMain.includes(`href="${catalog.catalogPage}"`)) {
+        throw new Error(`[guide:${catalog.brand}] Guide <main> missing link to ${catalog.catalogPage}`);
+      }
+
+      const guideOutPath = path.join(ROOT_DIR, catalog.landing.guideOutputFile);
+      fs.mkdirSync(path.dirname(guideOutPath), { recursive: true });
+      fs.writeFileSync(guideOutPath, guideHtml, "utf8");
+      brandPagesForGraph.push({ label: `guide:${catalog.brand}`, html: guideHtml });
+      guidePaths.push(catalog.guidePage);
+      totalGuides++;
+    }
+
+    // Verify closed JSON-LD @id hierarchy across all generated pages of this brand
+    const definedIds = new Set();
+    const refIds = [];
+    for (const pg of brandPagesForGraph) {
+      const ldMatch = pg.html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+      if (!ldMatch) throw new Error(`[${pg.label}] Missing JSON-LD block`);
+      const parsed = JSON.parse(ldMatch[1]);
+      for (const node of parsed["@graph"] || []) {
+        if (node["@id"]) definedIds.add(node["@id"]);
+        if (node.isPartOf && node.isPartOf["@id"]) {
+          refIds.push({ from: pg.label, rel: "isPartOf", target: node.isPartOf["@id"] });
+        }
+        if (node.mainEntity && node.mainEntity["@id"]) {
+          refIds.push({ from: pg.label, rel: "mainEntity", target: node.mainEntity["@id"] });
+        }
+        if (Array.isArray(node.hasPart)) {
+          for (const hp of node.hasPart) {
+            if (hp && hp["@id"]) refIds.push({ from: pg.label, rel: "hasPart", target: hp["@id"] });
+          }
+        }
+      }
+    }
+    for (const ref of refIds) {
+      if (!definedIds.has(ref.target)) {
+        throw new Error(`[graph:${catalog.brand}] Dangling JSON-LD ${ref.rel} @id from ${ref.from} -> ${ref.target}`);
+      }
+    }
+  }
+
+  const manifestPath = path.join(ROOT_DIR, "data", "pdp-manifest.json");
+  fs.writeFileSync(
+    manifestPath,
+    JSON.stringify({ generatedCount: totalGenerated, catalogs: catalogPaths, guides: guidePaths, slugs: manifestEntries }, null, 2) + "\n",
+    "utf8"
+  );
+
+  // Emit ES module slug Set for worker.js canonical 301 engine
+  const slugList = Object.keys(manifestEntries).sort();
+  const pdpSlugsJs = `// Auto-generated by scripts/build-pdp.js — do not edit manually.\nexport default new Set(${JSON.stringify(slugList, null, 2)});\n`;
+  fs.writeFileSync(path.join(ROOT_DIR, "pdp-slugs.js"), pdpSlugsJs, "utf8");
+
+  // Sync brand catalog + application guide + PDP product URLs into sitemap.xml between marker comments
+  syncSitemap([...catalogPaths, ...guidePaths], slugList);
+
+  console.log(`Built ${totalLandings} brand showcase(s), ${totalCatalogs} full catalog(s), ${totalGuides} application guide(s), and ${totalGenerated} static PDP pages; updated data/pdp-manifest.json, pdp-slugs.js, and sitemap.xml.`);
+}
+
+function syncSitemap(catalogPaths, slugList) {
+  const sitemapPath = path.join(ROOT_DIR, "sitemap.xml");
+  if (!fs.existsSync(sitemapPath)) return;
+
+  const today = new Date().toISOString().slice(0, 10);
+  const blockLines = [
+    "  <!-- PDP_PRODUCTS_START -->",
+    ...catalogPaths.map(
+      (catPath) => `  <url>
+    <loc>${SITE_ORIGIN}${catPath}</loc>
+    <lastmod>${today}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>`
+    ),
+    ...slugList.map(
+      (slug) => `  <url>
+    <loc>${SITE_ORIGIN}/urun/${slug}</loc>
+    <lastmod>${today}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>`
+    ),
+    "  <!-- PDP_PRODUCTS_END -->"
+  ];
+  const newBlock = blockLines.join("\n");
+
+  let xml = fs.readFileSync(sitemapPath, "utf8");
+  const markerRegex = /[ \t]*<!-- PDP_PRODUCTS_START -->[\s\S]*?<!-- PDP_PRODUCTS_END -->/;
+  if (markerRegex.test(xml)) {
+    xml = xml.replace(markerRegex, newBlock);
+  } else {
+    xml = xml.replace(/<\/urlset>\s*$/, `\n${newBlock}\n</urlset>\n`);
+  }
+
+  fs.writeFileSync(sitemapPath, xml, "utf8");
+}
+
+build();

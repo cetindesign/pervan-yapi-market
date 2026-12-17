@@ -1,4 +1,5 @@
 import products from "./products.js";
+import pdpSlugs from "./pdp-slugs.js";
 
 export function getCanonicalRedirect(url, headers) {
   let redirected = false;
@@ -18,28 +19,51 @@ export function getCanonicalRedirect(url, headers) {
     redirected = true;
   }
 
-  // 3. Path normalization for root-level HTML pages
+  // 3. Active static PDP canonicalization (/urun/<slug>)
   const pathname = target.pathname;
-  const isExcluded = pathname.startsWith("/assets/") ||
-                     pathname.startsWith("/css/") ||
-                     pathname.startsWith("/js/") ||
-                     pathname.startsWith("/urun/") ||
-                     pathname.startsWith("/prototypes/") ||
-                     pathname.startsWith("/scratch/") ||
-                     pathname === "/robots.txt" ||
-                     pathname === "/sitemap.xml" ||
-                     pathname === "/favicon.ico";
+  const pdpHtmlMatch = pathname.match(/^\/urun\/([a-z0-9-]+)\.html$/);
+  const pdpSlashMatch = pathname.match(/^\/urun\/([a-z0-9-]+)\/$/);
+  const brandSubdirSlashMatch = pathname.match(/^\/(katalog|uygulama)\/([a-z0-9-]+)\/$/);
+  const itemParam = target.searchParams.get("item") || target.searchParams.get("product") || target.searchParams.get("id");
 
-  if (!isExcluded) {
-    if (pathname === "/index.html" || pathname.endsWith("/index.html")) {
-      const clean = pathname.replace(/\/index\.html$/, "") || "/";
-      if (clean !== pathname) {
-        target.pathname = clean;
+  if (pdpHtmlMatch && pdpSlugs.has(pdpHtmlMatch[1])) {
+    target.pathname = `/urun/${pdpHtmlMatch[1]}`;
+    redirected = true;
+  } else if (pdpSlashMatch && pdpSlugs.has(pdpSlashMatch[1])) {
+    target.pathname = `/urun/${pdpSlashMatch[1]}`;
+    redirected = true;
+  } else if (brandSubdirSlashMatch) {
+    target.pathname = `/${brandSubdirSlashMatch[1]}/${brandSubdirSlashMatch[2]}`;
+    redirected = true;
+  } else if (itemParam && pdpSlugs.has(itemParam)) {
+    target.pathname = `/urun/${itemParam}`;
+    target.searchParams.delete("item");
+    target.searchParams.delete("product");
+    target.searchParams.delete("id");
+    redirected = true;
+  } else {
+    // 4. Path normalization for root-level HTML pages
+    const isExcluded = pathname.startsWith("/assets/") ||
+                       pathname.startsWith("/css/") ||
+                       pathname.startsWith("/js/") ||
+                       pathname.startsWith("/urun/") ||
+                       pathname.startsWith("/prototypes/") ||
+                       pathname.startsWith("/scratch/") ||
+                       pathname === "/robots.txt" ||
+                       pathname === "/sitemap.xml" ||
+                       pathname === "/favicon.ico";
+
+    if (!isExcluded) {
+      if (pathname === "/index.html" || pathname.endsWith("/index.html")) {
+        const clean = pathname.replace(/\/index\.html$/, "") || "/";
+        if (clean !== pathname) {
+          target.pathname = clean;
+          redirected = true;
+        }
+      } else if (pathname.endsWith(".html")) {
+        target.pathname = pathname.slice(0, -5);
         redirected = true;
       }
-    } else if (pathname.endsWith(".html")) {
-      target.pathname = pathname.slice(0, -5);
-      redirected = true;
     }
   }
 

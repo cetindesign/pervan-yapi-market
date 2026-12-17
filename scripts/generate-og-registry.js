@@ -79,10 +79,28 @@ fs.writeFileSync("products.js", "export default " + JSON.stringify(registry, nul
 if (!fs.existsSync("functions")) fs.mkdirSync("functions", { recursive: true });
 fs.writeFileSync("functions/_products.js", "export default " + JSON.stringify(registry, null, 2) + ";\n", "utf8");
 
-// 3. Generate static HTML stubs in /urun/
+// 3. Generate static HTML stubs in /urun/ (skip slugs managed by scripts/build-pdp.js)
 if (!fs.existsSync("urun")) fs.mkdirSync("urun", { recursive: true });
+let activePdpSlugs = new Set();
+const pdpManifestPath = path.join("data", "pdp-manifest.json");
+if (fs.existsSync(pdpManifestPath)) {
+  try {
+    const manifest = JSON.parse(fs.readFileSync(pdpManifestPath, "utf8"));
+    if (manifest && manifest.slugs) {
+      activePdpSlugs = new Set(Object.keys(manifest.slugs));
+    }
+  } catch (err) {
+    console.error("Warning: failed to read data/pdp-manifest.json:", err.message);
+  }
+}
+
 let stubCount = 0;
+let skippedPdpCount = 0;
 Object.keys(registry).forEach(pid => {
+  if (activePdpSlugs.has(pid)) {
+    skippedPdpCount++;
+    return;
+  }
   const data = registry[pid];
   const targetUrl = `${data.page}?item=${pid}${data.anchor || "#pvProductCatalog"}`;
   const html = `<!DOCTYPE html>
@@ -129,4 +147,4 @@ function escapeHtml(str) {
   return String(str || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 }
 
-console.log("Updated products-og.json, functions/_products.js, and generated " + stubCount + " static stubs in /urun/.");
+console.log("Updated products-og.json, functions/_products.js, generated " + stubCount + " static stubs in /urun/, and preserved " + skippedPdpCount + " active PDP pages.");

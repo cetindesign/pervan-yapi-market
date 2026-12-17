@@ -50,3 +50,58 @@ test("9. Static assets should NEVER be redirected", () => {
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/sitemap.xml"), null);
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/capatect-donati-sivasi.html"), null);
 });
+
+test("10. Active PDP .html URL should 301 redirect to clean /urun/<slug>", () => {
+  const res = getCanonicalRedirect("https://pervanyapi.com/urun/isonem-liquid-glass.html");
+  assert.equal(res, "https://pervanyapi.com/urun/isonem-liquid-glass");
+});
+
+test("11. Active PDP clean URL should not redirect (no loop)", () => {
+  const res = getCanonicalRedirect("https://pervanyapi.com/urun/isonem-liquid-glass");
+  assert.equal(res, null);
+});
+
+test("12. Active PDP trailing slash should 301 redirect to clean /urun/<slug>", () => {
+  const res = getCanonicalRedirect("https://pervanyapi.com/urun/isonem-sb/");
+  assert.equal(res, "https://pervanyapi.com/urun/isonem-sb");
+});
+
+test("13. Legacy ?item= query for active PDP should 301 redirect to /urun/<slug> in one hop", () => {
+  const res = getCanonicalRedirect("http://www.pervanyapi.com/isonem-yalitim.html?item=isonem-sb&utm_source=google");
+  assert.equal(res, "https://pervanyapi.com/urun/isonem-sb?utm_source=google");
+});
+
+test("14. Legacy ?item= query for non-PDP product should keep original brand behavior", () => {
+  const res = getCanonicalRedirect("https://pervanyapi.com/kalekim-yapi-kimyasallari?item=1051-kalekim");
+  assert.equal(res, null);
+});
+
+test("15. Brand catalog .html URL should 301 redirect to clean /katalog/<brand>", () => {
+  const res = getCanonicalRedirect("https://pervanyapi.com/katalog/isonem.html");
+  assert.equal(res, "https://pervanyapi.com/katalog/isonem");
+});
+
+test("16. Brand catalog clean URL should not redirect (no loop)", () => {
+  const res = getCanonicalRedirect("https://pervanyapi.com/katalog/isonem");
+  assert.equal(res, null);
+});
+
+test("17. Application guide .html URL should 301 redirect to clean /uygulama/<brand>", () => {
+  const res = getCanonicalRedirect("https://pervanyapi.com/uygulama/isonem.html");
+  assert.equal(res, "https://pervanyapi.com/uygulama/isonem");
+});
+
+test("18. Application guide clean URL should not redirect (no loop)", () => {
+  const res = getCanonicalRedirect("https://pervanyapi.com/uygulama/isonem");
+  assert.equal(res, null);
+});
+
+test("19. Brand catalog trailing slash should 301 redirect to clean /katalog/<brand>", () => {
+  const res = getCanonicalRedirect("https://pervanyapi.com/katalog/isonem/");
+  assert.equal(res, "https://pervanyapi.com/katalog/isonem");
+});
+
+test("20. Application guide trailing slash should 301 redirect to clean /uygulama/<brand>", () => {
+  const res = getCanonicalRedirect("https://pervanyapi.com/uygulama/isonem/");
+  assert.equal(res, "https://pervanyapi.com/uygulama/isonem");
+});
