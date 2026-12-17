@@ -82,9 +82,12 @@
     }
   }
 
-  document.querySelectorAll("[data-open-sys]").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      openRecipeSheet(btn.getAttribute("data-open-sys"), btn);
+  document.querySelectorAll("[data-open-sys]").forEach(function (trigger) {
+    trigger.addEventListener("click", function (e) {
+      if (!sheetBackdrop) return;
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button > 0) return;
+      e.preventDefault();
+      openRecipeSheet(trigger.getAttribute("data-open-sys"), trigger);
     });
   });
 

@@ -1329,7 +1329,7 @@ ${processMetricsHtml}
       const metaText = [sys.shortSurface, `${stepCount} ürün`].filter(Boolean).join(" · ");
       if (hasGuidePage) {
         const targetHref = `${catalog.guidePage}#${sys.id}`;
-        return `   <a href="${escapeHtml(targetHref)}" class="dk-app-card" aria-label="${escapeHtml(sys.tabLabel)} reçetesi ve m² sarfiyat hesabı">
+        return `   <a href="${escapeHtml(targetHref)}" class="dk-app-card" data-open-sys="${escapeHtml(sys.id)}" aria-label="${escapeHtml(sys.tabLabel)} reçetesi ve m² sarfiyat hesabı">
     <div class="dk-app-photo">
      <img src="${escapeHtml(sysImgRel)}" alt="${escapeHtml(sys.imageAlt)}" width="480" height="640" loading="lazy" decoding="async" />
     </div>
@@ -1405,7 +1405,7 @@ ${stepsHtml}
     })
     .join("\n");
 
-  const sheetDrawerHtml = hasGuidePage
+  const sheetDrawerHtml = (landing.systems || []).length === 0
     ? ""
     : `\n<!-- CALM RECIPE SHEET (Mobile Slide-Up / Desktop Right Drawer) -->
 <div class="bl-sheet-backdrop" id="blSheetBackdrop" aria-hidden="true">
@@ -1423,7 +1423,7 @@ ${sheetPanelsHtml}
   </div>
   <div class="bl-sheet-foot">
    <a href="${escapeHtml(waHref)}" class="bl-btn bl-btn-primary" id="blSheetWa" target="_blank" rel="noopener">${waIcon}<span>Bu Çözüm İçin WhatsApp&#39;tan Sor</span></a>
-   <a href="${escapeHtml(catalogPage)}" class="bl-sheet-cat-link" id="blSheetCatLink">Bu kategorideki tüm ürünler</a>
+   <a href="${escapeHtml(catalog.guidePage || catalogPage)}" class="bl-sheet-cat-link" id="blSheetCatLink">${catalog.guidePage ? "m² sarfiyatını hesapla ve rehberi aç &rarr;" : "Bu kategorideki tüm ürünler"}</a>
   </div>
  </div>
 </div>\n`;
@@ -1780,7 +1780,7 @@ ${sheetDrawerHtml}
 ${renderFooter(catalog)}
 
 <script src="js/pervan.js?v=37.2.0" defer></script>
-<script src="js/pervan-brand-landing.js?v=19.7.0" defer></script>
+<script src="js/pervan-brand-landing.js?v=19.8.0" defer></script>
 </body>
 </html>
 `;
@@ -1960,7 +1960,7 @@ ${allCardsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.2.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=19.7.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=19.8.0" defer></script>
 </body>
 </html>
 `;
@@ -2336,7 +2336,7 @@ ${guideFaqsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.2.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=19.7.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=19.8.0" defer></script>
 </body>
 </html>
 `;

@@ -571,7 +571,7 @@
   </div>
 
   <div class="dk-app-rail" id="dkAppRail">
-   <a href="/uygulama/isonem#teras-cati" class="dk-app-card" aria-label="Açık Teras &amp; Çatı reçetesi ve m² sarfiyat hesabı">
+   <a href="/uygulama/isonem#teras-cati" class="dk-app-card" data-open-sys="teras-cati" aria-label="Açık Teras &amp; Çatı reçetesi ve m² sarfiyat hesabı">
     <div class="dk-app-photo">
      <img src="assets/dk-app-teras-v2.jpg" alt="Ege koyuna bakan güneşli beyaz villa terasında boncuklanan su damlacıkları ve eksiz su yalıtımı" width="480" height="640" loading="lazy" decoding="async" />
     </div>
@@ -581,7 +581,7 @@
      <span class="dk-app-cta"><span>Reçete ve m² Hesabı</span><span class="dk-app-cta-arrow" aria-hidden="true">&rarr;</span></span>
     </div>
    </a>
-   <a href="/uygulama/isonem#seramik-banyo" class="dk-app-card" aria-label="Seramik Üstü &amp; Banyo reçetesi ve m² sarfiyat hesabı">
+   <a href="/uygulama/isonem#seramik-banyo" class="dk-app-card" data-open-sys="seramik-banyo" aria-label="Seramik Üstü &amp; Banyo reçetesi ve m² sarfiyat hesabı">
     <div class="dk-app-photo">
      <img src="assets/dk-app-seramik-v2.jpg" alt="Tavan penceresinden güneş alan traverten duşta şeffaf sıvı cam üzerinde boncuklanan su damlacıkları" width="480" height="640" loading="lazy" decoding="async" />
     </div>
@@ -591,7 +591,7 @@
      <span class="dk-app-cta"><span>Reçete ve m² Hesabı</span><span class="dk-app-cta-arrow" aria-hidden="true">&rarr;</span></span>
     </div>
    </a>
-   <a href="/uygulama/isonem#havuz" class="dk-app-card" aria-label="Yüzme Havuzu reçetesi ve m² sarfiyat hesabı">
+   <a href="/uygulama/isonem#havuz" class="dk-app-card" data-open-sys="havuz" aria-label="Yüzme Havuzu reçetesi ve m² sarfiyat hesabı">
     <div class="dk-app-photo">
      <img src="assets/dk-app-havuz-v2.jpg" alt="Ege denizine uzanan güneşli cam mozaik sonsuzluk havuzu ve damlacıklı traverten kenarı" width="480" height="640" loading="lazy" decoding="async" />
     </div>
@@ -601,7 +601,7 @@
      <span class="dk-app-cta"><span>Reçete ve m² Hesabı</span><span class="dk-app-cta-arrow" aria-hidden="true">&rarr;</span></span>
     </div>
    </a>
-   <a href="/uygulama/isonem#temel-bodrum" class="dk-app-card" aria-label="Temel &amp; Bodrum reçetesi ve m² sarfiyat hesabı">
+   <a href="/uygulama/isonem#temel-bodrum" class="dk-app-card" data-open-sys="temel-bodrum" aria-label="Temel &amp; Bodrum reçetesi ve m² sarfiyat hesabı">
     <div class="dk-app-photo">
      <img src="assets/dk-app-temel-v2.jpg" alt="Tavan ışığı alan kupkuru brüt betonarme yeraltı galeri ve temel perde duvarı" width="480" height="640" loading="lazy" decoding="async" />
     </div>
@@ -611,7 +611,7 @@
      <span class="dk-app-cta"><span>Reçete ve m² Hesabı</span><span class="dk-app-cta-arrow" aria-hidden="true">&rarr;</span></span>
     </div>
    </a>
-   <a href="/uygulama/isonem#rutubet-nem" class="dk-app-card" aria-label="Rutubetli Duvar reçetesi ve m² sarfiyat hesabı">
+   <a href="/uygulama/isonem#rutubet-nem" class="dk-app-card" data-open-sys="rutubet-nem" aria-label="Rutubetli Duvar reçetesi ve m² sarfiyat hesabı">
     <div class="dk-app-photo">
      <img src="assets/dk-app-rutubet-v2.jpg" alt="Güneş ışığı alan restore edilmiş Alaçatı taş ve kuru beyaz mineral sıva iç mekanı" width="480" height="640" loading="lazy" decoding="async" />
     </div>
@@ -621,7 +621,7 @@
      <span class="dk-app-cta"><span>Reçete ve m² Hesabı</span><span class="dk-app-cta-arrow" aria-hidden="true">&rarr;</span></span>
     </div>
    </a>
-   <a href="/uygulama/isonem#isi-yalitimi" class="dk-app-card" aria-label="Isı Yalıtımı reçetesi ve m² sarfiyat hesabı">
+   <a href="/uygulama/isonem#isi-yalitimi" class="dk-app-card" data-open-sys="isi-yalitimi" aria-label="Isı Yalıtımı reçetesi ve m² sarfiyat hesabı">
     <div class="dk-app-photo">
      <img src="assets/dk-app-isi-v2.jpg" alt="Kobalt Ege gökyüzü altında güneş ve gölge geometrili beyaz ısı yalıtımlı villa cephesi" width="480" height="640" loading="lazy" decoding="async" />
     </div>
@@ -901,6 +901,242 @@
  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg><span>Fiyat &amp; Stok Sor</span>
 </a>
 
+<!-- CALM RECIPE SHEET (Mobile Slide-Up / Desktop Right Drawer) -->
+<div class="bl-sheet-backdrop" id="blSheetBackdrop" aria-hidden="true">
+ <div class="bl-sheet" role="dialog" aria-modal="true" aria-labelledby="blSheetTitle">
+  <div class="bl-sheet-handle" aria-hidden="true"></div>
+  <div class="bl-sheet-head">
+   <div>
+    <h2 class="bl-sheet-title" id="blSheetTitle"></h2>
+    <p class="bl-sheet-surface" id="blSheetSurface"></p>
+   </div>
+   <button type="button" class="bl-sheet-close" id="blSheetClose" aria-label="Kapat"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+  </div>
+  <div class="bl-sheet-body">
+   <div class="bl-sheet-panel" data-sheet-panel="teras-cati" data-title="Açık Teras &amp; Çatı" data-surface="Açık beton ve şap teraslar · Güneşe ve yaya trafiğine uygun" data-wa-href="https://wa.me/905323844497?text=Merhaba%2C%20%22A%C3%A7%C4%B1k%20Teras%20%26%20%C3%87at%C4%B1%22%20uygulamas%C4%B1%20i%C3%A7in%20%C4%B0sonem%20sistemi%20(ISONEM%20M%2003%20%2B%20ISONEM%20UNIVERSAL%20ASTAR%20%2B%20ISONEM%20SB)%20hakk%C4%B1nda%20Bal%C3%A7ova%20%2F%20Urla%20stok%20ve%20fiyat%20bilgisi%20alabilir%20miyim%3F" data-cat-href="/katalog/isonem#isonemWaterproofing" data-guide-href="/uygulama/isonem#teras-cati">
+    <p class="bl-sheet-desc">Güneşe ve yaya trafiğine açık beton veya şap teraslarda üzerine seramik ya da şap gerektirmeyen eksiz su yalıtımı çözümü.</p>
+     <a href="/urun/isonem-m-03" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-m-03.webp" alt="ISONEM M 03" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Köşe Pahı ve Çatlak Tamiri</div>
+       <div class="bl-recipe-name">ISONEM M 03</div>
+       <div class="bl-recipe-note">Parapet dipleri ve kılcal çatlakları güçlendiren tamir harcı</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+     <a href="/urun/isonem-universal-astar" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-universal-astar.webp" alt="ISONEM UNIVERSAL ASTAR" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Yüzey Astarı</div>
+       <div class="bl-recipe-name">ISONEM UNIVERSAL ASTAR</div>
+       <div class="bl-recipe-note">Yüzey emiciliğini dengeleyerek yalıtım katmanının tutunmasını artırır</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+     <a href="/urun/isonem-sb" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-sb.webp" alt="ISONEM SB" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Ana Su Yalıtımı</div>
+       <div class="bl-recipe-name">ISONEM SB</div>
+       <div class="bl-recipe-note">Güneşe ve yürüyüş trafiğine açık eksiz teras su yalıtım kaplaması</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+   </div>
+   <div class="bl-sheet-panel" data-sheet-panel="seramik-banyo" data-title="Seramik Üstü &amp; Banyo" data-surface="Fayans, seramik ve mermer yüzeyler · Kırmadan doğrudan uygulama" data-wa-href="https://wa.me/905323844497?text=Merhaba%2C%20%22Seramik%20%C3%9Cst%C3%BC%20%26%20Banyo%22%20uygulamas%C4%B1%20i%C3%A7in%20%C4%B0sonem%20%C3%A7%C3%B6z%C3%BCmleri%20hakk%C4%B1nda%20Bal%C3%A7ova%20%2F%20Urla%20stok%20ve%20fiyat%20bilgisi%20alabilir%20miyim%3F" data-cat-href="/katalog/isonem#isonemFloor" data-guide-href="/uygulama/isonem#seramik-banyo">
+    <p class="bl-sheet-desc">Mevcut fayans, seramik, mermer veya doğal taş kaplamayı sökmeden derz ve yüzey sızıntılarını kesen şeffaf sıvı cam çözümü.</p>
+     <a href="/urun/isonem-liquid-glass" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-liquid-glass.webp" alt="ISONEM LIQUID GLASS" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Şeffaf Sıvı Cam Kaplama</div>
+       <div class="bl-recipe-name">ISONEM LIQUID GLASS</div>
+       <div class="bl-recipe-note">Fayans ve derzler üzerinde sararmayan görünmez su yalıtımı</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+     <a href="/urun/isonem-bd" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-bd.webp" alt="ISONEM BD" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Alternatif · Mat Su İtici</div>
+       <div class="bl-recipe-name">ISONEM BD</div>
+       <div class="bl-recipe-note">Parlaklık istenmeyen emici şap ve derz araları için derin koruma</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+     <a href="/urun/isonem-df-9" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-df-9.webp" alt="ISONEM DF 9" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Yeni Tadilat · Seramik Altı</div>
+       <div class="bl-recipe-name">ISONEM DF 9</div>
+       <div class="bl-recipe-note">Banyo yenilemelerinde yeni seramik döşenmeden önce sürülen esnek membran</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+   </div>
+   <div class="bl-sheet-panel" data-sheet-panel="havuz" data-title="Yüzme Havuzu" data-surface="Betonarme veya seramik kaplı havuzlar · Klor ve güneşe dayanıklı" data-wa-href="https://wa.me/905323844497?text=Merhaba%2C%20%22Y%C3%BCzme%20Havuzu%22%20uygulamas%C4%B1%20i%C3%A7in%20%C4%B0sonem%20%C3%A7%C3%B6z%C3%BCmleri%20hakk%C4%B1nda%20Bal%C3%A7ova%20%2F%20Urla%20stok%20ve%20fiyat%20bilgisi%20alabilir%20miyim%3F" data-cat-href="/katalog/isonem#isonemSpecial" data-guide-href="/uygulama/isonem#havuz">
+    <p class="bl-sheet-desc">Yeni betonarme havuzlarda renkli elastik havuz kaplaması veya mevcut seramikli havuzlarda deseni bozmayan şeffaf yalıtım.</p>
+     <a href="/urun/isonem-ep-primer" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-ep-primer.webp" alt="ISONEM EP PRIMER" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Epoksi Yüzey Astarı</div>
+       <div class="bl-recipe-name">ISONEM EP PRIMER</div>
+       <div class="bl-recipe-note">Havuz boyası öncesinde beton ve kaplama arasında güçlü aderans kurar</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+     <a href="/urun/isonem-pool" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-pool.webp" alt="ISONEM POOL" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Renkli Havuz Kaplaması</div>
+       <div class="bl-recipe-name">ISONEM POOL</div>
+       <div class="bl-recipe-note">Klor ve tuzlu suya dayanıklı, su geçirimsiz elastik havuz boyası</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+     <a href="/urun/isonem-pool-transparent" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-pool-transparent.webp" alt="ISONEM POOL TRANSPARENT" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Alternatif · Mozaik Üstü Şeffaf</div>
+       <div class="bl-recipe-name">ISONEM POOL TRANSPARENT</div>
+       <div class="bl-recipe-note">Mevcut havuz seramiğini ve cam mozaiğini sökmeden şeffaf su yalıtımı</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+   </div>
+   <div class="bl-sheet-panel" data-sheet-panel="temel-bodrum" data-title="Temel &amp; Bodrum" data-surface="Bodrum, temel perdesi ve su deposu · İçeriden uygulanabilir" data-wa-href="https://wa.me/905323844497?text=Merhaba%2C%20%22Temel%20%26%20Bodrum%22%20uygulamas%C4%B1%20i%C3%A7in%20%C4%B0sonem%20sistemi%20(ISONEM%20M%2036%20%2B%20ISONEM%20M%2003%20%2B%20ISONEM%20M%2035)%20hakk%C4%B1nda%20Bal%C3%A7ova%20%2F%20Urla%20stok%20ve%20fiyat%20bilgisi%20alabilir%20miyim%3F" data-cat-href="/katalog/isonem#isonemWaterproofing" data-guide-href="/uygulama/isonem#temel-bodrum">
+    <p class="bl-sheet-desc">Dışarıdan kazı yapılamayan bodrum, asansör kuyusu ve perde duvarlarda betonun içine işleyerek su sızıntısını durduran sistem.</p>
+     <a href="/urun/isonem-m-36" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-m-36.webp" alt="ISONEM M 36" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Aktif Su Sızıntısı Kesme</div>
+       <div class="bl-recipe-name">ISONEM M 36</div>
+       <div class="bl-recipe-note">Akan su deliklerini ve çatlakları saniyeler içinde tıkayan şok harç</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+     <a href="/urun/isonem-m-03" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-m-03.webp" alt="ISONEM M 03" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Köşe ve Yüzey Onarımı</div>
+       <div class="bl-recipe-name">ISONEM M 03</div>
+       <div class="bl-recipe-note">Soğuk derz, boşluk ve köşe birleşimlerinin yapısal tamiri</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+     <a href="/urun/isonem-m-35" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-m-35.webp" alt="ISONEM M 35" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Kristalize Su Yalıtımı</div>
+       <div class="bl-recipe-name">ISONEM M 35</div>
+       <div class="bl-recipe-note">Betonun içine işleyerek içeriden gelen su basıncını kalıcı kesen harç</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+   </div>
+   <div class="bl-sheet-panel" data-sheet-panel="rutubet-nem" data-title="Rutubetli Duvar" data-surface="Nemli sıva, boyası kabaran iç ve dış duvarlar" data-wa-href="https://wa.me/905323844497?text=Merhaba%2C%20%22Rutubetli%20Duvar%22%20uygulamas%C4%B1%20i%C3%A7in%20%C4%B0sonem%20%C3%A7%C3%B6z%C3%BCmleri%20hakk%C4%B1nda%20Bal%C3%A7ova%20%2F%20Urla%20stok%20ve%20fiyat%20bilgisi%20alabilir%20miyim%3F" data-cat-href="/katalog/isonem#isonemSpecial" data-guide-href="/uygulama/isonem#rutubet-nem">
+    <p class="bl-sheet-desc">Zemin katlarda ve sahil evlerinde boyayı kabartan nem, küf ve tuz kusmasını durduran duvar koruma ürünleri.</p>
+     <a href="/urun/isonem-ms-82" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-ms-82.webp" alt="ISONEM MS 82" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Rutubet ve Nem Boyası</div>
+       <div class="bl-recipe-name">ISONEM MS 82</div>
+       <div class="bl-recipe-note">Nemli duvarlara astar gerektirmeden sürülerek kabarmayı durdurur</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+     <a href="/urun/isonem-ms-20" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-ms-20.webp" alt="ISONEM MS 20" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Ağır Tuz Kusmasında · Özel Sıva</div>
+       <div class="bl-recipe-name">ISONEM MS 20</div>
+       <div class="bl-recipe-note">Yoğun tuz kusması olan eski ve nemli duvarlarda nemi nefes alarak kurutur</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+     <a href="/urun/isonem-ms-80" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-ms-80.webp" alt="ISONEM MS 80" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Dış Cephe · Görünmez Su İtici</div>
+       <div class="bl-recipe-name">ISONEM MS 80</div>
+       <div class="bl-recipe-note">Doğal taş ve tuğla cephelerde görünümü bozmadan yağmur suyunu iter</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+   </div>
+   <div class="bl-sheet-panel" data-sheet-panel="isi-yalitimi" data-title="Isı Yalıtımı" data-surface="Sıvalı iç ve dış cephe duvarları · Fırça veya rulo ile uygulama" data-wa-href="https://wa.me/905323844497?text=Merhaba%2C%20%22Is%C4%B1%20Yal%C4%B1t%C4%B1m%C4%B1%22%20uygulamas%C4%B1%20i%C3%A7in%20%C4%B0sonem%20%C3%A7%C3%B6z%C3%BCmleri%20hakk%C4%B1nda%20Bal%C3%A7ova%20%2F%20Urla%20stok%20ve%20fiyat%20bilgisi%20alabilir%20miyim%3F" data-cat-href="/katalog/isonem#isonemThermal" data-guide-href="/uygulama/isonem#isi-yalitimi">
+    <p class="bl-sheet-desc">Yazın güneş ısısını azaltan, kışın soğuk duvarlarda oluşan terleme ve ısı kaybını dengeleyen nefes alan yalıtım boyaları.</p>
+     <a href="/urun/isonem-universal-astar" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-universal-astar.webp" alt="ISONEM UNIVERSAL ASTAR" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Yüzey Astarı</div>
+       <div class="bl-recipe-name">ISONEM UNIVERSAL ASTAR</div>
+       <div class="bl-recipe-note">Boya öncesi duvar emiciliğini dengeleyerek homojen örtücülük sağlar</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+     <a href="/urun/isonem-thermal-paint" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-thermal-paint.webp" alt="ISONEM THERMAL PAINT" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Isı Yalıtım Boyası</div>
+       <div class="bl-recipe-name">ISONEM THERMAL PAINT</div>
+       <div class="bl-recipe-note">İç duvarlarda yoğuşmayı ve soğuk yüzeyi, dış cephede ısı transferini azaltır</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+     <a href="/urun/isonem-anti-sound-paint" class="bl-recipe-row">
+      <div class="bl-recipe-thumb">
+       <img src="assets/isonem-official/isonem-anti-sound-paint.webp" alt="ISONEM ANTI SOUND PAINT" width="56" height="56" loading="lazy" decoding="async" />
+      </div>
+      <div>
+       <div class="bl-recipe-role">Ek · Ses Yalıtım Boyası</div>
+       <div class="bl-recipe-name">ISONEM ANTI SOUND PAINT</div>
+       <div class="bl-recipe-note">Ortak duvar ve tavanlarda ortam gürültüsünü yumuşatan akustik kaplama</div>
+      </div>
+      <svg class="bl-recipe-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+     </a>
+   </div>
+  </div>
+  <div class="bl-sheet-foot">
+   <a href="https://wa.me/905323844497?text=Merhaba%2C%20%C4%B0sonem%20su%20yal%C4%B1t%C4%B1m%C4%B1%20ve%20teknik%20kaplamalar%20hakk%C4%B1nda%20stok%20ve%20g%C3%BCncel%20fiyat%20bilgisi%20almak%20istiyorum." class="bl-btn bl-btn-primary" id="blSheetWa" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg><span>Bu Çözüm İçin WhatsApp&#39;tan Sor</span></a>
+   <a href="/uygulama/isonem" class="bl-sheet-cat-link" id="blSheetCatLink">m² sarfiyatını hesapla ve rehberi aç &rarr;</a>
+  </div>
+ </div>
+</div>
+
 <footer class="footer">
  <div class="footer-container">
   <div class="footer-sizer">
@@ -969,6 +1205,6 @@
 </footer>
 
 <script src="js/pervan.js?v=37.2.0" defer></script>
-<script src="js/pervan-brand-landing.js?v=19.7.0" defer></script>
+<script src="js/pervan-brand-landing.js?v=19.8.0" defer></script>
 </body>
 </html>
