@@ -61,7 +61,9 @@ body.rf-brand-page .gd-preset-btn,
 body.rf-brand-page #blIndex button.bl-index-search-btn,
 body.rf-brand-page #blSearchClear,
 body.rf-brand-page #blSearchReset,
-body.rf-brand-page #blSheetClose {
+body.rf-brand-page #blSheetClose,
+body.rf-brand-page .bl-sheet-foot .bl-btn,
+body.rf-brand-page .bl-sheet-cat-link {
   border-radius: 0 !important;
 }
 
@@ -727,22 +729,48 @@ body.rf-brand-page .bl-sheet-backdrop {
 
 .bl-sheet-foot .bl-btn {
   width: 100%;
+  min-height: 46px;
+  border-radius: 0 !important;
+  background: var(--dk-ink, #0B1929);
+  border-color: var(--dk-ink, #0B1929);
+  font-size: 14px;
+  font-weight: 600;
 }
 
-.bl-sheet-cat-link {
+.bl-sheet-foot .bl-btn:hover {
+  background: var(--dk-primary, #004895);
+  border-color: var(--dk-primary, #004895);
+}
+
+.bl-sheet-cat-link,
+.bl-sheet-cat-link:visited {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 6px;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 16px;
+  box-sizing: border-box;
+  background: #FFFFFF;
+  color: var(--dk-ink, #0B1929);
+  border: 1px solid rgba(11, 25, 41, 0.24);
+  border-radius: 0 !important;
   font-size: 13.5px;
-  color: var(--dk-ink-muted, #4B5D73);
-  text-decoration: underline;
-  text-underline-offset: 4px;
-  padding: 4px 0 2px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
-.bl-sheet-cat-link:hover {
+.bl-sheet-cat-link:hover,
+.bl-sheet-cat-link:focus-visible {
+  background: #F4F6F8;
+  border-color: var(--dk-ink, #0B1929);
   color: var(--dk-ink, #0B1929);
+  outline: none;
 }
 
 /* ==========================================================================
@@ -3922,19 +3950,114 @@ body.bl-sheet-open .dk-float-cta {
    4. DEDICATED APPLICATION GUIDE & M² CALCULATOR (/uygulama/<brand>)
    Dekton / Pervan 0px sharp architectural flat-plane architecture.
    ========================================================================== */
+html[data-gd-pending="1"] .gd-body {
+  opacity: 0;
+}
+
 body.rf-guide-page {
   background: #FFFFFF;
   color: var(--dk-ink, #0B1929);
 }
 
-body.rf-guide-page .bl-cat-hero {
-  padding: 20px 0 20px;
+/* Compact Top Context Strip (replaces tall catalog hero to lift active surface into viewport 1) */
+.gd-context-bar {
+  background: #FFFFFF;
+  padding: 10px 0 12px;
 }
 
 @media (min-width: 960px) {
-  body.rf-guide-page .bl-cat-hero {
-    padding: 28px 0 22px;
+  .gd-context-bar {
+    padding: 14px 0 14px;
   }
+}
+
+.gd-context-bar .bl-crumb {
+  margin: 0 0 6px 0;
+  font-size: 12px;
+}
+
+.gd-context-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 20px;
+}
+
+.gd-context-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  min-width: 0;
+}
+
+.gd-brand-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: opacity 0.16s ease;
+}
+
+.gd-brand-link:hover {
+  opacity: 0.76;
+}
+
+.gd-brand-mini {
+  display: block;
+  height: 16px;
+  width: auto;
+  max-width: 112px;
+}
+
+@media (min-width: 960px) {
+  .gd-brand-mini {
+    height: 18px;
+    max-width: 126px;
+  }
+}
+
+.gd-context-sep {
+  color: rgba(11, 25, 41, 0.28);
+  font-size: 14px;
+  line-height: 1;
+  user-select: none;
+}
+
+.gd-context-h1 {
+  font-family: var(--font-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--dk-ink, #0B1929);
+  margin: 0;
+}
+
+@media (min-width: 960px) {
+  .gd-context-h1 {
+    font-size: 15px;
+  }
+}
+
+.gd-context-catalog {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--dk-ink, #0B1929);
+  text-decoration: none;
+  white-space: nowrap;
+  padding-bottom: 1px;
+  border-bottom: 1px solid rgba(11, 25, 41, 0.28);
+  transition: border-color 0.15s ease, opacity 0.15s ease;
+}
+
+.gd-context-catalog:hover {
+  border-bottom-color: var(--dk-ink, #0B1929);
+  opacity: 0.78;
 }
 
 body.rf-guide-page .bl-index-link.active::after {
@@ -3947,158 +4070,218 @@ body.rf-guide-page .bl-index-link.active::after {
 
 .gd-section {
   display: none;
-  padding: 28px 0 44px;
+  padding: 0;
   border-bottom: 0;
+  scroll-margin-top: 220px;
 }
 
 .gd-section.is-active {
   display: block;
 }
 
+/* Full-Bleed Atmospheric Surface Stage Banner */
+.gd-stage-hero {
+  position: relative;
+  width: 100%;
+  min-height: 240px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  background: #0B1929;
+}
+
 @media (min-width: 960px) {
-  .gd-section {
-    padding: 40px 0 56px;
+  .gd-stage-hero {
+    min-height: clamp(276px, 35vh, 360px);
   }
 }
 
-.gd-grid {
+.gd-stage-hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 58%;
+  display: block;
+}
+
+.gd-stage-hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(11, 25, 41, 0.28) 0%, rgba(11, 25, 41, 0.56) 46%, rgba(11, 25, 41, 0.90) 100%);
+  pointer-events: none;
+}
+
+@media (min-width: 960px) {
+  .gd-stage-hero-scrim {
+    background:
+      linear-gradient(90deg, rgba(11, 25, 41, 0.88) 0%, rgba(11, 25, 41, 0.68) 48%, rgba(11, 25, 41, 0.22) 100%),
+      linear-gradient(180deg, rgba(11, 25, 41, 0.14) 0%, rgba(11, 25, 41, 0.72) 100%);
+  }
+}
+
+.gd-stage-hero-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 28px 0 24px;
+}
+
+@media (min-width: 960px) {
+  .gd-stage-hero-inner {
+    padding: 36px 0 32px;
+  }
+}
+
+.gd-hero-copy {
+  max-width: 680px;
+}
+
+.gd-hero-eyebrow {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.82);
+  margin: 0;
+}
+
+.gd-hero-title {
+  font-family: var(--font-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: clamp(28px, 3.6vw, 44px);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  color: #FFFFFF;
+  margin: 8px 0 10px 0;
+}
+
+.gd-hero-desc {
+  font-size: 14.5px;
+  line-height: 1.56;
+  color: rgba(255, 255, 255, 0.90);
+  margin: 0;
+  max-width: 58ch;
+}
+
+@media (min-width: 960px) {
+  .gd-hero-desc {
+    font-size: 15.5px;
+  }
+}
+
+.gd-hero-meta {
+  margin: 14px 0 0 0;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+/* 2-Column Architectural Workbench (Calculator Left + Layer Stack Right) */
+.gd-workbench {
+  padding: 24px 0 44px;
+  background: #FFFFFF;
+}
+
+@media (min-width: 960px) {
+  .gd-workbench {
+    padding: 36px 0 56px;
+  }
+}
+
+.gd-workbench-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 24px;
+  gap: 28px;
   align-items: start;
 }
 
 @media (min-width: 960px) {
-  .gd-grid {
+  .gd-workbench-grid {
     grid-template-columns: minmax(0, 0.84fr) minmax(0, 1.16fr);
     gap: 56px;
   }
 }
 
-.gd-media-col {
+/* Left Column: Flat Architectural m² Calculator Panel (0px, Zero Shadow) */
+.gd-calc-panel {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 18px;
+  padding: 22px 20px;
+  background: #F4F6F8;
+  border: 0;
+  border-radius: 0;
 }
 
-.gd-eyebrow {
-  font-size: 11.5px;
-  font-weight: 600;
+@media (min-width: 960px) {
+  .gd-calc-panel {
+    position: sticky;
+    top: calc(var(--header-actual-height, 0px) + 74px);
+    padding: 28px;
+    gap: 20px;
+  }
+}
+
+.gd-calc-head {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.gd-calc-eyebrow {
+  font-size: 11px;
+  font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--dk-ink-muted, #4B5D73);
   margin: 0;
 }
 
-.gd-photo {
-  position: relative;
-  aspect-ratio: 16 / 9;
-  background: #F4F6F8;
-  overflow: hidden;
-  border-radius: 0;
-}
-
-@media (min-width: 960px) {
-  .gd-photo {
-    aspect-ratio: 4 / 3;
-  }
-}
-
-.gd-photo img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.gd-surface-note {
-  margin: 0;
-  padding-top: 10px;
-  border-top: 1px solid rgba(11, 25, 41, 0.1);
+.gd-calc-sub {
   font-size: 13px;
-  line-height: 1.5;
+  line-height: 1.45;
   color: var(--dk-ink-muted, #4B5D73);
+  margin: 0;
 }
 
-.gd-content-col {
+.gd-calc-controls {
   display: flex;
   flex-direction: column;
-  gap: 20px;
-}
-
-.gd-title {
-  font-family: var(--font-display, 'Plus Jakarta Sans', sans-serif);
-  font-size: clamp(26px, 2.8vw, 36px);
-  font-weight: 600;
-  line-height: 1.12;
-  letter-spacing: -0.025em;
-  color: var(--dk-ink, #0B1929);
-  margin: 0 0 10px 0;
-}
-
-.gd-desc {
-  font-size: 15px;
-  line-height: 1.62;
-  color: #263547;
-  margin: 0;
-  max-width: 58ch;
-}
-
-/* Flat Architectural m² Calculator Strip (0px, Zero Shadow) */
-.gd-calc {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px 20px;
-  padding: 16px 18px;
-  background: #F4F6F8;
-  border: 0;
-  border-radius: 0;
-}
-
-.gd-calc-left {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px 16px;
-}
-
-.gd-calc-label {
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--dk-ink-muted, #4B5D73);
+  gap: 10px;
 }
 
 .gd-stepper {
-  display: inline-flex;
+  display: flex;
   align-items: stretch;
+  width: 100%;
   background: #FFFFFF;
-  border: 1px solid rgba(11, 25, 41, 0.18);
+  border: 1px solid rgba(11, 25, 41, 0.22);
   border-radius: 0;
-  height: 40px;
+  height: 48px;
+  box-sizing: border-box;
 }
 
 .gd-step-btn {
   appearance: none;
-  width: 36px;
+  width: 48px;
   height: 100%;
   border: 0;
-  border-radius: 0;
+  border-radius: 0 !important;
   background: transparent;
   color: var(--dk-ink, #0B1929);
   font-family: inherit;
-  font-size: 17px;
+  font-size: 20px;
   font-weight: 500;
   line-height: 1;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
   transition: background-color 0.15s ease;
 }
 
@@ -4112,20 +4295,21 @@ body.rf-guide-page .bl-index-link.active::after {
 }
 
 .gd-area-input {
-  width: 64px;
+  flex: 1 1 auto;
+  min-width: 0;
+  width: 100%;
   height: 100%;
   border: 0;
-  border-left: 1px solid rgba(11, 25, 41, 0.11);
-  border-right: 1px solid rgba(11, 25, 41, 0.11);
+  border-left: 1px solid rgba(11, 25, 41, 0.12);
   border-radius: 0;
   background: #FFFFFF;
   color: var(--dk-ink, #0B1929);
   font-family: inherit;
-  font-size: 15px;
+  font-size: 20px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   text-align: center;
-  padding: 0 4px;
+  padding: 0 8px;
   box-sizing: border-box;
   -moz-appearance: textfield;
 }
@@ -4144,31 +4328,31 @@ body.rf-guide-page .bl-index-link.active::after {
 .gd-area-unit {
   display: inline-flex;
   align-items: center;
-  padding: 0 10px 0 8px;
-  font-size: 13px;
-  font-weight: 500;
+  padding: 0 14px 0 4px;
+  font-size: 14px;
+  font-weight: 600;
   color: var(--dk-ink-muted, #4B5D73);
-  border-right: 1px solid rgba(11, 25, 41, 0.11);
+  border-right: 1px solid rgba(11, 25, 41, 0.12);
+  background: #FFFFFF;
   user-select: none;
 }
 
 .gd-presets {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
 }
 
 .gd-preset-btn {
   appearance: none;
-  height: 34px;
-  padding: 0 12px;
+  height: 36px;
+  padding: 0 10px;
   background: #FFFFFF;
   color: var(--dk-ink, #0B1929);
   border: 1px solid rgba(11, 25, 41, 0.16);
-  border-radius: 0;
+  border-radius: 0 !important;
   font-family: inherit;
-  font-size: 12.5px;
+  font-size: 13px;
   font-weight: 500;
   font-variant-numeric: tabular-nums;
   cursor: pointer;
@@ -4184,6 +4368,67 @@ body.rf-guide-page .bl-index-link.active::after {
   border-color: var(--dk-ink, #0B1929);
   color: #FFFFFF;
   font-weight: 600;
+}
+
+/* Live Primary Consumption Summary Inside Workbench Panel */
+.gd-calc-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(11, 25, 41, 0.14);
+}
+
+.gd-calc-sum-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+
+.gd-calc-sum-name {
+  color: var(--dk-ink-muted, #4B5D73);
+  font-weight: 500;
+  min-width: 0;
+}
+
+.gd-calc-sum-qty {
+  color: var(--dk-ink, #0B1929);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.gd-calc-sum-qty.is-note {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--dk-ink-muted, #4B5D73);
+  white-space: normal;
+}
+
+.gd-calc-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding-top: 2px;
+}
+
+.gd-calc-actions .gd-wa-btn {
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+/* Right Column: Layer & Alternative Product Stack */
+.gd-products-col {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
 }
 
 /* Layer & Alternative Product Groups */

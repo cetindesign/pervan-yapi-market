@@ -1423,7 +1423,7 @@ ${sheetPanelsHtml}
   </div>
   <div class="bl-sheet-foot">
    <a href="${escapeHtml(waHref)}" class="bl-btn bl-btn-primary" id="blSheetWa" target="_blank" rel="noopener">${waIcon}<span>Bu Çözüm İçin WhatsApp&#39;tan Sor</span></a>
-   <a href="${escapeHtml(catalog.guidePage || catalogPage)}" class="bl-sheet-cat-link" id="blSheetCatLink">${catalog.guidePage ? "m² sarfiyatını hesapla ve rehberi aç &rarr;" : "Bu kategorideki tüm ürünler"}</a>
+   <a href="${escapeHtml(catalog.guidePage || catalogPage)}" class="bl-sheet-cat-link" id="blSheetCatLink">${catalog.guidePage ? "m² Hesaplayıcıyı Aç &rarr;" : "Bu kategorideki tüm ürünler"}</a>
   </div>
  </div>
 </div>\n`;
@@ -1570,7 +1570,7 @@ ${heroImgMobileRel
   ? `<link rel="preload" as="image" href="${escapeHtml(heroImgMobileRel)}" media="(max-width: 767px)" fetchpriority="high" />\n<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" media="(min-width: 768px)" fetchpriority="high" />`
   : `<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" fetchpriority="high" />`}
 ${heroLogoRel ? `<link rel="preload" as="image" href="${escapeHtml(heroLogoRel)}" fetchpriority="high" />\n` : ""}<link rel="stylesheet" href="css/pervan.css?v=37.0.0" />
-<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.25.0" />
+<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.26.0" />
 
 <script type="application/ld+json">
 ${buildLandingJsonLd(catalog, featuredProducts)}
@@ -1780,7 +1780,7 @@ ${sheetDrawerHtml}
 ${renderFooter(catalog)}
 
 <script src="js/pervan.js?v=37.2.0" defer></script>
-<script src="js/pervan-brand-landing.js?v=19.8.0" defer></script>
+<script src="js/pervan-brand-landing.js?v=19.9.0" defer></script>
 </body>
 </html>
 `;
@@ -1872,7 +1872,7 @@ function renderBrandCatalogHtml(catalog) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.0.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.25.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.26.0" />
 
 <script type="application/ld+json">
 ${buildCatalogJsonLd(catalog)}
@@ -1960,7 +1960,7 @@ ${allCardsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.2.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=19.8.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=19.9.0" defer></script>
 </body>
 </html>
 `;
@@ -2081,6 +2081,13 @@ function renderBrandGuideHtml(catalog, productMap) {
     .join("\n");
 
   const sysTotalPad = String(systems.length).padStart(2, "0");
+  const firstSysId = systems[0] ? systems[0].id : "";
+  const validSysMap = {};
+  for (const sys of systems) {
+    validSysMap[sys.id] = 1;
+  }
+  const headHashGuardScript = `<script>(function(){var h=(location.hash||"").replace(/^#/,"");var ok=${JSON.stringify(validSysMap)};if(h&&ok[h]&&h!==${JSON.stringify(firstSysId)}){document.documentElement.setAttribute("data-gd-pending","1");}})();</script>`;
+  const prePaintActivateScript = `<script>(function(){var r=document.documentElement,h=(location.hash||"").replace(/^#/,"");if(h){var secs=document.querySelectorAll("[data-guide-sys]"),hit=null,i;for(i=0;i<secs.length;i++){if(secs[i].getAttribute("data-guide-sys")===h){hit=secs[i];break;}}if(hit){for(i=0;i<secs.length;i++){secs[i].classList.toggle("is-active",secs[i]===hit);}var imgs=hit.querySelectorAll("img[loading]");for(i=0;i<imgs.length;i++){imgs[i].removeAttribute("loading");if(i===0)imgs[i].setAttribute("fetchpriority","high");}var tabs=document.querySelectorAll("[data-guide-tab]"),wrap=document.getElementById("blGuideNavLinks");for(i=0;i<tabs.length;i++){var m=tabs[i].getAttribute("data-guide-tab")===h;tabs[i].classList.toggle("active",m);tabs[i].setAttribute("aria-selected",m?"true":"false");if(m&&wrap&&wrap.scrollWidth>wrap.clientWidth){wrap.scrollLeft=Math.max(0,tabs[i].offsetLeft-(wrap.clientWidth-tabs[i].offsetWidth)/2);}}}}r.removeAttribute("data-gd-pending");})();</script>`;
 
   const renderStepRow = (st, area, isPrimaryGroup) => {
     const sp = productMap.get(st.productId);
@@ -2137,6 +2144,23 @@ function renderBrandGuideHtml(catalog, productMap) {
       const primaryRowsHtml = primarySteps.map((st) => renderStepRow(st, area, true)).join("\n");
       const altRowsHtml = altSteps.map((st) => renderStepRow(st, area, false)).join("\n");
 
+      const primarySummaryRowsHtml = primarySteps
+        .map((st) => {
+          const sp = productMap.get(st.productId);
+          const initQty = formatStepQty(st, area);
+          const hasNumericRate = Number.isFinite(Number(st.rateMin)) && Number(st.rateMin) > 0;
+          const sumQtyClass = hasNumericRate ? "gd-calc-sum-qty" : "gd-calc-sum-qty is-note";
+          const sumAttrs = [
+            `data-sum-qty`,
+            hasNumericRate ? `data-rate-min="${escapeHtml(st.rateMin)}"` : "",
+            hasNumericRate && Number.isFinite(Number(st.rateMax)) ? `data-rate-max="${escapeHtml(st.rateMax)}"` : "",
+            st.unit ? `data-unit="${escapeHtml(st.unit)}"` : "",
+            st.calcNote ? `data-calc-note="${escapeHtml(st.calcNote)}"` : ""
+          ].filter(Boolean).join(" ");
+          return `        <div class="gd-calc-sum-row"><span class="gd-calc-sum-name">${escapeHtml(sp.name)}</span><span class="${sumQtyClass}" ${sumAttrs}>${escapeHtml(initQty)}</span></div>`;
+        })
+        .join("\n");
+
       const primaryLabel = primarySteps.length >= 2 ? "KATMAN SIRASI" : "ANA ÜRÜN";
       const groupsHtml = [
         `      <div class="gd-group">
@@ -2167,42 +2191,51 @@ ${altRowsHtml}
       const catDeptHref = sys.deptTarget ? `${catalogPage}#${sys.deptTarget}` : catalogPage;
 
       return `  <section class="gd-section${idx === 0 ? " is-active" : ""}" id="${escapeHtml(sys.id)}" role="tabpanel" aria-labelledby="gd-tab-${escapeHtml(sys.id)}" data-guide-sys="${escapeHtml(sys.id)}" data-sys-label="${escapeHtml(sys.tabLabel)}" data-default-area="${area}" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}">
-   <div class="bl-wrap">
-    <div class="gd-grid">
-     <div class="gd-media-col">
-      <p class="gd-eyebrow">${numPad} / ${sysTotalPad} &middot; ${typeLabel}</p>
-      <div class="gd-photo">
-       <img src="${escapeHtml(sysImgRel)}" alt="${escapeHtml(sys.imageAlt)}" width="640" height="480" ${idx === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" />
+   <div class="gd-stage-hero">
+    <img src="${escapeHtml(sysImgRel)}" alt="${escapeHtml(sys.imageAlt)}" class="gd-stage-hero-img" width="864" height="1152" ${idx === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" />
+    <div class="gd-stage-hero-scrim" aria-hidden="true"></div>
+    <div class="gd-stage-hero-inner">
+     <div class="bl-wrap">
+      <div class="gd-hero-copy">
+       <p class="gd-hero-eyebrow">${numPad} / ${sysTotalPad} &middot; ${typeLabel}</p>
+       <h2 class="gd-hero-title">${escapeHtml(sys.tabLabel)}</h2>
+       <p class="gd-hero-desc">${escapeHtml(sys.desc)}</p>
+       <p class="gd-hero-meta">${escapeHtml(sys.surfaceNote)}</p>
       </div>
-      <p class="gd-surface-note">${escapeHtml(sys.surfaceNote)}</p>
      </div>
+    </div>
+   </div>
 
-     <div class="gd-content-col">
-      <div>
-       <h2 class="gd-title">${escapeHtml(sys.tabLabel)}</h2>
-       <p class="gd-desc">${escapeHtml(sys.desc)}</p>
-      </div>
-
-      <div class="gd-calc" role="region" aria-label="${escapeHtml(sys.tabLabel)} m² Sarfiyat Hesaplayıcı">
-       <div class="gd-calc-left">
-        <span class="gd-calc-label">Uygulama Alanı</span>
+   <div class="gd-workbench">
+    <div class="bl-wrap">
+     <div class="gd-workbench-grid">
+      <div class="gd-calc-panel" role="region" aria-label="${escapeHtml(sys.tabLabel)} m² Sarfiyat Hesaplayıcı">
+       <div class="gd-calc-head">
+        <p class="gd-calc-eyebrow">Canlı m² Sarfiyat Hesabı</p>
+        <p class="gd-calc-sub">Uygulama alanını girin, ana katman miktarları anında güncellensin.</p>
+       </div>
+       <div class="gd-calc-controls">
         <div class="gd-stepper">
          <button type="button" class="gd-step-btn" data-area-step="-1" aria-label="Alanı azalt">&minus;</button>
          <input type="number" class="gd-area-input" value="${area}" min="1" max="5000" inputmode="numeric" aria-label="${escapeHtml(sys.tabLabel)} uygulama alanı metrekare" />
          <span class="gd-area-unit" aria-hidden="true">m²</span>
          <button type="button" class="gd-step-btn" data-area-step="1" aria-label="Alanı artır">+</button>
         </div>
-       </div>
-       <div class="gd-presets" role="group" aria-label="Hazır alan seçenekleri">
+        <div class="gd-presets" role="group" aria-label="Hazır alan seçenekleri">
 ${presetsHtml}
+        </div>
+       </div>
+       <div class="gd-calc-summary" aria-live="polite">
+${primarySummaryRowsHtml}
+       </div>
+       <div class="gd-calc-actions">
+        <a href="${escapeHtml(initWaHref)}" class="gd-wa-btn" target="_blank" rel="noopener">${waIcon}<span class="gd-wa-label">${area} m² için WhatsApp Stok ve Fiyat Sor</span></a>
+        <a href="${escapeHtml(catDeptHref)}" class="gd-cat-link">Katalogda bu grubu gör &rarr;</a>
        </div>
       </div>
 
+      <div class="gd-products-col">
 ${groupsHtml}
-
-      <div class="gd-actions">
-       <a href="${escapeHtml(initWaHref)}" class="gd-wa-btn" target="_blank" rel="noopener">${waIcon}<span class="gd-wa-label">${area} m² için WhatsApp Stok ve Fiyat Sor</span></a>
-       <a href="${escapeHtml(catDeptHref)}" class="gd-cat-link">Katalogda bu grubu gör &rarr;</a>
       </div>
      </div>
     </div>
@@ -2256,11 +2289,12 @@ ${groupsHtml}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.0.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.25.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.26.0" />
 
 <script type="application/ld+json">
 ${buildGuideJsonLd(catalog, guideFaqs)}
 </script>
+${headHashGuardScript}
 </head>
 <body class="rf-brand-page rf-catalog-page rf-guide-page" data-root-prefix="../" data-guide-canonical="${escapeHtml(canonicalUrl)}"${bodyThemeAttr}>
 
@@ -2268,7 +2302,7 @@ ${renderHeader(catalog)}
 
 <main class="bl-main">
 
- <header class="bl-cat-hero" id="uygulama-rehberi">
+ <header class="gd-context-bar" id="uygulama-rehberi">
   <div class="bl-wrap">
    <nav aria-label="Sayfa Yolu">
     <ol class="bl-crumb">
@@ -2279,14 +2313,11 @@ ${renderHeader(catalog)}
      <li aria-current="page">Uygulama Rehberi</li>
     </ol>
    </nav>
-   <div class="bl-cat-hero-row">
-    <div>
-${brandLogoRel ? `     <div class="bl-cat-brand"><a href="${escapeHtml(catalog.brandPage)}" class="bl-cat-brand-link" aria-label="${escapeHtml(catalog.brandFull)} Vitrini"><img src="../${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="bl-cat-logo" width="1120" height="249" decoding="async" /></a></div>\n     <h1 class="bl-cat-h1"><span class="sr-only">${escapeHtml(catalog.brand)} </span>Uygulama Rehberi ve m² Hesabı</h1>` : `     <h1 class="bl-cat-h1">${escapeHtml(catalog.brand)} Uygulama Rehberi ve m² Hesabı</h1>`}
-     <p class="bl-chapter-sub">${systems.length} yüzey çözümü · Katman sırası, canlı m² sarfiyat hesabı ve Balçova, Urla, Çeşme stok erişimi</p>
+   <div class="gd-context-row">
+    <div class="gd-context-left">
+${brandLogoRel ? `     <a href="${escapeHtml(catalog.brandPage)}" class="gd-brand-link" aria-label="${escapeHtml(catalog.brandFull)} Vitrini"><img src="../${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="gd-brand-mini" width="1120" height="249" decoding="async" /></a>\n     <span class="gd-context-sep" aria-hidden="true">/</span>\n     <h1 class="gd-context-h1"><span class="sr-only">${escapeHtml(catalog.brand)} </span>Uygulama Rehberi ve m² Hesabı</h1>` : `     <h1 class="gd-context-h1">${escapeHtml(catalog.brand)} Uygulama Rehberi ve m² Hesabı</h1>`}
     </div>
-    <div class="bl-cat-hero-actions">
-     <a href="${escapeHtml(catalogPage)}" class="bl-chapter-action">Tüm ${catalog.products.length} Ürün Kataloğu &rarr;</a>
-    </div>
+    <a href="${escapeHtml(catalogPage)}" class="gd-context-catalog">Tüm ${catalog.products.length} Ürün Kataloğu &rarr;</a>
    </div>
   </div>
  </header>
@@ -2302,6 +2333,7 @@ ${navLinksHtml}
  <div class="gd-body">
 ${sectionsHtml}
  </div>
+ ${prePaintActivateScript}
 
  <section class="gd-faq" aria-label="${escapeHtml(catalog.brand)} Uygulama Rehberi Sıkça Sorulan Sorular">
   <div class="bl-wrap">
@@ -2336,7 +2368,7 @@ ${guideFaqsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.2.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=19.8.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=19.9.0" defer></script>
 </body>
 </html>
 `;

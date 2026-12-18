@@ -57,9 +57,14 @@
     if (sheetSurface) sheetSurface.textContent = matched.getAttribute("data-surface") || "";
     if (sheetWa) sheetWa.setAttribute("href", matched.getAttribute("data-wa-href") || "#");
     if (sheetCatLink) {
-      var guideHref = matched.getAttribute("data-guide-href") || matched.getAttribute("data-cat-href") || "";
+      var directGuideHref = matched.getAttribute("data-guide-href") || "";
+      var guideHref = directGuideHref || matched.getAttribute("data-cat-href") || "";
       if (guideHref) {
         sheetCatLink.setAttribute("href", toLocalHref(guideHref));
+        if (directGuideHref) {
+          var sysTitle = matched.getAttribute("data-title") || "";
+          sheetCatLink.textContent = (sysTitle ? sysTitle + " " : "") + "m\u00b2 Hesaplay\u0131c\u0131y\u0131 A\u00e7 \u2192";
+        }
         sheetCatLink.style.display = "";
       } else {
         sheetCatLink.style.display = "none";
@@ -2003,6 +2008,21 @@
       return rounded.toLocaleString("tr-TR", { maximumFractionDigits: 2 });
     }
 
+    function computeQtyText(el, area) {
+      var rMin = parseFloat(el.getAttribute("data-rate-min"));
+      var rMax = parseFloat(el.getAttribute("data-rate-max"));
+      var unit = el.getAttribute("data-unit") || "";
+      var calcNote = el.getAttribute("data-calc-note") || "";
+      if (isFinite(rMin) && rMin > 0) {
+        var qMin = area * rMin;
+        var qMax = isFinite(rMax) && rMax > rMin ? area * rMax : qMin;
+        return qMax > qMin
+          ? formatQty(qMin) + " - " + formatQty(qMax) + " " + unit
+          : formatQty(qMin) + " " + unit;
+      }
+      return calcNote;
+    }
+
     function activateGuideTab(sysId, opts) {
       opts = opts || {};
       var matchedSec = null;
@@ -2013,13 +2033,22 @@
       });
       if (!matchedSec) return;
 
+      matchedSec.querySelectorAll('img[loading="lazy"]').forEach(function (img) {
+        img.loading = "eager";
+        img.removeAttribute("loading");
+      });
+
       tabBtns.forEach(function (btn) {
         var isMatch = btn.getAttribute("data-guide-tab") === sysId;
         btn.classList.toggle("active", isMatch);
         btn.setAttribute("aria-selected", isMatch ? "true" : "false");
         if (isMatch && navWrap && navWrap.scrollWidth > navWrap.clientWidth) {
-          var targetLeft = btn.offsetLeft - (navWrap.clientWidth - btn.offsetWidth) / 2;
-          navWrap.scrollTo({ left: Math.max(0, targetLeft), behavior: "smooth" });
+          var targetLeft = Math.max(0, btn.offsetLeft - (navWrap.clientWidth - btn.offsetWidth) / 2);
+          if (opts.instant) {
+            navWrap.scrollLeft = targetLeft;
+          } else {
+            navWrap.scrollTo({ left: targetLeft, behavior: "smooth" });
+          }
         }
       });
 
@@ -2028,11 +2057,13 @@
       }
 
       if (opts.scrollIfPastTop && guideBody) {
-        var barH = guideBar ? guideBar.offsetHeight : 54;
+        var barBottom = guideBar
+          ? Math.max(guideBar.getBoundingClientRect().bottom, guideBar.offsetHeight)
+          : 54;
         var bodyTop = guideBody.getBoundingClientRect().top;
-        if (bodyTop < barH - 4) {
+        if (bodyTop < barBottom - 4) {
           window.scrollTo({
-            top: Math.max(0, window.pageYOffset + bodyTop - barH),
+            top: Math.max(0, window.pageYOffset + bodyTop - barBottom),
             behavior: "smooth"
           });
         }
@@ -2049,6 +2080,7 @@
       var plusBtn = sec.querySelector("[data-area-step='1']");
       var presetBtns = Array.prototype.slice.call(sec.querySelectorAll("[data-area-preset]"));
       var qtyEls = Array.prototype.slice.call(sec.querySelectorAll("[data-step-qty]"));
+      var sumQtyEls = Array.prototype.slice.call(sec.querySelectorAll("[data-sum-qty]"));
       var waBtn = sec.querySelector(".gd-wa-btn");
       var waLabelEl = sec.querySelector(".gd-wa-label");
 
@@ -2069,25 +2101,17 @@
 
         var primaryLines = [];
         qtyEls.forEach(function (el) {
-          var rMin = parseFloat(el.getAttribute("data-rate-min"));
-          var rMax = parseFloat(el.getAttribute("data-rate-max"));
-          var unit = el.getAttribute("data-unit") || "";
-          var calcNote = el.getAttribute("data-calc-note") || "";
           var stepName = el.getAttribute("data-step-name") || "";
           var isPrimary = el.getAttribute("data-step-primary") === "1";
-
-          var displayText = calcNote;
-          if (isFinite(rMin) && rMin > 0) {
-            var qMin = area * rMin;
-            var qMax = isFinite(rMax) && rMax > rMin ? area * rMax : qMin;
-            displayText = qMax > qMin
-              ? formatQty(qMin) + " - " + formatQty(qMax) + " " + unit
-              : formatQty(qMin) + " " + unit;
-          }
+          var displayText = computeQtyText(el, area);
           el.textContent = displayText;
           if (isPrimary && stepName && displayText) {
             primaryLines.push("- " + stepName + ": " + displayText);
           }
+        });
+
+        sumQtyEls.forEach(function (el) {
+          el.textContent = computeQtyText(el, area);
         });
 
         if (waLabelEl) {
@@ -2151,16 +2175,17 @@
       });
     });
 
-    function syncFromHash() {
+    function syncFromHash(isInit) {
       var hashId = (window.location.hash || "").replace(/^#/, "");
       var hasMatch = hashId && sections.some(function (s) { return s.getAttribute("data-guide-sys") === hashId; });
       if (hasMatch) {
-        activateGuideTab(hashId, { updateHash: false, scrollIfPastTop: false });
+        activateGuideTab(hashId, { updateHash: false, scrollIfPastTop: false, instant: !!isInit });
       }
+      document.documentElement.removeAttribute("data-gd-pending");
     }
 
-    syncFromHash();
-    window.addEventListener("hashchange", syncFromHash);
+    syncFromHash(true);
+    window.addEventListener("hashchange", function () { syncFromHash(false); });
   }
 
   initApplicationGuide();
