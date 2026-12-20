@@ -1162,12 +1162,15 @@ function renderBrandLandingHtml(catalog, productMap) {
   const logoW = landing.logoWidth || 1120;
   const logoH = landing.logoHeight || 249;
   const heroLogoRel = (isLightHero ? landing.logo : (landing.logoLight || landing.logo || "")).replace(/^\/+/, "");
-  const ogImageAbs = `${SITE_ORIGIN}/${landing.ogImage.replace(/^\/+/, "")}`;
+  const shareOgRel = (landing.shareOgImage || landing.ogImage).replace(/^\/+/, "");
+  const ogImageAbs = `${SITE_ORIGIN}/${shareOgRel}`;
+  const hasDedicatedShareOg = Boolean(landing.shareOgImage);
 
   const balcovaImgRel = "assets/rf-balcova-store-2026.jpg";
   const urlaImgRel = "assets/rf-urla-depot.jpg";
   const requiredAssets = [
     heroImgRel,
+    shareOgRel,
     balcovaImgRel,
     urlaImgRel
   ];
@@ -1682,13 +1685,13 @@ ${initTilesHtml}
 <meta property="og:title" content="${escapeHtml(landing.seoTitle)}" />
 <meta property="og:description" content="${escapeHtml(landing.seoDescription)}" />
 <meta property="og:url" content="${escapeHtml(canonicalUrl)}" />
-<meta property="og:image" content="${escapeHtml(ogImageAbs)}" />
+<meta property="og:image" content="${escapeHtml(ogImageAbs)}" />${hasDedicatedShareOg ? `\n<meta property="og:image:secure_url" content="${escapeHtml(ogImageAbs)}" />\n<meta property="og:image:type" content="image/jpeg" />\n<meta property="og:image:width" content="1200" />\n<meta property="og:image:height" content="630" />\n<meta property="og:image:alt" content="${escapeHtml(`Pervan Yapı | ${catalog.brand}`)}" />` : ""}
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="${escapeHtml(landing.seoTitle)}" />
 <meta name="twitter:description" content="${escapeHtml(landing.seoDescription)}" />
-<meta name="twitter:image" content="${escapeHtml(ogImageAbs)}" />
+<meta name="twitter:image" content="${escapeHtml(ogImageAbs)}" />${hasDedicatedShareOg ? `\n<meta name="twitter:image:alt" content="${escapeHtml(`Pervan Yapı | ${catalog.brand}`)}" />` : ""}
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
