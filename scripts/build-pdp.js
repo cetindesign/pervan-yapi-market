@@ -44,6 +44,24 @@ function escapeHtml(value) {
     .replace(/>/g, "&gt;");
 }
 
+const WHATSAPP_OG_MAX_BYTES = 300 * 1024;
+
+function assertWhatsAppSafeOgImage(relAssetPath, label) {
+  const clean = String(relAssetPath || "").replace(/^\/+/, "");
+  const absPath = path.join(ROOT_DIR, clean);
+  if (!fs.existsSync(absPath)) {
+    throw new Error(`[${label}] Missing WhatsApp OG image on disk: ${clean}. Run: python3 scripts/generate-pdp-og.py`);
+  }
+  if (!/\.jpe?g$/i.test(clean)) {
+    throw new Error(`[${label}] Disallowed OG image format (${clean}); WhatsApp share cards must be .jpg`);
+  }
+  const sizeBytes = fs.statSync(absPath).size;
+  if (sizeBytes > WHATSAPP_OG_MAX_BYTES) {
+    throw new Error(`[${label}] OG image exceeds WhatsApp 300 KB cap (${(sizeBytes / 1024).toFixed(1)} KB): ${clean}`);
+  }
+  return clean;
+}
+
 function resolveDisplayImage(relAssetPath) {
   const clean = String(relAssetPath || "").replace(/^\/+/, "");
   if (!/\.(png|jpe?g)$/i.test(clean)) return clean;
@@ -603,7 +621,8 @@ function renderPdpHtml(catalog, p, productMap) {
   const cleanImagePath = p.image.replace(/^\/+/, "");
   const displayImagePath = resolveDisplayImage(cleanImagePath);
   const imageRel = `../${displayImagePath}`;
-  const imageAbs = `${SITE_ORIGIN}/${cleanImagePath}`;
+  const pdpOgRel = assertWhatsAppSafeOgImage(`assets/og-urun/${p.id}.jpg`, `pdp:${p.id}`);
+  const pdpOgAbs = `${SITE_ORIGIN}/${pdpOgRel}`;
   const brandLogoRel = catalog.landing && catalog.landing.logo ? catalog.landing.logo.replace(/^\/+/, "") : "";
   const logoW = (catalog.landing && catalog.landing.logoWidth) || 1120;
   const logoH = (catalog.landing && catalog.landing.logoHeight) || 249;
@@ -799,13 +818,19 @@ ${sysStepsHtml}
 <meta property="og:title" content="${escapeHtml(p.seoTitle)}" />
 <meta property="og:description" content="${escapeHtml(p.seoDescription)}" />
 <meta property="og:url" content="${escapeHtml(canonicalUrl)}" />
-<meta property="og:image" content="${escapeHtml(imageAbs)}" />
+<meta property="og:image" content="${escapeHtml(pdpOgAbs)}" />
+<meta property="og:image:secure_url" content="${escapeHtml(pdpOgAbs)}" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="${escapeHtml(p.name)}" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="${escapeHtml(p.seoTitle)}" />
 <meta name="twitter:description" content="${escapeHtml(p.seoDescription)}" />
-<meta name="twitter:image" content="${escapeHtml(imageAbs)}" />
+<meta name="twitter:image" content="${escapeHtml(pdpOgAbs)}" />
+<meta name="twitter:image:alt" content="${escapeHtml(p.name)}" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1203,6 +1228,9 @@ function renderBrandLandingHtml(catalog, productMap) {
     if (!fs.existsSync(path.join(ROOT_DIR, relAsset))) {
       throw new Error(`[landing:${catalog.brand}] Missing asset on disk: ${relAsset}`);
     }
+  }
+  if (hasDedicatedShareOg) {
+    assertWhatsAppSafeOgImage(shareOgRel, `landing:${catalog.brand}`);
   }
 
   const byDeptCount = new Map();
