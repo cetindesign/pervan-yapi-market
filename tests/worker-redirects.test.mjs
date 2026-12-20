@@ -48,7 +48,7 @@ test("9. Static assets should NEVER be redirected", () => {
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/js/catalogs/isonem-yalitim.js"), null);
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/robots.txt"), null);
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/sitemap.xml"), null);
-  assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/capatect-donati-sivasi.html"), null);
+  assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/1051-kalekim.html"), null);
 });
 
 test("10. Active PDP .html URL should 301 redirect to clean /urun/<slug>", () => {
@@ -104,4 +104,49 @@ test("19. Brand catalog trailing slash should 301 redirect to clean /katalog/<br
 test("20. Application guide trailing slash should 301 redirect to clean /uygulama/<brand>", () => {
   const res = getCanonicalRedirect("https://pervanyapi.com/uygulama/isonem/");
   assert.equal(res, "https://pervanyapi.com/uygulama/isonem");
+});
+
+test("21. Filli Boya active PDP, catalog, guide, and legacy ?item= redirect cleanly", () => {
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/urun/capatect-donati-sivasi.html"),
+    "https://pervanyapi.com/urun/capatect-donati-sivasi"
+  );
+  assert.equal(
+    getCanonicalRedirect("http://www.pervanyapi.com/filli-boya-renxmatik.html?item=momento-silan&utm_source=test"),
+    "https://pervanyapi.com/urun/momento-silan?utm_source=test"
+  );
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/katalog/filli-boya/"),
+    "https://pervanyapi.com/katalog/filli-boya"
+  );
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/uygulama/filli-boya.html"),
+    "https://pervanyapi.com/uygulama/filli-boya"
+  );
+});
+
+test("22. Legacy duplicate Filli Boya PDP paths redirect in one hop to canonical slug", () => {
+  const cases = [
+    ["https://pervanyapi.com/urun/sentomaxx-mat-sentetik-boya", "https://pervanyapi.com/urun/sentomaxx-mat"],
+    ["https://pervanyapi.com/urun/sentomaxx-ipeksi-mat-sentetik-boya.html", "https://pervanyapi.com/urun/sentomaxx-ipeksi"],
+    ["https://pervanyapi.com/urun/panel-kapi-boyasi/", "https://pervanyapi.com/urun/panel-kapi"],
+    ["https://pervanyapi.com/urun/filli-boya-yagli-boya-parlak.html", "https://pervanyapi.com/urun/filli-yagli-boya"],
+    ["https://pervanyapi.com/urun/sentomaxx-antipas", "https://pervanyapi.com/urun/antipas"],
+    ["http://www.pervanyapi.com/urun/tiner.html", "https://pervanyapi.com/urun/filli-boya-sentetik-tiner"]
+  ];
+  for (const [input, expected] of cases) {
+    assert.equal(getCanonicalRedirect(input), expected);
+    assert.equal(getCanonicalRedirect(expected), null);
+  }
+});
+
+test("23. Legacy duplicate Filli Boya ?item= params redirect in one hop to canonical PDP", () => {
+  assert.equal(
+    getCanonicalRedirect("http://www.pervanyapi.com/filli-boya-renxmatik.html?item=panel-kapi-boyasi&utm_source=gsc"),
+    "https://pervanyapi.com/urun/panel-kapi?utm_source=gsc"
+  );
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/filli-boya-renxmatik?item=tiner"),
+    "https://pervanyapi.com/urun/filli-boya-sentetik-tiner"
+  );
 });

@@ -328,9 +328,9 @@
 
     if (countEl) {
       if (activeFilter === "all" && !hasQuery) {
-        countEl.textContent = cards.length + " ürün · Balçova ve Urla stoklarında";
+        countEl.textContent = cards.length + " ürün, Balçova ve Urla stoklarında";
       } else if (activeFilter !== "all" && !hasQuery) {
-        countEl.textContent = visibleCount + " ürün · " + activeFilterLabel;
+        countEl.textContent = visibleCount + " ürün (" + activeFilterLabel + ")";
       } else {
         countEl.textContent = visibleCount + " ürün listeleniyor";
       }
@@ -1644,7 +1644,7 @@
           }
 
           ctx.fillStyle = "rgba(10, 28, 54, 0.82)";
-          ctx.fillText(geom.compact ? "SERAMİK" : "SERAMİK · DERZ", lx, geom.tileTop + geom.tileH * 0.5 + 0.5);
+          ctx.fillText(geom.compact ? "SERAMİK" : "SERAMİK / DERZ", lx, geom.tileTop + geom.tileH * 0.5 + 0.5);
 
           ctx.fillStyle = "rgba(235, 246, 255, 0.88)";
           ctx.fillText("ŞAP", lx, geom.screedTop + geom.screedH * 0.5 + 0.5);
@@ -2188,6 +2188,435 @@
     window.addEventListener("hashchange", function () { syncFromHash(false); });
   }
 
+  /* Band 3 Mode B: RenXMatik Live Architectural Room Wall Visualizer + 2D Color Wall */
+  function initRenxmatikStage() {
+    var stage = document.querySelector('.dk-mosaic-dark[data-dk-physics="renxmatik"]');
+    if (!stage) return;
+
+    var indexEl = document.getElementById("rxColorIndex");
+    var allColors = [];
+    if (indexEl) {
+      try {
+        allColors = JSON.parse(indexEl.textContent || "[]");
+      } catch (e) {
+        allColors = [];
+      }
+    }
+
+    var roomEl = stage.querySelector("[data-rx-room]");
+    var lightBtns = Array.prototype.slice.call(stage.querySelectorAll("[data-rx-light]"));
+    var tabBtns = Array.prototype.slice.call(stage.querySelectorAll("[data-rx-tab]"));
+    var nameEl = stage.querySelector("[data-rx-name]");
+    var moodEl = stage.querySelector("[data-rx-mood]");
+    var lrvValEl = stage.querySelector("[data-rx-lrv-val]");
+    var viewportEl = stage.querySelector("[data-rx-viewport]");
+    var wallEl = stage.querySelector("[data-rx-wall]");
+    var prevBtn = stage.querySelector("[data-rx-prev]");
+    var nextBtn = stage.querySelector("[data-rx-next]");
+    var emptyEl = stage.querySelector("[data-rx-empty]");
+    var searchToggle = stage.querySelector("[data-rx-search-toggle]");
+    var searchDrawer = stage.querySelector("[data-rx-search-drawer]");
+    var searchInput = stage.querySelector("[data-rx-search]");
+    var clearBtn = stage.querySelector("[data-rx-clear]");
+    var shortlistEl = stage.querySelector("[data-rx-shortlist]");
+    var pinBtn = stage.querySelector("[data-rx-pin]");
+    var waBtn = stage.querySelector("[data-rx-wa]");
+    var waLabelEl = stage.querySelector("[data-rx-wa-label]");
+
+    var waPhone = stage.getAttribute("data-wa-phone") || "905323844497";
+    var activeSlug = stage.getAttribute("data-rx-default") || "";
+    var activeTab = "2026";
+    var activeColorObj = null;
+    var shortlist = [];
+    var MAX_SHORTLIST = 3;
+    var pinCheckSvg = '<svg width="8" height="8" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 8.5 6.5 12 13 4.5"/></svg>';
+
+    function normalizeTr(str) {
+      return String(str || "")
+        .replace(/İ/g, "i")
+        .replace(/I/g, "i")
+        .replace(/ı/g, "i")
+        .replace(/Ğ/g, "g")
+        .replace(/ğ/g, "g")
+        .replace(/Ü/g, "u")
+        .replace(/ü/g, "u")
+        .replace(/Ş/g, "s")
+        .replace(/ş/g, "s")
+        .replace(/Ö/g, "o")
+        .replace(/ö/g, "o")
+        .replace(/Ç/g, "c")
+        .replace(/ç/g, "c")
+        .toLowerCase();
+    }
+
+    function hexToRgbObj(hex) {
+      var h = String(hex || "").replace(/^#/, "");
+      if (h.length === 3) h = h[0] + h[0] + h[1] + h[1] + h[2] + h[2];
+      var num = parseInt(h, 16);
+      if (!isFinite(num)) return { r: 64, g: 94, b: 102 };
+      return { r: (num >> 16) & 255, g: (num >> 8) & 255, b: num & 255 };
+    }
+
+    function computeLrv(rgb) {
+      function lin(c) {
+        var v = c / 255;
+        return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+      }
+      var y = 0.2126 * lin(rgb.r) + 0.7152 * lin(rgb.g) + 0.0722 * lin(rgb.b);
+      return Math.max(1, Math.min(99, Math.round(y * 100)));
+    }
+
+    function rgbToHsl(rgb) {
+      var r = rgb.r / 255, g = rgb.g / 255, b = rgb.b / 255;
+      var max = Math.max(r, g, b), min = Math.min(r, g, b);
+      var l = (max + min) / 2;
+      var d = max - min;
+      var s = d === 0 ? 0 : d / (1 - Math.abs(2 * l - 1));
+      var h = 0;
+      if (d !== 0) {
+        if (max === r) h = ((g - b) / d + (g < b ? 6 : 0)) * 60;
+        else if (max === g) h = ((b - r) / d + 2) * 60;
+        else h = ((r - g) / d + 4) * 60;
+      }
+      return { h: h, s: s, l: l };
+    }
+
+    function formatTitleCaseTr(str) {
+      return String(str || "")
+        .split(/\s+/)
+        .map(function (w) {
+          if (!w) return "";
+          if (/^\d+$/.test(w)) return w;
+          return w.charAt(0).toLocaleUpperCase("tr-TR") + w.slice(1).toLocaleLowerCase("tr-TR");
+        })
+        .join(" ");
+    }
+
+    function lrvGuidance(lrv, fam) {
+      var toneHint = fam === "mavi-yesil" ? "Serin ton" : (fam === "sicak" ? "Sıcak alt ton" : "Dengeli nötr");
+      if (lrv < 25) return toneHint + ", derin vurgu duvarları ve aydınlık salonlar için";
+      if (lrv < 55) return toneHint + ", oturma odası, çalışma ve antre yüzeyleri için";
+      return toneHint + ", kuzey cepheli ve ferah yaşam alanları için";
+    }
+
+    // Enrich all 133 colors with real CIE LRV, HSL family, and 2D Color Wall coordinates
+    allColors.forEach(function (c) {
+      var rgb = hexToRgbObj(c.hex);
+      var hsl = rgbToHsl(rgb);
+      c._lrv = typeof c.lrv === "number" ? c.lrv : computeLrv(rgb);
+      c._h = hsl.h;
+      c._s = hsl.s;
+      c._l = hsl.l;
+      c._fam = (hsl.s < 0.14 || hsl.l > 0.88) ? "notr" : (hsl.h >= 70 && hsl.h <= 255 ? "mavi-yesil" : "sicak");
+      if (c._fam === "notr") {
+        c._x = (hsl.h < 90 || hsl.h > 300) ? (1 - hsl.s) : (2 + hsl.s);
+      } else if (c._fam === "mavi-yesil") {
+        c._x = hsl.h;
+      } else {
+        c._x = 360 - ((hsl.h + 50) % 360);
+      }
+      c._display = c.displayName || formatTitleCaseTr(c.name);
+      c._search = normalizeTr(c.name + " " + c._display + " " + c.hex);
+    });
+
+    function syncPinnedTiles() {
+      if (!wallEl) return;
+      var pinnedSet = {};
+      shortlist.forEach(function (item) { pinnedSet[item.slug] = true; });
+      wallEl.querySelectorAll(".rx-tile").forEach(function (tile) {
+        tile.classList.toggle("is-pinned", Boolean(pinnedSet[tile.getAttribute("data-rx-slug")]));
+      });
+    }
+
+    function updateActions() {
+      if (!activeColorObj) return;
+      var isPinned = shortlist.some(function (x) { return x.slug === activeColorObj.slug; });
+      if (pinBtn) {
+        pinBtn.classList.toggle("is-pinned", isPinned);
+        pinBtn.setAttribute("aria-pressed", isPinned ? "true" : "false");
+        if (isPinned) {
+          pinBtn.textContent = "Listede (" + shortlist.length + "/" + MAX_SHORTLIST + ")";
+        } else if (shortlist.length >= MAX_SHORTLIST) {
+          pinBtn.textContent = "Liste dolu (3/3)";
+        } else {
+          pinBtn.textContent = "+ Numuneye Ekle";
+        }
+      }
+
+      if (shortlistEl) {
+        shortlistEl.innerHTML = "";
+        shortlistEl.classList.toggle("has-items", shortlist.length > 0);
+        shortlist.forEach(function (item) {
+          var chip = document.createElement("span");
+          chip.className = "rx-shortlist-chip";
+          var dot = document.createElement("span");
+          dot.className = "rx-chip-dot";
+          dot.style.backgroundColor = item.hex;
+          var lbl = document.createElement("span");
+          lbl.textContent = item._display;
+          var rm = document.createElement("button");
+          rm.type = "button";
+          rm.className = "rx-chip-rm";
+          rm.setAttribute("aria-label", item._display + " rengini listeden çıkar");
+          rm.textContent = "×";
+          rm.addEventListener("click", function () {
+            shortlist = shortlist.filter(function (x) { return x.slug !== item.slug; });
+            updateActions();
+          });
+          chip.appendChild(dot);
+          chip.appendChild(lbl);
+          chip.appendChild(rm);
+          shortlistEl.appendChild(chip);
+        });
+      }
+
+      syncPinnedTiles();
+
+      if (waLabelEl && waBtn) {
+        var targets = shortlist.length > 0 ? shortlist : [activeColorObj];
+        if (shortlist.length > 1) {
+          waLabelEl.textContent = "Seçili " + shortlist.length + " renk için 100 ml numune iste →";
+        } else {
+          waLabelEl.textContent = targets[0]._display + " için 100 ml numune iste →";
+        }
+        var colorListText = targets.map(function (t) { return t._display + " (" + t.hex.toUpperCase() + ")"; }).join(", ");
+        var msg = "Merhaba, Filli Boya RenXMatik " + colorListText + " için 100 ml deneme numunesi ve Balçova / Urla anında renk hazırlama bilgisi almak istiyorum.";
+        waBtn.setAttribute("href", "https://wa.me/" + waPhone + "?text=" + encodeURIComponent(msg));
+      }
+    }
+
+    function syncEdges() {
+      if (!viewportEl || !wallEl) return;
+      if (wallEl.classList.contains("is-featured")) {
+        viewportEl.classList.remove("can-left", "can-right");
+        return;
+      }
+      var maxScroll = wallEl.scrollWidth - wallEl.clientWidth;
+      viewportEl.classList.toggle("can-left", wallEl.scrollLeft > 4);
+      viewportEl.classList.toggle("can-right", maxScroll > 4 && wallEl.scrollLeft < maxScroll - 4);
+    }
+
+    function selectColor(colorObj, opts) {
+      if (!colorObj || !colorObj.hex) return;
+      opts = opts || {};
+      activeColorObj = colorObj;
+      activeSlug = colorObj.slug || "";
+      var hexUp = colorObj.hex.toUpperCase();
+
+      stage.style.setProperty("--rx-wall", hexUp);
+      if (nameEl) nameEl.textContent = colorObj._display;
+      if (moodEl) moodEl.textContent = colorObj.mood || lrvGuidance(colorObj._lrv, colorObj._fam);
+      if (lrvValEl) lrvValEl.textContent = "LRV %" + colorObj._lrv;
+
+      if (wallEl) {
+        wallEl.querySelectorAll(".rx-tile").forEach(function (tile) {
+          var isMatch = tile.getAttribute("data-rx-slug") === activeSlug;
+          tile.classList.toggle("is-active", isMatch);
+          tile.setAttribute("aria-pressed", isMatch ? "true" : "false");
+          if (isMatch && opts.scrollIntoView && wallEl.scrollWidth > wallEl.clientWidth) {
+            var left = Math.max(0, tile.offsetLeft - (wallEl.clientWidth - tile.offsetWidth) / 2);
+            if (opts.instantScroll) {
+              wallEl.scrollLeft = left;
+            } else {
+              wallEl.scrollTo({ left: left, behavior: "smooth" });
+            }
+          }
+        });
+      }
+      syncEdges();
+      updateActions();
+    }
+
+    function getFilteredColors(query) {
+      var q = normalizeTr(query || "").trim();
+      if (q) {
+        return allColors.filter(function (c) { return c._search.indexOf(q) !== -1; });
+      }
+      if (activeTab === "2026") {
+        return allColors.filter(function (c) { return Boolean(c.featured); });
+      }
+      var list = allColors.filter(function (c) { return c._fam === activeTab; });
+      list.sort(function (a, b) {
+        return b._lrv - a._lrv;
+      });
+      return list;
+    }
+
+    function renderWall(query) {
+      if (!wallEl) return;
+      var q = String(query || "").trim();
+      var matches = getFilteredColors(q);
+      var isFeaturedMode = !q && activeTab === "2026";
+      wallEl.classList.toggle("is-featured", isFeaturedMode);
+      wallEl.innerHTML = "";
+
+      if (!matches.length) {
+        if (emptyEl) emptyEl.classList.add("is-visible");
+        syncEdges();
+        return;
+      }
+      if (emptyEl) emptyEl.classList.remove("is-visible");
+
+      var pinnedSet = {};
+      shortlist.forEach(function (item) { pinnedSet[item.slug] = true; });
+
+      var frag = document.createDocumentFragment();
+      matches.forEach(function (c) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "rx-tile" + (c.slug === activeSlug ? " is-active" : "") + (pinnedSet[c.slug] ? " is-pinned" : "");
+        btn.setAttribute("data-rx-slug", c.slug);
+        btn.setAttribute("title", c._display);
+        btn.setAttribute("aria-label", c._display + " (LRV %" + c._lrv + ")");
+        btn.setAttribute("aria-pressed", c.slug === activeSlug ? "true" : "false");
+
+        var sw = document.createElement("span");
+        sw.className = "rx-tile-color";
+        sw.style.backgroundColor = c.hex;
+        sw.setAttribute("aria-hidden", "true");
+
+        var pinBadge = document.createElement("span");
+        pinBadge.className = "rx-tile-pin";
+        pinBadge.innerHTML = pinCheckSvg;
+        sw.appendChild(pinBadge);
+
+        var lbl = document.createElement("span");
+        lbl.className = "rx-tile-label";
+        lbl.textContent = c._display;
+
+        btn.appendChild(sw);
+        btn.appendChild(lbl);
+        btn.addEventListener("click", function () {
+          selectColor(c, { scrollIntoView: !isFeaturedMode });
+        });
+        frag.appendChild(btn);
+      });
+      wallEl.appendChild(frag);
+      requestAnimationFrame(syncEdges);
+    }
+
+    if (prevBtn && wallEl) {
+      prevBtn.addEventListener("click", function () {
+        wallEl.scrollBy({ left: -240, behavior: "smooth" });
+      });
+    }
+
+    if (nextBtn && wallEl) {
+      nextBtn.addEventListener("click", function () {
+        wallEl.scrollBy({ left: 240, behavior: "smooth" });
+      });
+    }
+
+    if (wallEl) {
+      wallEl.addEventListener("scroll", syncEdges, { passive: true });
+      window.addEventListener("resize", syncEdges, { passive: true });
+    }
+
+    lightBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var mode = btn.getAttribute("data-rx-light");
+        if (roomEl) roomEl.classList.toggle("is-evening", mode === "evening");
+        lightBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+      });
+    });
+
+    tabBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        activeTab = btn.getAttribute("data-rx-tab") || "2026";
+        tabBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-selected", on ? "true" : "false");
+        });
+        if (searchInput && searchInput.value) {
+          searchInput.value = "";
+          if (clearBtn) clearBtn.classList.remove("is-visible");
+        }
+        renderWall("");
+        var list = getFilteredColors("");
+        if (!list.length) return;
+        var existing = list.find(function (c) { return c.slug === activeSlug; });
+        var target = existing || list.find(function (c) { return Boolean(c.featured); }) || list[Math.floor(list.length / 2)] || list[0];
+        selectColor(target, { scrollIntoView: activeTab !== "2026", instantScroll: true });
+      });
+    });
+
+    if (searchToggle && searchDrawer) {
+      searchToggle.addEventListener("click", function () {
+        var open = !searchDrawer.classList.contains("is-open");
+        searchDrawer.classList.toggle("is-open", open);
+        searchToggle.setAttribute("aria-expanded", open ? "true" : "false");
+        if (open && searchInput) {
+          searchInput.focus();
+        } else if (!open && searchInput && searchInput.value) {
+          searchInput.value = "";
+          if (clearBtn) clearBtn.classList.remove("is-visible");
+          renderWall("");
+        }
+      });
+    }
+
+    if (searchInput) {
+      searchInput.addEventListener("input", function () {
+        var val = searchInput.value || "";
+        if (clearBtn) clearBtn.classList.toggle("is-visible", val.length > 0);
+        renderWall(val);
+        var list = getFilteredColors(val);
+        if (val.trim() && list.length && !list.some(function (c) { return c.slug === activeSlug; })) {
+          selectColor(list[0]);
+        }
+      });
+    }
+
+    if (clearBtn) {
+      clearBtn.addEventListener("click", function () {
+        if (searchInput) {
+          searchInput.value = "";
+          searchInput.focus();
+        }
+        clearBtn.classList.remove("is-visible");
+        renderWall("");
+      });
+    }
+
+    if (pinBtn) {
+      pinBtn.addEventListener("click", function () {
+        if (!activeColorObj) return;
+        var idx = shortlist.findIndex(function (x) { return x.slug === activeColorObj.slug; });
+        if (idx !== -1) {
+          shortlist.splice(idx, 1);
+        } else if (shortlist.length < MAX_SHORTLIST) {
+          shortlist.push(activeColorObj);
+        }
+        updateActions();
+      });
+    }
+
+    // Prevent floating pill CTA from colliding with RenXMatik visualizer controls
+    if ("IntersectionObserver" in window) {
+      var rxObs = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            document.body.classList.toggle("rx-in-view", entry.isIntersecting);
+          });
+        },
+        { threshold: 0.12 }
+      );
+      rxObs.observe(stage);
+    }
+
+    renderWall("");
+    if (allColors.length) {
+      var initial = allColors.find(function (c) { return c.slug === activeSlug; }) || allColors[0];
+      selectColor(initial);
+    }
+  }
+
   initApplicationGuide();
   initHydrophobicStages();
+  initRenxmatikStage();
 })();

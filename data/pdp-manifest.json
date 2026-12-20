@@ -1,10 +1,12 @@
 {
-  "generatedCount": 36,
+  "generatedCount": 123,
   "catalogs": [
-    "/katalog/isonem"
+    "/katalog/isonem",
+    "/katalog/filli-boya"
   ],
   "guides": [
-    "/uygulama/isonem"
+    "/uygulama/isonem",
+    "/uygulama/filli-boya"
   ],
   "slugs": {
     "isonem-sb": {
@@ -294,6 +296,702 @@
       "guidePage": "/uygulama/isonem",
       "canonical": "/urun/isonem-anti-molotof",
       "title": "ISONEM Anti Molotof Atılabilir Yangın Söndürücü 850 g | İzmir Pervan"
+    },
+    "momento-silan": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-silan",
+      "title": "Filli Boya Momento Silan | İzmir Yetkili Bayi Pervan"
+    },
+    "momento-max": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-max",
+      "title": "Filli Boya Momento Max | İzmir Yetkili Bayi Pervan"
+    },
+    "momento-life": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-life",
+      "title": "Filli Boya Momento Life | İzmir Yetkili Bayi Pervan"
+    },
+    "momento-max-cleanix": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-max-cleanix",
+      "title": "Filli Boya Momento Max Cleanix | İzmir Yetkili Bayi Pervan"
+    },
+    "momento-tek": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-tek",
+      "title": "Filli Boya Momento Tek | İzmir Yetkili Bayi Pervan"
+    },
+    "betakril": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/betakril",
+      "title": "Filli Boya Betakril İç Cephe | İzmir Yetkili Bayi Pervan"
+    },
+    "betakril-tavan": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/betakril-tavan",
+      "title": "Filli Boya Betakril Süper Tavan | İzmir Yetkili Bayi Pervan"
+    },
+    "alpina-max": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/alpina-max",
+      "title": "Filli Boya Alpina Max | İzmir Yetkili Bayi Pervan"
+    },
+    "alpina-plus": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/alpina-plus",
+      "title": "Filli Boya Alpina Plus | İzmir Yetkili Bayi Pervan"
+    },
+    "2026-yilin-renk-paketi-momento-silan": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/2026-yilin-renk-paketi-momento-silan",
+      "title": "Filli Boya 2026 Irmak 65 Momento Silan Paketi | İzmir Pervan"
+    },
+    "2026-yilin-renk-paketi-momento-max": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/2026-yilin-renk-paketi-momento-max",
+      "title": "Filli Boya 2026 Renk Paketi Momento Max | İzmir Pervan"
+    },
+    "momento-plastix": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-plastix",
+      "title": "Filli Boya Momento Plastix Mat Boya | İzmir Bayi Pervan"
+    },
+    "momento-plus": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-plus",
+      "title": "Filli Boya Momento Plus Silikonlu Mat | İzmir Bayi Pervan"
+    },
+    "momento-life-clean": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-life-clean",
+      "title": "Filli Boya Momento Life Clean Boya | İzmir Bayi Pervan"
+    },
+    "momento-life-kids": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-life-kids",
+      "title": "Filli Boya Momento Life Kids Çocuk Boyası | İzmir Pervan"
+    },
+    "exxen-mat": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/exxen-mat",
+      "title": "Filli Boya Exxen Mat İç Cephe Boyası | İzmir Yetkili Bayi Pervan"
+    },
+    "astarix": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/astarix",
+      "title": "Filli Boya Astarix Geçiş Astarı | İzmir Bayi Pervan"
+    },
+    "aqusto-silan": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/aqusto-silan",
+      "title": "Filli Boya Aqusto Silan | İzmir Yetkili Bayi Pervan"
+    },
+    "aqusto-sil": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/aqusto-sil",
+      "title": "Filli Boya Aqusto Sil | İzmir Yetkili Bayi Pervan"
+    },
+    "nucleus": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/nucleus",
+      "title": "Filli Boya Nucleus Triple Barrier | İzmir Yetkili Bayi Pervan"
+    },
+    "amphisilan": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/amphisilan",
+      "title": "Filli Boya AmphiSilan Dış Cephe | İzmir Yetkili Bayi Pervan"
+    },
+    "betakril-dis-cephe": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/betakril-dis-cephe",
+      "title": "Filli Boya Betakril Dış Cephe | İzmir Yetkili Bayi Pervan"
+    },
+    "aqusto-silan-grenli": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/aqusto-silan-grenli",
+      "title": "Filli Boya Aqusto Silan Grenli Kaplama | İzmir Pervan"
+    },
+    "aqusto-sil-grenli": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/aqusto-sil-grenli",
+      "title": "Filli Boya Aqusto Sil Grenli Kaplama | İzmir Pervan"
+    },
+    "aqusto-silan-moss-guard": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/aqusto-silan-moss-guard",
+      "title": "Filli Boya Aqusto Silan Moss Guard | İzmir Bayi Pervan"
+    },
+    "aqusto-acryl": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/aqusto-acryl",
+      "title": "Filli Boya Aqusto Acryl Dış Cephe Boyası | İzmir Pervan"
+    },
+    "aqusto-acryl-silk": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/aqusto-acryl-silk",
+      "title": "Filli Boya Aqusto Acryl Silk Dış Cephe | İzmir Pervan"
+    },
+    "nucleus-texture-plus": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/nucleus-texture-plus",
+      "title": "Filli Boya Nucleus Texture Plus Kaplama | İzmir Pervan"
+    },
+    "momento-life-exterior": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-life-exterior",
+      "title": "Filli Boya Momento Life Exterior Boya | İzmir Pervan"
+    },
+    "betakril-astar": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/betakril-astar",
+      "title": "Filli Boya Betakril Dış Cephe Astarı | İzmir Yetkili Bayi Pervan"
+    },
+    "aqualux": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/aqualux",
+      "title": "Filli Boya Aqualux Kokusuz Emaye | İzmir Yetkili Bayi Pervan"
+    },
+    "panel-kapi": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/panel-kapi",
+      "title": "Filli Boya Panel Kapı Boyası | İzmir Yetkili Bayi Pervan"
+    },
+    "sentomaxx-mat": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/sentomaxx-mat",
+      "title": "Sentomaxx Mat Sentetik Boya | İzmir Yetkili Bayi Pervan"
+    },
+    "sentomaxx-ipeksi": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/sentomaxx-ipeksi",
+      "title": "Sentomaxx İpeksi Mat | İzmir Yetkili Bayi Pervan"
+    },
+    "sentomaxx-luks-parlak-sentetik-boya": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/sentomaxx-luks-parlak-sentetik-boya",
+      "title": "Filli Boya SentoMaXX Lüks Parlak Boya | İzmir Pervan"
+    },
+    "filli-yagli-boya": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/filli-yagli-boya",
+      "title": "Filli Boya Yağlı Boya Parlak | İzmir Yetkili Bayi Pervan"
+    },
+    "antipas": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/antipas",
+      "title": "Filli Pas Önleyici Antipas | İzmir Yetkili Bayi Pervan"
+    },
+    "metalmaxx-flat": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/metalmaxx-flat",
+      "title": "Filli Boya MetalMaXX Flat Pas Üstü Boya | İzmir Pervan"
+    },
+    "metalmaxx-hammer": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/metalmaxx-hammer",
+      "title": "Filli Boya MetalMaXX Hammer Dövme Boya | İzmir Pervan"
+    },
+    "woodmaxx-color-proof-su-bazli-dis-cephe-ahsap-boyasi": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/woodmaxx-color-proof-su-bazli-dis-cephe-ahsap-boyasi",
+      "title": "WoodMaXX Color Proof Dış Cephe Ahşap Boyası | İzmir Pervan"
+    },
+    "woodmaxx-color-proof-primer-su-bazli-dis-cephe-ahsap-boyasi-astari": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/woodmaxx-color-proof-primer-su-bazli-dis-cephe-ahsap-boyasi-astari",
+      "title": "WoodMaXX Color Proof Ahşap Astarı | İzmir Bayi Pervan"
+    },
+    "woodmaxx-aqua-universallasur-su-bazli-dis-cephe-ahsap-vernigi": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/woodmaxx-aqua-universallasur-su-bazli-dis-cephe-ahsap-vernigi",
+      "title": "WoodMaXX Aqua Universallasur Vernik | İzmir Bayi Pervan"
+    },
+    "woodmaxx-universallasur-dis-cephe-ahsap-vernigi": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/woodmaxx-universallasur-dis-cephe-ahsap-vernigi",
+      "title": "WoodMaXX Universallasur Sentetik Vernik | İzmir Pervan"
+    },
+    "woodmaxx-ahsap-emprenye": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/woodmaxx-ahsap-emprenye",
+      "title": "WoodMaXX Ahşap Emprenye Maddesi | İzmir Bayi Pervan"
+    },
+    "woodmaxx-wood-color": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/woodmaxx-wood-color",
+      "title": "WoodMaXX Wood Color Ahşap Renklendirici | İzmir Pervan"
+    },
+    "woodmaxx-wood-stain-dekoratif-ahsap-vernigi": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/woodmaxx-wood-stain-dekoratif-ahsap-vernigi",
+      "title": "WoodMaXX Wood Stain Dekoratif Vernik | İzmir Pervan"
+    },
+    "woodmaxx-parke-vernigi-mat": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/woodmaxx-parke-vernigi-mat",
+      "title": "WoodMaXX Mat Parke Verniği | İzmir Bayi Pervan"
+    },
+    "woodmaxx-parke-vernigi-parlak": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/woodmaxx-parke-vernigi-parlak",
+      "title": "WoodMaXX Parlak Parke Verniği | İzmir Bayi Pervan"
+    },
+    "woodmaxx-parke-dolgu-vernigi": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/woodmaxx-parke-dolgu-vernigi",
+      "title": "WoodMaXX Parke Dolgu Verniği | İzmir Bayi Pervan"
+    },
+    "woodmaxx-yat-vernik": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/woodmaxx-yat-vernik",
+      "title": "WoodMaXX Marin Yat Verniği | İzmir Bayi Pervan"
+    },
+    "woodmaxx-teak-oil-tik-yagi": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/woodmaxx-teak-oil-tik-yagi",
+      "title": "WoodMaXX Teak Oil Tik Yağı | İzmir Bayi Pervan"
+    },
+    "woodmaxx-wood-filler-su-bazli-ahsap-yuzey-duzeltme-macunu": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/woodmaxx-wood-filler-su-bazli-ahsap-yuzey-duzeltme-macunu",
+      "title": "WoodMaXX Wood Filler Ahşap Macunu | İzmir Bayi Pervan"
+    },
+    "aqua-reno-mutfak": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/aqua-reno-mutfak",
+      "title": "Filli Boya Aqua Reno Mutfak Boyası | İzmir Bayi Pervan"
+    },
+    "aqua-reno-banyo": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/aqua-reno-banyo",
+      "title": "Filli Boya Aqua Reno Banyo & Fayans Boyası | İzmir Pervan"
+    },
+    "aqua-reno-vernik": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/aqua-reno-vernik",
+      "title": "Filli Boya Aqua Reno Koruyucu Vernik | İzmir Bayi Pervan"
+    },
+    "aqua-reno-parke": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/aqua-reno-parke",
+      "title": "Filli Boya Aqua Reno Parke Boyası | İzmir Bayi Pervan"
+    },
+    "momento-style-inci-doku": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-style-inci-doku",
+      "title": "Filli Boya Momento Style İnci Doku | İzmir Bayi Pervan"
+    },
+    "momento-style-inci-doku-yari-ortucu": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-style-inci-doku-yari-ortucu",
+      "title": "Momento Style İnci Doku Yarı Örtücü | İzmir Bayi Pervan"
+    },
+    "momento-style-varak": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-style-varak",
+      "title": "Filli Boya Momento Style Varak Efekt | İzmir Bayi Pervan"
+    },
+    "kapatan": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/kapatan",
+      "title": "Filli Boya Kapatan Leke Örtücü Boya | İzmir Bayi Pervan"
+    },
+    "panzer-astar": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/panzer-astar",
+      "title": "Filli Boya Panzer Astar Rutubet Bariyeri | İzmir Pervan"
+    },
+    "momento-konsantre-astar": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-konsantre-astar",
+      "title": "Filli Boya Momento 1/7 Konsantre Astar | İzmir Pervan"
+    },
+    "momento-seffaf-jel-astar": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-seffaf-jel-astar",
+      "title": "Filli Boya Momento Şeffaf Jel Astar | İzmir Bayi Pervan"
+    },
+    "momento-pigmentli-astar": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-pigmentli-astar",
+      "title": "Filli Boya Momento Pigmentli Astar | İzmir Bayi Pervan"
+    },
+    "momento-donusum-astari": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-donusum-astari",
+      "title": "Filli Boya Momento Dönüşüm Astarı | İzmir Bayi Pervan"
+    },
+    "momento-brut-beton-astari": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-brut-beton-astari",
+      "title": "Filli Boya Momento Brüt Beton Astarı | İzmir Pervan"
+    },
+    "momento-macun": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/momento-macun",
+      "title": "Filli Boya Momento İç Cephe Macunu | İzmir Bayi Pervan"
+    },
+    "aqusto-silan-astar": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/aqusto-silan-astar",
+      "title": "Filli Boya Aqusto Silan Dış Cephe Astarı | İzmir Pervan"
+    },
+    "aqusto-sil-astar": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/aqusto-sil-astar",
+      "title": "Filli Boya Aqusto Sil Fotokatalitik Astar | İzmir Pervan"
+    },
+    "aqusto-macun": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/aqusto-macun",
+      "title": "Filli Boya Aqusto Dış Cephe Macunu | İzmir Bayi Pervan"
+    },
+    "sentomaxx-sentetik-astar": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/sentomaxx-sentetik-astar",
+      "title": "Filli Boya SentoMaXX Sentetik Astar | İzmir Bayi Pervan"
+    },
+    "filli-boya-sentetik-tiner": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/filli-boya-sentetik-tiner",
+      "title": "Filli Boya Sentetik Tiner | İzmir Bayi Pervan Yapı"
+    },
+    "capatect-dalmacyali": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/capatect-dalmacyali",
+      "title": "Capatect Dalmaçyalı Karbonlu EPS Levha | İzmir Pervan"
+    },
+    "capatect-yapistirma": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/capatect-yapistirma",
+      "title": "Capatect Mantolama Yapıştırma Harcı | İzmir Bayi Pervan"
+    },
+    "capatect-donati-sivasi": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/capatect-donati-sivasi",
+      "title": "Capatect Elyaf Donatı Sıvası | İzmir Bayi Pervan Yapı"
+    },
+    "capatect-file": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/capatect-file",
+      "title": "Capatect 160 gr Donatı Filesi | İzmir Bayi Pervan Yapı"
+    },
+    "capatect-dubel": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/capatect-dubel",
+      "title": "Capatect Mekanik Mantolama Dübeli | İzmir Bayi Pervan"
+    },
+    "expert-karbonlu-isi-yalitim-levhasi": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/expert-karbonlu-isi-yalitim-levhasi",
+      "title": "Filli Boya Expert Karbonlu EPS Levha | İzmir Pervan"
+    },
+    "expert-035-beyaz-eps-isi-yalitim-levhasi": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/expert-035-beyaz-eps-isi-yalitim-levhasi",
+      "title": "Filli Boya Expert 035 Beyaz EPS Levha | İzmir Pervan"
+    },
+    "expert-premium-tasyunu-isi-yalitim-levhasi": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/expert-premium-tasyunu-isi-yalitim-levhasi",
+      "title": "Filli Boya Expert Premium Taşyünü Levha | İzmir Pervan"
+    },
+    "expert-yapistirma-harci": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/expert-yapistirma-harci",
+      "title": "Filli Boya Expert Mantolama Yapıştırma Harcı | İzmir"
+    },
+    "expert-siva-harci": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/expert-siva-harci",
+      "title": "Filli Boya Expert Mantolama Sıva Harcı | İzmir Pervan"
+    },
+    "expert-dekoratif-mineral-kaplama-ince-tane": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/expert-dekoratif-mineral-kaplama-ince-tane",
+      "title": "Filli Boya Expert Dekoratif Mineral Kaplama | İzmir"
+    },
+    "expert-kaplama-astari": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/expert-kaplama-astari",
+      "title": "Filli Boya Expert Kaplama Astarı | İzmir Bayi Pervan"
+    },
+    "expert-donati-filesi": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/expert-donati-filesi",
+      "title": "Filli Boya Expert 160 gr Donatı Filesi | İzmir Pervan"
+    },
+    "expert-dubeller": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/expert-dubeller",
+      "title": "Filli Boya Expert Mekanik Yalıtım Dübeli | İzmir Pervan"
+    },
+    "expert-profiller": {
+      "brand": "Filli Boya",
+      "brandPage": "/filli-boya-renxmatik",
+      "catalogPage": "/katalog/filli-boya",
+      "guidePage": "/uygulama/filli-boya",
+      "canonical": "/urun/expert-profiller",
+      "title": "Filli Boya Expert Fileli Köşe & Damlalık Profili | İzmir"
     }
   }
 }

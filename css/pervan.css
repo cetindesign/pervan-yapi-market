@@ -3134,11 +3134,11 @@ img, svg {
   --gutter-mobile: 20px;
 }
 
-/* Oval (Capsule) Standard across all buttons in the platform */
-button:not(.pv-drawer-item):not(.rf-mob-accordion-btn):not(.pv-surface-tile):not(.pv-problem-card):not(.pv-preset-card):not(.pv-stepper-big-btn):not(.pv-matrix-card):not(.pv-stepper-back-btn):not(.pv-stepper-reset-btn):not(.pv-brands-nav-btn),
-input[type="button"],
-input[type="submit"],
-input[type="reset"],
+/* Oval (Capsule) Standard across legacy pages (never overrides rf-brand-page / rf-pdp-page 0px system) */
+body:not(.rf-brand-page):not(.rf-pdp-page) button:not(.pv-drawer-item):not(.rf-mob-accordion-btn):not(.pv-surface-tile):not(.pv-problem-card):not(.pv-preset-card):not(.pv-stepper-big-btn):not(.pv-matrix-card):not(.pv-stepper-back-btn):not(.pv-stepper-reset-btn):not(.pv-brands-nav-btn),
+body:not(.rf-brand-page):not(.rf-pdp-page) input[type="button"],
+body:not(.rf-brand-page):not(.rf-pdp-page) input[type="submit"],
+body:not(.rf-brand-page):not(.rf-pdp-page) input[type="reset"],
 .media-button,
 .site-button,
 .activation-button,

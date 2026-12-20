@@ -325,6 +325,20 @@ body.rf-pdp-page .pdp-share-btn {
   color: var(--pdp-ink);
 }
 
+.pdp-renx-note {
+  margin: 8px 0 0;
+  padding-top: 8px;
+  border-top: 1px solid var(--pdp-line);
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--pdp-muted);
+}
+
+.pdp-renx-note strong {
+  font-weight: 600;
+  color: var(--pdp-ink);
+}
+
 .pdp-coverage-link {
   display: inline-block;
   margin-left: 8px;

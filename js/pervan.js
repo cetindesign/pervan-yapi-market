@@ -788,13 +788,13 @@
       });
     });
 
-    // 6. GLOBAL CONTACT BRANCH ROUTER (WhatsApp + Direct Call · Single Source of Truth: Balçova & Urla)
+    // 6. GLOBAL CONTACT BRANCH ROUTER (WhatsApp + Direct Call - Single Source of Truth: Balçova & Urla)
     var CONTACT_BRANCHES = [
       {
         id: "balcova",
         name: "Balçova Pervan Yapı",
         role: "Mağaza & Depo",
-        meta: "Eğitim Mah. · Her gün 08:30 - 19:30 · Perakende & toptan",
+        meta: "Eğitim Mah., her gün 08:30 - 19:30, perakende ve toptan",
         phone: "905323844497",
         telHref: "tel:+905323844497",
         phoneDisplay: "0532 384 44 97",
@@ -804,7 +804,7 @@
         id: "urla",
         name: "Urla Pervan Yapı",
         role: "Mağaza & Depo",
-        meta: "Kalabak Mah. · Pzt - Cmt 07:30 - 18:30 · Perakende & toptan",
+        meta: "Kalabak Mah., Pzt - Cmt 07:30 - 18:30, perakende ve toptan",
         phone: "905323318763",
         telHref: "tel:+905323318763",
         phoneDisplay: "0532 331 87 63",

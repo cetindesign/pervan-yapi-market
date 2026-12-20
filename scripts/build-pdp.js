@@ -9,8 +9,13 @@ const ROOT_DIR = path.resolve(__dirname, "..");
 
 // Active canonical PDP data sources (add new brands here in subsequent phases)
 const DATA_FILES = [
-  "data/isonem-products.json"
+  "data/isonem-products.json",
+  "data/filli-boya-products.json"
 ];
+
+function getSpecLabel(catalog, key, fallbackLabel) {
+  return (catalog && catalog.specsLabels && catalog.specsLabels[key]) || fallbackLabel;
+}
 
 const REQUIRED_SPECS = [
   ["structure", "Ürün Yapısı"],
@@ -600,8 +605,10 @@ function renderPdpHtml(catalog, p, productMap) {
   const imageRel = `../${displayImagePath}`;
   const imageAbs = `${SITE_ORIGIN}/${cleanImagePath}`;
   const brandLogoRel = catalog.landing && catalog.landing.logo ? catalog.landing.logo.replace(/^\/+/, "") : "";
+  const logoW = (catalog.landing && catalog.landing.logoWidth) || 1120;
+  const logoH = (catalog.landing && catalog.landing.logoHeight) || 249;
   const kickerBrandHtml = brandLogoRel
-    ? `<a href="${escapeHtml(catalog.brandPage)}" class="pdp-kicker-brand" aria-label="${escapeHtml(catalog.brandFull)}"><img src="../${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="pdp-kicker-logo" width="1120" height="249" decoding="async" /></a>`
+    ? `<a href="${escapeHtml(catalog.brandPage)}" class="pdp-kicker-brand" aria-label="${escapeHtml(catalog.brandFull)}"><img src="../${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="pdp-kicker-logo" width="${logoW}" height="${logoH}" decoding="async" /></a>`
     : `<a href="${escapeHtml(catalog.brandPage)}">${escapeHtml(catalog.brand)}</a>`;
   const matchedSystem = ((catalog.landing && catalog.landing.systems) || []).find(
     (sys) => Array.isArray(sys.steps) && sys.steps.some((st) => st.productId === p.id)
@@ -617,6 +624,9 @@ function renderPdpHtml(catalog, p, productMap) {
     : "";
   const coverageHtml = coverageText
     ? `\n      <p class="pdp-size-coverage"><strong>${coverageLabel}:</strong> ${escapeHtml(coverageText)}${coverageLinkHtml}</p>`
+    : "";
+  const renxNoteHtml = p.renxmatik
+    ? `\n      <p class="pdp-renx-note"><strong>RenXMatik™:</strong> Balçova ve Urla&#39;da anında bilgisayarlı renk hazırlama <a href="${escapeHtml(catalog.brandPage)}#renxmatik" class="pdp-coverage-link">Renk seç &rarr;</a></p>`
     : "";
   const mainImgAlt = `${p.name} - ${p.tag}${p.specs && p.specs.packaging ? ` (${p.specs.packaging})` : ""}`;
   const defaultSize = p.sizes[0] || "";
@@ -641,7 +651,7 @@ function renderPdpHtml(catalog, p, productMap) {
 
   const specsHtml = TABLE_SPECS
     .map(([key, label]) => `      <div class="pdp-spec-row">
-       <dt>${escapeHtml(label)}</dt>
+       <dt>${escapeHtml(getSpecLabel(catalog, key, label))}</dt>
        <dd>${escapeHtml(p.specs[key])}</dd>
       </div>`)
     .join("\n");
@@ -802,8 +812,8 @@ ${sysStepsHtml}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="preload" as="image" href="${escapeHtml(imageRel)}" fetchpriority="high" />
-<link rel="stylesheet" href="../css/pervan.css?v=37.0.0" />
-<link rel="stylesheet" href="../css/pervan-pdp.css?v=5.5.0" />
+<link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
+<link rel="stylesheet" href="../css/pervan-pdp.css?v=5.6.0" />
 
 <script type="application/ld+json">
 ${buildJsonLd(catalog, p, pdpFaqs)}
@@ -849,7 +859,7 @@ ${renderHeader(catalog)}
       <span class="pdp-sizes-label">Ambalaj</span>
       <div class="pdp-size-list" role="group" aria-label="Ambalaj Seçenekleri">
 ${sizeButtonsHtml}
-      </div>${coverageHtml}
+      </div>${coverageHtml}${renxNoteHtml}
      </div>
 
      <div class="pdp-actions">
@@ -892,7 +902,7 @@ ${specsHtml}
       <div class="pdp-stores-grid">
        <div class="pdp-store">
         <h3><a href="/balcova-showroom">Balçova Yapı Market</a></h3>
-        <p class="pdp-store-addr">Eğitim Mah. Dalya 1 Sk. No:5/A, Balçova · Her gün 08:30 - 19:30</p>
+        <p class="pdp-store-addr">Eğitim Mah. Dalya 1 Sk. No:5/A, Balçova<br />Her gün 08:30 - 19:30</p>
         <div class="pdp-store-actions">
          <a href="${escapeHtml(balcovaWaHref)}" class="pdp-store-link pdp-store-link--wa" data-pdp-wa data-wa-direct="balcova" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" target="_blank" rel="noopener">${waIcon}<span>WhatsApp &rarr;</span></a>
          <a href="tel:${escapeHtml(catalog.balcovaPhone)}" class="pdp-store-link pdp-store-link--tel" data-tel-direct="balcova">${escapeHtml(catalog.balcovaPhoneDisplay)}</a>
@@ -901,7 +911,7 @@ ${specsHtml}
 
        <div class="pdp-store">
         <h3><a href="/urla-lojistik-depo">Urla Yapı Market</a></h3>
-        <p class="pdp-store-addr">Kalabak Mah. 3004 Sk. No:2, Urla · Pzt - Cmt 07:30 - 18:30</p>
+        <p class="pdp-store-addr">Kalabak Mah. 3004 Sk. No:2, Urla<br />Pzt - Cmt 07:30 - 18:30</p>
         <div class="pdp-store-actions">
          <a href="${escapeHtml(urlaWaHref)}" class="pdp-store-link pdp-store-link--wa" data-pdp-wa data-wa-direct="urla" data-wa-phone="905323318763" target="_blank" rel="noopener">${waIcon}<span>WhatsApp &rarr;</span></a>
          <a href="tel:${escapeHtml(catalog.urlaPhone)}" class="pdp-store-link pdp-store-link--tel" data-tel-direct="urla">${escapeHtml(catalog.urlaPhoneDisplay)}</a>
@@ -948,7 +958,7 @@ ${relatedHtml}
 
 ${renderFooter(catalog)}
 
-<script src="../js/pervan.js?v=37.2.0" defer></script>
+<script src="../js/pervan.js?v=37.3.0" defer></script>
 <script src="../js/pervan-pdp.js?v=1.3.0" defer></script>
 </body>
 </html>
@@ -1149,6 +1159,8 @@ function renderBrandLandingHtml(catalog, productMap) {
   const heroImgMobileRel = landing.heroImageMobile ? landing.heroImageMobile.replace(/^\/+/, "") : "";
   const isLightHero = sc.heroTone === "light";
   const brandLogoRel = landing.logo ? landing.logo.replace(/^\/+/, "") : "";
+  const logoW = landing.logoWidth || 1120;
+  const logoH = landing.logoHeight || 249;
   const heroLogoRel = (isLightHero ? landing.logo : (landing.logoLight || landing.logo || "")).replace(/^\/+/, "");
   const ogImageAbs = `${SITE_ORIGIN}/${landing.ogImage.replace(/^\/+/, "")}`;
 
@@ -1159,8 +1171,21 @@ function renderBrandLandingHtml(catalog, productMap) {
     balcovaImgRel,
     urlaImgRel
   ];
-  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.darkImage) {
+  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.darkImage) {
     requiredAssets.push(sc.mosaic.darkImage.replace(/^\/+/, ""));
+  }
+  if (sc.mosaic.physics === "renxmatik") {
+    requiredAssets.push(
+      "assets/renxmatik-room-shadow.webp",
+      "assets/renxmatik-room-shadow-eve.webp",
+      "assets/renxmatik-room-spec.webp",
+      "assets/renxmatik-room-cone.webp",
+      "assets/renxmatik-room-fg.webp",
+      "assets/renxmatik-room-lamp.webp"
+    );
+  }
+  if (sc.mosaic.colorDataFile) {
+    requiredAssets.push(sc.mosaic.colorDataFile.replace(/^\/+/, ""));
   }
   if (sc.banner && sc.banner.image) requiredAssets.push(sc.banner.image.replace(/^\/+/, ""));
   if (heroImgMobileRel) requiredAssets.push(heroImgMobileRel);
@@ -1310,7 +1335,9 @@ ${processMetricsHtml}
     .map((sys) => {
       const sysImgRel = sys.image.replace(/^\/+/, "");
       const stepCount = (sys.steps || []).length;
-      const metaText = [sys.shortSurface, `${stepCount} ürün`].filter(Boolean).join(" · ");
+      const metaInner = sys.shortSurface
+        ? `<span>${escapeHtml(sys.shortSurface)}</span><span class="dk-app-count">${stepCount} ürün</span>`
+        : `<span class="dk-app-count">${stepCount} ürün</span>`;
       if (hasGuidePage) {
         const targetHref = `${catalog.guidePage}#${sys.id}`;
         return `   <a href="${escapeHtml(targetHref)}" class="dk-app-card" data-open-sys="${escapeHtml(sys.id)}" aria-label="${escapeHtml(sys.tabLabel)} reçetesi ve m² sarfiyat hesabı">
@@ -1319,7 +1346,7 @@ ${processMetricsHtml}
     </div>
     <div class="dk-app-body">
      <span class="dk-app-title">${escapeHtml(sys.tabLabel)}</span>
-     <span class="dk-app-meta">${escapeHtml(metaText)}</span>
+     <span class="dk-app-meta">${metaInner}</span>
      <span class="dk-app-cta"><span>Reçete ve m² Hesabı</span><span class="dk-app-cta-arrow" aria-hidden="true">&rarr;</span></span>
     </div>
    </a>`;
@@ -1330,7 +1357,7 @@ ${processMetricsHtml}
     </div>
     <div class="dk-app-body">
      <span class="dk-app-title">${escapeHtml(sys.tabLabel)}</span>
-     <span class="dk-app-meta">${escapeHtml(metaText)}</span>
+     <span class="dk-app-meta">${metaInner}</span>
      <span class="dk-app-cta"><span>Çözüm Setini İncele</span><span class="dk-app-cta-arrow" aria-hidden="true">&rarr;</span></span>
     </div>
    </button>`;
@@ -1421,7 +1448,7 @@ ${sheetPanelsHtml}
       const num = String(idx + 1).padStart(2, "0");
       const pImgRel = resolveDisplayImage(prod.image);
       const pImgClass = /\.jpe?g$/i.test(prod.image) ? ` class="dk-rel-pack bl-img--jpg"` : ` class="dk-rel-pack"`;
-      const specParts = String(r.tdsSpec || "").split(" · ").map((s) => s.trim()).filter(Boolean);
+      const specParts = String(r.tdsSpec || "").split(/\s*(?:\/|·)\s*/).map((s) => s.trim()).filter(Boolean);
       const specArea = specParts[0] || prod.badge || "";
       const prodWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(`Merhaba, ${prod.name} için Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`)}`;
       return `    <article class="dk-rel-panel${idx === 0 ? " is-active" : ""}" data-rel-panel="${escapeHtml(prod.id)}" data-rel-index="${idx + 1}">
@@ -1493,31 +1520,148 @@ ${sheetPanelsHtml}
   const bodyHeroClass = isLightHero ? " rf-hero-light" : "";
   const heroToneClass = isLightHero ? " dk-hero--light" : "";
   const heroMarkHtml = heroLogoRel
-    ? `   <img src="${escapeHtml(heroLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="dk-hero-logo" width="1120" height="249" fetchpriority="high" decoding="async" />`
+    ? `   <img src="${escapeHtml(heroLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="dk-hero-logo" width="${logoW}" height="${logoH}" fetchpriority="high" decoding="async" />`
     : `   <span class="dk-hero-wordmark">${escapeHtml(sc.heroWordmark)}</span>`;
   const manifestoMarkHtml = (!isLightHero && brandLogoRel)
-    ? `    <div class="dk-manifesto-brand"><img src="${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="dk-manifesto-logo" width="1120" height="249" loading="lazy" decoding="async" /></div>`
+    ? `    <div class="dk-manifesto-brand"><img src="${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="dk-manifesto-logo" width="${logoW}" height="${logoH}" loading="lazy" decoding="async" /></div>`
     : `    <p class="dk-eyebrow">${escapeHtml(sc.manifestoEyebrow)}</p>`;
   const mosaicPhysics = sc.mosaic.physics ? String(sc.mosaic.physics) : "";
   const mosaicPhysicsAttr = mosaicPhysics
     ? ` data-dk-physics="${escapeHtml(mosaicPhysics)}"`
     : "";
+  const mosaicIdAttr = mosaicPhysics === "renxmatik"
+    ? ` id="renxmatik" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-rx-default="${escapeHtml((sc.mosaic.featuredColors && sc.mosaic.featuredColors[0] && sc.mosaic.featuredColors[0].slug) || "irmak-65")}"`
+    : "";
   const mosaicImgRel = sc.mosaic.darkImage ? sc.mosaic.darkImage.replace(/^\/+/, "") : "";
   const mosaicImgW = sc.mosaic.darkImageWidth || 896;
   const mosaicImgH = sc.mosaic.darkImageHeight || 1200;
-  const mosaicDarkBodyHtml = mosaicPhysics === "hydrophobic"
-    ? `   <div class="dk-monolith-stage">
+
+  let mosaicDarkBodyHtml = "";
+  if (mosaicPhysics === "hydrophobic") {
+    mosaicDarkBodyHtml = `   <div class="dk-monolith-stage">
     <canvas class="dk-physics-canvas" role="img" aria-label="${escapeHtml(sc.mosaic.darkImageAlt || sc.mosaic.darkTitle)}"></canvas>
    </div>
    <h2 class="dk-mosaic-dark-title">${escapeHtml(sc.mosaic.darkTitle)}</h2>
    <div class="dk-cutaway-hud" aria-hidden="true">
     <span class="dk-cutaway-stat dk-cutaway-stat--wet"><i class="dk-cutaway-dot"></i>Yalıtımsız: Derzden kılcal sızıntı</span>
     <span class="dk-cutaway-stat dk-cutaway-stat--dry"><i class="dk-cutaway-dot"></i>İsonem: 0 mm su geçişi</span>
-   </div>`
-    : `   <h2 class="dk-mosaic-dark-title">${escapeHtml(sc.mosaic.darkTitle)}</h2>
+   </div>`;
+  } else if (mosaicPhysics === "renxmatik") {
+    const featList = Array.isArray(sc.mosaic.featuredColors) ? sc.mosaic.featuredColors : [];
+    const rawColors = sc.mosaic.colorDataFile
+      ? JSON.parse(fs.readFileSync(path.join(ROOT_DIR, sc.mosaic.colorDataFile.replace(/^\/+/, "")), "utf8"))
+      : [];
+    const seenSlugs = new Set();
+    const mergedColors = [];
+    for (const fc of featList) {
+      if (!fc || !fc.slug || seenSlugs.has(fc.slug)) continue;
+      seenSlugs.add(fc.slug);
+      mergedColors.push({
+        slug: fc.slug,
+        name: fc.name,
+        displayName: fc.name,
+        hex: fc.hex,
+        lrv: fc.lrv,
+        mood: fc.mood,
+        featured: true
+      });
+    }
+    for (const rc of rawColors) {
+      if (!rc || !rc.slug || seenSlugs.has(rc.slug)) continue;
+      seenSlugs.add(rc.slug);
+      mergedColors.push({
+        slug: rc.slug,
+        name: rc.name,
+        hex: rc.hex
+      });
+    }
+    const initColor = mergedColors[0] || { slug: "irmak-65", name: "Irmak 65", displayName: "Irmak 65", hex: "#405E66", lrv: 18, mood: "2026 Yılın Rengi, dingin salon tonu" };
+    const initLrv = typeof initColor.lrv === "number" ? initColor.lrv : 18;
+    const initWaMsg = `Merhaba, Filli Boya RenXMatik ${initColor.displayName || initColor.name} (${String(initColor.hex || "#405E66").toUpperCase()}) için 100 ml deneme numunesi ve Balçova / Urla anında renk hazırlama bilgisi almak istiyorum.`;
+    const initWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(initWaMsg)}`;
+    const rxSearchIcon = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>`;
+    const rxSunIcon = `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="4.22" y1="4.22" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.78" y2="19.78"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/><line x1="4.22" y1="19.78" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.78" y2="4.22"/></svg>`;
+    const rxMoonIcon = `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`;
+    const rxPrevIcon = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>`;
+    const rxNextIcon = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>`;
+    const initTilesHtml = featList
+      .map((fc, idx) => `      <button type="button" class="rx-tile${idx === 0 ? " is-active" : ""}" data-rx-slug="${escapeHtml(fc.slug)}" title="${escapeHtml(fc.name)}" aria-label="${escapeHtml(fc.name)} (LRV %${escapeHtml(fc.lrv)})" aria-pressed="${idx === 0 ? "true" : "false"}">
+       <span class="rx-tile-color" style="background-color:${escapeHtml(fc.hex)}" aria-hidden="true"><span class="rx-tile-pin"></span></span>
+       <span class="rx-tile-label">${escapeHtml(fc.name)}</span>
+      </button>`)
+      .join("\n");
+    const colorIndexJson = JSON.stringify(mergedColors).replace(/<\/script>/gi, "<\\/script>");
+    mosaicDarkBodyHtml = `   <div class="rx-room" data-rx-room>
+    <div class="rx-room-wall" aria-hidden="true"></div>
+    <img src="assets/renxmatik-room-shadow.webp?v=3" alt="" class="rx-room-shadow" width="1120" height="840" loading="lazy" decoding="async" aria-hidden="true" />
+    <img src="assets/renxmatik-room-shadow-eve.webp?v=3" alt="" class="rx-room-shadow-eve" width="1120" height="840" loading="lazy" decoding="async" aria-hidden="true" />
+    <img src="assets/renxmatik-room-spec.webp?v=3" alt="" class="rx-room-spec" width="1120" height="840" loading="lazy" decoding="async" aria-hidden="true" />
+    <img src="assets/renxmatik-room-cone.webp?v=3" alt="" class="rx-room-cone" width="1120" height="840" loading="lazy" decoding="async" aria-hidden="true" />
+    <div class="rx-room-bounce" aria-hidden="true"></div>
+    <img src="assets/renxmatik-room-fg.webp?v=3" alt="${escapeHtml(sc.mosaic.darkImageAlt)}" class="rx-room-fg" width="1120" height="840" loading="lazy" decoding="async" />
+    <img src="assets/renxmatik-room-lamp.webp?v=3" alt="" class="rx-room-lamp" width="1120" height="840" loading="lazy" decoding="async" aria-hidden="true" />
+    <div class="rx-room-bar">
+     <span class="rx-room-badge">RENXMATİK™ CANLI ODA</span>
+     <div class="rx-light-switch" role="group" aria-label="Işık sıcaklığı">
+      <button type="button" class="rx-light-btn is-active" data-rx-light="day" aria-pressed="true">${rxSunIcon}<span>Gün</span></button>
+      <button type="button" class="rx-light-btn" data-rx-light="evening" aria-pressed="false">${rxMoonIcon}<span>Akşam</span></button>
+     </div>
+    </div>
+   </div>
+
+   <div class="rx-deck">
+    <div class="rx-info-row">
+     <div class="rx-info-main">
+      <h2 class="rx-active-name" data-rx-name>${escapeHtml(initColor.displayName || initColor.name)}</h2>
+      <p class="rx-active-mood" data-rx-mood>${escapeHtml(initColor.mood || "")}</p>
+     </div>
+     <span class="rx-lrv-pill" data-rx-lrv-val title="Işık yansıtma oranı">LRV %${initLrv}</span>
+    </div>
+
+    <div class="rx-controls">
+     <div class="rx-tabs-bar">
+      <div class="rx-tabs" role="tablist" aria-label="Renk ailesi">
+       <button type="button" class="rx-tab-btn is-active" role="tab" aria-selected="true" data-rx-tab="2026">2026</button>
+       <button type="button" class="rx-tab-btn" role="tab" aria-selected="false" data-rx-tab="notr">Nötr</button>
+       <button type="button" class="rx-tab-btn" role="tab" aria-selected="false" data-rx-tab="mavi-yesil">Mavi-Yeşil</button>
+       <button type="button" class="rx-tab-btn" role="tab" aria-selected="false" data-rx-tab="sicak">Sıcak</button>
+      </div>
+      <button type="button" class="rx-search-toggle" data-rx-search-toggle aria-expanded="false" aria-controls="rxSearchDrawer" aria-label="Kartelada renk ara" title="133 tonda ara">${rxSearchIcon}</button>
+     </div>
+
+     <div class="rx-search-drawer" id="rxSearchDrawer" data-rx-search-drawer>
+      <input type="search" class="rx-search-input" data-rx-search placeholder="133 tonda ara (örn: Andezit, Kum, Kaktüs)" aria-label="RenXMatik renk kartelasında ara" autocomplete="off" spellcheck="false" />
+      <button type="button" class="rx-search-clear" data-rx-clear aria-label="Aramayı temizle">&times;</button>
+     </div>
+
+     <div class="rx-strip-viewport" data-rx-viewport>
+      <button type="button" class="rx-nav-btn rx-nav-prev" data-rx-prev aria-label="Önceki renkler">${rxPrevIcon}</button>
+      <div class="rx-wall is-featured" data-rx-wall role="group" aria-label="RenXMatik renk şeridi">
+${initTilesHtml}
+      </div>
+      <button type="button" class="rx-nav-btn rx-nav-next" data-rx-next aria-label="Sonraki renkler">${rxNextIcon}</button>
+     </div>
+
+     <p class="rx-empty" data-rx-empty>Eşleşen renk bulunamadı. Balçova veya Urla şubemizde 10.000+ renk kodu hazırlanır.</p>
+    </div>
+
+    <div class="rx-shortlist" data-rx-shortlist aria-label="Seçili deneme numuneleri"></div>
+
+    <div class="rx-foot">
+     <div class="rx-action-row">
+      <button type="button" class="rx-pin-btn" data-rx-pin aria-pressed="false">+ Numuneye Ekle</button>
+      <a href="${escapeHtml(initWaHref)}" class="rx-wa-btn" data-rx-wa target="_blank" rel="noopener">${waIcon}<span data-rx-wa-label>${escapeHtml(initColor.displayName || initColor.name)} için 100 ml numune iste &rarr;</span></a>
+     </div>
+     <p class="rx-foot-meta">En fazla 3 ton seçebilirsiniz. 100 ml deneme numunesi Balçova ve Urla şubelerimizde anında hazırlanır.</p>
+    </div>
+   </div>
+   <script type="application/json" id="rxColorIndex">${colorIndexJson}</script>`;
+  } else {
+    mosaicDarkBodyHtml = `   <h2 class="dk-mosaic-dark-title">${escapeHtml(sc.mosaic.darkTitle)}</h2>
    <div class="dk-mosaic-dark-media">
     <img src="${escapeHtml(mosaicImgRel)}" alt="${escapeHtml(sc.mosaic.darkImageAlt)}" width="${mosaicImgW}" height="${mosaicImgH}" loading="lazy" decoding="async" />
    </div>`;
+  }
 
   return `<!DOCTYPE html>
 <html lang="tr">
@@ -1553,8 +1697,8 @@ ${sheetPanelsHtml}
 ${heroImgMobileRel
   ? `<link rel="preload" as="image" href="${escapeHtml(heroImgMobileRel)}" media="(max-width: 767px)" fetchpriority="high" />\n<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" media="(min-width: 768px)" fetchpriority="high" />`
   : `<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" fetchpriority="high" />`}
-${heroLogoRel ? `<link rel="preload" as="image" href="${escapeHtml(heroLogoRel)}" fetchpriority="high" />\n` : ""}<link rel="stylesheet" href="css/pervan.css?v=37.0.0" />
-<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.26.0" />
+${heroLogoRel ? `<link rel="preload" as="image" href="${escapeHtml(heroLogoRel)}" fetchpriority="high" />\n` : ""}<link rel="stylesheet" href="css/pervan.css?v=37.1.0" />
+<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.37.0" />
 
 <script type="application/ld+json">
 ${buildLandingJsonLd(catalog, featuredProducts)}
@@ -1592,7 +1736,7 @@ ${manifestoParagraphsHtml}
 
  <!-- 3. SIGNATURE 4-QUADRANT COLOR-BLOCK MOSAIC -->
  <section class="dk-mosaic dk-reveal" aria-label="${escapeHtml(sc.mosaic.darkTitle)}">
-  <div class="dk-mosaic-dark"${mosaicPhysicsAttr}>
+  <div class="dk-mosaic-dark"${mosaicIdAttr}${mosaicPhysicsAttr}>
 ${mosaicDarkBodyHtml}
   </div>
   <div class="dk-mosaic-right">
@@ -1701,7 +1845,7 @@ ${relPanelsHtml}
  <section class="dk-faq dk-reveal" id="tedarik" aria-label="${escapeHtml(sc.dealerTitle || "İzmir Yetkili Satış ve Stok")}">
   <div class="dk-wrap">
    <div class="dk-dealer">
-    <p class="dk-eyebrow">${escapeHtml(sc.dealerEyebrow || "PERVAN YAPI · İZMİR YETKİLİ BAYİ")}</p>
+    <p class="dk-eyebrow">${escapeHtml(sc.dealerEyebrow || "İZMİR STOK")}</p>
     <h2 class="dk-section-title">${escapeHtml(sc.dealerTitle || "İzmir'de Balçova mağaza ve Urla şantiye stoğu")}</h2>
     <div class="dk-dealer-list">
      <article class="dk-dealer-row">
@@ -1709,10 +1853,10 @@ ${relPanelsHtml}
        <img src="${escapeHtml(balcovaImgRel)}" alt="Pervan Balçova Yapı Market" width="688" height="387" loading="lazy" decoding="async" />
       </div>
       <div class="dk-dealer-body">
-       <p class="dk-dealer-kicker">01 &middot; BALÇOVA &middot; MAĞAZA &amp; DEPO</p>
+       <p class="dk-dealer-kicker"><span class="dk-dealer-num">01</span><span>Balçova Mağaza ve Depo</span></p>
        <h3 class="dk-dealer-name"><a href="/balcova-showroom">Balçova Yapı Market</a></h3>
        <p class="dk-dealer-addr">Eğitim Mah. Dalya 1 Sk. No:5/A, Balçova</p>
-       <p class="dk-dealer-hours">Her gün 08:30 - 19:30 &middot; Pazar açık</p>
+       <p class="dk-dealer-hours">Her gün 08:30 - 19:30 (Pazar açık)</p>
       </div>
       <div class="dk-dealer-cta-col">
        <a href="${escapeHtml(waHref)}" class="dk-dealer-wa-btn" data-wa-direct="balcova" target="_blank" rel="noopener">${waIcon}<span>WhatsApp&#39;tan Yaz &rarr;</span></a>
@@ -1728,7 +1872,7 @@ ${relPanelsHtml}
        <img src="${escapeHtml(urlaImgRel)}" alt="Pervan Urla Yapı Market" width="688" height="387" loading="lazy" decoding="async" />
       </div>
       <div class="dk-dealer-body">
-       <p class="dk-dealer-kicker">02 &middot; URLA &middot; MAĞAZA &amp; DEPO</p>
+       <p class="dk-dealer-kicker"><span class="dk-dealer-num">02</span><span>Urla Mağaza ve Depo</span></p>
        <h3 class="dk-dealer-name"><a href="/urla-lojistik-depo">Urla Yapı Market</a></h3>
        <p class="dk-dealer-addr">Kalabak Mah. 3004 Sk. No:2, Urla</p>
        <p class="dk-dealer-hours">Pzt - Cmt 07:30 - 18:30</p>
@@ -1763,8 +1907,8 @@ ${faqsHtml}
 ${sheetDrawerHtml}
 ${renderFooter(catalog)}
 
-<script src="js/pervan.js?v=37.2.0" defer></script>
-<script src="js/pervan-brand-landing.js?v=19.9.0" defer></script>
+<script src="js/pervan.js?v=37.3.0" defer></script>
+<script src="js/pervan-brand-landing.js?v=20.6.0" defer></script>
 </body>
 </html>
 `;
@@ -1775,6 +1919,10 @@ function renderBrandCatalogHtml(catalog) {
   const canonicalUrl = `${SITE_ORIGIN}${catalog.catalogPage}`;
   const ogImageAbs = `${SITE_ORIGIN}/${landing.ogImage.replace(/^\/+/, "")}`;
   const brandLogoRel = landing.logo ? landing.logo.replace(/^\/+/, "") : "";
+  const logoW = landing.logoWidth || 1120;
+  const logoH = landing.logoHeight || 249;
+  const catalogSearchPlaceholder = landing.catalogSearchPlaceholder || "Ürün adı veya yüzey ara (örn: Liquid Glass, havuz, nem)";
+  const catalogSystemsSummary = ((landing.systems || []).map((s) => s.tabLabel.toLocaleLowerCase("tr-TR")).slice(0, 5).join(", ")) || "yüzey";
   const bodyThemeAttr = buildThemeStyleAttr(catalog);
 
   const byDept = new Map();
@@ -1855,8 +2003,8 @@ function renderBrandCatalogHtml(catalog) {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
-<link rel="stylesheet" href="../css/pervan.css?v=37.0.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.26.0" />
+<link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.37.0" />
 
 <script type="application/ld+json">
 ${buildCatalogJsonLd(catalog)}
@@ -1881,8 +2029,8 @@ ${renderHeader(catalog)}
    </nav>
    <div class="bl-cat-hero-row">
     <div>
-${brandLogoRel ? `     <div class="bl-cat-brand"><a href="${escapeHtml(catalog.brandPage)}" class="bl-cat-brand-link" aria-label="${escapeHtml(catalog.brandFull)} Vitrini"><img src="../${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="bl-cat-logo" width="1120" height="249" decoding="async" /></a></div>\n     <h1 class="bl-cat-h1"><span class="sr-only">${escapeHtml(catalog.brand)} </span>Ürün Kataloğu</h1>` : `     <h1 class="bl-cat-h1">${escapeHtml(catalog.brand)} Ürün Kataloğu</h1>`}
-     <p class="bl-chapter-sub" id="blCatalogCount">${catalog.products.length} ürün · Balçova ve Urla stoklarında</p>
+${brandLogoRel ? `     <div class="bl-cat-brand"><a href="${escapeHtml(catalog.brandPage)}" class="bl-cat-brand-link" aria-label="${escapeHtml(catalog.brandFull)} Vitrini"><img src="../${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="bl-cat-logo" width="${logoW}" height="${logoH}" decoding="async" /></a></div>\n     <h1 class="bl-cat-h1"><span class="sr-only">${escapeHtml(catalog.brand)} </span>Ürün Kataloğu</h1>` : `     <h1 class="bl-cat-h1">${escapeHtml(catalog.brand)} Ürün Kataloğu</h1>`}
+     <p class="bl-chapter-sub" id="blCatalogCount">${catalog.products.length} ürün, Balçova ve Urla stoklarında</p>
     </div>
     <div class="bl-cat-hero-actions">
      <a href="${escapeHtml(catalog.guidePage || `${catalog.brandPage}#sistem-secici`)}" class="bl-chapter-action">${catalog.guidePage ? "Uygulama rehberi ve m² hesabı &rarr;" : "Uygulama rehberine dön"}</a>
@@ -1904,7 +2052,7 @@ ${filterBtnsHtml}
   <div class="bl-search-drawer" id="blSearchDrawer">
    <div class="bl-wrap bl-search-drawer-inner">
     ${searchIcon}
-    <input type="search" id="blSearchInput" class="bl-search-input" placeholder="Ürün adı veya yüzey ara (örn: Liquid Glass, havuz, nem)" aria-label="${escapeHtml(catalog.brand)} ürünlerinde ara" autocomplete="off" spellcheck="false" />
+    <input type="search" id="blSearchInput" class="bl-search-input" placeholder="${escapeHtml(catalogSearchPlaceholder)}" aria-label="${escapeHtml(catalog.brand)} ürünlerinde ara" autocomplete="off" spellcheck="false" />
     <button type="button" class="bl-search-clear" id="blSearchClear">Kapat</button>
    </div>
   </div>
@@ -1929,7 +2077,7 @@ ${allCardsHtml}
   <div class="bl-wrap bl-cat-foot-inner">
    <div>
     <h2 class="bl-chapter-title">Yüzeyinize uygun katman sistemini seçin</h2>
-    <p class="bl-chapter-sub">Teras, seramik üstü, havuz, temel ve rutubet reçeteleri için uygulama rehberini inceleyin veya WhatsApp'tan sorun.</p>
+    <p class="bl-chapter-sub">${escapeHtml(catalogSystemsSummary.charAt(0).toLocaleUpperCase("tr-TR") + catalogSystemsSummary.slice(1))} reçeteleri için uygulama rehberini inceleyin veya WhatsApp&#39;tan sorun.</p>
    </div>
    <div class="bl-cat-foot-actions">
     <a href="${escapeHtml(catalog.guidePage || `${catalog.brandPage}#sistem-secici`)}" class="bl-btn bl-btn-outline">${catalog.guidePage ? "Uygulama Rehberi &amp; m² Hesabı" : "Uygulama Rehberi"}</a>
@@ -1943,8 +2091,8 @@ ${allCardsHtml}
 
 ${renderFooter(catalog)}
 
-<script src="../js/pervan.js?v=37.2.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=19.9.0" defer></script>
+<script src="../js/pervan.js?v=37.3.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.6.0" defer></script>
 </body>
 </html>
 `;
@@ -1960,7 +2108,7 @@ function buildGuideFaqs(catalog) {
     },
     {
       q: `Katman sırası ile alternatif ürünler arasındaki fark nedir?`,
-      a: `01, 02, 03 olarak numaralanan ürünler aynı yüzeyde sırayla üst üste uygulanan sistem katmanlarıdır. Alternatif olarak ayrılan ürünler ise farklı yüzey koşulları içindir (örneğin parlak sıvı cam yerine mat su itici ya da yeni tadilatta seramik altı membran seçimi).`
+      a: `01, 02, 03 olarak numaralanan ürünler aynı yüzeyde sırayla üst üste uygulanan sistem katmanlarıdır. Alternatif olarak ayrılan ürünler ise farklı yüzey, doku veya iklim koşulları için tek başına ya da tamamlayıcı olarak seçilir.`
     },
     {
       q: `${catalog.brand} sistem ürünleri İzmir, Balçova, Urla ve Çeşme'ye stoktan teslim edilir mi?`,
@@ -2054,6 +2202,8 @@ function renderBrandGuideHtml(catalog, productMap) {
   const catalogPage = catalog.catalogPage || catalog.brandPage;
   const ogImageAbs = `${SITE_ORIGIN}/${landing.ogImage.replace(/^\/+/, "")}`;
   const brandLogoRel = landing.logo ? landing.logo.replace(/^\/+/, "") : "";
+  const logoW = landing.logoWidth || 1120;
+  const logoH = landing.logoHeight || 249;
   const bodyThemeAttr = buildThemeStyleAttr(catalog);
 
   const waHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(landing.whatsappText)}`;
@@ -2181,7 +2331,7 @@ ${altRowsHtml}
     <div class="gd-stage-hero-inner">
      <div class="bl-wrap">
       <div class="gd-hero-copy">
-       <p class="gd-hero-eyebrow">${numPad} / ${sysTotalPad} &middot; ${typeLabel}</p>
+       <p class="gd-hero-eyebrow"><span>${numPad} / ${sysTotalPad}</span><span>${typeLabel}</span></p>
        <h2 class="gd-hero-title">${escapeHtml(sys.tabLabel)}</h2>
        <p class="gd-hero-desc">${escapeHtml(sys.desc)}</p>
        <p class="gd-hero-meta">${escapeHtml(sys.surfaceNote)}</p>
@@ -2272,8 +2422,8 @@ ${groupsHtml}
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
-<link rel="stylesheet" href="../css/pervan.css?v=37.0.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.26.0" />
+<link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.37.0" />
 
 <script type="application/ld+json">
 ${buildGuideJsonLd(catalog, guideFaqs)}
@@ -2299,7 +2449,7 @@ ${renderHeader(catalog)}
    </nav>
    <div class="gd-context-row">
     <div class="gd-context-left">
-${brandLogoRel ? `     <a href="${escapeHtml(catalog.brandPage)}" class="gd-brand-link" aria-label="${escapeHtml(catalog.brandFull)} Vitrini"><img src="../${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="gd-brand-mini" width="1120" height="249" decoding="async" /></a>\n     <span class="gd-context-sep" aria-hidden="true">/</span>\n     <h1 class="gd-context-h1"><span class="sr-only">${escapeHtml(catalog.brand)} </span>Uygulama Rehberi ve m² Hesabı</h1>` : `     <h1 class="gd-context-h1">${escapeHtml(catalog.brand)} Uygulama Rehberi ve m² Hesabı</h1>`}
+${brandLogoRel ? `     <a href="${escapeHtml(catalog.brandPage)}" class="gd-brand-link" aria-label="${escapeHtml(catalog.brandFull)} Vitrini"><img src="../${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="gd-brand-mini" width="${logoW}" height="${logoH}" decoding="async" /></a>\n     <span class="gd-context-sep" aria-hidden="true">/</span>\n     <h1 class="gd-context-h1"><span class="sr-only">${escapeHtml(catalog.brand)} </span>Uygulama Rehberi ve m² Hesabı</h1>` : `     <h1 class="gd-context-h1">${escapeHtml(catalog.brand)} Uygulama Rehberi ve m² Hesabı</h1>`}
     </div>
     <a href="${escapeHtml(catalogPage)}" class="gd-context-catalog">Tüm ${catalog.products.length} Ürün Kataloğu &rarr;</a>
    </div>
@@ -2351,8 +2501,8 @@ ${guideFaqsHtml}
 
 ${renderFooter(catalog)}
 
-<script src="../js/pervan.js?v=37.2.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=19.9.0" defer></script>
+<script src="../js/pervan.js?v=37.3.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.6.0" defer></script>
 </body>
 </html>
 `;
@@ -2540,7 +2690,18 @@ function build() {
         if (child && typeof child === "object") assertValidProductNodes(child, label);
       }
     };
+    const assertNoUiBullets = (html, label) => {
+      const visible = html
+        .replace(/<script[\s\S]*?<\/script>/gi, "")
+        .replace(/<style[\s\S]*?<\/style>/gi, "")
+        .replace(/kg\/m²·h⁰·⁵/g, "");
+      if (/&middot;|&bull;|•|\s·\s/.test(visible)) {
+        const hit = visible.match(/.{0,35}(?:&middot;|&bull;|•|\s·\s).{0,35}/);
+        throw new Error(`[${label}] Disallowed UI bullet/middot separator detected: "${hit ? hit[0].trim() : ""}"`);
+      }
+    };
     for (const pg of brandPagesForGraph) {
+      assertNoUiBullets(pg.html, pg.label);
       const ldMatch = pg.html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
       if (!ldMatch) throw new Error(`[${pg.label}] Missing JSON-LD block`);
       const parsed = JSON.parse(ldMatch[1]);

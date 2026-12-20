@@ -1,6 +1,15 @@
 import products from "./products.js";
 import pdpSlugs from "./pdp-slugs.js";
 
+const LEGACY_SLUG_ALIASES = {
+  "sentomaxx-mat-sentetik-boya": "sentomaxx-mat",
+  "sentomaxx-ipeksi-mat-sentetik-boya": "sentomaxx-ipeksi",
+  "panel-kapi-boyasi": "panel-kapi",
+  "filli-boya-yagli-boya-parlak": "filli-yagli-boya",
+  "sentomaxx-antipas": "antipas",
+  "tiner": "filli-boya-sentetik-tiner"
+};
+
 export function getCanonicalRedirect(url, headers) {
   let redirected = false;
   const target = new URL(url.toString());
@@ -19,14 +28,19 @@ export function getCanonicalRedirect(url, headers) {
     redirected = true;
   }
 
-  // 3. Active static PDP canonicalization (/urun/<slug>)
+  // 3. Active static PDP canonicalization (/urun/<slug>) & legacy duplicate-slug aliases
   const pathname = target.pathname;
+  const pdpAliasMatch = pathname.match(/^\/urun\/([a-z0-9-]+?)(?:\.html|\/)?$/);
   const pdpHtmlMatch = pathname.match(/^\/urun\/([a-z0-9-]+)\.html$/);
   const pdpSlashMatch = pathname.match(/^\/urun\/([a-z0-9-]+)\/$/);
   const brandSubdirSlashMatch = pathname.match(/^\/(katalog|uygulama)\/([a-z0-9-]+)\/$/);
   const itemParam = target.searchParams.get("item") || target.searchParams.get("product") || target.searchParams.get("id");
+  const itemCanonical = itemParam ? (LEGACY_SLUG_ALIASES[itemParam] || itemParam) : null;
 
-  if (pdpHtmlMatch && pdpSlugs.has(pdpHtmlMatch[1])) {
+  if (pdpAliasMatch && LEGACY_SLUG_ALIASES[pdpAliasMatch[1]]) {
+    target.pathname = `/urun/${LEGACY_SLUG_ALIASES[pdpAliasMatch[1]]}`;
+    redirected = true;
+  } else if (pdpHtmlMatch && pdpSlugs.has(pdpHtmlMatch[1])) {
     target.pathname = `/urun/${pdpHtmlMatch[1]}`;
     redirected = true;
   } else if (pdpSlashMatch && pdpSlugs.has(pdpSlashMatch[1])) {
@@ -35,8 +49,8 @@ export function getCanonicalRedirect(url, headers) {
   } else if (brandSubdirSlashMatch) {
     target.pathname = `/${brandSubdirSlashMatch[1]}/${brandSubdirSlashMatch[2]}`;
     redirected = true;
-  } else if (itemParam && pdpSlugs.has(itemParam)) {
-    target.pathname = `/urun/${itemParam}`;
+  } else if (itemCanonical && pdpSlugs.has(itemCanonical)) {
+    target.pathname = `/urun/${itemCanonical}`;
     target.searchParams.delete("item");
     target.searchParams.delete("product");
     target.searchParams.delete("id");
