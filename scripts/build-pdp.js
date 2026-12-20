@@ -348,12 +348,6 @@ function buildJsonLd(catalog, p, pdpFaqs) {
   const catalogUrl = catalog.catalogPage ? `${SITE_ORIGIN}${catalog.catalogPage}` : brandUrl;
   const imageUrl = `${SITE_ORIGIN}/${p.image.replace(/^\/+/, "")}`;
 
-  const additionalProperty = REQUIRED_SPECS.map(([key, label]) => ({
-    "@type": "PropertyValue",
-    "name": label,
-    "value": p.specs[key]
-  }));
-
   const breadcrumbItems = [
     {
       "@type": "ListItem",
@@ -389,36 +383,26 @@ function buildJsonLd(catalog, p, pdpFaqs) {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "WebPage",
+        "@type": "ItemPage",
         "@id": `${canonicalUrl}#webpage`,
         "url": canonicalUrl,
         "name": p.seoTitle,
         "description": p.seoDescription,
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": imageUrl
+        },
         "isPartOf": {
           "@id": catalog.catalogPage ? `${catalogUrl}#collection` : `${brandUrl}#webpage`
         },
-        "mainEntity": {
-          "@id": `${canonicalUrl}#product`
+        "breadcrumb": {
+          "@id": `${canonicalUrl}#breadcrumb`
         }
       },
       {
         "@type": "BreadcrumbList",
         "@id": `${canonicalUrl}#breadcrumb`,
         "itemListElement": breadcrumbItems
-      },
-      {
-        "@type": "Product",
-        "@id": `${canonicalUrl}#product`,
-        "name": p.name,
-        "sku": p.id,
-        "description": p.summary,
-        "image": [imageUrl],
-        "category": `${p.deptLabel} > ${p.categoryLabel}`,
-        "brand": {
-          "@type": "Brand",
-          "name": catalog.brand
-        },
-        "additionalProperty": additionalProperty
       },
       {
         "@type": "FAQPage",
@@ -2524,13 +2508,43 @@ function build() {
       totalGuides++;
     }
 
-    // Verify closed JSON-LD @id hierarchy across all generated pages of this brand
+    // Verify closed JSON-LD @id hierarchy and guard against invalid Product snippets
     const definedIds = new Set();
     const refIds = [];
+    const PRODUCT_SCHEMA_TYPES = new Set(["Product", "ProductModel", "ProductGroup"]);
+    const hasValidOfferPrice = (offers) => {
+      const list = Array.isArray(offers) ? offers : [offers];
+      return list.length > 0 && list.every((o) => {
+        if (!o || typeof o !== "object") return false;
+        const price = o.price ?? o.lowPrice ?? (o.priceSpecification && o.priceSpecification.price);
+        return price !== undefined && price !== null && String(price).trim() !== "" && Number(price) > 0;
+      });
+    };
+    const assertValidProductNodes = (val, label) => {
+      if (!val || typeof val !== "object") return;
+      if (Array.isArray(val)) {
+        for (const item of val) assertValidProductNodes(item, label);
+        return;
+      }
+      const types = Array.isArray(val["@type"]) ? val["@type"] : (val["@type"] ? [val["@type"]] : []);
+      if (types.some((t) => PRODUCT_SCHEMA_TYPES.has(t))) {
+        const hasValidOffers = Boolean(val.offers) && hasValidOfferPrice(val.offers);
+        const hasReview = Boolean(val.review) || Boolean(val.aggregateRating);
+        if (!hasValidOffers && !hasReview) {
+          throw new Error(
+            `[${label}] Invalid Product JSON-LD: Product schema requires priced offers (> 0), review, or aggregateRating`
+          );
+        }
+      }
+      for (const child of Object.values(val)) {
+        if (child && typeof child === "object") assertValidProductNodes(child, label);
+      }
+    };
     for (const pg of brandPagesForGraph) {
       const ldMatch = pg.html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
       if (!ldMatch) throw new Error(`[${pg.label}] Missing JSON-LD block`);
       const parsed = JSON.parse(ldMatch[1]);
+      assertValidProductNodes(parsed, pg.label);
       for (const node of parsed["@graph"] || []) {
         if (node["@id"]) definedIds.add(node["@id"]);
         if (node.isPartOf && node.isPartOf["@id"]) {
@@ -2538,6 +2552,9 @@ function build() {
         }
         if (node.mainEntity && node.mainEntity["@id"]) {
           refIds.push({ from: pg.label, rel: "mainEntity", target: node.mainEntity["@id"] });
+        }
+        if (node.breadcrumb && node.breadcrumb["@id"]) {
+          refIds.push({ from: pg.label, rel: "breadcrumb", target: node.breadcrumb["@id"] });
         }
         if (Array.isArray(node.hasPart)) {
           for (const hp of node.hasPart) {
