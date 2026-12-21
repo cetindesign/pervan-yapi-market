@@ -1874,16 +1874,18 @@ body.rf-brand-page .bl-sheet-backdrop {
   }
 }
 
-/* BAND 3: ASYMMETRIC 4-QUADRANT COLOR-BLOCK MOSAIC (EDGE-TO-EDGE) */
+/* BAND 3: ASYMMETRIC 4-QUADRANT COLOR-BLOCK MOSAIC (EDGE-TO-EDGE UP TO 1600PX) */
 .dk-mosaic {
   display: grid;
   grid-template-columns: 1fr;
   width: 100%;
+  max-width: 1600px;
+  margin-inline: auto;
 }
 
 @media (min-width: 960px) {
   .dk-mosaic {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     min-height: 680px;
   }
 }
@@ -2002,8 +2004,7 @@ body.rf-brand-page .bl-sheet-backdrop {
 
 @media (min-width: 960px) {
   .dk-mosaic-dark,
-  .dk-mosaic-dark[data-dk-physics="hydrophobic"],
-  .dk-mosaic-dark[data-dk-physics="renxmatik"] {
+  .dk-mosaic-dark[data-dk-physics="hydrophobic"] {
     min-height: 700px;
   }
 }
@@ -2042,9 +2043,9 @@ body.rf-brand-page .bl-sheet-backdrop {
 
 @media (min-width: 960px) {
   .rx-room {
-    aspect-ratio: auto;
-    flex: 1 1 auto;
-    min-height: 360px;
+    aspect-ratio: 3 / 2;
+    flex: 1 0 auto;
+    min-height: clamp(360px, 33.333vw, 534px);
   }
 }
 
@@ -3033,16 +3034,18 @@ body.rx-in-view .dk-float-cta {
   opacity: 0.95;
 }
 
-/* BAND 4: 50/50 FULL-BLEED SPLIT FLAGSHIP WORLDS */
+/* BAND 4: 50/50 SPLIT FLAGSHIP WORLDS (ALIGNED WITH MOSAIC 1600PX CAP) */
 .dk-splits {
   display: grid;
   grid-template-columns: 1fr;
   width: 100%;
+  max-width: 1600px;
+  margin-inline: auto;
 }
 
 @media (min-width: 860px) {
   .dk-splits {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
 }
 

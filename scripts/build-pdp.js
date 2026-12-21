@@ -1729,7 +1729,7 @@ ${heroImgMobileRel
   ? `<link rel="preload" as="image" href="${escapeHtml(heroImgMobileRel)}" media="(max-width: 767px)" fetchpriority="high" />\n<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" media="(min-width: 768px)" fetchpriority="high" />`
   : `<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" fetchpriority="high" />`}
 ${heroLogoRel ? `<link rel="preload" as="image" href="${escapeHtml(heroLogoRel)}" fetchpriority="high" />\n` : ""}<link rel="stylesheet" href="css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.37.0" />
+<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.38.0" />
 
 <script type="application/ld+json">
 ${buildLandingJsonLd(catalog, featuredProducts)}
@@ -2035,7 +2035,7 @@ function renderBrandCatalogHtml(catalog) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.37.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.38.0" />
 
 <script type="application/ld+json">
 ${buildCatalogJsonLd(catalog)}
@@ -2454,7 +2454,7 @@ ${groupsHtml}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.37.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.38.0" />
 
 <script type="application/ld+json">
 ${buildGuideJsonLd(catalog, guideFaqs)}
