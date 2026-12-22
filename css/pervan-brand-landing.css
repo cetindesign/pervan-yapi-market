@@ -2009,8 +2009,9 @@ body.rf-brand-page .bl-sheet-backdrop {
   }
 }
 
-/* Band 3 Mode B: RenXMatik Live Architectural Room Wall Visualizer */
-.dk-mosaic-dark[data-dk-physics="renxmatik"] {
+/* Band 3 Mode B & C: RenXMatik & Bianca Stella Live Visualizers */
+.dk-mosaic-dark[data-dk-physics="renxmatik"],
+.dk-mosaic-dark[data-dk-physics="stella"] {
   --rx-wall: #405E66;
   --rx-ink: #1C2127;
   --rx-ink-muted: #525D69;
@@ -2026,7 +2027,14 @@ body.rf-brand-page .bl-sheet-backdrop {
   scroll-margin-top: calc(var(--header-actual-height, 64px) + 12px);
 }
 
-.dk-mosaic-dark[data-dk-physics="renxmatik"]::after {
+.dk-mosaic-dark[data-dk-physics="stella"] {
+  --rx-wall: #5E7161;
+  --rx-ink: #132338;
+  --rx-ink-muted: #4C5E75;
+}
+
+.dk-mosaic-dark[data-dk-physics="renxmatik"]::after,
+.dk-mosaic-dark[data-dk-physics="stella"]::after {
   display: none;
 }
 
@@ -5585,4 +5593,128 @@ body.rf-guide-page .bl-index-link.active::after {
   line-height: 1.65;
   color: #263547;
   max-width: 64ch;
+}
+
+/* Band 3 Mode C: Bianca Stella Kitchen Before/After + Live Color Studio */
+.st-room {
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+
+@media (min-width: 960px) {
+  .st-room {
+    aspect-ratio: 4 / 3;
+    min-height: clamp(360px, 34vw, 520px);
+  }
+}
+
+.st-layer {
+  object-position: center center;
+}
+
+.st-before-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  z-index: 5;
+  pointer-events: none;
+  user-select: none;
+  clip-path: inset(0 calc(100% - var(--st-split, 44%)) 0 0);
+  transition: clip-path 0.34s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.st-split-rail {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--st-split, 44%);
+  width: 2px;
+  margin-left: -1px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 0 12px rgba(15, 23, 36, 0.38);
+  z-index: 6;
+  pointer-events: none;
+  transition: left 0.34s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.st-split-handle {
+  position: absolute;
+  top: 50%;
+  left: var(--st-split, 44%);
+  transform: translate(-50%, -50%);
+  z-index: 7;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(255, 255, 255, 0.95);
+  background: rgba(19, 35, 56, 0.82);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: ew-resize;
+  box-shadow: 0 4px 16px rgba(10, 20, 34, 0.36);
+  transition: left 0.34s cubic-bezier(0.16, 1, 0.3, 1), transform 0.16s ease, background 0.16s ease;
+  padding: 0;
+}
+
+.st-split-handle:hover,
+.st-split-handle:focus-visible {
+  background: #193A68;
+  transform: translate(-50%, -50%) scale(1.06);
+  outline: 2px solid #FFFFFF;
+  outline-offset: 2px;
+}
+
+.st-room.is-dragging .st-before-img,
+.st-room.is-dragging .st-split-rail,
+.st-room.is-dragging .st-split-handle {
+  transition: none;
+}
+
+.st-split-tags {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  z-index: 6;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+@media (min-width: 960px) {
+  .st-split-tags {
+    left: 20px;
+    right: 20px;
+    bottom: 18px;
+  }
+}
+
+.st-split-tag {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(19, 35, 56, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #FFFFFF;
+  transition: opacity 0.2s ease;
+}
+
+.st-split-tag.is-hidden {
+  opacity: 0;
+}
+
+.rx-tile-color.has-swatch {
+  background-size: cover;
+  background-position: center;
 }

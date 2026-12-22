@@ -1,0 +1,1354 @@
+{
+  "brand": "Bianca Stella",
+  "brandFull": "Bianca Stella Dönüşüm Boyası",
+  "brandPage": "/bianca-stella-boya",
+  "catalogPage": "/katalog/bianca-stella",
+  "guidePage": "/uygulama/bianca-stella",
+  "brandAnchor": "#biancaTransform",
+  "whatsappNumber": "905323844497",
+  "balcovaPhone": "+905323844497",
+  "balcovaPhoneDisplay": "0532 384 44 97",
+  "urlaPhone": "+905323318763",
+  "urlaPhoneDisplay": "0532 331 87 63",
+  "specsLabels": {
+    "structure": "Yapı / Formül",
+    "packaging": "Ambalaj",
+    "consumption": "Sarfiyat / Verim",
+    "coverage": "Kaplama Alanı",
+    "color": "Renk / Görünüm",
+    "curing": "Kuruma / Kürlenme",
+    "standard": "Standart / Özellik",
+    "logistics": "Stok ve Teslimat"
+  },
+  "landing": {
+    "outputFile": "bianca-stella-boya.html",
+    "catalogOutputFile": "katalog/bianca-stella.html",
+    "guideOutputFile": "uygulama/bianca-stella.html",
+    "seoTitle": "Bianca Stella Dönüşüm Boyası ve Sıvı Elmas | İzmir Bayi Pervan",
+    "seoDescription": "İzmir Bianca Stella yetkili bayisi Pervan Yapı. Kırmadan mutfak dolabı ve fayans boyası, Liquid Diamond, Maximo 2K sıvı cam, Panelca ve Boypen Balçova ve Urla'da.",
+    "catalogSeoTitle": "Bianca Stella Ürün Kataloğu (19 Ürün) | Pervan Yapı İzmir",
+    "catalogSeoDescription": "Bianca Stella saf akrilik boyalar, Liquid Diamond sıvı elmas, Maximo 2K sıvı cam, Panelca kapı, Boypen PVC ve Vals iç cephe boyaları Balçova ve Urla stoklarında.",
+    "guideSeoTitle": "Bianca Stella Uygulama Rehberi ve m² Hesabı | İzmir Pervan",
+    "guideSeoDescription": "Mutfak dolabı, banyo fayansı, PVC doğrama, panel kapı ve mobilya dönüşümü için Bianca Stella katman reçeteleri ve canlı m² sarfiyat hesabı. Balçova ve Urla.",
+    "ogImage": "assets/dk-bianca-hero-v1.jpg",
+    "shareOgImage": "assets/og-bianca-stella-v1.jpg",
+    "logo": "assets/bianca-stella-logo-color.png",
+    "logoLight": "assets/bianca-stella-logo-light.png",
+    "logoWidth": 1200,
+    "logoHeight": 172,
+    "catalogSearchPlaceholder": "Ürün adı veya yüzey ara (örn: Stella, Liquid Diamond, Maximo, PVC, kapı)",
+    "heroImage": "assets/dk-bianca-hero-v1.jpg",
+    "heroImageMobile": "assets/dk-bianca-hero-mobile-v1.jpg",
+    "heroImageAlt": "Bianca Stella ile kırmadan yenilenmiş mat taş rengi mutfak dolapları ve adaçayı seramik duvarlı Ege mutfağı",
+    "metaLabel": "Bianca Stella Yetkili Bayi, İzmir",
+    "h1": "Bianca Stella Dönüşüm Boyası ve Sıvı Elmas Sistemleri",
+    "lead": "Balçova ve Urla mağazalarımızdan renk kartelası eşliğinde perakende teslim, İzmir ve Yarımada projelerine aynı gün sevkiyat.",
+    "whatsappText": "Merhaba, Bianca Stella dönüşüm boyası ve renk kartelası hakkında Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.",
+    "statementTitle": "Kırmadan, sökmeden, astar gerektirmeden 48 saatte yüzey dönüşümü.",
+    "statementBody": "Pervan Yapı, Bianca Boya ve Bianca Stella serisinin İzmir yetkili bayisidir. Mutfak dolabı, banyo fayansı, tezgah, PVC doğrama ve panel kapılar için boya, Liquid Diamond sıvı elmas, Maximo 2K sıvı cam ve kadife rulo ekipmanları Balçova ve Urla stoklarında eksiksiz bulunur.",
+    "statementStats": [
+      {
+        "value": "19 Ürün",
+        "label": "Doğrulanmış Bianca Stella ve mimari seri"
+      },
+      {
+        "value": "EN 71-3",
+        "label": "Oyuncak ve gıda güvenli su bazlı formül"
+      },
+      {
+        "value": "Balçova & Urla",
+        "label": "Fiziksel renk kartelası ve aynı gün teslim"
+      }
+    ],
+    "featuredTitle": "Öne Çıkan Bianca Stella Ürünleri",
+    "featuredSub": "İzmir, Urla ve Çeşme dönüşüm projelerinde en sık uygulanan 6 amiral ürün.",
+    "featuredProductIds": [
+      "bianca-stella-saf-akrilik",
+      "bianca-liquid-diamond-parlak",
+      "bianca-maximo-sivi-cam-parlak",
+      "bianca-stella-mermer-efekt-spreyi",
+      "bianca-panel-kapi-boyasi",
+      "bianca-boypen-pvc"
+    ],
+    "catalogCtaTitle": "Bianca Stella'nın 19 ürününü katalogda inceleyin",
+    "catalogCtaSub": "Saf akrilik dönüşüm boyaları, Liquid Diamond sıvı elmas, Maximo 2K sıvı cam, Panelca kapı, Boypen PVC ve Vals iç cephe serisi.",
+    "showcase": {
+      "theme": {
+        "mosaicDarkBg": "#152A47",
+        "tileLight": "#F6F5F2",
+        "tileLightInk": "#132338",
+        "tileAccent": "#EAF2F8",
+        "tileAccentInk": "#132338",
+        "tileDeep": "#1E4D7B",
+        "tileDeepInk": "#FFFFFF",
+        "processBg": "#EAF2F8",
+        "processBarMid": "#2D81B1",
+        "processInk": "#132338",
+        "surfaceTint": "#F5F7FA",
+        "primary": "#193A68",
+        "primaryHover": "#122B4E",
+        "accent": "#2D81B1",
+        "ink": "#132338",
+        "inkMuted": "#4C5E75",
+        "deepBg": "#152A47",
+        "scrimRgb": "18, 35, 58"
+      },
+      "heroTone": "dark",
+      "floatCtaLabel": "Fiyat & Stok Sor",
+      "heroWordmark": "BİANCA STELLA",
+      "heroTagline": "KIRMADAN YÜZEY DÖNÜŞÜMÜ / İZMİR YETKİLİ BAYİ",
+      "manifestoEyebrow": "BİANCA STELLA NEDİR?",
+      "manifestoTitle": "KIRMADAN, ASTAR İSTEMEDEN DÖNÜŞÜM",
+      "manifestoParagraphs": [
+        "Bianca Stella, seramik, fayans, lake mutfak dolabı, cam, metal ve laminat gibi zorlu yüzeylere astar ve zımpara gerektirmeden tutunan su bazlı saf akrilik dönüşüm boyasıdır. EN 71-3 sertifikalı kokusuz formülüyle ev içinde yaşam devam ederken mutfak ve banyoları moloz çıkarmadan yeniler.",
+        "Pervan Yapı Balçova ve Urla mağazalarında resmi Bianca Stella renk kartelasını yerinde inceleyebilir, yüzeyinize göre Liquid Diamond sıvı elmas veya Maximo 2K sıvı cam koruyucuyla birlikte eksiksiz set olarak aynı gün teslim alabilirsiniz."
+      ],
+      "mosaic": {
+        "darkTitle": "Kırmadan mutfak dönüşüm stüdyosu",
+        "darkImageAlt": "Bianca Stella önce ve sonra mutfak dolabı dönüşümü ile resmi renk kartelası seçici",
+        "physics": "stella",
+        "colorDataFile": "data/bianca-stella-colors.json",
+        "tiles": [
+          {
+            "tone": "light",
+            "title": "EN 71-3 gıda ve oyuncak güvenliği",
+            "body": "Kokusuz, su bazlı saf akrilik formülü mutfak tezgahı, çocuk odası mobilyası ve kapalı banyolarda rahatsız edici solvent kokusu olmadan güvenle uygulanır."
+          },
+          {
+            "tone": "ice",
+            "title": "Astar ve zımpara gerektirmeyen tutunma",
+            "body": "Sırlı fayans, parlak lake dolap, cam, metal ve PVC yüzeylere özel yağ temizliği sonrasında doğrudan kilitlenir; soyulma ve kabarma yapmaz."
+          },
+          {
+            "tone": "slate",
+            "title": "Liquid Diamond ve Maximo kalkanı",
+            "body": "Açık ve beyaz tonlarda sararmayan su bazlı Liquid Diamond, yoğun ıslak zemin ve duş fayanslarında ise solvent bazlı 2K Maximo Sıvı Cam zırhı önerilir."
+          }
+        ]
+      },
+      "splits": [
+        {
+          "title": "Dönüşüm & Efekt Boyaları",
+          "formula": "Saf Akrilik, Mat Seri, Ahşap Efekt, Metalik ve Mermer Spreyi",
+          "ctaLabel": "Dönüşüm Boyaları",
+          "href": "/katalog/bianca-stella#biancaTransform",
+          "image": "assets/dk-bianca-sys-mutfak.jpg",
+          "imageAlt": "Bianca Stella ile boyanmış mat taş rengi mutfak dolapları ve adaçayı seramik duvar"
+        },
+        {
+          "title": "Sıvı Elmas & Sıvı Cam",
+          "formula": "Su bazlı sararmaz Liquid Diamond ve 2K Maximo koruyucu kalkan",
+          "ctaLabel": "Koruyucu Sistemler",
+          "href": "/katalog/bianca-stella#biancaProtection",
+          "image": "assets/dk-bianca-sys-banyo.jpg",
+          "imageAlt": "Bianca koruyucu sıvı cam kaplamalı mat grej seramik duvarlı modern Ege banyosu"
+        }
+      ],
+      "whyEyebrow": "NEDEN BİANCA STELLA?",
+      "whyLabels": {
+        "advantages": "HANGİ SORUNLARI ÇÖZER?",
+        "options": "ÜRÜN GRUPLARI",
+        "surfaceGuide": "DOĞRU KORUYUCU NASIL SEÇİLİR?"
+      },
+      "whyAdvantages": [
+        {
+          "title": "Tadilat Molozu Olmadan Mutfak ve Banyo Yenileme",
+          "desc": "Mevcut fayansları kırmadan ve dolap kapaklarını sökmeden hafta sonu içinde bambaşka bir renk ve mat saten dokuya geçiş sağlar."
+        },
+        {
+          "title": "Zımpara ve Astar Katını Ortadan Kaldırır",
+          "desc": "Çapraz bağlı saf akrilik kopolimer teknolojisi sayesinde cam, sırlı seramik ve pürüzsüz laminat yüzeylere doğrudan tutunur."
+        },
+        {
+          "title": "Su, Deterjan ve Darbeye Karşı Çift Bileşenli Zırh",
+          "desc": "Boyama sonrasında uygulanan Liquid Diamond veya Maximo 2K Sıvı Cam katmanı, tezgah ve duş içi yüzeyleri temizlik kimyasallarına ve çizilmelere kapatır."
+        },
+        {
+          "title": "PVC Doğrama ve Panel Kapılar İçin Özel Seriler",
+          "desc": "Sararmış beyaz PVC pencereler Bianca Boypen ile antrasit veya ahşap tonlara, çizilmiş Amerikan kapılar Bianca Panelca ile fabrika bitişine kavuşur."
+        }
+      ],
+      "whySurfaceGuide": [
+        {
+          "title": "Beyaz ve Açık Tonlarda Liquid Diamond",
+          "desc": "Beyaz (0101), Antik Beyaz (1020) ve açık bej tonlu mutfak dolapları ile tezgahlarda sararma riski taşımayan su bazlı ve kokusuz Liquid Diamond (600 gr takım, 8 - 10 m²) kullanılmalıdır."
+        },
+        {
+          "title": "Duş İçi Fayans ve Yoğun Islak Hacimde Maximo 2K",
+          "desc": "Sürekli suya ve yoğun kullanıma maruz kalan banyo zemini ve duş duvarlarında 4 kat güçlü solvent bazlı Maximo 2K Sıvı Cam (0.5 kg takım, 4 - 6 m²) maksimum kimyasal direnç sağlar."
+        },
+        {
+          "title": "Silikon Sökümü ve Yağ Arındırma Şartı",
+          "desc": "Boya öncesi eski silikon kalıntıları Bianca Silfex ile sökülmeli, yüzey yağ ve kireçten tamamen arındırılıp kurulanmalıdır. Silikon üzerine hiçbir boya tutunmaz."
+        },
+        {
+          "title": "Doğru Rulo ve Kürlenme Takvimi",
+          "desc": "Rulo izi bırakmamak için yalnızca kadife vernik rulo ve ipek kestirme fırçası kullanın. Kat arası 2 - 3 saat bekleyin; koruyucu sonrası 2 gün su temasından kaçının, tam sertlik 7 günde tamamlanır."
+        }
+      ],
+      "appsEyebrow": "UYGULAMALAR",
+      "appsTitle": "Her yüzey için hazır reçeteler.",
+      "releasesEyebrow": "ÖNE ÇIKANLAR",
+      "releasesTitle": "Bianca Stella'nın 6 amiral ürünü",
+      "releases": [
+        {
+          "productId": "bianca-stella-saf-akrilik",
+          "tabRole": "Dönüşüm",
+          "tabLabel": "Stella Saf Akrilik",
+          "tdsSpec": "Tüm Yüzeyler / EN 71-3 Astarsız",
+          "sceneImage": "assets/dk-bianca-sys-mutfak.jpg",
+          "sceneAlt": "Bianca Stella Saf Akrilik ile yenilenmiş mutfak dolapları ve seramik duvar",
+          "sceneCaption": "Fayans, mutfak dolabı, cam, metal ve mobilyada astar gerektirmeden tutunan kokusuz su bazlı saf akrilik dönüşüm boyası."
+        },
+        {
+          "productId": "bianca-liquid-diamond-parlak",
+          "tabRole": "Sıvı Elmas",
+          "tabLabel": "Liquid Diamond",
+          "tdsSpec": "Su Bazlı 2K / Sararmaz Koruyucu",
+          "sceneImage": "assets/dk-bianca-sys-banyo.jpg",
+          "sceneAlt": "Liquid Diamond koruyucu ile mühürlenmiş saten banyo seramikleri",
+          "sceneCaption": "Su bazlı, kokusuz ve sararmayan çift bileşenli sıvı elmas koruyucu; 600 gr set ile tek katta 8 - 10 m² koruma."
+        },
+        {
+          "productId": "bianca-maximo-sivi-cam-parlak",
+          "tabRole": "Sıvı Cam",
+          "tabLabel": "Maximo 2K",
+          "tdsSpec": "Solvent Bazlı 2K / Ağır Islak Hacim",
+          "sceneImage": "assets/dk-bianca-sys-banyo.jpg",
+          "sceneAlt": "Maximo 2K Sıvı Cam ile su ve kimyasallara karşı korunan duş seramikleri",
+          "sceneCaption": "Sürekli su gören duşakabin, banyo zemini ve yoğun kullanımlı tezgahlar için 4 kat güçlü solvent bazlı 2K sıvı cam."
+        },
+        {
+          "productId": "bianca-stella-mermer-efekt-spreyi",
+          "tabRole": "Efekt",
+          "tabLabel": "Mermer Spreyi",
+          "tdsSpec": "Tezgah & Mobilya / 5 Damar Rengi",
+          "sceneImage": "assets/dk-bianca-sys-mobilya.jpg",
+          "sceneAlt": "Mermer efekt spreyi ve ahşap dokulu konsol mobilya dönüşümü",
+          "sceneCaption": "Boyanmış mutfak tezgahı, masa ve sehpalarda beyaz, siyah, altın, gümüş ve bakır doğal mermer damarları oluşturur."
+        },
+        {
+          "productId": "bianca-panel-kapi-boyasi",
+          "tabRole": "Kapı",
+          "tabLabel": "Bianca Panelca",
+          "tdsSpec": "Amerikan Kapı / 2.5 L ile 20 m²",
+          "sceneImage": "assets/dk-bianca-sys-kapi.jpg",
+          "sceneAlt": "Bianca Panelca ile yenilenmiş sıcak fildişi Amerikan panel kapı",
+          "sceneCaption": "Amerikan panel kapılar için geliştirilmiş, fırça ve rulo izi bırakmayan, sararmayan su bazlı yarı mat kapı boyası."
+        },
+        {
+          "productId": "bianca-boypen-pvc",
+          "tabRole": "PVC",
+          "tabLabel": "Bianca Boypen",
+          "tdsSpec": "PVC Pencere & Kapı / UV Dayanımlı",
+          "sceneImage": "assets/dk-bianca-sys-pvc.jpg",
+          "sceneAlt": "Bianca Boypen ile antrasit renge boyanmış Ege villası PVC pencere doğraması",
+          "sceneCaption": "Ege güneşine ve UV ışınlarına dirençli, eski beyaz PVC doğramaları antrasit veya yeni tonlara dönüştüren su bazlı boya."
+        }
+      ],
+      "dealerEyebrow": "YETKİLİ BAYİ",
+      "dealerTitle": "Balçova ve Urla mağazalarımız",
+      "faqEyebrow": "SIKÇA SORULANLAR",
+      "faqTitle": "Bianca Stella hakkında merak edilenler"
+    },
+    "proofStrip": [
+      {
+        "value": "EN 71-3",
+        "label": "Gıda & Oyuncak Güvenli"
+      },
+      {
+        "value": "10-12 m²/L",
+        "label": "Çift Kat Yüksek Verim"
+      },
+      {
+        "value": "39 Ton",
+        "label": "Resmi Stella Kartelası"
+      },
+      {
+        "value": "Balçova & Urla",
+        "label": "Aynı Gün Stoktan Teslim"
+      }
+    ],
+    "systems": [
+      {
+        "id": "mutfak-donusumu",
+        "tabLabel": "Mutfak Dolabı ve Tezgah",
+        "surfaceNote": "Lake, MDF, membran dolap kapakları ve seramik tezgah arası",
+        "deptTarget": "biancaTransform",
+        "defaultArea": 18,
+        "image": "assets/dk-bianca-sys-mutfak.jpg",
+        "imageAlt": "Bianca Stella Saf Akrilik ve Liquid Diamond ile yenilenmiş modern Ege mutfağı",
+        "desc": "Mutfak dolapları ve tezgah arası seramikleri kırmadan, astar veya zımpara yapmadan yenileyen, beyaz ve açık tonlarda sararmayan su bazlı dönüşüm sistemi.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "Ana Dönüşüm Boyası (2 Kat)",
+            "productId": "bianca-stella-saf-akrilik",
+            "note": "Yağdan arındırılmış kuru yüzeye katlar arası 2 - 3 saat bekleyerek 2 kat uygulanır",
+            "rateMin": 0.085,
+            "rateMax": 0.1,
+            "unit": "L"
+          },
+          {
+            "stepNum": "2",
+            "role": "Sararmaz Su Bazlı Koruyucu",
+            "productId": "bianca-liquid-diamond-parlak",
+            "note": "Tezgah ve dolap kapaklarında su, yağ ve deterjana karşı kokusuz 2K sıvı elmas kalkan (3:1 karışım)",
+            "rateMin": 0.06,
+            "rateMax": 0.075,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "3",
+            "role": "İz Bırakmayan Uygulama Rulosu",
+            "productId": "bianca-stella-kadife-rulo-seti",
+            "note": "Pürüzsüz yüzey bitişi için kısa tüylü kadife vernik rulo ve köşeler için ipek fırça",
+            "calcNote": "Boya ve koruyucu için 2 ayrı rulo önerilir"
+          },
+          {
+            "stepNum": "Alt",
+            "role": "Tam Mat Koruyucu Seçeneği",
+            "productId": "bianca-liquid-diamond-mat",
+            "note": "Parlama istenmeyen modern mat mutfak dolapları için mat su bazlı sıvı elmas",
+            "rateMin": 0.06,
+            "rateMax": 0.075,
+            "unit": "kg"
+          }
+        ]
+      },
+      {
+        "id": "banyo-fayans",
+        "tabLabel": "Banyo Fayansı ve Duşakabin",
+        "surfaceNote": "Duş içi duvar fayansı, banyo zemini, lavabo tezgahı",
+        "deptTarget": "biancaProtection",
+        "defaultArea": 20,
+        "image": "assets/dk-bianca-sys-banyo.jpg",
+        "imageAlt": "Bianca Stella ve Maximo 2K Sıvı Cam ile yenilenmiş su geçirimsiz Ege banyosu",
+        "desc": "Eski banyo fayanslarını ve duş içi ıslak yüzeyleri kırmadan yenileyen, eski silikonu söküp 2K Maximo Sıvı Cam ile suya tam kapatan banyo sistemi.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "Eski Silikon Temizliği",
+            "productId": "bianca-silfex-silikon-sokucu",
+            "note": "Duşakabin ve lavabo kenarlarındaki eski silikonları tamamen söker; boya tutunmasını garantiye alır",
+            "calcNote": "Metrajdan bağımsız 1 kutu yeterlidir"
+          },
+          {
+            "stepNum": "2",
+            "role": "Su Bazlı Dönüşüm Boyası (2 Kat)",
+            "productId": "bianca-stella-saf-akrilik",
+            "note": "Derz ve sırlı seramik yüzeylerde astar gerektirmeden 2 kat homojen kapatıcılık",
+            "rateMin": 0.085,
+            "rateMax": 0.1,
+            "unit": "L"
+          },
+          {
+            "stepNum": "3",
+            "role": "Ağır Islak Hacim Sıvı Cam Zırhı",
+            "productId": "bianca-maximo-sivi-cam-parlak",
+            "note": "Solvent bazlı 2K sıvı cam (2:1 karışım, 30 - 40 dk ömür); 2 gün su değmeden kürlenir",
+            "rateMin": 0.085,
+            "rateMax": 0.125,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "Alt",
+            "role": "İpeksi Mat Sıvı Cam Seçeneği",
+            "productId": "bianca-maximo-sivi-cam-mat",
+            "note": "Islak hacimlerde parlama yerine sakin saten bitiş isteyen banyolar için",
+            "rateMin": 0.085,
+            "rateMax": 0.125,
+            "unit": "kg"
+          }
+        ]
+      },
+      {
+        "id": "pvc-dograma",
+        "tabLabel": "PVC Kapı ve Pencere",
+        "surfaceNote": "Beyaz veya sararmış PVC pencere, balkon kapısı, panjur kutusu",
+        "deptTarget": "biancaArchitectural",
+        "defaultArea": 15,
+        "image": "assets/dk-bianca-sys-pvc.jpg",
+        "imageAlt": "Bianca Boypen PVC boyası ile antrasit renge dönüştürülmüş Ege villası penceresi",
+        "desc": "Güneşten sararmış veya rengini değiştirmek istediğiniz PVC pencereleri sökmeden UV dayanımlı fabrika bitişine kavuşturur.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "Cam ve Conta Koruması",
+            "productId": "bianca-stella-maskeleme-bandi",
+            "note": "Cam fitili ve duvar kenarlarında sızma yapmayan hassas kenar maskeleme",
+            "calcNote": "Her 3 pencere için ortalama 1 rulo"
+          },
+          {
+            "stepNum": "2",
+            "role": "UV Dayanımlı PVC Doğrama Boyası",
+            "productId": "bianca-boypen-pvc",
+            "note": "Yüksek örtücülüklü, sararmayan ve çatlamayan su bazlı özel PVC boyası (2 kat)",
+            "rateMin": 0.12,
+            "rateMax": 0.14,
+            "unit": "L"
+          },
+          {
+            "stepNum": "3",
+            "role": "Profil Köşe Kestirme Fırçası",
+            "productId": "bianca-stella-ipek-kestirme-fircasi",
+            "note": "Dar PVC çıta ve köşe kanallarında fırça izi bırakmayan saf ipek kıl yapı",
+            "calcNote": "15 mm ve 40 mm set önerilir"
+          }
+        ]
+      },
+      {
+        "id": "panel-kapi",
+        "tabLabel": "Amerikan Panel Kapı",
+        "surfaceNote": "Amerikan panel kapı, pervaz, kasa ve süpürgelikler",
+        "deptTarget": "biancaArchitectural",
+        "defaultArea": 20,
+        "image": "assets/dk-bianca-sys-kapi.jpg",
+        "imageAlt": "Bianca Panelca ile sıcak fildişi renge boyanmış Amerikan panel kapı ve kasa",
+        "desc": "Sararmış veya darbe almış Amerikan panel kapıları ve pervazları koku yapmadan, pürüzsüz yarı mat yüzeyle yeniler.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "Menteşe ve Duvar Maskeleme",
+            "productId": "bianca-stella-maskeleme-bandi",
+            "note": "Kasa birleşimleri ve kapı kolu çevresinde keskin boya sınırı",
+            "calcNote": "5 kapı için ortalama 2 rulo"
+          },
+          {
+            "stepNum": "2",
+            "role": "Su Bazlı Panel Kapı Boyası",
+            "productId": "bianca-panel-kapi-boyasi",
+            "note": "2.5 L ambalaj ile yaklaşık 20 m² (ortalama 4 - 5 kapı çift yüz) örtücülük",
+            "rateMin": 0.11,
+            "rateMax": 0.13,
+            "unit": "L"
+          },
+          {
+            "stepNum": "3",
+            "role": "Pürüzsüz Yüzey Rulo ve Fırça",
+            "productId": "bianca-stella-kadife-rulo-seti",
+            "note": "Göbek çıtalarını fırçayla kestirip geniş panelleri kadife rulo ile tarayın",
+            "calcNote": "1 set 5 kapıya kadar yeterlidir"
+          }
+        ]
+      },
+      {
+        "id": "mermer-mobilya",
+        "tabLabel": "Mermer ve Ahşap Efekt Mobilya",
+        "surfaceNote": "Yemek masası, konsol, orta sehpa, TV ünitesi ve mermer tezgah efekti",
+        "deptTarget": "biancaTransform",
+        "defaultArea": 12,
+        "image": "assets/dk-bianca-sys-mobilya.jpg",
+        "imageAlt": "Bianca Stella ahşap efektli konsol ve mermer efektli üst tabla",
+        "desc": "Eski mobilya ve tezgah yüzeylerinde gerçek ahşap damarı veya doğal mermer efekti oluşturup Liquid Diamond ile çizilmelere karşı korur.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "Zemin veya Ahşap Efekt Katmanı",
+            "productId": "bianca-stella-ahsap-desen",
+            "note": "Doğal meşe, ceviz, kestane tonlarında zemin boyası veya düz Stella Saf Akrilik baz",
+            "rateMin": 0.085,
+            "rateMax": 0.1,
+            "unit": "L"
+          },
+          {
+            "stepNum": "2",
+            "role": "Doğal Mermer Damar Efekti",
+            "productId": "bianca-stella-mermer-efekt-spreyi",
+            "note": "Masa ve tezgah üstlerinde beyaz, siyah, altın, gümüş veya bakır ince damar deseni",
+            "calcNote": "Ortalama 2 - 4 m² tezgah için 1 adet 200 ml sprey"
+          },
+          {
+            "stepNum": "3",
+            "role": "Çizilme ve Sıcaklık Koruması",
+            "productId": "bianca-liquid-diamond-parlak",
+            "note": "Masa ve konsol üstünde bardak izi ve çizilmeye karşı cam benzeri 2K koruma",
+            "rateMin": 0.06,
+            "rateMax": 0.075,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "Alt",
+            "role": "Metalik Vurgu Detayları",
+            "productId": "bianca-stella-metal-renkler",
+            "note": "Kulp, ayak ve çıta detaylarında altın, bakır, bronz veya gümüş metalik görünüm",
+            "calcNote": "Detay işler için 0.25 L yeterlidir"
+          }
+        ]
+      },
+      {
+        "id": "ic-cephe-duvar",
+        "tabLabel": "İç Cephe ve Antibakteriyel Duvar",
+        "surfaceNote": "Salon, çocuk odası, antre ve dekoratif sedef vurgu duvarları",
+        "deptTarget": "biancaArchitectural",
+        "defaultArea": 60,
+        "image": "assets/dk-bianca-sys-duvar.jpg",
+        "imageAlt": "Bianca Vals silikonlu iç cephe ve Madreperla sedef nişli aydınlık salon",
+        "desc": "Yüksek silinebilirlik sunan silikonlu Vals serisi, hijyenik çocuk odaları için antibakteriyel Salute ve dekoratif nişler için İtalyan sedef Madreperla.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "Silikonlu İpek Mat İç Cephe",
+            "productId": "bianca-vals-ipek-mat",
+            "note": "Tam silinebilir, 1. sınıf örtücülüklü, parfümlü su bazlı iç cephe boyası (2 kat)",
+            "rateMin": 0.11,
+            "rateMax": 0.14,
+            "unit": "L"
+          },
+          {
+            "stepNum": "Alt",
+            "role": "Antibakteriyel Yarı Mat Seçenek",
+            "productId": "bianca-salute-antibakteriyel",
+            "note": "Bebek, çocuk odası ve sağlık alanları için bakteri oluşumuna dirençli saf akrilik formül",
+            "rateMin": 0.11,
+            "rateMax": 0.14,
+            "unit": "L"
+          },
+          {
+            "stepNum": "Alt",
+            "role": "İnci Dokulu Dekoratif Sedef",
+            "productId": "bianca-artistico-sedef-boya",
+            "note": "TV arkası ve mimari nişlerde ışığa göre hareket eden İtalyan sedef efekt kaplaması",
+            "rateMin": 0.12,
+            "rateMax": 0.16,
+            "unit": "L"
+          }
+        ]
+      }
+    ],
+    "departments": [
+      {
+        "id": "biancaTransform",
+        "title": "Dönüşüm ve Efekt Boyaları",
+        "subtitle": "Astar gerektirmeyen su bazlı saf akrilik, mat seri, ahşap, metalik ve mermer efekt serisi"
+      },
+      {
+        "id": "biancaProtection",
+        "title": "Sıvı Elmas ve Sıvı Cam Koruyucular",
+        "subtitle": "Sararmayan su bazlı Liquid Diamond ve ağır ıslak hacimlere özel 2K Maximo Sıvı Cam"
+      },
+      {
+        "id": "biancaArchitectural",
+        "title": "Kapı, PVC ve Mimari Boyalar",
+        "subtitle": "Panelca kapı boyası, Boypen PVC boyası, Vals silikonlu iç cephe, Salute ve Madreperla"
+      },
+      {
+        "id": "biancaTools",
+        "title": "Hazırlık ve Uygulama Ekipmanları",
+        "subtitle": "Silfex silikon sökücü, kadife vernik rulo, saf ipek kestirme fırçası ve maskeleme bandı"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Bianca Stella öncesi zımpara veya astar gerekir mi?",
+        "a": "Hayır. Bianca Stella saf akrilik formülü sayesinde fayans, lake mutfak dolabı, cam, metal ve laminat yüzeylere astar ve zımpara gerektirmeden doğrudan tutunur. Uygulama öncesi yüzeyin yağ, kireç ve eski silikondan tamamen arındırılıp kurulanması yeterlidir."
+      },
+      {
+        "q": "Beyaz mutfak dolabında sararma olmaması için Maximo mu Liquid Diamond mı kullanmalıyım?",
+        "a": "Beyaz (0101), Antik Beyaz (1020) ve tüm açık renk mutfak dolapları ile tezgahlarda su bazlı, kokusuz ve sararma yapmayan Bianca Liquid Diamond (Sıvı Elmas) kullanılmalıdır. Solvent bazlı Maximo 2K Sıvı Cam ise sürekli suya maruz kalan duşakabin ve banyo zeminleri için uygundur."
+      },
+      {
+        "q": "1 litre Bianca Stella kaç m² mutfak dolabı veya fayans boyar?",
+        "a": "Bianca Stella 1 litre ambalaj ile yüzeyin emiciliğine ve renk geçişine bağlı olarak çift katta 10 - 12 m² alan boyar. Standart orta boy bir mutfak dolabının dış kapak ve gövdeleri için genellikle 1 litre Stella ve 1 takım 600 gr Liquid Diamond yeterlidir."
+      },
+      {
+        "q": "Banyo fayansı boyandıktan kaç gün sonra su ile temas edebilir?",
+        "a": "Katlar arası 2 - 3 saat beklenir. Son koruyucu (Maximo 2K veya Liquid Diamond) uygulandıktan sonra yüzey 1 gün hiç kullanılmamalı, banyo gibi suya maruz kalan alanlar 2 gün su ile temas ettirilmemelidir. Tam mekanik ve kimyasal sertlik 7 günde tamamlanır."
+      },
+      {
+        "q": "İzmir Balçova ve Urla mağazalarınızda Bianca Stella renk kartelası ve stok var mı?",
+        "a": "Evet. Pervan Yapı Balçova ve Urla mağazalarımızda fiziksel Bianca Stella renk kartelasını inceleyebilir; Saf Akrilik, Liquid Diamond, Maximo 2K, Silfex ve kadife rulo ekipmanlarını stoktan aynı gün teslim alabilirsiniz."
+      },
+      {
+        "q": "Sararmış beyaz PVC pencereler ve Amerikan panel kapılar boyanabilir mi?",
+        "a": "Evet. PVC doğramalar için UV dayanımlı ve esnek Bianca Boypen PVC Boyası, Amerikan panel kapılar için ise fırça izi bırakmayan Bianca Panelca Su Bazlı Kapı Boyası stoklarımızda hazır bulunur."
+      }
+    ]
+  },
+  "products": [
+    {
+      "id": "bianca-stella-saf-akrilik",
+      "name": "Bianca Stella Saf Akrilik Dönüşüm Boyası",
+      "deptId": "biancaTransform",
+      "categoryLabel": "Dönüşüm ve Efekt Boyaları",
+      "badge": "EN 71-3 Astarsız",
+      "tag": "Mutfak dolabı, fayans, seramik, cam, metal ve mobilya için su bazlı saf akrilik boya",
+      "image": "assets/bianca-official/stella-1-litre_2025-7.png",
+      "seoTitle": "Bianca Stella Saf Akrilik Dönüşüm Boyası | İzmir Bayi Pervan",
+      "seoDescription": "Astar ve zımpara istemeyen Bianca Stella Su Bazlı Saf Akrilik Boya. Fayans, mutfak dolabı, cam ve mobilya için 10 - 12 m²/L verim. Balçova ve Urla stoklarında.",
+      "summary": "Fayans, seramik, lake mutfak dolabı, tezgah, beyaz eşya, cam ve metal yüzeylere astar ve zımpara gerektirmeden kilitlenen, EN 71-3 sertifikalı kokusuz su bazlı saf akrilik dönüşüm boyası.",
+      "sizes": [
+        "0.25 L",
+        "0.50 L",
+        "1.00 L",
+        "2.50 L"
+      ],
+      "usageAreas": [
+        "Lake, MDF, membran ve ahşap mutfak dolapları",
+        "Banyo ve mutfak duvar fayansları ile tezgah araları",
+        "Mutfak tezgahları, mermer, seramik ve zeminler",
+        "Beyaz eşya, radyatör peteği, cam ve metal yüzeyler",
+        "Masa, konsol, dolap ve çocuk odası mobilyaları"
+      ],
+      "specs": {
+        "structure": "Su bazlı, çapraz bağlı saf akrilik kopolimer",
+        "packaging": "0.25 L, 0.50 L, 1.00 L ve 2.50 L ambalaj",
+        "consumption": "10 - 12 m²/L (çift kat uygulama)",
+        "coverage": "1 L ile 10 - 12 m² (çift kat)",
+        "color": "39 standart kartela tonu ve Colorate Mix seçenekleri",
+        "curing": "Kat arası 2 - 3 saat, dokunma 2 saat, tam sertlik 7 gün",
+        "standard": "TS EN 71-3 oyuncak ve gıda güvenliği, su bazlı kokusuz",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "Boyama öncesi yüzey yağ, kir ve kireçten tamamen arındırılıp kurulanmalıdır; eski silikonlar Silfex ile sökülmelidir.",
+        "İnceltilmeden homojen karıştırılır; köşeler ipek fırçayla kestirilip kadife vernik rulo ile 2 ince kat uygulanır.",
+        "Sürekli su ve sürtünmeye maruz kalan tezgah ve banyo alanlarında Liquid Diamond veya Maximo 2K ile mühürlenmelidir."
+      ],
+      "relatedIds": [
+        "bianca-liquid-diamond-parlak",
+        "bianca-maximo-sivi-cam-parlak",
+        "bianca-stella-kadife-rulo-seti",
+        "bianca-silfex-silikon-sokucu"
+      ]
+    },
+    {
+      "id": "bianca-stella-mat-seri",
+      "name": "Bianca Stella Mat Saf Akrilik Boya",
+      "deptId": "biancaTransform",
+      "categoryLabel": "Dönüşüm ve Efekt Boyaları",
+      "badge": "Kadife Mat Bitiş",
+      "tag": "Parlama yapmayan çağdaş mat dokulu su bazlı saf akrilik dönüşüm boyası",
+      "image": "assets/bianca-official/stella-2024.jpg",
+      "seoTitle": "Bianca Stella Mat Saf Akrilik Boya | İzmir Bayi Pervan",
+      "seoDescription": "Işık yansıtmayan modern mat bitişli Bianca Stella Mat Dönüşüm Boyası. Mutfak dolabı, kapı ve mobilyalarda astar gerektirmez. Balçova ve Urla stoklarında.",
+      "summary": "Modern mat mutfak dolapları, kapılar ve mobilya yenilemeleri için geliştirilen, ışık parlamasını kesen kadife mat yüzeyli ve astar gerektirmeyen su bazlı saf akrilik dönüşüm boyası.",
+      "sizes": [
+        "0.25 L",
+        "0.50 L",
+        "1.00 L"
+      ],
+      "usageAreas": [
+        "Modern tam mat mutfak ve banyo dolap kapakları",
+        "Ahşap ve lake salon mobilyaları ile yemek masaları",
+        "İç mekan kapıları, pervazlar ve ahşap merdiven korkulukları",
+        "Seramik, cam ve metal dekoratif yüzey dönüşümleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı mat saf akrilik kopolimer",
+        "packaging": "0.25 L, 0.50 L ve 1.00 L kutu",
+        "consumption": "10 - 12 m²/L (çift kat uygulama)",
+        "coverage": "1 L ile 10 - 12 m² (çift kat)",
+        "color": "Mat seri standart kartela renkleri",
+        "curing": "Kat arası 2 - 3 saat, tam kürlenme 7 gün",
+        "standard": "TS EN 71-3 sertifikalı, düşük VOC ve kokusuz",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "Mat görünümün bozulmaması için koruyucu katman gerekiyorsa Bianca Liquid Diamond Mat tercih edilmelidir.",
+        "İnceltmeden kadife vernik rulo ile ince ve eşit 2 kat uygulanır; fırça ve rulo izi bırakmaz."
+      ],
+      "relatedIds": [
+        "bianca-stella-saf-akrilik",
+        "bianca-liquid-diamond-mat",
+        "bianca-stella-kadife-rulo-seti"
+      ]
+    },
+    {
+      "id": "bianca-stella-ahsap-desen",
+      "name": "Bianca Stella Ahşap Efekt Renkleri",
+      "deptId": "biancaTransform",
+      "categoryLabel": "Dönüşüm ve Efekt Boyaları",
+      "badge": "7 Doğal Ahşap Ton",
+      "tag": "Meşe, ceviz, kestane ve eskitme tonlarıyla doğal ahşap görünümü veren dönüşüm boyası",
+      "image": "assets/bianca-official/stella_ahsap_025_2024.png",
+      "seoTitle": "Bianca Stella Ahşap Efekt Boyası | İzmir Bayi Pervan",
+      "seoDescription": "Meşe, Ceviz, Açık Ceviz, Kestane, Eskitme ve Pelesenk tonlarıyla Bianca Stella Ahşap Efekt Boyası. Kapı, dolap ve mobilyada doğal ahşap dokusu. Balçova ve Urla.",
+      "summary": "Çelik kapı, PVC pencere, eski laminat mobilya ve mutfak dolaplarına sıcak doğal ahşap görünümü kazandıran; Meşe, Ceviz, Açık Ceviz, Kestane, Eskitme, Pelesenk ve Gri seçenekli su bazlı efekt boyası.",
+      "sizes": [
+        "0.25 L",
+        "0.50 L",
+        "1.00 L"
+      ],
+      "usageAreas": [
+        "Çelik kapı ve Amerikan panel kapı ahşap görünüm yenileme",
+        "Mutfak dolapları, yemek masası ve konsol yüzeyleri",
+        "PVC pencere ve balkon kapısı doğrama çerçeveleri",
+        "Ahşap görünümlü tezgah, raf ve duvar panelleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı ahşap efektli saf akrilik boya",
+        "packaging": "0.25 L, 0.50 L ve 1.00 L ambalaj",
+        "consumption": "10 - 12 m²/L (çift kat)",
+        "coverage": "0.25 L ile 2.5 - 3 m², 1 L ile 10 - 12 m²",
+        "color": "Meşe 0701, Ceviz 0702, Kestane 0703, Eskitme 0704, Açık Ceviz 0705, Pelesenk, Gri",
+        "curing": "Kat arası 2 - 3 saat, tam kürlenme 7 gün",
+        "standard": "TS EN 71-3 sertifikalı, su bazlı kokusuz",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "Doğal damar efekti için açık zemin katı kuruduktan sonra ikinci kat üzerinde tarama fırçası veya ahşap aparatı ile tek yönde doku çekilir.",
+        "Masa ve tezgah gibi temas yoğun yüzeylerde Liquid Diamond ile çizilme koruması tamamlanmalıdır."
+      ],
+      "relatedIds": [
+        "bianca-stella-saf-akrilik",
+        "bianca-liquid-diamond-mat",
+        "bianca-stella-ipek-kestirme-fircasi"
+      ]
+    },
+    {
+      "id": "bianca-stella-metal-renkler",
+      "name": "Bianca Stella Metalik Efekt Boyası",
+      "deptId": "biancaTransform",
+      "categoryLabel": "Dönüşüm ve Efekt Boyaları",
+      "badge": "8 Metalik Ton",
+      "tag": "Altın, gümüş, bronz, bakır, sedef ve metalik antrasit efektli saf akrilik boya",
+      "image": "assets/bianca-official/bianca-stella-metal-renkler-packshot.png",
+      "seoTitle": "Bianca Stella Metalik Efekt Boyası | İzmir Bayi Pervan",
+      "seoDescription": "Altın, Gümüş, Bronz, Bakır, Sedef ve Metalik Antrasit tonlarıyla Bianca Stella Metalik Efekt Boyası. Kulp, ayna, profil ve mobilya detayları için Balçova ve Urla'da.",
+      "summary": "Mobilya kulpları, ayna çerçeveleri, metal profiller, çıtalar ve vurgu yüzeylerinde zengin metalik parlaklık oluşturan, 8 resmi renk kodlu su bazlı saf akrilik efekt boyası.",
+      "sizes": [
+        "0.25 L",
+        "0.50 L",
+        "1.00 L"
+      ],
+      "usageAreas": [
+        "Mobilya kulpları, ayakları, ferforje ve metal profiller",
+        "Ayna, tablo çerçeveleri ve duvar çıtası vurguları",
+        "Dekoratif seramik objeler, saksılar ve aydınlatma gövdeleri",
+        "Kapı, konsol ve şömine çevresi metalik detay uygulamaları"
+      ],
+      "specs": {
+        "structure": "Metalik pigment takviyeli su bazlı saf akrilik",
+        "packaging": "0.25 L, 0.50 L ve 1.00 L ambalaj",
+        "consumption": "10 - 12 m²/L (çift kat)",
+        "coverage": "0.25 L ile 2.5 - 3 m²",
+        "color": "Sedef 0100, Metalik Antrasit 0200, Metalik Gümüş 0300, Altın 0600, Metalik Altın 0601, Gümüş 0700, Bronz 0810, Bakır 0900",
+        "curing": "Kat arası 2 - 3 saat, tam kürlenme 7 gün",
+        "standard": "Su bazlı, kokusuz, iç ve dış mekan detaylarına uygun",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "Metalik pigmentlerin dibe çökmesini engellemek için uygulama öncesi ve sırasında iyice karıştırılmalıdır.",
+        "Eşit ışıltı dağılımı için ince katlar halinde ipek kestirme fırçası veya kadife rulo ile aynı yönde taranarak uygulanır."
+      ],
+      "relatedIds": [
+        "bianca-stella-mermer-efekt-spreyi",
+        "bianca-stella-ipek-kestirme-fircasi",
+        "bianca-liquid-diamond-parlak"
+      ]
+    },
+    {
+      "id": "bianca-stella-mermer-efekt-spreyi",
+      "name": "Bianca Stella Mermer Efekt Spreyi",
+      "deptId": "biancaTransform",
+      "categoryLabel": "Dönüşüm ve Efekt Boyaları",
+      "badge": "5 Doğal Damar Rengi",
+      "tag": "Mutfak tezgahı, masa ve sehpalarda gerçek mermer damarı oluşturan özel efekt spreyi",
+      "image": "assets/bianca-official/bianca-stella-mermer-efekt-spreyi.png",
+      "seoTitle": "Bianca Stella Mermer Efekt Spreyi 200 ml | İzmir Bayi Pervan",
+      "seoDescription": "Beyaz, Siyah, Altın, Gümüş ve Bakır renkli Bianca Stella Mermer Efekt Spreyi. Mutfak tezgahı ve mobilyada doğal mermer damarları. Balçova ve Urla stoklarında.",
+      "summary": "Bianca Stella ile boyanmış mutfak tezgahları, yemek masaları, sehpalar ve dekoratif yüzeylerde saniyeler içinde doğal mermer damar dokusu oluşturan 5 renkli özel efekt spreyi.",
+      "sizes": [
+        "200 ml Beyaz / Siyah",
+        "200 ml Altın / Gümüş / Bakır"
+      ],
+      "usageAreas": [
+        "Boyanmış mutfak ve banyo tezgahlarına mermer damar efekti",
+        "Orta sehpa, yemek masası ve konsol üst tablaları",
+        "Seramik, cam, ahşap ve saksı dekoratif uygulamaları",
+        "Şömine çevresi ve vurgu panelleri"
+      ],
+      "specs": {
+        "structure": "İnce ağ desenli dekoratif mermer efekt spreyi",
+        "packaging": "200 ml basınçlı sprey kutu",
+        "consumption": "Damar yoğunluğuna göre 2 - 4 m² / kutu",
+        "coverage": "Ortalama bir mutfak tezgahı için 1 - 2 adet",
+        "color": "Beyaz, Siyah, Altın, Gümüş ve Bakır",
+        "curing": "Dokunma 15 - 20 dk, koruyucu öncesi 2 - 3 saat",
+        "standard": "İnce kontrollü püskürtme nozulu, Stella zeminlerle tam uyumlu",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "Kullanmadan önce kutuyu en az 1 - 2 dakika kuvvetlice çalkalayın ve önce bir karton üzerinde püskürtme mesafesini test edin.",
+        "Tezgah ve masa üzerinde kalıcı aşınma direnci için mermer efekti kuruduktan sonra Liquid Diamond veya Maximo 2K ile mühürlenmelidir."
+      ],
+      "relatedIds": [
+        "bianca-stella-saf-akrilik",
+        "bianca-liquid-diamond-parlak",
+        "bianca-maximo-sivi-cam-parlak"
+      ]
+    },
+    {
+      "id": "bianca-liquid-diamond-parlak",
+      "name": "Bianca Liquid Diamond Sıvı Elmas (Parlak)",
+      "deptId": "biancaProtection",
+      "categoryLabel": "Sıvı Elmas ve Sıvı Cam Koruyucular",
+      "badge": "Su Bazlı 2K Sararmaz",
+      "tag": "Beyaz ve açık tonlarda sararma yapmayan kokusuz su bazlı çift bileşenli sıvı elmas",
+      "image": "assets/bianca-official/bianca-liquid-diamond-sivi-emlas.png",
+      "seoTitle": "Bianca Liquid Diamond Sıvı Elmas Parlak | İzmir Bayi Pervan",
+      "seoDescription": "Su bazlı, kokusuz ve sararmayan 2K Bianca Liquid Diamond Parlak (600 gr). Beyaz mutfak dolabı, tezgah ve seramiklerde 8 - 10 m² koruma. Balçova ve Urla'da.",
+      "summary": "Bianca Stella boyama öncesinde zemin güçlendirici, sonrasında ise cam parlaklığında koruyucu olarak kullanılan; su bazlı, kokusuz ve beyaz yüzeylerde sararma yapmayan 2K sıvı elmas.",
+      "sizes": [
+        "600 gr Takım (A + B)",
+        "1.2 kg Çift Set"
+      ],
+      "usageAreas": [
+        "Beyaz ve açık renkli mutfak dolapları ile tezgah araları",
+        "Mutfak tezgahı, yemek masası ve yoğun temaslı mobilyalar",
+        "Banyo seramikleri, lavabo çevresi ve duşakabin panelleri",
+        "Zorlu yüzeylerde boya öncesi tutunma artırıcı alt katman"
+      ],
+      "specs": {
+        "structure": "Su bazlı çift bileşenli (2K) şeffaf sıvı elmas koruyucu",
+        "packaging": "600 gr (A+B) takım ambalaj",
+        "consumption": "Tek katta 8 - 10 m² / 600 gr takım",
+        "coverage": "600 gr set ile tek katta 8 - 10 m²",
+        "color": "Tam şeffaf parlak bitiş, sararmaz",
+        "curing": "3:1 karışım, karışım ömrü 4 - 6 saat, dokunma 1 saat, tam kür 24 saat",
+        "standard": "Su bazlı, kokusuz, yüksek kimyasal ve çizilme direnci",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "A (3 birim) ve B (1 birim) bileşenleri homojen karıştırılıp 3 - 4 dakika dinlendirilir; 4 - 6 saat içinde tüketilmelidir.",
+        "İnceltilmez; kadife vernik rulo ile bastırmadan tek yönde taranarak uygulanır, boya altı kullanımda Stella öncesi 24 saat beklenir."
+      ],
+      "relatedIds": [
+        "bianca-liquid-diamond-mat",
+        "bianca-stella-saf-akrilik",
+        "bianca-maximo-sivi-cam-parlak",
+        "bianca-stella-kadife-rulo-seti"
+      ]
+    },
+    {
+      "id": "bianca-liquid-diamond-mat",
+      "name": "Bianca Liquid Diamond Sıvı Elmas (Mat)",
+      "deptId": "biancaProtection",
+      "categoryLabel": "Sıvı Elmas ve Sıvı Cam Koruyucular",
+      "badge": "Mat & İpek Mat 2K",
+      "tag": "Mat boyalı dolap ve mobilyaların dokusunu koruyan sararmaz su bazlı 2K sıvı elmas",
+      "image": "assets/bianca-official/bianca-liquid-diamond-sivi-emlas.png",
+      "seoTitle": "Bianca Liquid Diamond Sıvı Elmas Mat | İzmir Bayi Pervan",
+      "seoDescription": "Mat ve İpek Mat seçenekli su bazlı Bianca Liquid Diamond (600 gr). Parlama yapmadan sararmaz çizilme ve su koruması; 8 - 10 m² verim. Balçova ve Urla'da.",
+      "summary": "Bianca Stella Mat veya Ahşap Efekt ile yenilenmiş yüzeylerin mat dokusunu bozmadan suya, deterjana ve çizilmelere karşı mühürleyen kokusuz, sararmaz su bazlı 2K sıvı elmas koruyucu.",
+      "sizes": [
+        "600 gr Mat Takım (A + B)",
+        "600 gr İpek Mat Takım (A + B)"
+      ],
+      "usageAreas": [
+        "Modern tam mat ve ipek mat mutfak dolap kapakları",
+        "Ahşap efektli konsol, yemek masası ve çalışma masaları",
+        "Doğal taş dokulu banyo duvarları ve tezgah araları",
+        "Açık renkli ve beyaz tüm dönüşüm yüzeyleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı çift bileşenli (2K) mat şeffaf sıvı elmas",
+        "packaging": "600 gr (A+B) takım ambalaj",
+        "consumption": "Tek katta 8 - 10 m² / 600 gr takım",
+        "coverage": "600 gr set ile tek katta 8 - 10 m²",
+        "color": "Tam şeffaf mat ve ipek mat bitiş, sararmaz",
+        "curing": "3:1 karışım, karışım ömrü 4 - 6 saat, kat arası 2 - 4 saat, son kuruma 24 saat",
+        "standard": "Su bazlı, kokusuz, UV ve leke dirençli",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "Matlık ajanının eşit dağılması için A bileşeni B ile birleştirilmeden önce kendi kutusunda iyice karıştırılmalıdır.",
+        "Hava kabarcığı bırakmamak için kadife rulo ile hafif baskıyla tek yönde tarama yapılmalıdır."
+      ],
+      "relatedIds": [
+        "bianca-liquid-diamond-parlak",
+        "bianca-stella-mat-seri",
+        "bianca-stella-ahsap-desen",
+        "bianca-stella-kadife-rulo-seti"
+      ]
+    },
+    {
+      "id": "bianca-maximo-sivi-cam-parlak",
+      "name": "Bianca Maximo 2K Sıvı Cam (Parlak)",
+      "deptId": "biancaProtection",
+      "categoryLabel": "Sıvı Elmas ve Sıvı Cam Koruyucular",
+      "badge": "4 Kat Güçlü 2K",
+      "tag": "Duşakabin, banyo zemini ve yoğun ıslak yüzeyler için solvent bazlı 2K parlak sıvı cam",
+      "image": "assets/bianca-official/bianca-maximo-sivi-cam-packshot.png",
+      "seoTitle": "Bianca Maximo 2K Sıvı Cam Parlak 0.5 kg | İzmir Bayi Pervan",
+      "seoDescription": "Ağır ıslak hacimler için solvent bazlı 2K Bianca Maximo Sıvı Cam Parlak (0.5 kg). Tek katta 4 - 6 m² maksimum su ve darbe zırhı. Balçova ve Urla stoklarında.",
+      "summary": "Sürekli suya, deterjana ve yoğun yaya trafiğine maruz kalan banyo zeminleri, duş içi fayanslar ve tezgahlar için geliştirilmiş, 4 kat güçlendirilmiş solvent bazlı çift bileşenli sıvı cam.",
+      "sizes": [
+        "0.50 kg Takım (A + B)",
+        "1.00 kg Çift Takım"
+      ],
+      "usageAreas": [
+        "Duşakabin içi duvar ve taban fayansları",
+        "Banyo, balkon ve antre seramik zemin dönüşümleri",
+        "Yoğun kullanılan mutfak tezgahları ve eviye çevreleri",
+        "Yüksek kimyasal ve darbe direnci istenen tüm Stella yüzeyleri"
+      ],
+      "specs": {
+        "structure": "Solvent bazlı çift bileşenli (2K) şeffaf sıvı cam",
+        "packaging": "0.50 kg (A+B) metal takım kutu",
+        "consumption": "Tek katta 4 - 6 m² / 0.50 kg takım",
+        "coverage": "0.50 kg set ile tek katta 4 - 6 m²",
+        "color": "Şeffaf cam parlaklığında bitiş",
+        "curing": "2:1 karışım, karışım ömrü 30 - 40 dk, 2 gün su değmez, tam direnç 7 gün",
+        "standard": "4 kat yüksek kimyasal, su ve mekanik darbe dayanımı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "A (2 birim) ve B (1 birim) bileşenleri karıştırıldıktan sonra en geç 30 - 40 dakika içinde inceltmeden tüketilmelidir.",
+        "Uygulama sırasında mekan iyi havalandırılmalı; yüzey 1 gün kullanılmamalı ve 2 gün su temasından korunmalıdır.",
+        "Bembeyaz dolap kapaklarında sararma riskine karşı su bazlı Liquid Diamond tercih edilmelidir."
+      ],
+      "relatedIds": [
+        "bianca-maximo-sivi-cam-mat",
+        "bianca-liquid-diamond-parlak",
+        "bianca-stella-saf-akrilik",
+        "bianca-silfex-silikon-sokucu"
+      ]
+    },
+    {
+      "id": "bianca-maximo-sivi-cam-mat",
+      "name": "Bianca Maximo 2K Sıvı Cam (İpek Mat)",
+      "deptId": "biancaProtection",
+      "categoryLabel": "Sıvı Elmas ve Sıvı Cam Koruyucular",
+      "badge": "İpek Mat 2K Zırh",
+      "tag": "Islak hacimlerde parlama yapmadan maksimum koruma sağlayan ipek mat 2K sıvı cam",
+      "image": "assets/bianca-official/bianca-maximo-solvent-bazli-sivi-elmas.png",
+      "seoTitle": "Bianca Maximo 2K Sıvı Cam İpek Mat | İzmir Bayi Pervan",
+      "seoDescription": "İpek mat saten bitişli solvent bazlı Bianca Maximo 2K Sıvı Cam (0.5 kg). Banyo zemini, duş fayansı ve tezgahlarda 4 - 6 m² koruma. Balçova ve Urla'da.",
+      "summary": "Duş içi fayanslarda, koyu tonlu banyo zeminlerinde ve mutfak tezgahlarında parlak cam yansıması yerine sakin saten bitiş sunan, solvent bazlı 2K yüksek dayanımlı sıvı cam koruyucu.",
+      "sizes": [
+        "0.50 kg Takım (A + B)",
+        "1.00 kg Çift Takım"
+      ],
+      "usageAreas": [
+        "Koyu ve orta tonlu banyo seramik zeminleri",
+        "Saten dokulu duş içi duvar fayansları",
+        "Mat görünüm istenen mutfak ve banyo tezgahları",
+        "Yoğun kullanılan masa ve ticari yüzeyler"
+      ],
+      "specs": {
+        "structure": "Solvent bazlı çift bileşenli (2K) ipek mat sıvı cam",
+        "packaging": "0.50 kg (A+B) metal takım kutu",
+        "consumption": "Tek katta 4 - 6 m² / 0.50 kg takım",
+        "coverage": "0.50 kg set ile tek katta 4 - 6 m²",
+        "color": "Şeffaf ipek mat (saten) bitiş",
+        "curing": "2:1 karışım, karışım ömrü 30 - 40 dk, 2 gün su değmez, tam sertlik 7 gün",
+        "standard": "4 kat güçlü kimyasal, su ve aşınma direnci",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "Karışım ömrü 30 - 40 dakika olduğundan yalnızca tek seferde uygulanacak alan kadar malzeme karıştırılmalıdır.",
+        "Tam kimyasal ve mekanik direnç 7 günde tamamlanır; ilk hafta aşındırıcı temizleyiciler kullanılmamalıdır."
+      ],
+      "relatedIds": [
+        "bianca-maximo-sivi-cam-parlak",
+        "bianca-liquid-diamond-mat",
+        "bianca-stella-saf-akrilik"
+      ]
+    },
+    {
+      "id": "bianca-panel-kapi-boyasi",
+      "name": "Bianca Panelca Panel Kapı Boyası",
+      "deptId": "biancaArchitectural",
+      "categoryLabel": "Kapı, PVC ve Mimari Boyalar",
+      "badge": "Su Bazlı Yarı Mat",
+      "tag": "Amerikan panel kapılar için sararmayan, tam silinebilir su bazlı kapı boyası",
+      "image": "assets/bianca-official/bianca-panelca-packshot.png",
+      "seoTitle": "Bianca Panelca Amerikan Panel Kapı Boyası | İzmir Bayi Pervan",
+      "seoDescription": "Amerikan panel kapılar için su bazlı, parfümlü ve sararmayan Bianca Panelca (2.5 L ile 20 m²). Kokusuz, fırça izi bırakmayan yarı mat bitiş. Balçova ve Urla'da.",
+      "summary": "Amerikan panel kapılar, kasalar ve pervazlar için özel formüle edilmiş; sararmayan, fırça izi bırakmayan, parfümlü ve tam silinebilir su bazlı yarı mat kapı boyası.",
+      "sizes": [
+        "0.75 L",
+        "2.50 L"
+      ],
+      "usageAreas": [
+        "Amerikan panel iç mekan oda kapıları",
+        "Kapı kasaları, pervazlar ve ahşap süpürgelikler",
+        "Boyalı MDF ve ahşap gömme dolap kapakları"
+      ],
+      "specs": {
+        "structure": "Su bazlı akrilik emülsiyon esaslı kapı boyası",
+        "packaging": "0.75 L ve 2.50 L kova",
+        "consumption": "2.5 L ile yaklaşık 20 m² (yüzeye bağlı)",
+        "coverage": "2.5 L ile 4 - 5 standart panel kapı (çift yüz)",
+        "color": "Beyaz ve seçkin kapı tonları, yarı mat bitiş",
+        "curing": "Dokunma 1 saat, kat arası 4 saat, tam kuruma 24 saat",
+        "standard": "Tam silinebilir, sararmaz, %10 su ile inceltilebilir, parfümlü",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "Temiz su ile hacimce en fazla %10 inceltilerek homojen karıştırılır; solvent tiner gerektirmez.",
+        "Göbek detaylarını ipek kestirme fırçasıyla geçip düz yüzeyleri kadife rulo ile tarayarak fabrika pürüzsüzlüğü elde edilir."
+      ],
+      "relatedIds": [
+        "bianca-boypen-pvc",
+        "bianca-stella-kadife-rulo-seti",
+        "bianca-stella-maskeleme-bandi"
+      ]
+    },
+    {
+      "id": "bianca-boypen-pvc",
+      "name": "Bianca Boypen PVC Doğrama Boyası",
+      "deptId": "biancaArchitectural",
+      "categoryLabel": "Kapı, PVC ve Mimari Boyalar",
+      "badge": "UV Dayanımlı PVC",
+      "tag": "PVC kapı ve pencereler için sararmayan, soyulmayan su bazlı PVC boyası",
+      "image": "assets/bianca-official/bianca-boypen-packshot.png",
+      "seoTitle": "Bianca Boypen PVC Pencere ve Kapı Boyası | İzmir Bayi Pervan",
+      "seoDescription": "PVC pencere ve kapı doğramaları için UV dayanımlı, sararmayan su bazlı Bianca Boypen (2.5 L ile 18 m²). Ege güneşine tam direnç; Balçova ve Urla stoklarında.",
+      "summary": "Güneşten sararmış beyaz PVC pencereleri ve balkon kapılarını sökmeden antrasit, beyaz veya yeni renklere dönüştüren; UV ışınlarına, yağmura ve genleşmeye dirençli su bazlı PVC boyası.",
+      "sizes": [
+        "0.75 L",
+        "2.50 L"
+      ],
+      "usageAreas": [
+        "PVC pencere doğramaları ve balkon kapıları",
+        "Panjur kutuları ve dış cephe PVC pervazları",
+        "Sert plastik ve PVC cephe kaplama profilleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı UV dayanımlı akrilik kopolimer PVC boyası",
+        "packaging": "0.75 L ve 2.50 L ambalaj",
+        "consumption": "2.5 L ile yaklaşık 18 m²",
+        "coverage": "2.5 L ambalaj ile 18 m² profil yüzeyi",
+        "color": "Beyaz, Antrasit ve kartela renkleri, parlak silinebilir",
+        "curing": "Dokunma 1 - 2 saat, kat arası 4 - 6 saat, tam kuruma 24 saat",
+        "standard": "UV ve sararmaya dayanıklı, %10 su ile inceltme, parfümlü",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "PVC yüzeyler uygulama öncesi toz, yağ ve silikon artıklarından temizlenmeli; cam fitilleri maskeleme bandıyla korunmalıdır.",
+        "Doğrudan öğle güneşi altında ısınmış doğramalara uygulanmamalı, sabah veya gölge saatler tercih edilmelidir."
+      ],
+      "relatedIds": [
+        "bianca-panel-kapi-boyasi",
+        "bianca-stella-maskeleme-bandi",
+        "bianca-stella-ipek-kestirme-fircasi"
+      ]
+    },
+    {
+      "id": "bianca-vals-ipek-mat",
+      "name": "Bianca Vals Silikonlu İpek Mat",
+      "deptId": "biancaArchitectural",
+      "categoryLabel": "Kapı, PVC ve Mimari Boyalar",
+      "badge": "1. Sınıf Örtücülük",
+      "tag": "Tam silinebilir, yıkanabilir, parfümlü silikonlu ipek mat iç cephe boyası",
+      "image": "assets/bianca-official/bianca-vals-ipek-mat-packshot.png",
+      "seoTitle": "Bianca Vals Silikonlu İpek Mat İç Cephe | İzmir Bayi Pervan",
+      "seoDescription": "Tam silinebilir ve yıkanabilir Bianca Vals Silikonlu İpek Mat iç cephe boyası (15 L ile 240 m² tek kat). Parfümlü 1. sınıf örtücülük; Balçova ve Urla'da.",
+      "summary": "Silikon katkılı formülüyle lekeleri tutmayan, tam silinebilir ve yıkanabilir dokuya sahip, 1. sınıf yüksek örtücülüklü ve parfümlü su bazlı ipek mat iç cephe duvar boyası.",
+      "sizes": [
+        "2.5 L",
+        "7.5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Salon, oturma odası ve yoğun kullanılan antre duvarları",
+        "Sık silinen çocuk odaları ve mutfak duvarları",
+        "Konut, ofis ve otel iç mekan yenileme projeleri"
+      ],
+      "specs": {
+        "structure": "Silikon katkılı su bazlı akrilik emülsiyon iç cephe boyası",
+        "packaging": "2.5 L, 7.5 L ve 15 L kova",
+        "consumption": "15 L ile tek katta 240 m² (çift katta 105 - 125 m²)",
+        "coverage": "15 L ile tek katta 240 m²",
+        "color": "Beyaz ve Bianca renk kartelası, ipek mat",
+        "curing": "Dokunma 30 - 60 dk, kat arası 4 saat, tam kuruma 24 saat",
+        "standard": "1. sınıf örtücülük, tam silinebilir, %20 su inceltme, parfümlü",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "Temiz su ile hacimce %15 - 20 oranında inceltilerek 2 kat uygulanır.",
+        "İlk kez boyanacak alçılı yüzeylerde uygun astar uygulaması boya sarfiyatını düşürür ve homojen matlık sağlar."
+      ],
+      "relatedIds": [
+        "bianca-vals-mat",
+        "bianca-salute-antibakteriyel",
+        "bianca-artistico-sedef-boya"
+      ]
+    },
+    {
+      "id": "bianca-vals-mat",
+      "name": "Bianca Vals Silikonlu Mat",
+      "deptId": "biancaArchitectural",
+      "categoryLabel": "Kapı, PVC ve Mimari Boyalar",
+      "badge": "Silikonlu Mat",
+      "tag": "Işık yansıtmayan, tam silinebilir ve yüksek örtücülüklü silikonlu mat iç cephe boyası",
+      "image": "assets/bianca-official/bianca-vals-mat-packshot.png",
+      "seoTitle": "Bianca Vals Silikonlu Mat İç Cephe Boyası | İzmir Bayi Pervan",
+      "seoDescription": "Silikonlu mat dokulu, tam silinebilir Bianca Vals Mat iç cephe boyası (15 L ile 240 m² tek kat). Parlama yapmaz, 1. sınıf örtücülük; Balçova ve Urla'da.",
+      "summary": "Geniş camlı ve yoğun gün ışığı alan Ege mekanlarında duvar kusurlarını gizleyen, ışık yansıması yapmayan mat dokulu, silikon katkılı tam silinebilir iç cephe duvar boyası.",
+      "sizes": [
+        "2.5 L",
+        "7.5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Yoğun güneş alan geniş salon ve yaşam alanları",
+        "Spot aydınlatmalı koridor ve yatak odaları",
+        "Sıva dalgalanmalarının gizlenmesi gereken tüm iç duvarlar"
+      ],
+      "specs": {
+        "structure": "Silikon katkılı mat su bazlı akrilik iç cephe boyası",
+        "packaging": "2.5 L, 7.5 L ve 15 L kova",
+        "consumption": "15 L ile tek katta 240 m² (çift katta 105 - 125 m²)",
+        "coverage": "15 L ile tek katta 240 m²",
+        "color": "Beyaz ve Bianca renk kartelası, tam mat",
+        "curing": "Dokunma 30 - 60 dk, kat arası 4 saat, tam kuruma 24 saat",
+        "standard": "1. sınıf örtücülük, tam silinebilir, %20 su inceltme, parfümlü",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "Temiz su ile %15 - 20 oranında inceltilip rulo ile tek yönde bitirilerek 2 kat uygulanır.",
+        "Nefes alan mat yapısı duvar nemini dışarı atarak kabarma riskini azaltır."
+      ],
+      "relatedIds": [
+        "bianca-vals-ipek-mat",
+        "bianca-salute-antibakteriyel",
+        "bianca-panel-kapi-boyasi"
+      ]
+    },
+    {
+      "id": "bianca-salute-antibakteriyel",
+      "name": "Bianca Salute Antibakteriyel Yarı Mat",
+      "deptId": "biancaArchitectural",
+      "categoryLabel": "Kapı, PVC ve Mimari Boyalar",
+      "badge": "Antibakteriyel",
+      "tag": "Bebek odası ve hijyenik mekanlar için antibakteriyel silikonlu saf akrilik iç cephe boyası",
+      "image": "assets/bianca-official/bianca-salute-antibakteriyel-packshot.png",
+      "seoTitle": "Bianca Salute Antibakteriyel İç Cephe Boyası | İzmir Pervan",
+      "seoDescription": "Bakteri oluşumuna dirençli, tam silinebilir Bianca Salute Antibakteriyel Yarı Mat Boya (15 L ile 240 m²). Bebek ve çocuk odaları için Balçova ve Urla'da.",
+      "summary": "Duvar yüzeyinde bakteri ve mikroorganizma üremesine karşı koruma sağlayan, minimum alerji riskli, tam silinebilir ve yıkanabilir silikon katkılı saf akrilik yarı mat iç cephe boyası.",
+      "sizes": [
+        "2.5 L",
+        "7.5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Bebek, çocuk odaları ve ev içi hassas yaşam alanları",
+        "Mutfak, kreş, klinik ve muayenehane duvarları",
+        "Yüksek hijyen ve sık temizlik gerektiren ticari mekanlar"
+      ],
+      "specs": {
+        "structure": "Antibakteriyel saf akrilik ve silikon katkılı iç cephe boyası",
+        "packaging": "2.5 L, 7.5 L ve 15 L kova",
+        "consumption": "15 L ile tek katta 240 m² (çift katta 105 - 125 m²)",
+        "coverage": "15 L ile tek katta 240 m²",
+        "color": "Beyaz ve açık pastel kartela tonları, yarı mat",
+        "curing": "Dokunma 1 saat, kat arası 4 saat, tam kuruma 24 saat",
+        "standard": "Antibakteriyel hijyen formülü, 1. sınıf örtücülük, parfümlü",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "Hacimce %15 - 20 temiz su ile inceltilerek 2 kat uygulanır; rahatsız edici koku bırakmaz.",
+        "Yarı mat pürüzsüz film yapısı sabunlu nemli bezle tekrar tekrar silinmeye dayanıklıdır."
+      ],
+      "relatedIds": [
+        "bianca-vals-ipek-mat",
+        "bianca-vals-mat",
+        "bianca-stella-saf-akrilik"
+      ]
+    },
+    {
+      "id": "bianca-artistico-sedef-boya",
+      "name": "Bianca Artistico Madreperla Sedef Boya",
+      "deptId": "biancaArchitectural",
+      "categoryLabel": "Kapı, PVC ve Mimari Boyalar",
+      "badge": "İnci Sedef Doku",
+      "tag": "Işık açısına göre parıldayan İtalyan inci dokulu dekoratif sedef duvar kaplaması",
+      "image": "assets/bianca-official/bianca-madreperla-sedef-packshot.png",
+      "seoTitle": "Bianca Artistico Madreperla Sedef Boya | İzmir Bayi Pervan",
+      "seoDescription": "İnci dokulu dekoratif Bianca Artistico Madreperla İtalyan Sedef Boya. TV ünitesi, salon nişleri ve antre vurgu duvarları için Balçova ve Urla stoklarında.",
+      "summary": "Mekan ışığına göre zarif inci ve sedef yansımaları oluşturan, su bazlı, silinebilir ve fırça veya mala ile özel doku verilebilen İtalyan efektli dekoratif iç cephe boyası.",
+      "sizes": [
+        "2.5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Salon TV ünitesi arkası ve mimari niş vurgu duvarları",
+        "Yatak başı duvarları, antre ve merdiven boşlukları",
+        "Butik otel, mağaza ve lobi dekoratif duvar uygulamaları"
+      ],
+      "specs": {
+        "structure": "Sedef efektli akrilik kopolimer dekoratif kaplama",
+        "packaging": "2.5 L ve 15 L kova",
+        "consumption": "6 - 8 m²/L (desen yoğunluğuna bağlı)",
+        "coverage": "2.5 L ile 15 - 20 m² dekoratif duvar",
+        "color": "İnci sedef baz ve dekoratif renklendirme seçenekleri",
+        "curing": "Kat arası 4 - 6 saat, tam kuruma 24 saat",
+        "standard": "Su bazlı, silinebilir, inci dokulu dekoratif bitiş",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "Sedef efektinin kusursuz görünmesi için alt duvar saten alçı ile pürüzsüz hazırlanmalı ve düz zemin boyası çekilmelidir.",
+        "Efekt fırçası veya plastik mala ile çapraz dairesel hareketlerle uygulanarak kişisel inci deseni oluşturulur."
+      ],
+      "relatedIds": [
+        "bianca-vals-ipek-mat",
+        "bianca-vals-mat",
+        "bianca-stella-metal-renkler"
+      ]
+    },
+    {
+      "id": "bianca-silfex-silikon-sokucu",
+      "name": "Bianca Silfex Çok Amaçlı Silikon Sökücü",
+      "deptId": "biancaTools",
+      "categoryLabel": "Hazırlık ve Uygulama Ekipmanları",
+      "badge": "Boya Öncesi Hazırlık",
+      "tag": "Banyo ve mutfaktaki sertleşmiş silikon, tutkal ve mastik kalıntılarını yüzey çizmeden söker",
+      "image": "assets/bianca-official/bianca-silfex-silikon-sokucu.png",
+      "seoTitle": "Bianca Silfex Silikon Sökücü 1 kg | İzmir Bayi Pervan",
+      "seoDescription": "Fayans, duşakabin ve mutfak tezgahındaki sertleşmiş silikonları yüzey çizmeden yumuşatan Bianca Silfex Çok Amaçlı Silikon Sökücü. Balçova ve Urla stoklarında.",
+      "summary": "Bianca Stella boyama öncesinde banyo ve mutfak birleşimlerindeki sertleşmiş silikon, poliüretan köpük ve yapıştırıcı kalıntılarını seramiği çizmeden yumuşatarak söken profesyonel temizleyici.",
+      "sizes": [
+        "250 gr",
+        "1 kg"
+      ],
+      "usageAreas": [
+        "Duşakabin, küvet ve lavabo kenarlarındaki eski silikonlar",
+        "Mutfak tezgahı ile seramik birleşimindeki mastik artıkları",
+        "Cam, fayans, mermer ve metal üzerindeki kurumuş yapıştırıcılar"
+      ],
+      "specs": {
+        "structure": "Jel kıvamlı çok amaçlı silikon ve mastik sökücü",
+        "packaging": "250 gr ve 1 kg metal ambalaj",
+        "consumption": "Derz kalınlığına göre 10 - 25 metre çizgisel hat",
+        "coverage": "Ortalama bir mutfak ve banyo hazırlığı için 1 kutu",
+        "color": "Şeffaf jel",
+        "curing": "Yüzeyde bekleme süresi 15 - 30 dakika",
+        "standard": "Seramik ve cam yüzeyi çizmeden yumuşatan formül",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "Önce kalın silikon tabakası maket bıçağı ile yüzeyden sıyrılır, kalan ince filme fırça ile Silfex sürülüp 15 - 30 dk beklenir.",
+        "Yumuşayan silikon plastik spatula ile kazınıp yüzey deterjanlı suyla tamamen arındırıldıktan sonra Stella boyamaya geçilir."
+      ],
+      "relatedIds": [
+        "bianca-stella-saf-akrilik",
+        "bianca-maximo-sivi-cam-parlak",
+        "bianca-stella-maskeleme-bandi"
+      ]
+    },
+    {
+      "id": "bianca-stella-kadife-rulo-seti",
+      "name": "Bianca Stella Kadife Vernik Rulo Seti",
+      "deptId": "biancaTools",
+      "categoryLabel": "Hazırlık ve Uygulama Ekipmanları",
+      "badge": "İz Bırakmaz",
+      "tag": "Bianca Stella boya ve Liquid Diamond için özel kısa tüylü kadife rulo ve fırça seti",
+      "image": "assets/bianca-official/bianca-kadife-rulo-packshot.png",
+      "seoTitle": "Bianca Stella Kadife Vernik Rulo Seti | İzmir Bayi Pervan",
+      "seoDescription": "Portakal kabuğu ve rulo izi bırakmayan Bianca Stella Kadife Vernik Rulo ve Fırça Seti. Mutfak dolabı ve fayans boyama için Balçova ve Urla stoklarında.",
+      "summary": "Bianca Stella Saf Akrilik, Liquid Diamond ve Maximo 2K uygulamalarında hava kabarcığı ve portakal kabuğu dokusu bırakmadan fabrika pürüzsüzlüğü sağlayan kadife vernik rulo ve fırça seti.",
+      "sizes": [
+        "10 cm Kadife Rulo + Sap",
+        "Rulo + 2 Adet İpek Fırça Seti"
+      ],
+      "usageAreas": [
+        "Mutfak ve banyo dolabı düz yüzey boyamaları",
+        "Seramik, fayans ve tezgah boyama uygulamaları",
+        "Liquid Diamond ve Maximo 2K şeffaf koruyucu uygulaması"
+      ],
+      "specs": {
+        "structure": "Yüksek yoğunluklu kısa tüy kadife vernik rulo",
+        "packaging": "10 cm rulo saplı tekli veya 2 fırçalı komple set",
+        "consumption": "Su bazlı boyada yıkanıp tekrar kullanılabilir",
+        "coverage": "10 cm dar rulo tüm dolap ve seramiklerde tam kontrol sağlar",
+        "color": "Kısa beyaz kadife tüy, ergonomik lacivert sap",
+        "curing": "Solvent bazlı Maximo sonrası rulo tek kullanımlıktır",
+        "standard": "Tüy dökmez, kabarcık bırakmaz",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "İlk kullanım öncesi rulo yüzeyindeki serbest tozları almak için maskeleme bandını rulo etrafında bir tur gezdirin.",
+        "Boya uygulaması ile Liquid Diamond / Maximo koruyucu uygulaması için mutlaka iki ayrı temiz rulo kullanın."
+      ],
+      "relatedIds": [
+        "bianca-stella-ipek-kestirme-fircasi",
+        "bianca-stella-saf-akrilik",
+        "bianca-liquid-diamond-parlak"
+      ]
+    },
+    {
+      "id": "bianca-stella-ipek-kestirme-fircasi",
+      "name": "Bianca Stella İpek Kestirme Fırçası",
+      "deptId": "biancaTools",
+      "categoryLabel": "Hazırlık ve Uygulama Ekipmanları",
+      "badge": "15 mm & 40 mm",
+      "tag": "Rulonun girmediği dolap göbekleri, derz köşeleri ve kenar kestirmeleri için ipek fırça",
+      "image": "assets/bianca-official/bianca-ipek-firca-packshot.png",
+      "seoTitle": "Bianca Stella İpek Kestirme Fırçası | İzmir Bayi Pervan",
+      "seoDescription": "Fırça izi bırakmayan sentetik ipek kıllı Bianca Stella Kestirme Fırçası (15 mm ve 40 mm). Dolap köşeleri, PVC çıtaları ve kapı göbekleri için Balçova ve Urla'da.",
+      "summary": "Kadife rulonun ulaşamadığı mutfak dolabı çıtaları, kapı panelleri, PVC pencere köşeleri ve tezgah birleşimlerinde kıl dökmeden pürüzsüz hat çeken Bianca Stella ipek kestirme fırçası.",
+      "sizes": [
+        "15 mm Detay Fırçası",
+        "40 mm Kestirme Fırçası"
+      ],
+      "usageAreas": [
+        "Mutfak dolabı ve Amerikan kapı çıta köşeleri",
+        "PVC doğrama ve pencere kanalları",
+        "Tezgah, batarya çevresi ve tavan kenar kestirmeleri"
+      ],
+      "specs": {
+        "structure": "İnce uçlu sentetik ipek kıl, paslanmaz yüksük",
+        "packaging": "15 mm ve 40 mm ayrı boyut seçenekleri",
+        "consumption": "Su bazlı boyalarda su ile kolayca yıkanır",
+        "coverage": "Keskin kenar ve çıta detaylarında sıfır fırça izi",
+        "color": "Lacivert ve beyaz ergonomik Bianca Stella sap",
+        "curing": "Uygulama sonrası kurumadan ılık suyla temizlenmelidir",
+        "standard": "Kıl dökmez, su ve solvent bazlı ürünlere uyumlu",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "Köşe kestirmelerini ipek fırça ile yaptıktan hemen sonra kenarları kadife rulo ile kaynaştırmak kat geçiş izini sıfırlar.",
+        "Uygulama aralarında fırçayı streç filme sarmak kurumasını önler."
+      ],
+      "relatedIds": [
+        "bianca-stella-kadife-rulo-seti",
+        "bianca-stella-maskeleme-bandi",
+        "bianca-boypen-pvc"
+      ]
+    },
+    {
+      "id": "bianca-stella-maskeleme-bandi",
+      "name": "Bianca Ekstra Maskeleme Bandı",
+      "deptId": "biancaTools",
+      "categoryLabel": "Hazırlık ve Uygulama Ekipmanları",
+      "badge": "İz Bırakmayan Bant",
+      "tag": "Boya taşmasını önleyen, sökerken alt boyayı kaldırmayan ekstra maskeleme bandı",
+      "image": "assets/bianca-official/bianca-maskeleme-bandi-packshot.png",
+      "seoTitle": "Bianca Ekstra Maskeleme Bandı | İzmir Bayi Pervan",
+      "seoDescription": "Mutfak, kapı ve PVC boyamada temiz kenar hattı sağlayan, iz bırakmayan Bianca Ekstra Maskeleme Bandı. Boya sızdırmaz yapışkan; Balçova ve Urla stoklarında.",
+      "summary": "Mutfak tezgahı, cam fitili, duvar birleşimleri ve kapı menteşelerinde boya taşmasını önleyen; söküldüğünde yapışkan izi bırakmadan keskin sınır oluşturan Bianca ekstra maskeleme bandı.",
+      "sizes": [
+        "24 mm x 40 m",
+        "36 mm x 40 m"
+      ],
+      "usageAreas": [
+        "Mutfak dolabı menteşe, tezgah ve duvar birleşimleri",
+        "PVC pencere cam fitilleri ve kapı pervaz sınırları",
+        "Çift renkli duvar, çıta ve dekoratif desen uygulamaları"
+      ],
+      "specs": {
+        "structure": "Sızdırmaz akrilik yapışkanlı ekstra maskeleme bandı",
+        "packaging": "24 mm ve 36 mm x 40 metre rulo",
+        "consumption": "Ortalama bir mutfak dönüşümü için 2 - 3 rulo",
+        "coverage": "40 metre kesintisiz rulo uzunluğu",
+        "color": "Doğal krem krep kağıt",
+        "curing": "Son kat boya henüz hafif nemliyken 45 derece açıyla sökülür",
+        "standard": "Yapışkan izi bırakmaz, alt boyayı kaldırmaz",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
+      },
+      "applicationNotes": [
+        "Bandı yapıştırdıktan sonra kenarını parmakla bastırarak boyanın alta sızmasını önleyin.",
+        "En keskin kenar çizgisi için son kat boya tam kemikleşmeden 15 - 20 dakika içinde bandı 45 derece açıyla yavaşça çıkarın."
+      ],
+      "relatedIds": [
+        "bianca-stella-kadife-rulo-seti",
+        "bianca-stella-ipek-kestirme-fircasi",
+        "bianca-boypen-pvc"
+      ]
+    }
+  ]
+}

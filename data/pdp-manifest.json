@@ -1,12 +1,14 @@
 {
-  "generatedCount": 123,
+  "generatedCount": 142,
   "catalogs": [
     "/katalog/isonem",
-    "/katalog/filli-boya"
+    "/katalog/filli-boya",
+    "/katalog/bianca-stella"
   ],
   "guides": [
     "/uygulama/isonem",
-    "/uygulama/filli-boya"
+    "/uygulama/filli-boya",
+    "/uygulama/bianca-stella"
   ],
   "slugs": {
     "isonem-sb": {
@@ -992,6 +994,158 @@
       "guidePage": "/uygulama/filli-boya",
       "canonical": "/urun/expert-profiller",
       "title": "Filli Boya Expert Fileli Köşe & Damlalık Profili | İzmir"
+    },
+    "bianca-stella-saf-akrilik": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-stella-saf-akrilik",
+      "title": "Bianca Stella Saf Akrilik Dönüşüm Boyası | İzmir Bayi Pervan"
+    },
+    "bianca-stella-mat-seri": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-stella-mat-seri",
+      "title": "Bianca Stella Mat Saf Akrilik Boya | İzmir Bayi Pervan"
+    },
+    "bianca-stella-ahsap-desen": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-stella-ahsap-desen",
+      "title": "Bianca Stella Ahşap Efekt Boyası | İzmir Bayi Pervan"
+    },
+    "bianca-stella-metal-renkler": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-stella-metal-renkler",
+      "title": "Bianca Stella Metalik Efekt Boyası | İzmir Bayi Pervan"
+    },
+    "bianca-stella-mermer-efekt-spreyi": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-stella-mermer-efekt-spreyi",
+      "title": "Bianca Stella Mermer Efekt Spreyi 200 ml | İzmir Bayi Pervan"
+    },
+    "bianca-liquid-diamond-parlak": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-liquid-diamond-parlak",
+      "title": "Bianca Liquid Diamond Sıvı Elmas Parlak | İzmir Bayi Pervan"
+    },
+    "bianca-liquid-diamond-mat": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-liquid-diamond-mat",
+      "title": "Bianca Liquid Diamond Sıvı Elmas Mat | İzmir Bayi Pervan"
+    },
+    "bianca-maximo-sivi-cam-parlak": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-maximo-sivi-cam-parlak",
+      "title": "Bianca Maximo 2K Sıvı Cam Parlak 0.5 kg | İzmir Bayi Pervan"
+    },
+    "bianca-maximo-sivi-cam-mat": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-maximo-sivi-cam-mat",
+      "title": "Bianca Maximo 2K Sıvı Cam İpek Mat | İzmir Bayi Pervan"
+    },
+    "bianca-panel-kapi-boyasi": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-panel-kapi-boyasi",
+      "title": "Bianca Panelca Amerikan Panel Kapı Boyası | İzmir Bayi Pervan"
+    },
+    "bianca-boypen-pvc": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-boypen-pvc",
+      "title": "Bianca Boypen PVC Pencere ve Kapı Boyası | İzmir Bayi Pervan"
+    },
+    "bianca-vals-ipek-mat": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-vals-ipek-mat",
+      "title": "Bianca Vals Silikonlu İpek Mat İç Cephe | İzmir Bayi Pervan"
+    },
+    "bianca-vals-mat": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-vals-mat",
+      "title": "Bianca Vals Silikonlu Mat İç Cephe Boyası | İzmir Bayi Pervan"
+    },
+    "bianca-salute-antibakteriyel": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-salute-antibakteriyel",
+      "title": "Bianca Salute Antibakteriyel İç Cephe Boyası | İzmir Pervan"
+    },
+    "bianca-artistico-sedef-boya": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-artistico-sedef-boya",
+      "title": "Bianca Artistico Madreperla Sedef Boya | İzmir Bayi Pervan"
+    },
+    "bianca-silfex-silikon-sokucu": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-silfex-silikon-sokucu",
+      "title": "Bianca Silfex Silikon Sökücü 1 kg | İzmir Bayi Pervan"
+    },
+    "bianca-stella-kadife-rulo-seti": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-stella-kadife-rulo-seti",
+      "title": "Bianca Stella Kadife Vernik Rulo Seti | İzmir Bayi Pervan"
+    },
+    "bianca-stella-ipek-kestirme-fircasi": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-stella-ipek-kestirme-fircasi",
+      "title": "Bianca Stella İpek Kestirme Fırçası | İzmir Bayi Pervan"
+    },
+    "bianca-stella-maskeleme-bandi": {
+      "brand": "Bianca Stella",
+      "brandPage": "/bianca-stella-boya",
+      "catalogPage": "/katalog/bianca-stella",
+      "guidePage": "/uygulama/bianca-stella",
+      "canonical": "/urun/bianca-stella-maskeleme-bandi",
+      "title": "Bianca Ekstra Maskeleme Bandı | İzmir Bayi Pervan"
     }
   }
 }

@@ -7,8 +7,20 @@ const LEGACY_SLUG_ALIASES = {
   "panel-kapi-boyasi": "panel-kapi",
   "filli-boya-yagli-boya-parlak": "filli-yagli-boya",
   "sentomaxx-antipas": "antipas",
-  "tiner": "filli-boya-sentetik-tiner"
+  "tiner": "filli-boya-sentetik-tiner",
+  "bianca-stella-beyaz-esya": "bianca-stella-saf-akrilik",
+  "bianca-stella-ozel-temizleyici": "bianca-silfex-silikon-sokucu",
+  "bianca-stella-akrilik-macun": "bianca-stella-saf-akrilik",
+  "bianca-stella-budak-damar-aparati": "bianca-stella-ahsap-desen",
+  "bianca-universal-donusum-astari": "bianca-liquid-diamond-parlak",
+  "bianca-profesyonel-tavan": "bianca-vals-mat",
+  "bianca-rutubetkes-boya": "/katalog/bianca-stella",
+  "bianca-stella-komple-donusum-seti": "/uygulama/bianca-stella"
 };
+
+function resolveAliasPath(aliasTarget) {
+  return aliasTarget.startsWith("/") ? aliasTarget : `/urun/${aliasTarget}`;
+}
 
 export function getCanonicalRedirect(url, headers) {
   let redirected = false;
@@ -35,10 +47,11 @@ export function getCanonicalRedirect(url, headers) {
   const pdpSlashMatch = pathname.match(/^\/urun\/([a-z0-9-]+)\/$/);
   const brandSubdirSlashMatch = pathname.match(/^\/(katalog|uygulama)\/([a-z0-9-]+)\/$/);
   const itemParam = target.searchParams.get("item") || target.searchParams.get("product") || target.searchParams.get("id");
-  const itemCanonical = itemParam ? (LEGACY_SLUG_ALIASES[itemParam] || itemParam) : null;
+  const itemAliasTarget = itemParam && LEGACY_SLUG_ALIASES[itemParam] ? LEGACY_SLUG_ALIASES[itemParam] : null;
+  const itemCanonical = itemAliasTarget && !itemAliasTarget.startsWith("/") ? itemAliasTarget : itemParam;
 
   if (pdpAliasMatch && LEGACY_SLUG_ALIASES[pdpAliasMatch[1]]) {
-    target.pathname = `/urun/${LEGACY_SLUG_ALIASES[pdpAliasMatch[1]]}`;
+    target.pathname = resolveAliasPath(LEGACY_SLUG_ALIASES[pdpAliasMatch[1]]);
     redirected = true;
   } else if (pdpHtmlMatch && pdpSlugs.has(pdpHtmlMatch[1])) {
     target.pathname = `/urun/${pdpHtmlMatch[1]}`;
@@ -48,6 +61,12 @@ export function getCanonicalRedirect(url, headers) {
     redirected = true;
   } else if (brandSubdirSlashMatch) {
     target.pathname = `/${brandSubdirSlashMatch[1]}/${brandSubdirSlashMatch[2]}`;
+    redirected = true;
+  } else if (itemAliasTarget && itemAliasTarget.startsWith("/")) {
+    target.pathname = itemAliasTarget;
+    target.searchParams.delete("item");
+    target.searchParams.delete("product");
+    target.searchParams.delete("id");
     redirected = true;
   } else if (itemCanonical && pdpSlugs.has(itemCanonical)) {
     target.pathname = `/urun/${itemCanonical}`;

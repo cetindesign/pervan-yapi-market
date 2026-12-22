@@ -150,3 +150,58 @@ test("23. Legacy duplicate Filli Boya ?item= params redirect in one hop to canon
     "https://pervanyapi.com/urun/filli-boya-sentetik-tiner"
   );
 });
+
+test("24. Bianca Stella active PDP, catalog, guide, and legacy ?item= redirect cleanly", () => {
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/urun/bianca-stella-saf-akrilik.html"),
+    "https://pervanyapi.com/urun/bianca-stella-saf-akrilik"
+  );
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/urun/bianca-boypen-pvc/"),
+    "https://pervanyapi.com/urun/bianca-boypen-pvc"
+  );
+  assert.equal(
+    getCanonicalRedirect("http://www.pervanyapi.com/bianca-stella-boya.html?item=bianca-liquid-diamond-parlak&utm_source=test"),
+    "https://pervanyapi.com/urun/bianca-liquid-diamond-parlak?utm_source=test"
+  );
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/katalog/bianca-stella/"),
+    "https://pervanyapi.com/katalog/bianca-stella"
+  );
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/uygulama/bianca-stella.html"),
+    "https://pervanyapi.com/uygulama/bianca-stella"
+  );
+});
+
+test("25. Retired Bianca Stella PDP paths redirect in one hop to canonical targets", () => {
+  const cases = [
+    ["https://pervanyapi.com/urun/bianca-stella-beyaz-esya", "https://pervanyapi.com/urun/bianca-stella-saf-akrilik"],
+    ["https://pervanyapi.com/urun/bianca-stella-ozel-temizleyici.html", "https://pervanyapi.com/urun/bianca-silfex-silikon-sokucu"],
+    ["https://pervanyapi.com/urun/bianca-stella-akrilik-macun/", "https://pervanyapi.com/urun/bianca-stella-saf-akrilik"],
+    ["https://pervanyapi.com/urun/bianca-stella-budak-damar-aparati.html", "https://pervanyapi.com/urun/bianca-stella-ahsap-desen"],
+    ["https://pervanyapi.com/urun/bianca-universal-donusum-astari", "https://pervanyapi.com/urun/bianca-liquid-diamond-parlak"],
+    ["https://pervanyapi.com/urun/bianca-profesyonel-tavan.html", "https://pervanyapi.com/urun/bianca-vals-mat"],
+    ["https://pervanyapi.com/urun/bianca-rutubetkes-boya.html", "https://pervanyapi.com/katalog/bianca-stella"],
+    ["https://pervanyapi.com/urun/bianca-stella-komple-donusum-seti", "https://pervanyapi.com/uygulama/bianca-stella"]
+  ];
+  for (const [input, expected] of cases) {
+    assert.equal(getCanonicalRedirect(input), expected);
+    assert.equal(getCanonicalRedirect(expected), null);
+  }
+});
+
+test("26. Retired Bianca Stella ?item= params redirect in one hop to canonical targets", () => {
+  assert.equal(
+    getCanonicalRedirect("http://www.pervanyapi.com/bianca-stella-boya.html?item=bianca-stella-komple-donusum-seti&utm_source=gsc"),
+    "https://pervanyapi.com/uygulama/bianca-stella?utm_source=gsc"
+  );
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/bianca-stella-boya?item=bianca-rutubetkes-boya"),
+    "https://pervanyapi.com/katalog/bianca-stella"
+  );
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/bianca-stella-boya?item=bianca-stella-beyaz-esya"),
+    "https://pervanyapi.com/urun/bianca-stella-saf-akrilik"
+  );
+});

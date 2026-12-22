@@ -10,7 +10,8 @@ const ROOT_DIR = path.resolve(__dirname, "..");
 // Active canonical PDP data sources (add new brands here in subsequent phases)
 const DATA_FILES = [
   "data/isonem-products.json",
-  "data/filli-boya-products.json"
+  "data/filli-boya-products.json",
+  "data/bianca-stella-products.json"
 ];
 
 function getSpecLabel(catalog, key, fallbackLabel) {
@@ -1199,7 +1200,7 @@ function renderBrandLandingHtml(catalog, productMap) {
     balcovaImgRel,
     urlaImgRel
   ];
-  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.darkImage) {
+  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.physics !== "stella" && sc.mosaic.darkImage) {
     requiredAssets.push(sc.mosaic.darkImage.replace(/^\/+/, ""));
   }
   if (sc.mosaic.physics === "renxmatik") {
@@ -1210,6 +1211,14 @@ function renderBrandLandingHtml(catalog, productMap) {
       "assets/renxmatik-room-cone.webp",
       "assets/renxmatik-room-fg.webp",
       "assets/renxmatik-room-lamp.webp"
+    );
+  }
+  if (sc.mosaic.physics === "stella") {
+    requiredAssets.push(
+      "assets/stella-kitchen-before.webp",
+      "assets/stella-kitchen-shadow.webp",
+      "assets/stella-kitchen-spec.webp",
+      "assets/stella-kitchen-fg.webp"
     );
   }
   if (sc.mosaic.colorDataFile) {
@@ -1562,7 +1571,9 @@ ${sheetPanelsHtml}
     : "";
   const mosaicIdAttr = mosaicPhysics === "renxmatik"
     ? ` id="renxmatik" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-rx-default="${escapeHtml((sc.mosaic.featuredColors && sc.mosaic.featuredColors[0] && sc.mosaic.featuredColors[0].slug) || "irmak-65")}"`
-    : "";
+    : (mosaicPhysics === "stella"
+      ? ` id="stella-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-st-default="verde-1040"`
+      : "");
   const mosaicImgRel = sc.mosaic.darkImage ? sc.mosaic.darkImage.replace(/^\/+/, "") : "";
   const mosaicImgW = sc.mosaic.darkImageWidth || 896;
   const mosaicImgH = sc.mosaic.darkImageHeight || 1200;
@@ -1687,6 +1698,95 @@ ${initTilesHtml}
     </div>
    </div>
    <script type="application/json" id="rxColorIndex">${colorIndexJson}</script>`;
+  } else if (mosaicPhysics === "stella") {
+    const rawColors = sc.mosaic.colorDataFile
+      ? JSON.parse(fs.readFileSync(path.join(ROOT_DIR, sc.mosaic.colorDataFile.replace(/^\/+/, "")), "utf8"))
+      : [];
+    const featList = rawColors.filter((c) => Boolean(c.featured));
+    const initColor = featList[0] || rawColors[0] || { slug: "verde-1040", code: "1040", name: "Verde", group: "duz", hex: "#5E7161", mood: "Ege adaçayı yeşili, mutfak dolabı imza tonu" };
+    const initCodeLabel = initColor.code && /^\d+$/.test(String(initColor.code)) ? `KOD ${initColor.code}` : String(initColor.code || "STELLA").toLocaleUpperCase("tr-TR");
+    const initWaMsg = `Merhaba, Bianca Stella ${initColor.name} (${initColor.code || ""}) rengi ile mutfak/yüzey dönüşüm seti için Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`;
+    const initWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(initWaMsg)}`;
+    const stSearchIcon = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>`;
+    const stPrevIcon = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>`;
+    const stNextIcon = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>`;
+    const stHandleIcon = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 3 12 9 6"/><polyline points="15 6 21 12 15 18"/></svg>`;
+    const initTilesHtml = featList
+      .map((fc, idx) => `      <button type="button" class="rx-tile${idx === 0 ? " is-active" : ""}" data-st-slug="${escapeHtml(fc.slug)}" title="${escapeHtml(fc.name)} (${escapeHtml(fc.code)})" aria-label="${escapeHtml(fc.name)} (Kod ${escapeHtml(fc.code)})" aria-pressed="${idx === 0 ? "true" : "false"}">
+       <span class="rx-tile-color" style="background-color:${escapeHtml(fc.hex)}" aria-hidden="true"><span class="rx-tile-pin"></span></span>
+       <span class="rx-tile-label">${escapeHtml(fc.name)}</span>
+      </button>`)
+      .join("\n");
+    const colorIndexJson = JSON.stringify(rawColors).replace(/<\/script>/gi, "<\\/script>");
+    mosaicDarkBodyHtml = `   <div class="rx-room st-room" data-st-room style="--st-split:44%">
+    <div class="rx-room-wall" aria-hidden="true"></div>
+    <img src="assets/stella-kitchen-shadow.webp?v=1" alt="" class="rx-room-shadow st-layer" width="1120" height="840" loading="lazy" decoding="async" aria-hidden="true" />
+    <img src="assets/stella-kitchen-spec.webp?v=1" alt="" class="rx-room-spec st-layer" width="1120" height="840" loading="lazy" decoding="async" aria-hidden="true" />
+    <img src="assets/stella-kitchen-fg.webp?v=1" alt="${escapeHtml(sc.mosaic.darkImageAlt)}" class="rx-room-fg st-layer" width="1120" height="840" loading="lazy" decoding="async" />
+    <img src="assets/stella-kitchen-before.webp?v=1" alt="" class="st-before-img st-layer" width="1120" height="840" loading="lazy" decoding="async" aria-hidden="true" />
+    <div class="st-split-rail" aria-hidden="true"></div>
+    <button type="button" class="st-split-handle" data-st-handle role="slider" aria-label="Önce ve Sonra karşılaştırma sürgüsü" aria-valuemin="0" aria-valuemax="100" aria-valuenow="44">${stHandleIcon}</button>
+    <div class="st-split-tags" aria-hidden="true">
+     <span class="st-split-tag st-split-tag--before" data-st-tag-before>Önce</span>
+     <span class="st-split-tag st-split-tag--after" data-st-tag-after>Sonra</span>
+    </div>
+    <div class="rx-room-bar">
+     <span class="rx-room-badge">STELLA DÖNÜŞÜM STÜDYOSU</span>
+     <div class="rx-light-switch" role="group" aria-label="Karşılaştırma görünümü">
+      <button type="button" class="rx-light-btn" data-st-view="before" aria-pressed="false"><span>Önce</span></button>
+      <button type="button" class="rx-light-btn is-active" data-st-view="split" aria-pressed="true"><span>Karşılaştır</span></button>
+      <button type="button" class="rx-light-btn" data-st-view="after" aria-pressed="false"><span>Sonra</span></button>
+     </div>
+    </div>
+   </div>
+
+   <div class="rx-deck">
+    <div class="rx-info-row">
+     <div class="rx-info-main">
+      <h2 class="rx-active-name" data-st-name>${escapeHtml(initColor.name)}</h2>
+      <p class="rx-active-mood" data-st-mood>${escapeHtml(initColor.mood || "")}</p>
+     </div>
+     <span class="rx-lrv-pill" data-st-code title="Resmi Bianca Stella renk kodu">${escapeHtml(initCodeLabel)}</span>
+    </div>
+
+    <div class="rx-controls">
+     <div class="rx-tabs-bar">
+      <div class="rx-tabs" role="tablist" aria-label="Bianca Stella kartela grubu">
+       <button type="button" class="rx-tab-btn is-active" role="tab" aria-selected="true" data-st-tab="featured">Öne Çıkan</button>
+       <button type="button" class="rx-tab-btn" role="tab" aria-selected="false" data-st-tab="duz">Düz</button>
+       <button type="button" class="rx-tab-btn" role="tab" aria-selected="false" data-st-tab="ahsap">Ahşap</button>
+       <button type="button" class="rx-tab-btn" role="tab" aria-selected="false" data-st-tab="metalik">Metalik</button>
+      </div>
+      <button type="button" class="rx-search-toggle" data-st-search-toggle aria-expanded="false" aria-controls="stSearchDrawer" aria-label="Bianca Stella kartelasında ara" title="39 tonda ara">${stSearchIcon}</button>
+     </div>
+
+     <div class="rx-search-drawer" id="stSearchDrawer" data-st-search-drawer>
+      <input type="search" class="rx-search-input" data-st-search placeholder="39 tonda ara (örn: Antik Beyaz, 1072, Verde, Ceviz)" aria-label="Bianca Stella renk kartelasında ara" autocomplete="off" spellcheck="false" />
+      <button type="button" class="rx-search-clear" data-st-clear aria-label="Aramayı temizle">&times;</button>
+     </div>
+
+     <div class="rx-strip-viewport" data-st-viewport>
+      <button type="button" class="rx-nav-btn rx-nav-prev" data-st-prev aria-label="Önceki renkler">${stPrevIcon}</button>
+      <div class="rx-wall is-featured" data-st-wall role="group" aria-label="Bianca Stella renk şeridi">
+${initTilesHtml}
+      </div>
+      <button type="button" class="rx-nav-btn rx-nav-next" data-st-next aria-label="Sonraki renkler">${stNextIcon}</button>
+     </div>
+
+     <p class="rx-empty" data-st-empty>Eşleşen renk bulunamadı. Balçova ve Urla mağazalarımızda Colorate Mix ile 2.000+ ton hazırlanabilir.</p>
+    </div>
+
+    <div class="rx-shortlist" data-st-shortlist aria-label="Kaydedilen Bianca Stella renkleri"></div>
+
+    <div class="rx-foot">
+     <div class="rx-action-row">
+      <button type="button" class="rx-pin-btn" data-st-pin aria-pressed="false">+ Rengi Kaydet</button>
+      <a href="${escapeHtml(initWaHref)}" class="rx-wa-btn" data-st-wa target="_blank" rel="noopener">${waIcon}<span data-st-wa-label>${escapeHtml(initColor.name)} (${escapeHtml(initColor.code)}) için dönüşüm seti sor &rarr;</span></a>
+     </div>
+     <p class="rx-foot-meta">Ekran tonları referanstır. Fiziksel Bianca Stella renk kartelasını Balçova ve Urla mağazalarımızda inceleyebilirsiniz.</p>
+    </div>
+   </div>
+   <script type="application/json" id="stColorIndex">${colorIndexJson}</script>`;
   } else {
     mosaicDarkBodyHtml = `   <h2 class="dk-mosaic-dark-title">${escapeHtml(sc.mosaic.darkTitle)}</h2>
    <div class="dk-mosaic-dark-media">
@@ -1729,7 +1829,7 @@ ${heroImgMobileRel
   ? `<link rel="preload" as="image" href="${escapeHtml(heroImgMobileRel)}" media="(max-width: 767px)" fetchpriority="high" />\n<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" media="(min-width: 768px)" fetchpriority="high" />`
   : `<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" fetchpriority="high" />`}
 ${heroLogoRel ? `<link rel="preload" as="image" href="${escapeHtml(heroLogoRel)}" fetchpriority="high" />\n` : ""}<link rel="stylesheet" href="css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.38.0" />
+<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.39.0" />
 
 <script type="application/ld+json">
 ${buildLandingJsonLd(catalog, featuredProducts)}
@@ -1939,7 +2039,7 @@ ${sheetDrawerHtml}
 ${renderFooter(catalog)}
 
 <script src="js/pervan.js?v=37.3.0" defer></script>
-<script src="js/pervan-brand-landing.js?v=20.6.0" defer></script>
+<script src="js/pervan-brand-landing.js?v=20.7.0" defer></script>
 </body>
 </html>
 `;
@@ -2035,7 +2135,7 @@ function renderBrandCatalogHtml(catalog) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.38.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.39.0" />
 
 <script type="application/ld+json">
 ${buildCatalogJsonLd(catalog)}
@@ -2123,7 +2223,7 @@ ${allCardsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.6.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.7.0" defer></script>
 </body>
 </html>
 `;
@@ -2454,7 +2554,7 @@ ${groupsHtml}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.38.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.39.0" />
 
 <script type="application/ld+json">
 ${buildGuideJsonLd(catalog, guideFaqs)}
@@ -2533,7 +2633,7 @@ ${guideFaqsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.6.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.7.0" defer></script>
 </body>
 </html>
 `;

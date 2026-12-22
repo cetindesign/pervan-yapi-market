@@ -2616,7 +2616,415 @@
     }
   }
 
+  /* Band 3 Mode C: Bianca Stella Kitchen Before/After + Official Color Studio */
+  function initStellaStudio() {
+    var stage = document.querySelector('.dk-mosaic-dark[data-dk-physics="stella"]');
+    if (!stage) return;
+
+    var indexEl = document.getElementById("stColorIndex");
+    var allColors = [];
+    if (indexEl) {
+      try {
+        allColors = JSON.parse(indexEl.textContent || "[]");
+      } catch (e) {
+        allColors = [];
+      }
+    }
+
+    var roomEl = stage.querySelector("[data-st-room]");
+    var handleEl = stage.querySelector("[data-st-handle]");
+    var tagBefore = stage.querySelector("[data-st-tag-before]");
+    var tagAfter = stage.querySelector("[data-st-tag-after]");
+    var viewBtns = Array.prototype.slice.call(stage.querySelectorAll("[data-st-view]"));
+    var tabBtns = Array.prototype.slice.call(stage.querySelectorAll("[data-st-tab]"));
+    var nameEl = stage.querySelector("[data-st-name]");
+    var moodEl = stage.querySelector("[data-st-mood]");
+    var codeEl = stage.querySelector("[data-st-code]");
+    var viewportEl = stage.querySelector("[data-st-viewport]");
+    var wallEl = stage.querySelector("[data-st-wall]");
+    var prevBtn = stage.querySelector("[data-st-prev]");
+    var nextBtn = stage.querySelector("[data-st-next]");
+    var emptyEl = stage.querySelector("[data-st-empty]");
+    var searchToggle = stage.querySelector("[data-st-search-toggle]");
+    var searchDrawer = stage.querySelector("[data-st-search-drawer]");
+    var searchInput = stage.querySelector("[data-st-search]");
+    var clearBtn = stage.querySelector("[data-st-clear]");
+    var shortlistEl = stage.querySelector("[data-st-shortlist]");
+    var pinBtn = stage.querySelector("[data-st-pin]");
+    var waBtn = stage.querySelector("[data-st-wa]");
+    var waLabelEl = stage.querySelector("[data-st-wa-label]");
+
+    var waPhone = stage.getAttribute("data-wa-phone") || "905323844497";
+    var activeSlug = stage.getAttribute("data-st-default") || "";
+    var activeTab = "featured";
+    var activeColorObj = null;
+    var shortlist = [];
+    var MAX_SHORTLIST = 3;
+    var splitPct = 44;
+    var pinCheckSvg = '<svg width="8" height="8" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 8.5 6.5 12 13 4.5"/></svg>';
+
+    function normalizeTr(str) {
+      return String(str || "")
+        .replace(/İ/g, "i").replace(/I/g, "i").replace(/ı/g, "i")
+        .replace(/Ğ/g, "g").replace(/ğ/g, "g")
+        .replace(/Ü/g, "u").replace(/ü/g, "u")
+        .replace(/Ş/g, "s").replace(/ş/g, "s")
+        .replace(/Ö/g, "o").replace(/ö/g, "o")
+        .replace(/Ç/g, "c").replace(/ç/g, "c")
+        .toLowerCase();
+    }
+
+    allColors.forEach(function (c) {
+      c._search = normalizeTr((c.name || "") + " " + (c.code || "") + " " + (c.group || "") + " " + (c.hex || ""));
+    });
+
+    function setSplit(pct) {
+      splitPct = Math.max(0, Math.min(100, Math.round(pct)));
+      if (roomEl) roomEl.style.setProperty("--st-split", splitPct + "%");
+      if (handleEl) handleEl.setAttribute("aria-valuenow", String(splitPct));
+      if (tagBefore) tagBefore.classList.toggle("is-hidden", splitPct < 14);
+      if (tagAfter) tagAfter.classList.toggle("is-hidden", splitPct > 86);
+      var mode = splitPct >= 92 ? "before" : (splitPct <= 8 ? "after" : "split");
+      viewBtns.forEach(function (b) {
+        var on = b.getAttribute("data-st-view") === mode;
+        b.classList.toggle("is-active", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+
+    if (roomEl) {
+      var dragging = false;
+      var updateFromClientX = function (clientX) {
+        var rect = roomEl.getBoundingClientRect();
+        if (!rect.width) return;
+        setSplit(((clientX - rect.left) / rect.width) * 100);
+      };
+
+      roomEl.addEventListener("pointerdown", function (e) {
+        if (e.target && e.target.closest && e.target.closest(".rx-room-bar")) return;
+        dragging = true;
+        roomEl.classList.add("is-dragging");
+        if (roomEl.setPointerCapture) {
+          try { roomEl.setPointerCapture(e.pointerId); } catch (err) {}
+        }
+        updateFromClientX(e.clientX);
+      });
+
+      roomEl.addEventListener("pointermove", function (e) {
+        if (!dragging) return;
+        updateFromClientX(e.clientX);
+      });
+
+      var endDrag = function (e) {
+        if (!dragging) return;
+        dragging = false;
+        roomEl.classList.remove("is-dragging");
+        if (roomEl.releasePointerCapture && e && typeof e.pointerId === "number") {
+          try { roomEl.releasePointerCapture(e.pointerId); } catch (err) {}
+        }
+      };
+      roomEl.addEventListener("pointerup", endDrag);
+      roomEl.addEventListener("pointercancel", endDrag);
+    }
+
+    if (handleEl) {
+      handleEl.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowLeft") { e.preventDefault(); setSplit(splitPct - 5); }
+        else if (e.key === "ArrowRight") { e.preventDefault(); setSplit(splitPct + 5); }
+        else if (e.key === "Home") { e.preventDefault(); setSplit(0); }
+        else if (e.key === "End") { e.preventDefault(); setSplit(100); }
+      });
+    }
+
+    viewBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var v = btn.getAttribute("data-st-view");
+        if (v === "before") setSplit(100);
+        else if (v === "after") setSplit(0);
+        else setSplit(44);
+      });
+    });
+
+    function formatCodeLabel(c) {
+      if (c && c.code && /^\d+$/.test(String(c.code))) return "KOD " + c.code;
+      return String((c && c.code) || "STELLA").toLocaleUpperCase("tr-TR");
+    }
+
+    function syncPinnedTiles() {
+      if (!wallEl) return;
+      var pinnedSet = {};
+      shortlist.forEach(function (item) { pinnedSet[item.slug] = true; });
+      wallEl.querySelectorAll(".rx-tile").forEach(function (tile) {
+        tile.classList.toggle("is-pinned", Boolean(pinnedSet[tile.getAttribute("data-st-slug")]));
+      });
+    }
+
+    function updateActions() {
+      if (!activeColorObj) return;
+      var isPinned = shortlist.some(function (x) { return x.slug === activeColorObj.slug; });
+      if (pinBtn) {
+        pinBtn.classList.toggle("is-pinned", isPinned);
+        pinBtn.setAttribute("aria-pressed", isPinned ? "true" : "false");
+        if (isPinned) pinBtn.textContent = "Kaydedildi (" + shortlist.length + "/" + MAX_SHORTLIST + ")";
+        else if (shortlist.length >= MAX_SHORTLIST) pinBtn.textContent = "Liste dolu (3/3)";
+        else pinBtn.textContent = "+ Rengi Kaydet";
+        pinBtn.disabled = !isPinned && shortlist.length >= MAX_SHORTLIST;
+      }
+
+      if (shortlistEl) {
+        shortlistEl.innerHTML = "";
+        shortlistEl.classList.toggle("has-items", shortlist.length > 0);
+        shortlist.forEach(function (item) {
+          var chip = document.createElement("div");
+          chip.className = "rx-chip";
+
+          var sw = document.createElement("span");
+          sw.className = "rx-chip-swatch";
+          sw.style.backgroundColor = item.hex;
+          if (item.swatchImage) {
+            sw.style.backgroundImage = "url('" + item.swatchImage + "')";
+            sw.style.backgroundSize = "cover";
+          }
+
+          var lbl = document.createElement("button");
+          lbl.type = "button";
+          lbl.className = "rx-chip-name";
+          lbl.textContent = item.name;
+          lbl.addEventListener("click", function () { selectColor(item); });
+
+          var rm = document.createElement("button");
+          rm.type = "button";
+          rm.className = "rx-chip-remove";
+          rm.setAttribute("aria-label", item.name + " rengini listeden çıkar");
+          rm.innerHTML = "&times;";
+          rm.addEventListener("click", function () {
+            shortlist = shortlist.filter(function (x) { return x.slug !== item.slug; });
+            updateActions();
+          });
+
+          chip.appendChild(sw);
+          chip.appendChild(lbl);
+          chip.appendChild(rm);
+          shortlistEl.appendChild(chip);
+        });
+      }
+
+      if (waBtn) {
+        var waMsg, waLabel;
+        if (shortlist.length >= 2) {
+          var toneList = shortlist.map(function (x) { return x.name + (x.code ? " (" + x.code + ")" : ""); }).join(", ");
+          waMsg = "Merhaba, Bianca Stella renk kartelasından seçtiğim " + shortlist.length + " ton (" + toneList + ") için dönüşüm seti ve Balçova / Urla güncel stok bilgisi almak istiyorum.";
+          waLabel = shortlist.length + " Stella rengi için set & stok sor \u2192";
+        } else {
+          var single = shortlist.length === 1 ? shortlist[0] : activeColorObj;
+          var codeSuffix = single.code ? " (" + single.code + ")" : "";
+          waMsg = "Merhaba, Bianca Stella " + single.name + codeSuffix + " rengi ile mutfak/yüzey dönüşüm seti için Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.";
+          waLabel = single.name + codeSuffix + " için dönüşüm seti sor \u2192";
+        }
+        waBtn.setAttribute("href", "https://wa.me/" + waPhone + "?text=" + encodeURIComponent(waMsg));
+        if (waLabelEl) waLabelEl.textContent = waLabel;
+      }
+      syncPinnedTiles();
+    }
+
+    function updateStripNav() {
+      if (!wallEl || !viewportEl) return;
+      var overflow = wallEl.scrollWidth - wallEl.clientWidth > 6;
+      viewportEl.classList.toggle("has-overflow", overflow);
+      if (prevBtn) prevBtn.disabled = !overflow || wallEl.scrollLeft <= 2;
+      if (nextBtn) nextBtn.disabled = !overflow || wallEl.scrollLeft >= wallEl.scrollWidth - wallEl.clientWidth - 2;
+    }
+
+    function selectColor(colorObj, opts) {
+      if (!colorObj) return;
+      activeColorObj = colorObj;
+      activeSlug = colorObj.slug;
+      stage.style.setProperty("--rx-wall", colorObj.hex);
+      if (splitPct >= 92) setSplit(44);
+      if (nameEl) nameEl.textContent = colorObj.name;
+      if (moodEl) moodEl.textContent = colorObj.mood || "";
+      if (codeEl) codeEl.textContent = formatCodeLabel(colorObj);
+
+      var activeTile = null;
+      if (wallEl) {
+        wallEl.querySelectorAll(".rx-tile").forEach(function (tile) {
+          var isAct = tile.getAttribute("data-st-slug") === colorObj.slug;
+          tile.classList.toggle("is-active", isAct);
+          tile.setAttribute("aria-pressed", isAct ? "true" : "false");
+          if (isAct) activeTile = tile;
+        });
+      }
+      if (activeTile && opts && opts.scrollIntoView && wallEl) {
+        var targetLeft = activeTile.offsetLeft - (wallEl.clientWidth / 2) + (activeTile.offsetWidth / 2);
+        wallEl.scrollTo({ left: Math.max(0, targetLeft), behavior: opts.instantScroll ? "auto" : "smooth" });
+      }
+      updateActions();
+    }
+
+    function getFilteredColors(query) {
+      var q = normalizeTr(String(query || "").trim());
+      if (q) {
+        return allColors.filter(function (c) { return c._search.indexOf(q) !== -1; });
+      }
+      if (activeTab === "featured") {
+        return allColors.filter(function (c) { return Boolean(c.featured); });
+      }
+      return allColors.filter(function (c) { return c.group === activeTab; });
+    }
+
+    function renderWall(query) {
+      if (!wallEl) return;
+      var q = String(query || "").trim();
+      var list = getFilteredColors(q);
+      var isFeaturedMode = !q && activeTab === "featured";
+      wallEl.classList.toggle("is-featured", isFeaturedMode);
+      wallEl.innerHTML = "";
+
+      if (emptyEl) emptyEl.classList.toggle("is-visible", list.length === 0);
+
+      var frag = document.createDocumentFragment();
+      list.forEach(function (c) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "rx-tile" + (c.slug === activeSlug ? " is-active" : "");
+        btn.setAttribute("data-st-slug", c.slug);
+        btn.setAttribute("title", c.name + (c.code ? " (" + c.code + ")" : ""));
+        btn.setAttribute("aria-label", c.name + (c.code ? " (" + c.code + ")" : ""));
+        btn.setAttribute("aria-pressed", c.slug === activeSlug ? "true" : "false");
+
+        var colorBox = document.createElement("span");
+        colorBox.className = "rx-tile-color" + (c.swatchImage ? " has-swatch" : "");
+        colorBox.style.backgroundColor = c.hex;
+        if (c.swatchImage) {
+          colorBox.style.backgroundImage = "url('" + c.swatchImage + "')";
+        }
+        colorBox.setAttribute("aria-hidden", "true");
+
+        var pinBadge = document.createElement("span");
+        pinBadge.className = "rx-tile-pin";
+        pinBadge.innerHTML = pinCheckSvg;
+        colorBox.appendChild(pinBadge);
+
+        var lbl = document.createElement("span");
+        lbl.className = "rx-tile-label";
+        lbl.textContent = c.name;
+
+        btn.appendChild(colorBox);
+        btn.appendChild(lbl);
+        btn.addEventListener("click", function () {
+          selectColor(c, { scrollIntoView: true });
+        });
+        frag.appendChild(btn);
+      });
+      wallEl.appendChild(frag);
+      syncPinnedTiles();
+      wallEl.scrollLeft = 0;
+      window.requestAnimationFrame(updateStripNav);
+    }
+
+    if (wallEl) {
+      wallEl.addEventListener("scroll", updateStripNav, { passive: true });
+      window.addEventListener("resize", updateStripNav, { passive: true });
+    }
+
+    if (prevBtn && wallEl) {
+      prevBtn.addEventListener("click", function () {
+        wallEl.scrollBy({ left: -Math.max(200, Math.round(wallEl.clientWidth * 0.72)), behavior: "smooth" });
+      });
+    }
+    if (nextBtn && wallEl) {
+      nextBtn.addEventListener("click", function () {
+        wallEl.scrollBy({ left: Math.max(200, Math.round(wallEl.clientWidth * 0.72)), behavior: "smooth" });
+      });
+    }
+
+    tabBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        activeTab = btn.getAttribute("data-st-tab") || "featured";
+        tabBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-selected", on ? "true" : "false");
+        });
+        if (searchInput && searchInput.value) {
+          searchInput.value = "";
+          if (clearBtn) clearBtn.classList.remove("is-visible");
+        }
+        renderWall("");
+        var list = getFilteredColors("");
+        if (!list.length) return;
+        var existing = list.find(function (c) { return c.slug === activeSlug; });
+        var target = existing || list[0];
+        selectColor(target, { scrollIntoView: activeTab !== "featured", instantScroll: true });
+      });
+    });
+
+    if (searchToggle && searchDrawer) {
+      searchToggle.addEventListener("click", function () {
+        var open = !searchDrawer.classList.contains("is-open");
+        searchDrawer.classList.toggle("is-open", open);
+        searchToggle.setAttribute("aria-expanded", open ? "true" : "false");
+        if (open && searchInput) searchInput.focus();
+        else if (!open && searchInput && searchInput.value) {
+          searchInput.value = "";
+          if (clearBtn) clearBtn.classList.remove("is-visible");
+          renderWall("");
+        }
+      });
+    }
+
+    if (searchInput) {
+      searchInput.addEventListener("input", function () {
+        var val = searchInput.value || "";
+        if (clearBtn) clearBtn.classList.toggle("is-visible", val.length > 0);
+        renderWall(val);
+        var list = getFilteredColors(val);
+        if (val.trim() && list.length && !list.some(function (c) { return c.slug === activeSlug; })) {
+          selectColor(list[0]);
+        }
+      });
+    }
+
+    if (clearBtn) {
+      clearBtn.addEventListener("click", function () {
+        if (searchInput) { searchInput.value = ""; searchInput.focus(); }
+        clearBtn.classList.remove("is-visible");
+        renderWall("");
+      });
+    }
+
+    if (pinBtn) {
+      pinBtn.addEventListener("click", function () {
+        if (!activeColorObj) return;
+        var idx = shortlist.findIndex(function (x) { return x.slug === activeColorObj.slug; });
+        if (idx !== -1) shortlist.splice(idx, 1);
+        else if (shortlist.length < MAX_SHORTLIST) shortlist.push(activeColorObj);
+        updateActions();
+      });
+    }
+
+    if ("IntersectionObserver" in window) {
+      var stObs = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            document.body.classList.toggle("rx-in-view", entry.isIntersecting);
+          });
+        },
+        { threshold: 0.12 }
+      );
+      stObs.observe(stage);
+    }
+
+    setSplit(44);
+    renderWall("");
+    if (allColors.length) {
+      var initial = allColors.find(function (c) { return c.slug === activeSlug; }) || allColors[0];
+      selectColor(initial);
+    }
+  }
+
   initApplicationGuide();
   initHydrophobicStages();
   initRenxmatikStage();
+  initStellaStudio();
 })();

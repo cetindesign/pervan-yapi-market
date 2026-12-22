@@ -1,0 +1,330 @@
+[
+  {
+    "slug": "verde-1040",
+    "code": "1040",
+    "name": "Verde",
+    "group": "duz",
+    "hex": "#5E7161",
+    "featured": true,
+    "mood": "Ege adaçayı yeşili, mutfak dolabı imza tonu"
+  },
+  {
+    "slug": "antik-beyaz-1020",
+    "code": "1020",
+    "name": "Antik Beyaz",
+    "group": "duz",
+    "hex": "#ECE7DC",
+    "featured": true,
+    "mood": "Sıcak kırık beyaz, aydınlık dolap ve kapılar"
+  },
+  {
+    "slug": "kum-beji-2206",
+    "code": "2206",
+    "name": "Kum Beji",
+    "group": "duz",
+    "hex": "#D5C9B6",
+    "featured": true,
+    "mood": "Doğal sıcak bej, mutfak ve banyo uyumu"
+  },
+  {
+    "slug": "paris-grisi-0752",
+    "code": "0752",
+    "name": "Paris Grisi",
+    "group": "duz",
+    "hex": "#B5B5B0",
+    "featured": true,
+    "mood": "Modern yumuşak gri, sade dolap dönüşümü"
+  },
+  {
+    "slug": "navy-2020",
+    "code": "2020",
+    "name": "Navy",
+    "group": "duz",
+    "hex": "#253D5B",
+    "featured": true,
+    "mood": "Derin lacivert, ada mutfak ve konsol vurgusu"
+  },
+  {
+    "slug": "antrasit-7016",
+    "code": "7016",
+    "name": "Antrasit",
+    "group": "duz",
+    "hex": "#3B4046",
+    "featured": true,
+    "mood": "Mimari koyu antrasit, dolap ve PVC çerçeveler"
+  },
+  {
+    "slug": "beyaz-0101",
+    "code": "0101",
+    "name": "Beyaz",
+    "group": "duz",
+    "hex": "#F4F4F1",
+    "mood": "Saf parlak beyaz, fayans ve mutfak yenileme"
+  },
+  {
+    "slug": "mistik-beyaz-1055",
+    "code": "1055",
+    "name": "Mistik Beyaz",
+    "group": "duz",
+    "hex": "#ECEBE6",
+    "mood": "Hafif taş alt tonlu ferah beyaz"
+  },
+  {
+    "slug": "kirik-beyaz-1087",
+    "code": "1087",
+    "name": "Kırık Beyaz",
+    "group": "duz",
+    "hex": "#EFECE3",
+    "mood": "Yumuşak krem alt tonlu klasik beyaz"
+  },
+  {
+    "slug": "mermer-beji-1332",
+    "code": "1332",
+    "name": "Mermer Beji",
+    "group": "duz",
+    "hex": "#DDD4C6",
+    "mood": "Doğal taş dokulu açık sıcak bej"
+  },
+  {
+    "slug": "sahra-7100",
+    "code": "7100",
+    "name": "Sahra",
+    "group": "duz",
+    "hex": "#CDBCA4",
+    "mood": "Sıcak çöl kum tonu, doğal ahşap uyumu"
+  },
+  {
+    "slug": "kesekagidi-7250",
+    "code": "7250",
+    "name": "Kesekağıdı",
+    "group": "duz",
+    "hex": "#C2AF96",
+    "mood": "Mat toprak beji, rustik mutfaklar"
+  },
+  {
+    "slug": "cappuccino-1060",
+    "code": "1060",
+    "name": "Cappuccino",
+    "group": "duz",
+    "hex": "#AE9B89",
+    "mood": "Sıcak sütlü kahve, salon ve yemek odası"
+  },
+  {
+    "slug": "tay-tuyu-1072",
+    "code": "1072",
+    "name": "Tay Tüyü",
+    "group": "duz",
+    "hex": "#C8C0B4",
+    "mood": "En çok tercih edilen sıcak grej tonu"
+  },
+  {
+    "slug": "vizon-gri-1080",
+    "code": "1080",
+    "name": "Vizon Gri",
+    "group": "duz",
+    "hex": "#9E968B",
+    "mood": "Sıcak kahve alt tonlu sofistike gri"
+  },
+  {
+    "slug": "granito-1052",
+    "code": "1052",
+    "name": "Granito",
+    "group": "duz",
+    "hex": "#9C9E9B",
+    "mood": "Orta nötr taş grisi, tezgah uyumu"
+  },
+  {
+    "slug": "kepenek-1911",
+    "code": "1911",
+    "name": "Kepenek",
+    "group": "duz",
+    "hex": "#B4B7B2",
+    "mood": "Soğuk dengeli açık gri"
+  },
+  {
+    "slug": "golgem-2417",
+    "code": "2417",
+    "name": "Gölgem",
+    "group": "duz",
+    "hex": "#8D908F",
+    "mood": "Orta koyu mimari gölge grisi"
+  },
+  {
+    "slug": "tas-1090",
+    "code": "1090",
+    "name": "Taş",
+    "group": "duz",
+    "hex": "#8B857C",
+    "mood": "Doğal taş tonlu orta koyu nötr"
+  },
+  {
+    "slug": "krater-3022",
+    "code": "3022",
+    "name": "Krater",
+    "group": "duz",
+    "hex": "#6E7072",
+    "mood": "Derin mineral gri, modern dolaplar"
+  },
+  {
+    "slug": "tortum-4736",
+    "code": "4736",
+    "name": "Tortum",
+    "group": "duz",
+    "hex": "#5E6266",
+    "mood": "Koyu füme gri, metal detaylarla uyumlu"
+  },
+  {
+    "slug": "antrasit-gri-7021",
+    "code": "7021",
+    "name": "Antrasit Gri",
+    "group": "duz",
+    "hex": "#2F343A",
+    "mood": "Koyu siyahımsı antrasit, keskin kontrast"
+  },
+  {
+    "slug": "siyah-0800",
+    "code": "0800",
+    "name": "Siyah",
+    "group": "duz",
+    "hex": "#1F2225",
+    "mood": "Tam siyah, vurgu dolap ve çerçeveler"
+  },
+  {
+    "slug": "yasemin-1988",
+    "code": "1988",
+    "name": "Yasemin",
+    "group": "duz",
+    "hex": "#E3DCCD",
+    "mood": "Yumuşak krem çiçek tonu"
+  },
+  {
+    "slug": "mese-0701",
+    "code": "0701",
+    "name": "Meşe",
+    "group": "ahsap",
+    "hex": "#B2713F",
+    "swatchImage": "assets/bianca-official/0701-mese-150x150.jpg",
+    "mood": "Ahşap efekt serisi, doğal sıcak meşe"
+  },
+  {
+    "slug": "acik-ceviz-0705",
+    "code": "0705",
+    "name": "Açık Ceviz",
+    "group": "ahsap",
+    "hex": "#795335",
+    "swatchImage": "assets/bianca-official/0705-acik-ceviz-150x150.jpg",
+    "mood": "Ahşap efekt serisi, yumuşak açık ceviz"
+  },
+  {
+    "slug": "ceviz-0702",
+    "code": "0702",
+    "name": "Ceviz",
+    "group": "ahsap",
+    "hex": "#5B351D",
+    "swatchImage": "assets/bianca-official/0702-ceviz-150x150.jpg",
+    "mood": "Ahşap efekt serisi, klasik koyu ceviz"
+  },
+  {
+    "slug": "eskitme-0704",
+    "code": "0704",
+    "name": "Eskitme",
+    "group": "ahsap",
+    "hex": "#553C21",
+    "swatchImage": "assets/bianca-official/0704-eskitme-150x150.jpg",
+    "mood": "Ahşap efekt serisi, rustik eskitme doku"
+  },
+  {
+    "slug": "kestane-0703",
+    "code": "0703",
+    "name": "Kestane",
+    "group": "ahsap",
+    "hex": "#443A2F",
+    "swatchImage": "assets/bianca-official/0703-kestane-150x150.jpg",
+    "mood": "Ahşap efekt serisi, derin kestane tonu"
+  },
+  {
+    "slug": "pelesenk",
+    "code": "Ahşap",
+    "name": "Pelesenk",
+    "group": "ahsap",
+    "hex": "#4E2E24",
+    "mood": "Ahşap efekt serisi, kızıl koyu pelesenk"
+  },
+  {
+    "slug": "ahsap-gri",
+    "code": "Ahşap",
+    "name": "Ahşap Gri",
+    "group": "ahsap",
+    "hex": "#75736E",
+    "mood": "Ahşap efekt serisi, modern eskitme gri"
+  },
+  {
+    "slug": "sedef-0100",
+    "code": "0100",
+    "name": "Sedef",
+    "group": "metalik",
+    "hex": "#D0C9B5",
+    "swatchImage": "assets/bianca-official/sedef-150x150.jpg",
+    "mood": "Metal efekt serisi, inci sedef ışıltısı"
+  },
+  {
+    "slug": "gumus-0700",
+    "code": "0700",
+    "name": "Gümüş",
+    "group": "metalik",
+    "hex": "#94958D",
+    "swatchImage": "assets/bianca-official/gumus-150x150.jpg",
+    "mood": "Metal efekt serisi, saten gümüş yansıma"
+  },
+  {
+    "slug": "metalik-gumus-0300",
+    "code": "0300",
+    "name": "Metalik Gümüş",
+    "group": "metalik",
+    "hex": "#A8AAAD",
+    "mood": "Metal efekt serisi, parlak metalik gümüş"
+  },
+  {
+    "slug": "altin-0600",
+    "code": "0600",
+    "name": "Altın",
+    "group": "metalik",
+    "hex": "#926F1A",
+    "swatchImage": "assets/bianca-official/altin-150x150.jpg",
+    "mood": "Metal efekt serisi, sıcak klasik altın"
+  },
+  {
+    "slug": "metalik-altin-0601",
+    "code": "0601",
+    "name": "Metalik Altın",
+    "group": "metalik",
+    "hex": "#B48F36",
+    "mood": "Metal efekt serisi, canlı ışıltılı altın"
+  },
+  {
+    "slug": "bronz-0810",
+    "code": "0810",
+    "name": "Bronz",
+    "group": "metalik",
+    "hex": "#8E6435",
+    "swatchImage": "assets/bianca-official/bronz-150x150.jpg",
+    "mood": "Metal efekt serisi, sıcak eskitme bronz"
+  },
+  {
+    "slug": "bakir-0900",
+    "code": "0900",
+    "name": "Bakır",
+    "group": "metalik",
+    "hex": "#9D5029",
+    "swatchImage": "assets/bianca-official/bakir-150x150.jpg",
+    "mood": "Metal efekt serisi, zengin metalik bakır"
+  },
+  {
+    "slug": "metalik-antrasit-0200",
+    "code": "0200",
+    "name": "Metalik Antrasit",
+    "group": "metalik",
+    "hex": "#454A50",
+    "mood": "Metal efekt serisi, grafit metalik antrasit"
+  }
+]
