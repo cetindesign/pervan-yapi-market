@@ -1804,8 +1804,8 @@ ${initTilesHtml}
     <div class="rx-room-wall" aria-hidden="true"></div>
     <img src="assets/stella-kitchen-shadow.webp?v=1" alt="" class="rx-room-shadow st-layer" width="1120" height="840" loading="lazy" decoding="async" aria-hidden="true" />
     <img src="assets/stella-kitchen-spec.webp?v=1" alt="" class="rx-room-spec st-layer" width="1120" height="840" loading="lazy" decoding="async" aria-hidden="true" />
-    <img src="assets/stella-kitchen-fg.webp?v=1" alt="${escapeHtml(sc.mosaic.darkImageAlt)}" class="rx-room-fg st-layer" width="1120" height="840" loading="lazy" decoding="async" />
-    <img src="assets/stella-kitchen-before.webp?v=1" alt="" class="st-before-img st-layer" width="1120" height="840" loading="lazy" decoding="async" aria-hidden="true" />
+    <img src="assets/stella-kitchen-fg.webp?v=2" alt="${escapeHtml(sc.mosaic.darkImageAlt)}" class="rx-room-fg st-layer" width="1120" height="840" loading="lazy" decoding="async" />
+    <img src="assets/stella-kitchen-before.webp?v=2" alt="" class="st-before-img st-layer" width="1120" height="840" loading="lazy" decoding="async" aria-hidden="true" />
     <div class="st-split-rail" aria-hidden="true"></div>
     <button type="button" class="st-split-handle" data-st-handle role="slider" aria-label="Önce ve Sonra karşılaştırma sürgüsü" aria-valuemin="0" aria-valuemax="100" aria-valuenow="44">${stHandleIcon}</button>
     <div class="st-split-tags" aria-hidden="true">
@@ -1949,8 +1949,8 @@ ${initTilesHtml}
     mosaicDarkBodyHtml = `   <div class="rx-room kk-room" data-kk-room>
     <div class="rx-room-wall" aria-hidden="true"></div>
     <img src="assets/kalekim-tile-grout-shadow.webp?v=1" alt="" class="rx-room-shadow kk-layer" width="1120" height="840" loading="lazy" decoding="async" aria-hidden="true" />
-    <img src="assets/kalekim-tile-light-fg.webp?v=1" alt="${escapeHtml(sc.mosaic.darkImageAlt)}" class="rx-room-fg kk-layer kk-fg kk-fg--light is-visible" data-kk-fg="light" width="1120" height="840" loading="lazy" decoding="async" />
-    <img src="assets/kalekim-tile-dark-fg.webp?v=1" alt="" class="rx-room-fg kk-layer kk-fg kk-fg--dark" data-kk-fg="dark" width="1120" height="840" loading="lazy" decoding="async" aria-hidden="true" />
+    <img src="assets/kalekim-tile-light-fg.webp?v=2" alt="${escapeHtml(sc.mosaic.darkImageAlt)}" class="rx-room-fg kk-layer kk-fg kk-fg--light is-visible" data-kk-fg="light" width="1120" height="840" loading="lazy" decoding="async" />
+    <img src="assets/kalekim-tile-dark-fg.webp?v=2" alt="" class="rx-room-fg kk-layer kk-fg kk-fg--dark" data-kk-fg="dark" width="1120" height="840" loading="lazy" decoding="async" aria-hidden="true" />
     <div class="rx-room-bar">
      <span class="rx-room-badge" data-kk-badge>${escapeHtml(initScen.badge)}</span>
      <div class="rx-light-switch" role="group" aria-label="Karo zemini seçimi">
