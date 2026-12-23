@@ -45,11 +45,11 @@
     "lead": "Balçova ve Urla mağazalarımızdan renk kartelası eşliğinde perakende teslim, İzmir ve Yarımada projelerine aynı gün sevkiyat.",
     "whatsappText": "Merhaba, Bianca Stella dönüşüm boyası ve renk kartelası hakkında Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.",
     "statementTitle": "Kırmadan, sökmeden, astar gerektirmeden 48 saatte yüzey dönüşümü.",
-    "statementBody": "Pervan Yapı, Bianca Boya ve Bianca Stella serisinin İzmir yetkili bayisidir. Mutfak dolabı, banyo fayansı, tezgah, PVC doğrama ve panel kapılar için boya, Liquid Diamond sıvı elmas, Maximo 2K sıvı cam ve kadife rulo ekipmanları Balçova ve Urla stoklarında eksiksiz bulunur.",
+    "statementBody": "Fayans, mutfak dolabı, tezgah, PVC doğrama ve panel kapı boyaları ile Liquid Diamond, Maximo 2K sıvı cam ve kadife rulo ekipmanlarını Balçova ve Urla mağazalarımızda kartela eşliğinde stoklu tutuyoruz.",
     "statementStats": [
       {
         "value": "19 Ürün",
-        "label": "Doğrulanmış Bianca Stella ve mimari seri"
+        "label": "Bianca Stella ve mimari boya serisi"
       },
       {
         "value": "EN 71-3",
@@ -61,7 +61,7 @@
       }
     ],
     "featuredTitle": "Öne Çıkan Bianca Stella Ürünleri",
-    "featuredSub": "İzmir, Urla ve Çeşme dönüşüm projelerinde en sık uygulanan 6 amiral ürün.",
+    "featuredSub": "Mutfak, banyo ve mobilya yenilemede en sık seçilen 6 Bianca Stella ürünü.",
     "featuredProductIds": [
       "bianca-stella-saf-akrilik",
       "bianca-liquid-diamond-parlak",
@@ -104,7 +104,7 @@
         "Pervan Yapı Balçova ve Urla mağazalarında resmi Bianca Stella renk kartelasını yerinde inceleyebilir, yüzeyinize göre Liquid Diamond sıvı elmas veya Maximo 2K sıvı cam koruyucuyla birlikte eksiksiz set olarak aynı gün teslim alabilirsiniz."
       ],
       "mosaic": {
-        "darkTitle": "Kırmadan mutfak dönüşüm stüdyosu",
+        "darkTitle": "Mutfakta canlı renk önizleme",
         "darkImageAlt": "Bianca Stella önce ve sonra mutfak dolabı dönüşümü ile resmi renk kartelası seçici",
         "physics": "stella",
         "colorDataFile": "data/bianca-stella-colors.json",
@@ -121,8 +121,8 @@
           },
           {
             "tone": "slate",
-            "title": "Liquid Diamond ve Maximo kalkanı",
-            "body": "Açık ve beyaz tonlarda sararmayan su bazlı Liquid Diamond, yoğun ıslak zemin ve duş fayanslarında ise solvent bazlı 2K Maximo Sıvı Cam zırhı önerilir."
+            "title": "Liquid Diamond ve Maximo koruma katı",
+            "body": "Açık ve beyaz tonlarda sararmayan su bazlı Liquid Diamond, yoğun ıslak zemin ve duş fayanslarında ise solvent bazlı 2K Maximo Sıvı Cam koruyucu önerilir."
           }
         ]
       },
@@ -137,7 +137,7 @@
         },
         {
           "title": "Sıvı Elmas & Sıvı Cam",
-          "formula": "Su bazlı sararmaz Liquid Diamond ve 2K Maximo koruyucu kalkan",
+          "formula": "Su bazlı sararmaz Liquid Diamond ve 2K Maximo sıvı cam koruyucu",
           "ctaLabel": "Koruyucu Sistemler",
           "href": "/katalog/bianca-stella#biancaProtection",
           "image": "assets/dk-bianca-sys-banyo.jpg",
@@ -160,7 +160,7 @@
           "desc": "Çapraz bağlı saf akrilik kopolimer teknolojisi sayesinde cam, sırlı seramik ve pürüzsüz laminat yüzeylere doğrudan tutunur."
         },
         {
-          "title": "Su, Deterjan ve Darbeye Karşı Çift Bileşenli Zırh",
+          "title": "Su, Deterjan ve Darbeye Karşı 2K Koruma",
           "desc": "Boyama sonrasında uygulanan Liquid Diamond veya Maximo 2K Sıvı Cam katmanı, tezgah ve duş içi yüzeyleri temizlik kimyasallarına ve çizilmelere kapatır."
         },
         {
@@ -189,7 +189,7 @@
       "appsEyebrow": "UYGULAMALAR",
       "appsTitle": "Her yüzey için hazır reçeteler.",
       "releasesEyebrow": "ÖNE ÇIKANLAR",
-      "releasesTitle": "Bianca Stella'nın 6 amiral ürünü",
+      "releasesTitle": "En çok kullanılan 6 Bianca Stella ürünü",
       "releases": [
         {
           "productId": "bianca-stella-saf-akrilik",
@@ -293,7 +293,7 @@
             "stepNum": "2",
             "role": "Sararmaz Su Bazlı Koruyucu",
             "productId": "bianca-liquid-diamond-parlak",
-            "note": "Tezgah ve dolap kapaklarında su, yağ ve deterjana karşı kokusuz 2K sıvı elmas kalkan (3:1 karışım)",
+            "note": "Tezgah ve dolap kapaklarında su, yağ ve deterjana karşı kokusuz 2K sıvı elmas koruma katı (3:1 karışım)",
             "rateMin": 0.06,
             "rateMax": 0.075,
             "unit": "kg"
@@ -344,7 +344,7 @@
           },
           {
             "stepNum": "3",
-            "role": "Ağır Islak Hacim Sıvı Cam Zırhı",
+            "role": "Ağır Islak Hacim 2K Sıvı Cam Koruyucu",
             "productId": "bianca-maximo-sivi-cam-parlak",
             "note": "Solvent bazlı 2K sıvı cam (2:1 karışım, 30 - 40 dk ömür); 2 gün su değmeden kürlenir",
             "rateMin": 0.085,
@@ -872,7 +872,7 @@
       "tag": "Duşakabin, banyo zemini ve yoğun ıslak yüzeyler için solvent bazlı 2K parlak sıvı cam",
       "image": "assets/bianca-official/bianca-maximo-sivi-cam-packshot.png",
       "seoTitle": "Bianca Maximo 2K Sıvı Cam Parlak 0.5 kg | İzmir Bayi Pervan",
-      "seoDescription": "Ağır ıslak hacimler için solvent bazlı 2K Bianca Maximo Sıvı Cam Parlak (0.5 kg). Tek katta 4 - 6 m² maksimum su ve darbe zırhı. Balçova ve Urla stoklarında.",
+      "seoDescription": "Ağır ıslak hacimler için solvent bazlı 2K Bianca Maximo Sıvı Cam Parlak (0.5 kg). Tek katta 4 - 6 m² yoğun su ve darbe koruması. Balçova ve Urla stoklarında.",
       "summary": "Sürekli suya, deterjana ve yoğun yaya trafiğine maruz kalan banyo zeminleri, duş içi fayanslar ve tezgahlar için geliştirilmiş, 4 kat güçlendirilmiş solvent bazlı çift bileşenli sıvı cam.",
       "sizes": [
         "0.50 kg Takım (A + B)",
@@ -911,7 +911,7 @@
       "name": "Bianca Maximo 2K Sıvı Cam (İpek Mat)",
       "deptId": "biancaProtection",
       "categoryLabel": "Sıvı Elmas ve Sıvı Cam Koruyucular",
-      "badge": "İpek Mat 2K Zırh",
+      "badge": "İpek Mat 2K Koruyucu",
       "tag": "Islak hacimlerde parlama yapmadan maksimum koruma sağlayan ipek mat 2K sıvı cam",
       "image": "assets/bianca-official/bianca-maximo-solvent-bazli-sivi-elmas.png",
       "seoTitle": "Bianca Maximo 2K Sıvı Cam İpek Mat | İzmir Bayi Pervan",
@@ -1181,7 +1181,7 @@
         "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim"
       },
       "applicationNotes": [
-        "Sedef efektinin kusursuz görünmesi için alt duvar saten alçı ile pürüzsüz hazırlanmalı ve düz zemin boyası çekilmelidir.",
+        "Sedef efektinin düzgün görünmesi için alt duvar saten alçı ile pürüzsüz hazırlanmalı ve düz zemin boyası çekilmelidir.",
         "Efekt fırçası veya plastik mala ile çapraz dairesel hareketlerle uygulanarak kişisel inci deseni oluşturulur."
       ],
       "relatedIds": [

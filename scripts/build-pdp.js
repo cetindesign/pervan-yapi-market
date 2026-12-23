@@ -248,9 +248,58 @@ function assertCatalog(catalog, filePath) {
     }
   }
 
+  assertEditorialClean(catalog, errors);
+
   if (errors.length > 0) {
     throw new Error(`Catalog validation failed (${filePath}):\n- ${errors.join("\n- ")}`);
   }
+}
+
+const EDITORIAL_SKIP_KEYS = new Set([
+  "id", "deptId", "deptTarget", "productId", "relatedIds", "featuredProductIds",
+  "brandPage", "catalogPage", "guidePage", "brandAnchor", "outputFile",
+  "catalogOutputFile", "guideOutputFile", "image", "ogImage", "shareOgImage",
+  "logo", "logoLight", "heroImage", "heroImageMobile", "sceneImage", "href",
+  "colorDataFile", "darkImage", "physics", "slug", "hex", "productImageVersion",
+  "whatsappNumber", "balcovaPhone", "urlaPhone"
+]);
+
+const TR_B_START = "(?<![A-Za-zçğıöşüÇĞİÖŞÜ])";
+const TR_B_END = "(?![A-Za-zçğıöşüÇĞİÖŞÜ])";
+
+const EDITORIAL_FORBIDDEN_RULES = [
+  ["em/en-dash", /[—–]/],
+  ["broken mail-merge join", /yüzey[a-zçğıöşü]*\s+yüzey|üzeri[a-zçğıöşü]*\s+yüzey|verim\/sarfiyat değeriyle geliştirilmiştir|renk hazırlama desteği sunar\./iu],
+  ["duplicate consecutive word", new RegExp(`${TR_B_START}(?!tekrar\\s+tekrar|zaman\\s+zaman|yavaş\\s+yavaş|ince\\s+ince)([a-zçğıöşü]{4,})\\s+\\1${TR_B_END}`, "iu")],
+  ["AI armor/shield cliché (kalkan/zırh)", new RegExp(`${TR_B_START}(?:kalkan|zırh)[a-zçğıöşü]*${TR_B_END}`, "iu")],
+  ["AI hype cliché (sıfır risk/amiral/kusursuz/mükemmel/üstün/efsanevi)", new RegExp(`${TR_B_START}(?:sıfır\\s+risk[a-zçğıöşü]*|amiral|kusursuz|mükemmel|eşsiz|benzersiz|efsanevi|üstün|şıp\\s+diye)${TR_B_END}`, "iu")],
+  ["internal audit jargon (doğrulanmış)", new RegExp(`${TR_B_START}doğrulanmış${TR_B_END}`, "iu")],
+  ["AI studio/fear/clone template", new RegExp(`${TR_B_START}stüdyo[a-zçğıöşü]*${TR_B_END}|geri\\s+döner\\.|tek\\s+stoktan\\s+çıkar|tek\\s+sevkiyatta`, "iu")]
+];
+
+function assertEditorialClean(catalog, errors) {
+  function walk(node, pathLabel) {
+    if (typeof node === "string") {
+      for (const [ruleName, re] of EDITORIAL_FORBIDDEN_RULES) {
+        const hit = node.match(re);
+        if (hit) {
+          errors.push(`[editorial:${pathLabel}] Forbidden ${ruleName} ("${hit[0]}") in: "${node.slice(0, 96)}"`);
+        }
+      }
+      return;
+    }
+    if (Array.isArray(node)) {
+      node.forEach((item, idx) => walk(item, `${pathLabel}[${idx}]`));
+      return;
+    }
+    if (node && typeof node === "object") {
+      for (const [k, v] of Object.entries(node)) {
+        if (EDITORIAL_SKIP_KEYS.has(k)) continue;
+        walk(v, pathLabel ? `${pathLabel}.${k}` : k);
+      }
+    }
+  }
+  walk(catalog, catalog.brand || "catalog");
 }
 
 function buildStoreEntities(catalog, withBrandSuffix) {
@@ -1764,7 +1813,7 @@ ${initTilesHtml}
      <span class="st-split-tag st-split-tag--after" data-st-tag-after>Sonra</span>
     </div>
     <div class="rx-room-bar">
-     <span class="rx-room-badge">STELLA DÖNÜŞÜM STÜDYOSU</span>
+     <span class="rx-room-badge">STELLA CANLI RENK ÖNİZLEME</span>
      <div class="rx-light-switch" role="group" aria-label="Karşılaştırma görünümü">
       <button type="button" class="rx-light-btn" data-st-view="before" aria-pressed="false"><span>Önce</span></button>
       <button type="button" class="rx-light-btn is-active" data-st-view="split" aria-pressed="true"><span>Karşılaştır</span></button>
@@ -2954,6 +3003,8 @@ function build() {
   const manifestEntries = {};
   const catalogPaths = [];
   const guidePaths = [];
+  const seenManifestoTitles = new Map();
+  const seenStatementOpeners = new Map();
   let totalGenerated = 0;
   let totalLandings = 0;
   let totalCatalogs = 0;
@@ -2963,6 +3014,24 @@ function build() {
     const absFile = path.join(ROOT_DIR, relFile);
     const catalog = JSON.parse(fs.readFileSync(absFile, "utf8"));
     assertCatalog(catalog, relFile);
+
+    // Cross-brand clone guard: prevent recycled manifesto titles and identical statementBody openers
+    const mTitle = String((catalog.landing && catalog.landing.showcase && catalog.landing.showcase.manifestoTitle) || "").trim();
+    if (mTitle) {
+      const mNorm = mTitle.toLocaleLowerCase("tr-TR");
+      if (seenManifestoTitles.has(mNorm)) {
+        throw new Error(`[editorial:cross-brand] Cloned manifestoTitle "${mTitle}" shared by ${seenManifestoTitles.get(mNorm)} and ${catalog.brand}`);
+      }
+      seenManifestoTitles.set(mNorm, catalog.brand);
+    }
+    const sBody = String((catalog.landing && catalog.landing.statementBody) || "").trim();
+    if (sBody) {
+      const opener = sBody.split(/\s+/).slice(0, 4).join(" ").toLocaleLowerCase("tr-TR");
+      if (seenStatementOpeners.has(opener)) {
+        throw new Error(`[editorial:cross-brand] Cloned statementBody opener ("${opener}") shared by ${seenStatementOpeners.get(opener)} and ${catalog.brand}`);
+      }
+      seenStatementOpeners.set(opener, catalog.brand);
+    }
 
     const productMap = new Map(catalog.products.map((p) => [p.id, p]));
     const brandPagesForGraph = [];

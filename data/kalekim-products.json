@@ -45,12 +45,12 @@
     "h1": "Kalekim Yapı Kimyasalları, Seramik Yapıştırıcı ve İzolatex Sistemleri",
     "lead": "Balçova ve Urla depolarımızdan perakende ve paletli stok teslimi; İzmir, Urla ve Çeşme şantiyelerine aynı gün sevkiyat.",
     "whatsappText": "Merhaba, Kalekim yapı kimyasalları ve seramik yapıştırıcıları hakkında Balçova / Urla güncel stok ve palet fiyatı almak istiyorum.",
-    "statementTitle": "Doğru EN 12004 sınıfı, doğru derz ve tek depodan eksiksiz sistem.",
-    "statementBody": "Pervan Yapı, Kalekim'in İzmir yetkili bayisidir. 1051 ve 1054 Technoflex seramik yapıştırıcılarından 2300 Fugaflex derz dolgulara, 3024 İzolatex Plus su yalıtımından TamirArt ve Tecnica epoksi sistemlerine kadar 36 doğrulanmış SKU Balçova ve Urla stoklarında hazır bulunur.",
+    "statementTitle": "EN 12004 sınıfına göre yapıştırıcı, derz ve yalıtım stoğu.",
+    "statementBody": "1051 ve 1054 Technoflex seramik yapıştırıcıları, 2300 Fugaflex derz dolguları, 3024 İzolatex Plus su yalıtımı, TamirArt harçları ve Tecnica epoksi serileri Balçova ve Urla depolarımızda hazır durur.",
     "statementStats": [
       {
         "value": "36 Ürün",
-        "label": "Doğrulanmış Kalekim ve Tecnica SKU"
+        "label": "Kalekim ve Tecnica şantiye stoğu"
       },
       {
         "value": "EN 12004 / 14891",
@@ -62,7 +62,7 @@
       }
     ],
     "featuredTitle": "Öne Çıkan Kalekim Ürünleri",
-    "featuredSub": "İzmir, Urla ve Çeşme şantiyelerinde en sık talep edilen 6 amiral sistem ürünü.",
+    "featuredSub": "İzmir ve Yarımada şantiyelerinde en sık talep edilen 6 Kalekim ürünü.",
     "featuredProductIds": [
       "1054-technoflex",
       "1051-kalekim",
@@ -99,14 +99,14 @@
       "heroWordmark": "KALEKİM",
       "heroTagline": "YAPI KİMYASALLARI / İZMİR YETKİLİ BAYİ",
       "manifestoEyebrow": "KALEKİM NEDİR?",
-      "manifestoTitle": "HER YÜZEYE DOĞRU SINIF, SIFIR RİSKLİ ŞANTİYE",
+      "manifestoTitle": "KAROYA VE YÜZEYE GÖRE DOĞRU HARÇ",
       "manifestoParagraphs": [
-        "Büyük ebat porselen, güneş gören Ege terasları, alttan ısıtmalı döşemeler ve yüzme havuzları standart yapıştırıcıyla çözülmez. Yanlış EN 12004 sınıfı veya yalıtımsız ıslak hacim kaplaması, ilk mevsim geçişinde karo kabarması ve sızıntı olarak geri döner.",
-        "Pervan Yapı Balçova ve Urla depolarında yüzeyinize göre C1TE, C2TE ve C2TE S1 yapıştırıcılar, 32 renkli Fugaflex derz dolgu kartelası, İzolatex su yalıtım setleri, TamirArt onarım harçları ve Tecnica epoksi sistemleri tek sevkiyatta teslim edilir."
+        "Standart iç mekan yapıştırıcısı açık terasta güneşi, alttan ısıtmalı zeminde sıcaklık farkını taşımaz. 60x120 porselen karoda veya havuz kaplamasında sınıf seçimi yanlış yapıldığında karo bir iki yıl içinde boşluk yapıp atar.",
+        "Balçova ve Urla depolarımızda C1TE, C2TE ve C2TE S1 yapıştırıcıları, 32 renkli Fugaflex derz kartelasını, İzolatex su yalıtım setlerini, TamirArt tamir harçlarını ve Tecnica epoksi ürünlerini bir arada bulabilirsiniz."
       ],
       "mosaic": {
-        "darkTitle": "Yapıştırıcı sınıfı ve canlı derz stüdyosu",
-        "darkImageAlt": "Kalekim yapıştırıcı sınıfı seçici ve iki zeminli canlı derz rengi önizleme stüdyosu",
+        "darkTitle": "Yapıştırıcı sınıfı ve derz rengi seçici",
+        "darkImageAlt": "Kalekim yapıştırıcı sınıfı seçici ve iki farklı karo zemininde derz rengi önizleme",
         "physics": "kalekim",
         "colorDataFile": "data/kalekim-grout-colors.json",
         "tiles": [
@@ -117,13 +117,13 @@
           },
           {
             "tone": "ice",
-            "title": "İzolatex ile 7 bar pozitif su kalkanı",
+            "title": "İzolatex ile 7 bar pozitif su yalıtımı",
             "body": "Banyoda 3023 İzolatex, açık teraslarda 3024 İzolatex Plus, havuz ve yüksek çatlak riskinde 3025 Ultralastic çift bileşenli esnek su yalıtımı sağlar."
           },
           {
             "tone": "slate",
-            "title": "TamirArt ve Tecnica endüstriyel güç",
-            "body": "Betonarme onarımda TamirArt S40, ağır makine temellerinde 4110 GroutArt EP, sanayi ve showroom zeminlerinde Tecnica 152 nem bariyeri ve 242 SL epoksi tek stoktan çıkar."
+            "title": "TamirArt ve Tecnica endüstriyel seri",
+            "body": "Betonarme onarımda TamirArt S40, ağır makine temellerinde 4110 GroutArt EP, sanayi ve showroom zeminlerinde Tecnica 152 nem bariyeri ile 242 SL epoksi depolarımızda hazır bulunur."
           }
         ]
       },
@@ -165,7 +165,7 @@
           "desc": "4004 TamirArt S40 sülfat ve deniz tuzu hasarlı betonarme elemanları yapısal olarak onarır; Bi'Boya Saf Akrilik Comfort kıyı cephelerini UV'ye karşı korur."
         },
         {
-          "title": "Endüstriyel Zeminlerde Nem Bariyeri ve Epoksi Bütünlüğü",
+          "title": "Endüstriyel Zeminler İçin Nem Bariyeri ve Epoksi",
           "desc": "Tecnica 152 nem bariyeri astarı ve Tecnica 242 SL self-levelling epoksi ile depo, otopark ve showroom zeminlerinde kabarmasız pürüzsüz kaplama elde edilir."
         }
       ],
@@ -188,9 +188,9 @@
         }
       ],
       "appsEyebrow": "UYGULAMALAR",
-      "appsTitle": "Her yüzey için doğrulanmış TDS reçeteleri.",
+      "appsTitle": "Her yüzey için hazır TDS reçeteleri.",
       "releasesEyebrow": "ÖNE ÇIKANLAR",
-      "releasesTitle": "Kalekim'in 6 amiral şantiye ürünü",
+      "releasesTitle": "En çok kullanılan 6 Kalekim şantiye ürünü",
       "releases": [
         {
           "productId": "1054-technoflex",
@@ -255,7 +255,7 @@
     "proofStrip": [
       {
         "value": "36 Ürün",
-        "label": "Doğrulanmış Kalekim & Tecnica"
+        "label": "Kalekim & Tecnica Stok"
       },
       {
         "value": "C1TE / C2TE S1",
@@ -858,7 +858,7 @@
         "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
       },
       "applicationNotes": [
-        "Teras ve havuz gibi kritik uygulamalarda 1054 Technoflex esnek yapıştırıcı ile sistem bütünlüğü sağlar.",
+        "Teras ve havuz gibi kritik uygulamalarda 1054 Technoflex esnek yapıştırıcı ile aynı sistemde uyumlu çalışır.",
         "Renk tonunun tüm yüzeyde eşit kuruması için her karışımda birebir aynı su oranı ve temiz su kullanılmalıdır.",
         "Sıcak İzmir yaz günlerinde direkt öğle güneşi altında uygulama yapılmamalı, taze derz hızlı kurumadan korunmalıdır."
       ],
@@ -1060,7 +1060,7 @@
         "Üzeri açık bırakılacak beton teras ve düz çatı su yalıtımları",
         "Güneş ışığına doğrudan maruz kalan betonarme yağmur dereleri ve oluklar",
         "Dış cephe parapet üstleri, saçaklar ve açık su kanalları",
-        "Hafif yaya trafiğine açık açık teras yenilemeleri"
+        "Hafif yaya trafiğine açık teras yenilemeleri"
       ],
       "specs": {
         "structure": "Çift bileşenli, UV dirençli polimer ve çimento esaslı esnek su yalıtımı",
@@ -2022,7 +2022,7 @@
       },
       "applicationNotes": [
         "Yüzeydeki toz, yosun ve kabarmış eski boyalar temizlenip 4505 Kalekim Astar ile emicilik dengelenir.",
-        "Su ile %10 - %15 inceltilerek 2 kat uygulanır; renk bütünlüğü için aynı üretim parti numaralı kovalar aynı cephede kullanılır.",
+        "Su ile %10 - %15 inceltilerek 2 kat uygulanır; ton farkı oluşmaması için aynı üretim parti numaralı kovalar aynı cephede kullanılır.",
         "Deniz kenarı tuzlu ortamlarda standart ekonomik boyalar yerine %100 saf akrilik bağlayıcı çok daha uzun ömür verir."
       ],
       "relatedIds": [
@@ -2056,7 +2056,7 @@
       ],
       "specs": {
         "structure": "Su bazlı, silikon katkılı akrilik kopolimer ipek mat iç cephe boyası",
-        "packaging": "15 L (stok amiral), 7.5 L ve 2.5 L plastik kova",
+        "packaging": "15 L (en yaygın), 7.5 L ve 2.5 L plastik kova",
         "consumption": "0.04 - 0.06 L/m² (tek kat, yüzey emiciliğine göre)",
         "coverage": "15 L kova ile tek katta yaklaşık 240 - 360 m² (2 katta 120 - 180 m²)",
         "color": "Beyaz ve Bi'Boya iç cephe renk seçenekleri",
@@ -2100,7 +2100,7 @@
       ],
       "specs": {
         "structure": "Su bazlı, akrilik kopolimer esaslı mat iç cephe boyası",
-        "packaging": "15 L (stok amiral), 7.5 L ve 2.5 L plastik kova",
+        "packaging": "15 L (en yaygın), 7.5 L ve 2.5 L plastik kova",
         "consumption": "0.05 - 0.07 L/m² (tek kat, yüzey emiciliğine göre)",
         "coverage": "15 L kova ile tek katta yaklaşık 210 - 300 m² (2 katta 105 - 150 m²)",
         "color": "Beyaz ve Bi'Boya iç cephe renk seçenekleri",

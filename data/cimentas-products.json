@@ -45,11 +45,11 @@
     "h1": "Çimentaş Torbalı Çimento, Portland, Kompoze ve Sülfat Dayanımlı Seri",
     "lead": "Balçova ve Urla depolarımızdan 50 kg ve 25 kg kraft torba perakende ile paletli stok teslimi; İzmir, Urla ve Çeşme şantiyelerine aynı gün sevkiyat.",
     "whatsappText": "Merhaba, Çimentaş 50 kg / 25 kg torbalı çimento ve paletli şantiye sevkiyatı hakkında Balçova / Urla güncel fiyat ve stok bilgisi almak istiyorum.",
-    "statementTitle": "Doğru TS EN 197-1 sınıfı, taze fabrika çıkışı ve tek depodan paletli teslim.",
-    "statementBody": "Pervan Yapı, Çimentaş'ın İzmir yetkili bayisidir. CEM I 42,5 R ve 52,5 R Portland çimentolarından CEM II/B-M kompoze seriye, kıyı şantiyeleri için CEM IV/B 32,5 R-SR sülfata dayanıklı çimentodan İDEALCEM özel performans serisine kadar tüm torbalı ürünler 50 kg ve 25 kg seçenekleriyle stoklarımızda hazır bulunur.",
+    "statementTitle": "Taze fabrika çıkışı 50 kg ve 25 kg Çimentaş torbaları.",
+    "statementBody": "CEM I 42,5 R ve 52,5 R Portland çimentoları, CEM II/B-M şap ve sıva serileri, kıyı temelleri için CEM IV/B 32,5 R-SR ve İDEALCEM Balçova ile Urla depolarımızda taze stoktur. Hem 50 kg hem 25 kg kraft torba olarak elden veya paletle teslim ediyoruz.",
     "statementStats": [
       {
-        "value": "6 Doğrulanmış Seri",
+        "value": "6 Çimento Serisi",
         "label": "TS EN 197-1 belgeli Çimentaş portföyü"
       },
       {
@@ -99,14 +99,14 @@
       "heroWordmark": "ÇİMENTAŞ",
       "heroTagline": "TORBALI ÇİMENTO / İZMİR YETKİLİ BAYİ",
       "manifestoEyebrow": "ÇİMENTAŞ NEDİR?",
-      "manifestoTitle": "HER ŞANTİYEYE DOĞRU SINIF, SIFIR RİSK",
+      "manifestoTitle": "İŞE GÖRE ÇİMENTO, TAZE TORBA STOĞU",
       "manifestoParagraphs": [
-        "Betonarme tabliye, zemin şapı, kaba duvar sıvası ve deniz suyuna yakın temel aynı çimentoyla dökülmez. Kıyı zemininde sülfatsız çimento seçimi ya da sıva harcında aşırı hızlı priz, ilk sezonda rötreden kaynaklı çatlak ve korozyon olarak geri döner.",
-        "Pervan Yapı Balçova ve Urla depolarında taze fabrika çıkışı Çimentaş torbaları, taşıma kolaylığı sağlayan 25 kg ve şantiye standardı 50 kg kraft ambalajlarda tek sevkiyatta teslim edilir."
+        "Kolon betonu, zemin şapı, duvar sıvası ve deniz kenarı temeli aynı torbayla yürümez. Sıvada 52,5 R kullanmak duvarı çatlatır; kıyı temelinde sülfata dayanıksız çimento seçmek donatıyı yıllar içinde yorar.",
+        "İzmir fabrika çıkışlı Çimentaş torbalarını nem almadan, yüksek sirkülasyonla stokluyoruz. Kat arasına taşınacak işlerde 25 kg, kaba yapı ve paletli dökümlerde 50 kg kraft torba veriyoruz."
       ],
       "mosaic": {
-        "darkTitle": "TS EN 197-1 dozaj ve torba stüdyosu",
-        "darkImageAlt": "Çimentaş uygulama senaryosu, 50 kg ve 25 kg torba adedi canlı dozaj stüdyosu",
+        "darkTitle": "TS EN 197-1 dozaj ve torba hesabı",
+        "darkImageAlt": "Çimentaş uygulama senaryosu ile 50 kg ve 25 kg kraft torba adedi hesaplayıcı",
         "physics": "cimentas",
         "tiles": [
           {
@@ -216,7 +216,7 @@
           "tdsSpec": "TS EN 197-1 SR / 50 kg & 25 kg",
           "sceneImage": "assets/dk-cimentas-sys-sahil.jpg",
           "sceneAlt": "Ege kıyı hattında CEM IV/B 32,5 R-SR sülfat dayanımlı temel ve istinat betonu",
-          "sceneCaption": "Sülfatlı zemin, deniz suyu teması, bodrum perde ve altyapı betonları için düşük geçirgenlikli puzolanik kalkan."
+          "sceneCaption": "Sülfatlı zemin, deniz suyu teması, bodrum perde ve altyapı betonları için düşük geçirgenlikli puzolanik koruma."
         },
         {
           "productId": "cem-1-52-5-r",
@@ -254,7 +254,7 @@
     "proofStrip": [
       {
         "value": "6 Seri",
-        "label": "Doğrulanmış TS EN 197-1 Çimento"
+        "label": "TS EN 197-1 Çimentaş Portföyü"
       },
       {
         "value": "50 kg & 25 kg",
@@ -458,7 +458,7 @@
       "image": "assets/cimentas-official/cem-1-42-5-r.webp",
       "seoTitle": "Çimentaş CEM I 42,5 R Portland Çimento (50 & 25 kg) | İzmir Pervan",
       "seoDescription": "Çimentaş CEM I 42,5 R Portland çimentosu. 2 gün >= 20 MPa, 28 gün 42,5 - 62,5 MPa dayanım. 50 kg ve 25 kg kraft torba Balçova ve Urla stokta.",
-      "summary": "TS EN 197-1 standardında yüksek erken dayanımlı Portland çimentosu; kolon, kiriş, tabliye, prekast elemanlar ve soğuk hava dökümlerinde yüksek yapısal performans sağlar.",
+      "summary": "Yüksek erken dayanımlı TS EN 197-1 Portland çimentosu. Kolon, kiriş, tabliye, prekast elemanlar ve soğuk hava dökümlerinde 2 günde 20 MPa üzeri dayanım verir.",
       "sizes": [
         "50 kg Kraft Torba",
         "25 kg Kraft Torba",
@@ -502,7 +502,7 @@
       "image": "assets/cimentas-official/cem-1-52-5-r.webp",
       "seoTitle": "Çimentaş CEM I 52,5 R Yüksek Dayanımlı Çimento | İzmir Bayi Pervan",
       "seoDescription": "Çimentaş CEM I 52,5 R yüksek dayanımlı Portland çimentosu. 2 gün >= 30 MPa, 28 gün >= 52,5 MPa. 50 kg ve 25 kg torba Balçova ve Urla depoda.",
-      "summary": "TS EN 197-1 CEM I 52,5 R sınıfı yüksek erken ve nihai basınç dayanımlı Portland çimentosu; prekast üretimi, öngerilmeli elemanlar, yüksek performanslı betonlar ve hızlı şantiye çevrimleri için geliştirilmiştir.",
+      "summary": "2 günde en az 30 MPa, 28 günde 52,5 MPa üzeri basınç dayanımı veren yüksek performanslı Portland çimentosu. Prekast, öngerilmeli elemanlar ve hızlı kalıp sökümü gereken işler için üretilir.",
       "sizes": [
         "50 kg Kraft Torba",
         "25 kg Kraft Torba",
@@ -546,7 +546,7 @@
       "image": "assets/cimentas-official/cem-2-b-m-42-5-r.webp",
       "seoTitle": "Çimentaş CEM II/B-M (L-W) 42,5 R Çimento (50 & 25 kg) | İzmir",
       "seoDescription": "Çimentaş CEM II/B-M (L-W) 42,5 R Portland kompoze çimento. 2 gün >= 20 MPa, yüksek işlenebilirlik. Zemin şapı ve beton için 50 kg ve 25 kg stokta.",
-      "summary": "TS EN 197-1 CEM II/B-M (L-W) 42,5 R sınıfı, kalker ve uçucu kül katkılı Portland kompoze çimento; yüksek işlenebilirlik, dengeli hidratasyon ısısı ve 42,5 R dayanımı bir arada sunar.",
+      "summary": "Kalker ve uçucu kül katkılı 42,5 R kompoze çimento. Zemin şapı, teras eğim betonu ve genel yapı harçlarında rahat işlenir, rötre çatlağını azaltır.",
       "sizes": [
         "50 kg Kraft Torba",
         "25 kg Kraft Torba",
@@ -590,7 +590,7 @@
       "image": "assets/cimentas-official/cem-2-b-m-32-5-n.webp",
       "seoTitle": "Çimentaş CEM II/B-M (P-L) 32,5 N Kompoze Çimento | İzmir Pervan",
       "seoDescription": "Çimentaş CEM II/B-M (P-L) 32,5 N kompoze çimento. 7 gün >= 16 MPa, priz >= 75 dk. Kaba sıva ve duvar örgüsü için 50 kg ve 25 kg torba İzmir stokta.",
-      "summary": "TS EN 197-1 CEM II/B-M (P-L) 32,5 N sınıfı, puzolan ve kalker katkılı kompoze çimento; 75 dakikayı aşan priz başlangıcı ve yumuşak işlenebilirliğiyle kaba sıva ve duvar örgü harçlarında çatlamayı azaltır.",
+      "summary": "75 dakikayı aşan priz başlangıcı ve yumuşak harç kıvamıyla duvar örgüsü ile kaba sıvada çatlama riskini düşüren puzolan ve kalker katkılı 32,5 N kompoze çimento.",
       "sizes": [
         "50 kg Kraft Torba",
         "25 kg Kraft Torba",
@@ -634,7 +634,7 @@
       "image": "assets/cimentas-official/cem-4-sulfate-sr.webp",
       "seoTitle": "Çimentaş CEM IV/B (P) 32,5 R-SR Sülfat Dayanımlı Çimento | İzmir",
       "seoDescription": "Çimentaş CEM IV/B (P) 32,5 R-SR sülfata dayanıklı puzolanik çimento. Kıyı temeli, bodrum perde ve altyapı için 50 kg ve 25 kg torba Balçova ve Urla'da.",
-      "summary": "TS EN 197-1 CEM IV/B (P) 32,5 R-SR sınıfı sülfata dayanıklı puzolanik çimento; düşük geçirgenlik, düşük hidratasyon ısısı ve yüksek kimyasal direnciyle kıyı şantiyelerinde ve sülfatlı zeminlerde beton ömrünü uzatır.",
+      "summary": "Deniz suyu, tuzlu yeraltı suyu ve sülfatlı zeminlere karşı dayanıklı puzolanik SR çimento. Urla, Çeşme ve Seferihisar kıyı temelleri, bodrum perdeleri ve altyapı betonları için uygundur.",
       "sizes": [
         "50 kg Kraft Torba",
         "25 kg Kraft Torba",
@@ -678,7 +678,7 @@
       "image": "assets/cimentas-official/idealcem-harc.webp",
       "seoTitle": "Çimentaş İDEALCEM Özel Performans Çimentosu (50 & 25 kg) | İzmir",
       "seoDescription": "Çimentaş İDEALCEM düşük hidratasyon ısılı özel performans çimentosu. Sıcak iklim dökümleri, su depoları ve yapı betonları için 50 kg ve 25 kg stokta.",
-      "summary": "Çimentaş'ın sıcak iklim ve uzun işlenebilirlik odaklı özel performans çimentosu İDEALCEM; düşük hidratasyon ısısı, dengeli priz süresi ve düşük rötre eğilimiyle Ege yaz şantiyelerinde çatlamasız beton ve harç üretimi sağlar.",
+      "summary": "Düşük hidratasyon ısısı sayesinde Ege yaz sıcaklarında kıvamını uzun süre koruyan özel performans çimentosu. Kütle betonları, su depoları ve geniş saha şaplarında termal çatlağı sınırlar.",
       "sizes": [
         "50 kg Kraft Torba",
         "25 kg Kraft Torba",
