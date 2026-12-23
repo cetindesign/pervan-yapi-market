@@ -64,14 +64,17 @@ function assertWhatsAppSafeOgImage(relAssetPath, label) {
   return clean;
 }
 
-function resolveDisplayImage(relAssetPath) {
+function resolveDisplayImage(relAssetPath, catalog) {
   const clean = String(relAssetPath || "").replace(/^\/+/, "");
-  if (!/\.(png|jpe?g)$/i.test(clean)) return clean;
-  const webpCandidate = clean.replace(/\.(png|jpe?g)$/i, ".webp");
-  if (fs.existsSync(path.join(ROOT_DIR, webpCandidate))) {
-    return webpCandidate;
+  let resolved = clean;
+  if (/\.(png|jpe?g)$/i.test(clean)) {
+    const webpCandidate = clean.replace(/\.(png|jpe?g)$/i, ".webp");
+    if (fs.existsSync(path.join(ROOT_DIR, webpCandidate))) {
+      resolved = webpCandidate;
+    }
   }
-  return clean;
+  const ver = catalog && catalog.productImageVersion ? String(catalog.productImageVersion) : "";
+  return ver ? `${resolved}?v=${encodeURIComponent(ver)}` : resolved;
 }
 
 function isOpaqueProductImage(catalog, prod) {
@@ -629,7 +632,7 @@ function renderFooter(catalog) {
 function renderPdpHtml(catalog, p, productMap) {
   const canonicalUrl = `${SITE_ORIGIN}/urun/${p.id}`;
   const cleanImagePath = p.image.replace(/^\/+/, "");
-  const displayImagePath = resolveDisplayImage(cleanImagePath);
+  const displayImagePath = resolveDisplayImage(cleanImagePath, catalog);
   const imageRel = `../${displayImagePath}`;
   const pdpOgRel = assertWhatsAppSafeOgImage(`assets/og-urun/${p.id}.jpg`, `pdp:${p.id}`);
   const pdpOgAbs = `${SITE_ORIGIN}/${pdpOgRel}`;
@@ -697,7 +700,7 @@ function renderPdpHtml(catalog, p, productMap) {
     .map((rid) => productMap.get(rid))
     .filter(Boolean)
     .map((rel) => {
-      const relImg = `../${resolveDisplayImage(rel.image)}`;
+      const relImg = `../${resolveDisplayImage(rel.image, catalog)}`;
       const relImgClass = isOpaqueProductImage(catalog, rel) ? ` class="pdp-img--jpg"` : "";
       return `     <a href="/urun/${escapeHtml(rel.id)}" class="pdp-related-item">
       <div class="pdp-related-img">
@@ -740,7 +743,7 @@ function renderPdpHtml(catalog, p, productMap) {
             if (/^\d+$/.test(String(st.stepNum || "").trim())) {
               primaryNames.push(sp.name);
             }
-            const spImgRel = `../${resolveDisplayImage(sp.image)}`;
+            const spImgRel = `../${resolveDisplayImage(sp.image, catalog)}`;
             const spImgClass = isOpaqueProductImage(catalog, sp) ? ` class="pdp-img--jpg"` : "";
             const isCurrent = sp.id === p.id;
             const inner = `       <div class="pdp-system-thumb">
@@ -1443,7 +1446,7 @@ ${processMetricsHtml}
           if (/^\d+$/.test(String(step.stepNum || "").trim())) {
             primaryNames.push(prod.name);
           }
-          const pImgRel = resolveDisplayImage(prod.image);
+          const pImgRel = resolveDisplayImage(prod.image, catalog);
           const pImgClass = isOpaqueProductImage(catalog, prod) ? ` class="bl-img--jpg"` : "";
           return `     <a href="/urun/${escapeHtml(prod.id)}" class="bl-recipe-row">
       <div class="bl-recipe-thumb">
@@ -1503,7 +1506,7 @@ ${sheetPanelsHtml}
     .map((r, idx) => {
       const prod = productMap.get(r.productId);
       const num = String(idx + 1).padStart(2, "0");
-      const pImgRel = resolveDisplayImage(prod.image);
+      const pImgRel = resolveDisplayImage(prod.image, catalog);
       const pImgClass = isOpaqueProductImage(catalog, prod) ? ` class="dk-rel-pack bl-img--jpg"` : ` class="dk-rel-pack"`;
       const specParts = String(r.tdsSpec || "").split(/\s*(?:\/|·)\s*/).map((s) => s.trim()).filter(Boolean);
       const specArea = specParts[0] || prod.badge || "";
@@ -2239,7 +2242,7 @@ function renderBrandCatalogHtml(catalog) {
   const allCardsHtml = landing.departments
     .flatMap((dept) => byDept.get(dept.id))
     .map((p) => {
-      const imgRel = `../${resolveDisplayImage(p.image)}`;
+      const imgRel = `../${resolveDisplayImage(p.image, catalog)}`;
       const imgClass = isOpaqueProductImage(catalog, p) ? ` class="bl-img--jpg"` : "";
       const searchHay = normalizeTrSearch([
         p.name,
@@ -2517,7 +2520,7 @@ function renderBrandGuideHtml(catalog, productMap) {
     if (!sp) {
       throw new Error(`[guide:${catalog.brand}] Unknown productId "${st.productId}"`);
     }
-    const spImgRel = `../${resolveDisplayImage(sp.image)}`;
+    const spImgRel = `../${resolveDisplayImage(sp.image, catalog)}`;
     const spImgClass = isOpaqueProductImage(catalog, sp) ? ` class="bl-img--jpg"` : "";
     const isSeq = /^\d+$/.test(String(st.stepNum || "").trim());
     const codeLabel = isSeq ? String(st.stepNum).padStart(2, "0") : "ALT";
