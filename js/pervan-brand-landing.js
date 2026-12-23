@@ -3205,9 +3205,158 @@
     window.requestAnimationFrame(updateStripNav);
   }
 
+  /* =====================================================================
+     BAND 3 MODE E: CIMENTAS TS EN 197-1 DOSAGE & 50/25 KG BAG STUDIO
+     ===================================================================== */
+  function initCimentasStudio() {
+    var stage = document.querySelector('.dk-mosaic-dark[data-dk-physics="cimentas"]');
+    if (!stage) return;
+
+    var dataEl = document.getElementById("cmStudioData");
+    if (!dataEl) return;
+    var payload = null;
+    try { payload = JSON.parse(dataEl.textContent || "{}"); } catch (e) { return; }
+    var scenarios = Array.isArray(payload.scenarios) ? payload.scenarios : [];
+    if (!scenarios.length) return;
+
+    var waPhone = stage.getAttribute("data-wa-phone") || "905323844497";
+    var guideBase = stage.getAttribute("data-cm-guide") || "/uygulama/cimentas";
+
+    var badgeEl = stage.querySelector("[data-cm-badge]");
+    var nameEl = stage.querySelector("[data-cm-name]");
+    var noteEl = stage.querySelector("[data-cm-note]");
+    var bagPillEl = stage.querySelector("[data-cm-bag-pill]");
+    var specEl = stage.querySelector("[data-cm-spec]");
+    var summaryEl = stage.querySelector("[data-cm-summary]");
+    var guideLinkEl = stage.querySelector("[data-cm-guide-link]");
+    var waBtn = stage.querySelector("[data-cm-wa]");
+    var waLabelEl = stage.querySelector("[data-cm-wa-label]");
+
+    var sceneImgs = stage.querySelectorAll("[data-cm-scene]");
+    var weightBtns = stage.querySelectorAll("[data-cm-weight]");
+    var scenBtns = stage.querySelectorAll("[data-cm-scen]");
+    var volBtns = stage.querySelectorAll("[data-cm-vol]");
+
+    var activeScen = scenarios[0];
+    var activeWeight = 50;
+    var activeVol = 3;
+
+    function syncOutputs() {
+      var totalKg = activeVol * activeScen.dosage;
+      var bags = Math.ceil(totalKg / activeWeight);
+      var areaEq = Math.round((activeVol * 100) / activeScen.thickCm);
+      var totalKgStr = totalKg.toLocaleString("tr-TR");
+
+      sceneImgs.forEach(function (img) {
+        var on = img.getAttribute("data-cm-scene") === activeScen.id;
+        img.classList.toggle("is-visible", on);
+        if (on) {
+          img.removeAttribute("aria-hidden");
+          img.setAttribute("alt", activeScen.sceneAlt || "");
+        } else {
+          img.setAttribute("aria-hidden", "true");
+          img.setAttribute("alt", "");
+        }
+      });
+
+      if (badgeEl) badgeEl.textContent = activeScen.badge;
+      if (nameEl) nameEl.textContent = activeScen.product;
+      if (noteEl) noteEl.textContent = activeScen.note;
+      if (bagPillEl) bagPillEl.textContent = bags + " TORBA (" + activeWeight + " KG)";
+
+      if (specEl) {
+        specEl.innerHTML =
+          '<span class="cm-spec-tag">Referans Dozaj: <strong>' + activeScen.dosage + ' kg/m³</strong></span>' +
+          '<span class="kk-summary-sep" aria-hidden="true">/</span>' +
+          '<span class="cm-spec-val">' + activeScen.specLine + "</span>";
+      }
+
+      if (summaryEl) {
+        summaryEl.innerHTML =
+          "<span><strong>" + bags + "</strong> adet " + activeWeight + " kg torba</span>" +
+          '<span class="kk-summary-sep" aria-hidden="true">/</span>' +
+          "<span><strong>" + totalKgStr + " kg</strong></span>" +
+          '<span class="kk-summary-sep" aria-hidden="true">/</span>' +
+          "<span>~" + areaEq + " m² (" + activeScen.thickCm + " cm)</span>";
+      }
+
+      if (guideLinkEl) {
+        guideLinkEl.setAttribute("href", guideBase + "#" + activeScen.guideHash);
+      }
+
+      if (waBtn) {
+        var msg = "Merhaba, " + activeVol + " m³ " + activeScen.tabLabel + " işi için " +
+          activeScen.shortProduct + " (tahmini " + bags + " adet " + activeWeight + " kg kraft torba, " +
+          totalKgStr + " kg) Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.";
+        waBtn.setAttribute("href", "https://wa.me/" + waPhone + "?text=" + encodeURIComponent(msg));
+        if (waLabelEl) {
+          waLabelEl.textContent = activeScen.shortProduct + " (" + bags + " adet " + activeWeight + " kg) stok sor \u2192";
+        }
+      }
+    }
+
+    weightBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var w = parseInt(btn.getAttribute("data-cm-weight"), 10);
+        if (w !== 25 && w !== 50) return;
+        activeWeight = w;
+        weightBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        syncOutputs();
+      });
+    });
+
+    scenBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-cm-scen");
+        var hit = scenarios.find(function (s) { return s.id === id; });
+        if (!hit) return;
+        activeScen = hit;
+        scenBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-selected", on ? "true" : "false");
+        });
+        syncOutputs();
+      });
+    });
+
+    volBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var v = parseInt(btn.getAttribute("data-cm-vol"), 10);
+        if (!v) return;
+        activeVol = v;
+        volBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        syncOutputs();
+      });
+    });
+
+    if ("IntersectionObserver" in window) {
+      var cmObs = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            document.body.classList.toggle("rx-in-view", entry.isIntersecting);
+          });
+        },
+        { threshold: 0.12 }
+      );
+      cmObs.observe(stage);
+    }
+
+    syncOutputs();
+  }
+
   initApplicationGuide();
   initHydrophobicStages();
   initRenxmatikStage();
   initStellaStudio();
   initKalekimStudio();
+  initCimentasStudio();
 })();

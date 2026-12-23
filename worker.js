@@ -15,7 +15,8 @@ const LEGACY_SLUG_ALIASES = {
   "bianca-universal-donusum-astari": "bianca-liquid-diamond-parlak",
   "bianca-profesyonel-tavan": "bianca-vals-mat",
   "bianca-rutubetkes-boya": "/katalog/bianca-stella",
-  "bianca-stella-komple-donusum-seti": "/uygulama/bianca-stella"
+  "bianca-stella-komple-donusum-seti": "/uygulama/bianca-stella",
+  "beyaz-portland-52-5": "/katalog/cimentas"
 };
 
 function resolveAliasPath(aliasTarget) {

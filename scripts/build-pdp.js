@@ -12,7 +12,8 @@ const DATA_FILES = [
   "data/isonem-products.json",
   "data/filli-boya-products.json",
   "data/bianca-stella-products.json",
-  "data/kalekim-products.json"
+  "data/kalekim-products.json",
+  "data/cimentas-products.json"
 ];
 
 function getSpecLabel(catalog, key, fallbackLabel) {
@@ -490,7 +491,7 @@ function renderHeader(catalog) {
         <a href="/marshall-boya" class="navbar-item">Marshall Boya</a>
         <a href="/weber-yapi-kimyasallari" class="navbar-item">Saint-Gobain Weber</a>
         <a href="/kalekim-yapi-kimyasallari" class="navbar-item">Kalekim Yapı Kimyasalları</a>
-        <a href="/cimentas-cimento" class="navbar-item">Çimentaş &amp; Çimbeton</a>
+        <a href="/cimentas-cimento" class="navbar-item">Çimentaş Çimento</a>
         <a href="/bianca-stella-boya" class="navbar-item">Bianca Stella</a>
         <a href="/isonem-yalitim" class="navbar-item">İsonem Su Yalıtımı</a>
         <a href="/formul-plastik-pprc" class="navbar-item">Formül Plastik PPRC</a>
@@ -580,7 +581,7 @@ function renderFooter(catalog) {
        <a href="/marshall-boya" class="navbar-item">Marshall Boya</a>
        <a href="/weber-yapi-kimyasallari" class="navbar-item">Saint-Gobain Weber</a>
        <a href="/kalekim-yapi-kimyasallari" class="navbar-item">Kalekim Yapı Kimyasalları</a>
-       <a href="/cimentas-cimento" class="navbar-item">Çimentaş &amp; Çimbeton</a>
+       <a href="/cimentas-cimento" class="navbar-item">Çimentaş Çimento</a>
        <a href="/bianca-stella-boya" class="navbar-item">Bianca Stella Dönüşüm</a>
        <a href="/isonem-yalitim" class="navbar-item">İsonem Su Yalıtımı</a>
        <a href="/formul-plastik-pprc" class="navbar-item">Formül Plastik PPRC</a>
@@ -1213,7 +1214,7 @@ function renderBrandLandingHtml(catalog, productMap) {
     balcovaImgRel,
     urlaImgRel
   ];
-  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.physics !== "stella" && sc.mosaic.physics !== "kalekim" && sc.mosaic.darkImage) {
+  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.physics !== "stella" && sc.mosaic.physics !== "kalekim" && sc.mosaic.physics !== "cimentas" && sc.mosaic.darkImage) {
     requiredAssets.push(sc.mosaic.darkImage.replace(/^\/+/, ""));
   }
   if (sc.mosaic.physics === "renxmatik") {
@@ -1239,6 +1240,14 @@ function renderBrandLandingHtml(catalog, productMap) {
       "assets/kalekim-tile-grout-shadow.webp",
       "assets/kalekim-tile-light-fg.webp",
       "assets/kalekim-tile-dark-fg.webp"
+    );
+  }
+  if (sc.mosaic.physics === "cimentas") {
+    requiredAssets.push(
+      "assets/dk-cimentas-sys-betonarme.webp",
+      "assets/dk-cimentas-sys-sap.webp",
+      "assets/dk-cimentas-sys-siva.webp",
+      "assets/dk-cimentas-sys-sahil.webp"
     );
   }
   if (sc.mosaic.colorDataFile) {
@@ -1595,7 +1604,9 @@ ${sheetPanelsHtml}
       ? ` id="stella-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-st-default="verde-1040"`
       : (mosaicPhysics === "kalekim"
         ? ` id="kalekim-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-kk-default="antrasit" data-kk-guide="${escapeHtml(catalog.guidePage || "/uygulama/kalekim")}"`
-        : ""));
+        : (mosaicPhysics === "cimentas"
+          ? ` id="cimentas-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-cm-guide="${escapeHtml(catalog.guidePage || "/uygulama/cimentas")}"`
+          : "")));
   const mosaicImgRel = sc.mosaic.darkImage ? sc.mosaic.darkImage.replace(/^\/+/, "") : "";
   const mosaicImgW = sc.mosaic.darkImageWidth || 896;
   const mosaicImgH = sc.mosaic.darkImageHeight || 1200;
@@ -1948,6 +1959,142 @@ ${kkSwatchesHtml}
     </div>
    </div>
    <script type="application/json" id="kkStudioData">${kkDataJson}</script>`;
+  } else if (mosaicPhysics === "cimentas") {
+    const cmScenarios = [
+      {
+        id: "betonarme",
+        tabLabel: "Betonarme",
+        badge: "CEM I 42,5 R / TS EN 197-1",
+        product: "Çimentaş CEM I 42,5 R",
+        shortProduct: "CEM I 42,5 R",
+        note: "Kolon, kiriş, tabliye ve taşıyıcı yapı betonları için yüksek erken dayanım",
+        dosage: 350,
+        thickCm: 10,
+        specLine: "2 gün >= 20 MPa / 28 gün 42,5 - 62,5 MPa / priz >= 60 dk",
+        scene: "assets/dk-cimentas-sys-betonarme.webp",
+        sceneAlt: "Brüt betonarme kolon ve teras tabliyesi uygulaması",
+        guideHash: "betonarme-yapi"
+      },
+      {
+        id: "sap",
+        tabLabel: "Şap & Saha",
+        badge: "CEM II/B-M 42,5 R / TS EN 197-1",
+        product: "Çimentaş CEM II/B-M (L-W) 42,5 R",
+        shortProduct: "CEM II/B-M 42,5 R",
+        note: "Konut şapı, teras eğim şapı ve saha betonları için yüksek işlenebilirlik",
+        dosage: 300,
+        thickCm: 5,
+        specLine: "2 gün >= 20 MPa / 28 gün 42,5 - 62,5 MPa / düşük rötre",
+        scene: "assets/dk-cimentas-sys-sap.webp",
+        sceneAlt: "Düzgün perdahlanmış zemin şapı ve saha betonu uygulaması",
+        guideHash: "sap-saha-betonu"
+      },
+      {
+        id: "siva",
+        tabLabel: "Sıva & Duvar",
+        badge: "CEM II/B-M 32,5 N / TS EN 197-1",
+        product: "Çimentaş CEM II/B-M (P-L) 32,5 N",
+        shortProduct: "CEM II/B-M 32,5 N",
+        note: "Tuğla, bims duvar örgüsü ve kaba sıva harçları için çatlamayan uzun priz",
+        dosage: 250,
+        thickCm: 2,
+        specLine: "7 gün >= 16 MPa / 28 gün 32,5 - 52,5 MPa / priz >= 75 dk",
+        scene: "assets/dk-cimentas-sys-siva.webp",
+        sceneAlt: "Kaba duvar sıvası ve taş tuğla duvar örgüsü uygulaması",
+        guideHash: "siva-duvar-harci"
+      },
+      {
+        id: "sahil",
+        tabLabel: "Sahil & Temel",
+        badge: "CEM IV/B 32,5 R-SR / SÜLFAT SR",
+        product: "Çimentaş CEM IV/B (P) 32,5 R-SR",
+        shortProduct: "CEM IV/B 32,5 R-SR",
+        note: "Deniz suyu, kıyı temeli, bodrum perde ve sülfatlı zeminler için puzolanik koruma",
+        dosage: 350,
+        thickCm: 10,
+        specLine: "2 gün >= 10 MPa / 28 gün 32,5 - 52,5 MPa / sülfat dirençli SR",
+        scene: "assets/dk-cimentas-sys-sahil.webp",
+        sceneAlt: "Ege kıyısında deniz suyuna dayanıklı temel ve istinat betonu",
+        guideHash: "sahil-temel-sr"
+      }
+    ];
+    const initCm = cmScenarios[0];
+    const initVol = 3;
+    const initBagKg = 50;
+    const initTotalKg = initVol * initCm.dosage;
+    const initBags = Math.ceil(initTotalKg / initBagKg);
+    const initAreaEq = Math.round((initVol * 100) / initCm.thickCm);
+    const initTotalKgStr = initTotalKg.toLocaleString("tr-TR");
+    const initWaMsg = `Merhaba, ${initVol} m³ ${initCm.tabLabel} işi için ${initCm.shortProduct} (tahmini ${initBags} adet ${initBagKg} kg kraft torba, ${initTotalKgStr} kg) Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`;
+    const initWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(initWaMsg)}`;
+    const initGuideHref = `${catalog.guidePage || "/uygulama/cimentas"}#${initCm.guideHash}`;
+    const cmScenesHtml = cmScenarios
+      .map((s, idx) => `    <img src="${escapeHtml(s.scene)}?v=1" alt="${idx === 0 ? escapeHtml(s.sceneAlt) : ""}" class="cm-scene${idx === 0 ? " is-visible" : ""}" data-cm-scene="${escapeHtml(s.id)}" width="1120" height="840" loading="lazy" decoding="async"${idx === 0 ? "" : ' aria-hidden="true"'} />`)
+      .join("\n");
+    const cmTabsHtml = cmScenarios
+      .map((s, idx) => `        <button type="button" class="rx-tab-btn${idx === 0 ? " is-active" : ""}" role="tab" aria-selected="${idx === 0 ? "true" : "false"}" data-cm-scen="${escapeHtml(s.id)}">${escapeHtml(s.tabLabel)}</button>`)
+      .join("\n");
+    const cmDataJson = JSON.stringify({ scenarios: cmScenarios }).replace(/<\/script>/gi, "<\\/script>");
+    mosaicDarkBodyHtml = `   <div class="rx-room cm-room" data-cm-room>
+${cmScenesHtml}
+    <div class="rx-room-bar">
+     <span class="rx-room-badge" data-cm-badge>${escapeHtml(initCm.badge)}</span>
+     <div class="rx-light-switch" role="group" aria-label="Kraft torba ağırlığı seçimi">
+      <button type="button" class="rx-light-btn is-active" data-cm-weight="50" aria-pressed="true"><span>50 kg Torba</span></button>
+      <button type="button" class="rx-light-btn" data-cm-weight="25" aria-pressed="false"><span>25 kg Torba</span></button>
+     </div>
+    </div>
+   </div>
+
+   <div class="rx-deck cm-deck">
+    <div class="rx-info-row">
+     <div class="rx-info-main">
+      <h2 class="rx-active-name" data-cm-name>${escapeHtml(initCm.product)}</h2>
+      <p class="rx-active-mood" data-cm-note>${escapeHtml(initCm.note)}</p>
+     </div>
+     <span class="rx-lrv-pill" data-cm-bag-pill title="Tahmini kraft torba adedi">${initBags} TORBA (${initBagKg} KG)</span>
+    </div>
+
+    <div class="rx-controls">
+     <div class="rx-tabs-bar">
+      <div class="rx-tabs" role="tablist" aria-label="Çimentaş uygulama senaryosu">
+${cmTabsHtml}
+      </div>
+     </div>
+
+     <div class="cm-spec-strip" data-cm-spec>
+      <span class="cm-spec-tag">Referans Dozaj: <strong>${initCm.dosage} kg/m³</strong></span>
+      <span class="kk-summary-sep" aria-hidden="true">/</span>
+      <span class="cm-spec-val">${escapeHtml(initCm.specLine)}</span>
+     </div>
+
+     <div class="kk-area-bar cm-vol-bar">
+      <div class="kk-area-presets" role="group" aria-label="Tahmini harç veya beton hacmi">
+       <span class="kk-area-label">Hacim</span>
+       <button type="button" class="kk-area-btn" data-cm-vol="1" aria-pressed="false">1 m³</button>
+       <button type="button" class="kk-area-btn is-active" data-cm-vol="3" aria-pressed="true">3 m³</button>
+       <button type="button" class="kk-area-btn" data-cm-vol="5" aria-pressed="false">5 m³</button>
+       <button type="button" class="kk-area-btn" data-cm-vol="10" aria-pressed="false">10 m³</button>
+      </div>
+      <div class="kk-area-summary" data-cm-summary>
+       <span><strong>${initBags}</strong> adet ${initBagKg} kg torba</span>
+       <span class="kk-summary-sep" aria-hidden="true">/</span>
+       <span><strong>${initTotalKgStr} kg</strong></span>
+       <span class="kk-summary-sep" aria-hidden="true">/</span>
+       <span>~${initAreaEq} m² (${initCm.thickCm} cm)</span>
+      </div>
+     </div>
+    </div>
+
+    <div class="rx-foot">
+     <div class="rx-action-row">
+      <a href="${escapeHtml(initGuideHref)}" class="rx-pin-btn kk-guide-btn" data-cm-guide-link>Dozaj Rehberini Aç &rarr;</a>
+      <a href="${escapeHtml(initWaHref)}" class="rx-wa-btn" data-cm-wa target="_blank" rel="noopener">${waIcon}<span data-cm-wa-label>${escapeHtml(initCm.shortProduct)} (${initBags} adet ${initBagKg} kg) stok sor &rarr;</span></a>
+     </div>
+     <p class="rx-foot-meta">Taşıyıcı betonarme dökümlerinde statik proje reçetesi esastır. Balçova ve Urla depolarımızdan 50 kg ve 25 kg kraft torba perakende veya paletli teslimat yapılır.</p>
+    </div>
+   </div>
+   <script type="application/json" id="cmStudioData">${cmDataJson}</script>`;
   } else {
     mosaicDarkBodyHtml = `   <h2 class="dk-mosaic-dark-title">${escapeHtml(sc.mosaic.darkTitle)}</h2>
    <div class="dk-mosaic-dark-media">
@@ -1990,7 +2137,7 @@ ${heroImgMobileRel
   ? `<link rel="preload" as="image" href="${escapeHtml(heroImgMobileRel)}" media="(max-width: 767px)" fetchpriority="high" />\n<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" media="(min-width: 768px)" fetchpriority="high" />`
   : `<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" fetchpriority="high" />`}
 ${heroLogoRel ? `<link rel="preload" as="image" href="${escapeHtml(heroLogoRel)}" fetchpriority="high" />\n` : ""}<link rel="stylesheet" href="css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.40.0" />
+<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.41.0" />
 
 <script type="application/ld+json">
 ${buildLandingJsonLd(catalog, featuredProducts)}
@@ -2200,7 +2347,7 @@ ${sheetDrawerHtml}
 ${renderFooter(catalog)}
 
 <script src="js/pervan.js?v=37.3.0" defer></script>
-<script src="js/pervan-brand-landing.js?v=20.8.0" defer></script>
+<script src="js/pervan-brand-landing.js?v=20.9.0" defer></script>
 </body>
 </html>
 `;
@@ -2296,7 +2443,7 @@ function renderBrandCatalogHtml(catalog) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.40.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.41.0" />
 
 <script type="application/ld+json">
 ${buildCatalogJsonLd(catalog)}
@@ -2384,7 +2531,7 @@ ${allCardsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.8.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.9.0" defer></script>
 </body>
 </html>
 `;
@@ -2715,7 +2862,7 @@ ${groupsHtml}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.40.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.41.0" />
 
 <script type="application/ld+json">
 ${buildGuideJsonLd(catalog, guideFaqs)}
@@ -2794,7 +2941,7 @@ ${guideFaqsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.8.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.9.0" defer></script>
 </body>
 </html>
 `;

@@ -230,6 +230,12 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://pervanyapi.com/katalog/cimentas</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://pervanyapi.com/uygulama/isonem</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -249,6 +255,12 @@
   </url>
   <url>
     <loc>https://pervanyapi.com/uygulama/kalekim</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/uygulama/cimentas</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -734,6 +746,36 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://pervanyapi.com/urun/cem-1-42-5-r</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/cem-1-52-5-r</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/cem-2-b-m-32-5-n</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/cem-2-b-m-42-5-r</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/cem-4-sulfate-sr</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://pervanyapi.com/urun/expert-035-beyaz-eps-isi-yalitim-levhasi</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -807,6 +849,12 @@
   </url>
   <url>
     <loc>https://pervanyapi.com/urun/filli-yagli-boya</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/idealcem-harc</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>

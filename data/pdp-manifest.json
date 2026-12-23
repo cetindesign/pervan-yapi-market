@@ -1,16 +1,18 @@
 {
-  "generatedCount": 178,
+  "generatedCount": 184,
   "catalogs": [
     "/katalog/isonem",
     "/katalog/filli-boya",
     "/katalog/bianca-stella",
-    "/katalog/kalekim"
+    "/katalog/kalekim",
+    "/katalog/cimentas"
   ],
   "guides": [
     "/uygulama/isonem",
     "/uygulama/filli-boya",
     "/uygulama/bianca-stella",
-    "/uygulama/kalekim"
+    "/uygulama/kalekim",
+    "/uygulama/cimentas"
   ],
   "slugs": {
     "isonem-sb": {
@@ -1436,6 +1438,54 @@
       "guidePage": "/uygulama/kalekim",
       "canonical": "/urun/4505-kalekim-astar",
       "title": "4505 Kalekim Astar Akrilik Yüzey Astarı (5 L) | İzmir Bayi Pervan"
+    },
+    "cem-1-42-5-r": {
+      "brand": "Çimentaş",
+      "brandPage": "/cimentas-cimento",
+      "catalogPage": "/katalog/cimentas",
+      "guidePage": "/uygulama/cimentas",
+      "canonical": "/urun/cem-1-42-5-r",
+      "title": "Çimentaş CEM I 42,5 R Portland Çimento (50 & 25 kg) | İzmir Pervan"
+    },
+    "cem-1-52-5-r": {
+      "brand": "Çimentaş",
+      "brandPage": "/cimentas-cimento",
+      "catalogPage": "/katalog/cimentas",
+      "guidePage": "/uygulama/cimentas",
+      "canonical": "/urun/cem-1-52-5-r",
+      "title": "Çimentaş CEM I 52,5 R Yüksek Dayanımlı Çimento | İzmir Bayi Pervan"
+    },
+    "cem-2-b-m-42-5-r": {
+      "brand": "Çimentaş",
+      "brandPage": "/cimentas-cimento",
+      "catalogPage": "/katalog/cimentas",
+      "guidePage": "/uygulama/cimentas",
+      "canonical": "/urun/cem-2-b-m-42-5-r",
+      "title": "Çimentaş CEM II/B-M (L-W) 42,5 R Çimento (50 & 25 kg) | İzmir"
+    },
+    "cem-2-b-m-32-5-n": {
+      "brand": "Çimentaş",
+      "brandPage": "/cimentas-cimento",
+      "catalogPage": "/katalog/cimentas",
+      "guidePage": "/uygulama/cimentas",
+      "canonical": "/urun/cem-2-b-m-32-5-n",
+      "title": "Çimentaş CEM II/B-M (P-L) 32,5 N Kompoze Çimento | İzmir Pervan"
+    },
+    "cem-4-sulfate-sr": {
+      "brand": "Çimentaş",
+      "brandPage": "/cimentas-cimento",
+      "catalogPage": "/katalog/cimentas",
+      "guidePage": "/uygulama/cimentas",
+      "canonical": "/urun/cem-4-sulfate-sr",
+      "title": "Çimentaş CEM IV/B (P) 32,5 R-SR Sülfat Dayanımlı Çimento | İzmir"
+    },
+    "idealcem-harc": {
+      "brand": "Çimentaş",
+      "brandPage": "/cimentas-cimento",
+      "catalogPage": "/katalog/cimentas",
+      "guidePage": "/uygulama/cimentas",
+      "canonical": "/urun/idealcem-harc",
+      "title": "Çimentaş İDEALCEM Özel Performans Çimentosu (50 & 25 kg) | İzmir"
     }
   }
 }

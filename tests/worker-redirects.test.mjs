@@ -234,3 +234,46 @@ test("27. Kalekim active PDP, catalog, guide, and legacy ?item= redirect cleanly
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/katalog/kalekim"), null);
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/uygulama/kalekim"), null);
 });
+
+test("28. Cimentas active PDP, catalog, guide, and legacy ?item= redirect cleanly", () => {
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/urun/cem-1-42-5-r.html"),
+    "https://pervanyapi.com/urun/cem-1-42-5-r"
+  );
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/urun/cem-4-sulfate-sr/"),
+    "https://pervanyapi.com/urun/cem-4-sulfate-sr"
+  );
+  assert.equal(
+    getCanonicalRedirect("http://www.pervanyapi.com/cimentas-cimento.html?item=cem-1-42-5-r&utm_source=gsc"),
+    "https://pervanyapi.com/urun/cem-1-42-5-r?utm_source=gsc"
+  );
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/cimentas-cimento?item=idealcem-harc"),
+    "https://pervanyapi.com/urun/idealcem-harc"
+  );
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/katalog/cimentas/"),
+    "https://pervanyapi.com/katalog/cimentas"
+  );
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/uygulama/cimentas.html"),
+    "https://pervanyapi.com/uygulama/cimentas"
+  );
+  assert.equal(getCanonicalRedirect("https://pervanyapi.com/katalog/cimentas"), null);
+  assert.equal(getCanonicalRedirect("https://pervanyapi.com/uygulama/cimentas"), null);
+});
+
+test("29. Retired Cimentas competitor stub beyaz-portland-52-5 redirects in one hop to /katalog/cimentas", () => {
+  const cases = [
+    ["https://pervanyapi.com/urun/beyaz-portland-52-5", "https://pervanyapi.com/katalog/cimentas"],
+    ["https://pervanyapi.com/urun/beyaz-portland-52-5.html", "https://pervanyapi.com/katalog/cimentas"],
+    ["https://pervanyapi.com/urun/beyaz-portland-52-5/", "https://pervanyapi.com/katalog/cimentas"],
+    ["http://www.pervanyapi.com/cimentas-cimento.html?item=beyaz-portland-52-5&utm_source=gsc", "https://pervanyapi.com/katalog/cimentas?utm_source=gsc"],
+    ["https://pervanyapi.com/cimentas-cimento?item=beyaz-portland-52-5", "https://pervanyapi.com/katalog/cimentas"]
+  ];
+  for (const [input, expected] of cases) {
+    assert.equal(getCanonicalRedirect(input), expected);
+    assert.equal(getCanonicalRedirect(expected.split("?")[0]), null);
+  }
+});
