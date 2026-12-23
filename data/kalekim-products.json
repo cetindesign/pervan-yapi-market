@@ -1,0 +1,2167 @@
+{
+  "brand": "Kalekim",
+  "brandFull": "Kalekim Yapı Kimyasalları",
+  "brandPage": "/kalekim-yapi-kimyasallari",
+  "catalogPage": "/katalog/kalekim",
+  "guidePage": "/uygulama/kalekim",
+  "brandAnchor": "#kalekimTile",
+  "opaqueProductImages": true,
+  "whatsappNumber": "905323844497",
+  "balcovaPhone": "+905323844497",
+  "balcovaPhoneDisplay": "0532 384 44 97",
+  "urlaPhone": "+905323318763",
+  "urlaPhoneDisplay": "0532 331 87 63",
+  "specsLabels": {
+    "structure": "Yapı / Formül",
+    "packaging": "Ambalaj",
+    "consumption": "Sarfiyat",
+    "coverage": "Kaplama Alanı",
+    "color": "Renk",
+    "curing": "Kuruma / Kap Ömrü",
+    "standard": "Standart / Sınıf",
+    "logistics": "Stok ve Teslimat"
+  },
+  "landing": {
+    "outputFile": "kalekim-yapi-kimyasallari.html",
+    "catalogOutputFile": "katalog/kalekim.html",
+    "guideOutputFile": "uygulama/kalekim.html",
+    "seoTitle": "Kalekim İzmir Yetkili Bayisi | Yapıştırıcı, İzolatex ve Tecnica | Pervan",
+    "seoDescription": "İzmir Kalekim yetkili bayisi Pervan Yapı. 1051 C1TE, 1054 Technoflex S1, 2300 Fugaflex, 3024 İzolatex Plus, TamirArt ve Tecnica epoksi Balçova ve Urla'da.",
+    "catalogSeoTitle": "Kalekim Ürün Kataloğu (36 Ürün) | Pervan Yapı İzmir",
+    "catalogSeoDescription": "Kalekim seramik yapıştırıcıları, Fugaflex derz dolgu, İzolatex su yalıtımı, Technoplast sıva, TamirArt, Tecnica epoksi ve Bi'Boya Balçova ve Urla stoklarında.",
+    "guideSeoTitle": "Kalekim Uygulama Rehberi ve m² Torba Hesabı | İzmir Pervan",
+    "guideSeoDescription": "Banyo, teras, havuz, büyük ebat porselen, hazır sıva ve epoksi zemin için Kalekim TDS katman reçeteleri ve canlı m² torba hesabı. Balçova ve Urla.",
+    "ogImage": "assets/dk-kalekim-hero-v1.jpg",
+    "shareOgImage": "assets/og-kalekim-v1.jpg",
+    "logo": "assets/kalekim-logo-color.png",
+    "logoLight": "assets/kalekim-logo-light.png",
+    "logoWidth": 1204,
+    "logoHeight": 234,
+    "catalogSearchPlaceholder": "Ürün kodu, sınıf veya yüzey ara (örn: 1054, C2TE S1, İzolatex, Fugaflex, Tecnica)",
+    "heroImage": "assets/dk-kalekim-hero-v1.jpg",
+    "heroImageMobile": "assets/dk-kalekim-hero-mobile-v1.jpg",
+    "heroImageAlt": "Büyük ebat honlu traverten karolar, keskin derz hatları ve Ege manzaralı sonsuzluk havuzu terası",
+    "metaLabel": "Kalekim Yetkili Bayi, İzmir",
+    "h1": "Kalekim Yapı Kimyasalları, Seramik Yapıştırıcı ve İzolatex Sistemleri",
+    "lead": "Balçova ve Urla depolarımızdan perakende ve paletli stok teslimi; İzmir, Urla ve Çeşme şantiyelerine aynı gün sevkiyat.",
+    "whatsappText": "Merhaba, Kalekim yapı kimyasalları ve seramik yapıştırıcıları hakkında Balçova / Urla güncel stok ve palet fiyatı almak istiyorum.",
+    "statementTitle": "Doğru EN 12004 sınıfı, doğru derz ve tek depodan eksiksiz sistem.",
+    "statementBody": "Pervan Yapı, Kalekim'in İzmir yetkili bayisidir. 1051 ve 1054 Technoflex seramik yapıştırıcılarından 2300 Fugaflex derz dolgulara, 3024 İzolatex Plus su yalıtımından TamirArt ve Tecnica epoksi sistemlerine kadar 36 doğrulanmış SKU Balçova ve Urla stoklarında hazır bulunur.",
+    "statementStats": [
+      {
+        "value": "36 Ürün",
+        "label": "Doğrulanmış Kalekim ve Tecnica SKU"
+      },
+      {
+        "value": "EN 12004 / 14891",
+        "label": "Resmi TDS standartlı şantiye sistemleri"
+      },
+      {
+        "value": "Balçova & Urla",
+        "label": "Perakende ve paletli aynı gün sevkiyat"
+      }
+    ],
+    "featuredTitle": "Öne Çıkan Kalekim Ürünleri",
+    "featuredSub": "İzmir, Urla ve Çeşme şantiyelerinde en sık talep edilen 6 amiral sistem ürünü.",
+    "featuredProductIds": [
+      "1054-technoflex",
+      "1051-kalekim",
+      "2300-fugaflex",
+      "3024-izolatex-plus",
+      "4004-tamirart-s40",
+      "tecnica-242-sl"
+    ],
+    "catalogCtaTitle": "Kalekim'in 36 ürününü katalogda inceleyin",
+    "catalogCtaSub": "Seramik yapıştırıcı, derz dolgu, İzolatex su yalıtımı, hazır sıva, TamirArt tamir harçları, Tecnica epoksi ve Bi'Boya.",
+    "showcase": {
+      "theme": {
+        "mosaicDarkBg": "#141922",
+        "tileLight": "#F6F5F3",
+        "tileLightInk": "#141922",
+        "tileAccent": "#FBECEB",
+        "tileAccentInk": "#141922",
+        "tileDeep": "#1F2633",
+        "tileDeepInk": "#FFFFFF",
+        "processBg": "#F6F5F3",
+        "processBarMid": "#D9433B",
+        "processInk": "#141922",
+        "surfaceTint": "#F6F7F9",
+        "primary": "#111827",
+        "primaryHover": "#1F2937",
+        "accent": "#D9433B",
+        "ink": "#141922",
+        "inkMuted": "#4B5563",
+        "deepBg": "#141922",
+        "scrimRgb": "17, 24, 39"
+      },
+      "heroTone": "dark",
+      "floatCtaLabel": "Fiyat & Stok Sor",
+      "heroWordmark": "KALEKİM",
+      "heroTagline": "YAPI KİMYASALLARI / İZMİR YETKİLİ BAYİ",
+      "manifestoEyebrow": "KALEKİM NEDİR?",
+      "manifestoTitle": "HER YÜZEYE DOĞRU SINIF, SIFIR RİSKLİ ŞANTİYE",
+      "manifestoParagraphs": [
+        "Büyük ebat porselen, güneş gören Ege terasları, alttan ısıtmalı döşemeler ve yüzme havuzları standart yapıştırıcıyla çözülmez. Yanlış EN 12004 sınıfı veya yalıtımsız ıslak hacim kaplaması, ilk mevsim geçişinde karo kabarması ve sızıntı olarak geri döner.",
+        "Pervan Yapı Balçova ve Urla depolarında yüzeyinize göre C1TE, C2TE ve C2TE S1 yapıştırıcılar, 32 renkli Fugaflex derz dolgu kartelası, İzolatex su yalıtım setleri, TamirArt onarım harçları ve Tecnica epoksi sistemleri tek sevkiyatta teslim edilir."
+      ],
+      "mosaic": {
+        "darkTitle": "Yapıştırıcı sınıfı ve canlı derz stüdyosu",
+        "darkImageAlt": "Kalekim yapıştırıcı sınıfı seçici ve iki zeminli canlı derz rengi önizleme stüdyosu",
+        "physics": "kalekim",
+        "colorDataFile": "data/kalekim-grout-colors.json",
+        "tiles": [
+          {
+            "tone": "light",
+            "title": "EN 12004 C1TE, C2TE ve C2TE S1 ayrımı",
+            "body": "İç mekan standart seramikte 1051 C1TE, su emmesi düşük porselende 1055 Granitech C2TE, teras, havuz ve alttan ısıtmada esnek 1054 Technoflex C2TE S1 zorunludur."
+          },
+          {
+            "tone": "ice",
+            "title": "İzolatex ile 7 bar pozitif su kalkanı",
+            "body": "Banyoda 3023 İzolatex, açık teraslarda 3024 İzolatex Plus, havuz ve yüksek çatlak riskinde 3025 Ultralastic çift bileşenli esnek su yalıtımı sağlar."
+          },
+          {
+            "tone": "slate",
+            "title": "TamirArt ve Tecnica endüstriyel güç",
+            "body": "Betonarme onarımda TamirArt S40, ağır makine temellerinde 4110 GroutArt EP, sanayi ve showroom zeminlerinde Tecnica 152 nem bariyeri ve 242 SL epoksi tek stoktan çıkar."
+          }
+        ]
+      },
+      "splits": [
+        {
+          "title": "Seramik Yapıştırıcı & Derz",
+          "formula": "1051 C1TE, 1055 Granitech C2TE, 1054 Technoflex S1 ve 2300 Fugaflex",
+          "ctaLabel": "Yapıştırıcı & Derz",
+          "href": "/katalog/kalekim#kalekimTile",
+          "image": "assets/dk-kalekim-sys-granit.jpg",
+          "imageAlt": "Büyük ebat honlu grej porselen zemin karoları ve hassas derz uygulaması"
+        },
+        {
+          "title": "İzolatex Su Yalıtımı",
+          "formula": "3023 İzolatex, 3024 İzolatex Plus, 3025 Ultralastic ve 3027 UV",
+          "ctaLabel": "Su Yalıtımı",
+          "href": "/katalog/kalekim#kalekimWaterproof",
+          "image": "assets/dk-kalekim-sys-havuz.jpg",
+          "imageAlt": "Su yalıtımlı sonsuzluk havuzu cam mozaik ve traverten kenar detayı"
+        }
+      ],
+      "whyEyebrow": "NEDEN KALEKİM?",
+      "whyLabels": {
+        "advantages": "ŞANTİYEDE HANGİ SORUNLARI ÇÖZER?",
+        "options": "ÜRÜN GRUPLARI",
+        "surfaceGuide": "DOĞRU YAPIŞTIRICI VE YALITIM NASIL SEÇİLİR?"
+      },
+      "whyAdvantages": [
+        {
+          "title": "Teras ve Alttan Isıtmada Karo Kabarmasını Önler",
+          "desc": "1054 Technoflex'in C2TE S1 esnek yapısı, yaz-kış ısıl genleşme farklarını karşılayarak büyük ebat porselenlerin yerinden atmasını engeller."
+        },
+        {
+          "title": "Islak Hacim ve Havuzlarda Sızıntıyı Kaynağında Keser",
+          "desc": "3023 İzolatex, 3024 İzolatex Plus ve 3025 Ultralastic çift bileşenli harçlar, seramik altında eksiz ve çatlak köprüleyen su bariyeri oluşturur."
+        },
+        {
+          "title": "Kıyı İkliminde Korozyon ve Cephe Hasarını Onarır",
+          "desc": "4004 TamirArt S40 sülfat ve deniz tuzu hasarlı betonarme elemanları yapısal olarak onarır; Bi'Boya Saf Akrilik Comfort kıyı cephelerini UV'ye karşı korur."
+        },
+        {
+          "title": "Endüstriyel Zeminlerde Nem Bariyeri ve Epoksi Bütünlüğü",
+          "desc": "Tecnica 152 nem bariyeri astarı ve Tecnica 242 SL self-levelling epoksi ile depo, otopark ve showroom zeminlerinde kabarmasız pürüzsüz kaplama elde edilir."
+        }
+      ],
+      "whySurfaceGuide": [
+        {
+          "title": "Karo Ebadı ve Ortama Göre C1TE / C2TE / S1 Seçimi",
+          "desc": "İç mekan standart seramikte 1051 (C1TE), iç mekan büyük ebat porselende 1055 Granitech (C2TE), dış mekan teras, havuz ve yerden ısıtmada mutlaka 1054 Technoflex (C2TE S1) kullanılmalıdır."
+        },
+        {
+          "title": "Büyük Ebatta Çift Taraflı Tarama (Buttering-Floating)",
+          "desc": "60x60 cm ve üzeri porselen karolarda hem zemine hem karo arkasına taraklı mala ile harç çekmek, karo altında hava boşluğu ve donma çatlağı riskini ortadan kaldırır."
+        },
+        {
+          "title": "Su Yalıtımı Öncesi Köşe Pahı ve Astar Şartı",
+          "desc": "Banyo, teras ve havuzlarda duvar-zemin birleşimleri 4002 TamirArt 30 ile pahlanmalı, emici veya alçı altlıklar 4505 Kalekim Astar, brüt betonlar ise 4507 B-Tone ile hazırlanmalıdır."
+        },
+        {
+          "title": "Hazır Duvar Sıvası ile Mantolama Sıvasını Karıştırmayın",
+          "desc": "4042 Technoplast Micro 7 ve 4043 Maxi Extra duvar hazır sıvasıdır; ısı yalıtım levhası (EPS/XPS/Taşyünü) yapıştırmada 1057 Foamtech ve 1169 Mantotech kullanılır."
+        }
+      ],
+      "appsEyebrow": "UYGULAMALAR",
+      "appsTitle": "Her yüzey için doğrulanmış TDS reçeteleri.",
+      "releasesEyebrow": "ÖNE ÇIKANLAR",
+      "releasesTitle": "Kalekim'in 6 amiral şantiye ürünü",
+      "releases": [
+        {
+          "productId": "1054-technoflex",
+          "tabRole": "Esnek S1",
+          "tabLabel": "1054 Technoflex",
+          "tdsSpec": "EN 12004 C2TE S1 / 25 kg",
+          "sceneImage": "assets/dk-kalekim-sys-teras.jpg",
+          "sceneAlt": "Ege sahil terasında 1054 Technoflex ile döşenmiş büyük ebat dış mekan porselen karolar",
+          "sceneCaption": "Teras, havuz, alttan ısıtma ve büyük ebat porselen kaplamalar için yüksek yapışmalı C2TE S1 esnek yapıştırıcı."
+        },
+        {
+          "productId": "1051-kalekim",
+          "tabRole": "Standart",
+          "tabLabel": "1051 Kalekim",
+          "tdsSpec": "EN 12004 C1TE / 25 kg",
+          "sceneImage": "assets/dk-kalekim-sys-banyo.jpg",
+          "sceneAlt": "Modern traverten kaplı Ege banyosunda 1051 Kalekim seramik yapıştırıcısı uygulaması",
+          "sceneCaption": "Düşeyde kayma yapmayan, uzatılmış açık bekleme süreli C1TE sınıfı iç mekan seramik ve fayans yapıştırıcısı."
+        },
+        {
+          "productId": "2300-fugaflex",
+          "tabRole": "Esnek Derz",
+          "tabLabel": "2300 Fugaflex",
+          "tdsSpec": "EN 13888 CG2WA / 1 - 6 mm",
+          "sceneImage": "assets/dk-kalekim-sys-granit.jpg",
+          "sceneAlt": "Büyük ebat granit zeminlerde 2300 Fugaflex esnek ve su itici derz dolgu uygulaması",
+          "sceneCaption": "32 renk seçeneği, su itici ve UV dayanımlı esnek yapısıyla teras, havuz ve yoğun trafikli alanlarda solmaz derzler."
+        },
+        {
+          "productId": "3024-izolatex-plus",
+          "tabRole": "Su Yalıtımı",
+          "tabLabel": "3024 İzolatex Plus",
+          "tdsSpec": "2K Tam Esnek / 30 kg Set",
+          "sceneImage": "assets/dk-kalekim-sys-havuz.jpg",
+          "sceneAlt": "3024 İzolatex Plus ve 3025 Ultralastic ile yalıtılmış Ege sonsuzluk havuzu",
+          "sceneCaption": "20 kg toz + 10 L sıvı setiyle teras, balkon ve havuzlarda 7 bar pozitif basınca dayanıklı tam esnek su yalıtımı."
+        },
+        {
+          "productId": "4004-tamirart-s40",
+          "tabRole": "Yapısal Tamir",
+          "tabLabel": "4004 TamirArt S40",
+          "tdsSpec": "Fiber Takviyeli / 25 kg",
+          "sceneImage": "assets/dk-kalekim-sys-cephe.jpg",
+          "sceneAlt": "Ege kıyı villası cephe ve betonarme tamir uygulaması",
+          "sceneCaption": "Sülfat, klor ve deniz suyuna dayanıklı fiber takviyeli yapısıyla kolon, kiriş ve havuz betonarme onarımları."
+        },
+        {
+          "productId": "tecnica-242-sl",
+          "tabRole": "Epoksi Zemin",
+          "tabLabel": "Tecnica 242 SL",
+          "tdsSpec": "Solventsiz 2K / 20 kg Set",
+          "sceneImage": "assets/dk-kalekim-sys-epoksi.jpg",
+          "sceneAlt": "Tecnica 242 SL self-levelling epoksi ile kaplanmış pürüzsüz showroom ve depo zemini",
+          "sceneCaption": "Endüstriyel showroom, otopark ve gıda tesisleri için kendiliğinden yayılan eksiz solventsiz epoksi zemin kaplaması."
+        }
+      ],
+      "dealerEyebrow": "YETKİLİ BAYİ",
+      "dealerTitle": "Balçova ve Urla mağazalarımız",
+      "faqEyebrow": "SIKÇA SORULANLAR",
+      "faqTitle": "Kalekim hakkında merak edilenler"
+    },
+    "proofStrip": [
+      {
+        "value": "36 Ürün",
+        "label": "Doğrulanmış Kalekim & Tecnica"
+      },
+      {
+        "value": "C1TE / C2TE S1",
+        "label": "Tam EN 12004 Sınıf Stok"
+      },
+      {
+        "value": "32 Renk",
+        "label": "Fugaflex Derz Kartelası"
+      },
+      {
+        "value": "Balçova & Urla",
+        "label": "Perakende & Palet Teslim"
+      }
+    ],
+    "systems": [
+      {
+        "id": "banyo-seramik",
+        "tabLabel": "Banyo ve Islak Hacim Seramik",
+        "surfaceNote": "Duşakabin, banyo duvar ve zemin seramikleri",
+        "deptTarget": "kalekimTile",
+        "defaultArea": 25,
+        "image": "assets/dk-kalekim-sys-banyo.jpg",
+        "imageAlt": "3023 İzolatex su yalıtımlı ve traverten seramik kaplı modern Ege banyosu",
+        "desc": "Islak hacimlerde seramik altı su sızıntısını 3023 İzolatex ile kesen, kayma yapmayan 1051 veya 1054 yapıştırıcı ve silikon katkılı 2200 Ultrafuga ile tamamlanan banyo sistemi.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "Seramik Altı Yarı Esnek Su Yalıtımı (2 Kat)",
+            "productId": "3023-izolatex",
+            "note": "25 kg set (20 kg toz + 5 L sıvı); duvar-zemin birleşimleri pahlandıktan sonra 2 çapraz kat uygulanır",
+            "rateMin": 3.0,
+            "rateMax": 3.5,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "2",
+            "role": "İç Mekan Seramik Yapıştırıcısı",
+            "productId": "1051-kalekim",
+            "note": "C1TE sınıfı, düşeyde kaymasız standart duvar/zemin seramikleri (büyük ebat porselende 1054/1055 seçin)",
+            "rateMin": 3.5,
+            "rateMax": 5.0,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "3",
+            "role": "Silikon Katkılı Su İtici Derz Dolgu",
+            "productId": "2200-ultrafuga",
+            "note": "1 - 6 mm banyo ve ıslak hacim derzlerinde küf ve kirlenmeye dirençli CG2WA dolgu",
+            "rateMin": 0.4,
+            "rateMax": 0.7,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "Alt",
+            "role": "Büyük Ebat Banyo Porseleni İçin Esnek S1",
+            "productId": "1054-technoflex",
+            "note": "60x120 cm ve üzeri banyo porselenlerinde veya yerden ısıtmalı banyolarda 1051 yerine kullanılır",
+            "rateMin": 4.0,
+            "rateMax": 5.0,
+            "unit": "kg"
+          }
+        ]
+      },
+      {
+        "id": "teras-balkon",
+        "tabLabel": "Teras ve Balkon Kaplama",
+        "surfaceNote": "Açık teras, balkon, güneş ve yağmur gören dış zeminler",
+        "deptTarget": "kalekimWaterproof",
+        "defaultArea": 35,
+        "image": "assets/dk-kalekim-sys-teras.jpg",
+        "imageAlt": "3024 İzolatex Plus ve 1054 Technoflex ile kaplanmış Ege manzaralı teras",
+        "desc": "İzmir ve Çeşme güneşinde yüksek ısıl genleşme gören açık teraslarda 3024 İzolatex Plus tam esnek yalıtım, 1054 Technoflex S1 ve 2300 Fugaflex ile çatlamayan dış mekan sistemi.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "Tam Esnek Su Yalıtımı (2 Kat)",
+            "productId": "3024-izolatex-plus",
+            "note": "30 kg set (20 kg toz + 10 L sıvı); parapet köşeleri pah bandı ile dönülerek 2 kat uygulanır",
+            "rateMin": 3.0,
+            "rateMax": 3.5,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "2",
+            "role": "C2TE S1 Esnek Dış Mekan Yapıştırıcı",
+            "productId": "1054-technoflex",
+            "note": "Dış mekan genleşme gerilmelerini karşılar; karolarda çift taraflı tarama önerilir",
+            "rateMin": 4.0,
+            "rateMax": 5.0,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "3",
+            "role": "UV Dayanımlı Esnek Derz Dolgu",
+            "productId": "2300-fugaflex",
+            "note": "Güneş ve donma döngüsüne dayanıklı, su itici CG2WA esnek derz dolgusu",
+            "rateMin": 0.4,
+            "rateMax": 0.7,
+            "unit": "kg"
+          }
+        ]
+      },
+      {
+        "id": "havuz-su-deposu",
+        "tabLabel": "Havuz ve Su Deposu",
+        "surfaceNote": "Yüzme havuzu, süs havuzu ve betonarme su deposu",
+        "deptTarget": "kalekimWaterproof",
+        "defaultArea": 60,
+        "image": "assets/dk-kalekim-sys-havuz.jpg",
+        "imageAlt": "3025 Ultralastic ve 1054 Technoflex ile yalıtılıp kaplanmış sonsuzluk havuzu",
+        "desc": "Sürekli hidrostatik su basıncı altındaki yüzme havuzları ve su depolarında yapısal pah, 3025 Ultralastic süper elastik membran, 1054 Technoflex S1 ve 2300 Fugaflex tam paketi.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "Yapısal Tamir ve Köşe Pahı",
+            "productId": "4004-tamirart-s40",
+            "note": "Havuz perde-taban birleşimleri, tij delikleri ve betonarme bozuklukların sülfat/klor dirençli onarımı",
+            "rateMin": 1.8,
+            "rateMax": 2.5,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "2",
+            "role": "Süper Elastik Havuz Su Yalıtımı (2 Kat)",
+            "productId": "3025-ultralastic",
+            "note": "20 kg set (12 kg toz + 8 L sıvı); pozitif basınç için 2 katta 3.2 kg/m² minimum film",
+            "rateMin": 3.2,
+            "rateMax": 4.0,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "3",
+            "role": "Havuz İçi Esnek S1 Yapıştırıcı",
+            "productId": "1054-technoflex",
+            "note": "Cam mozaik ve açık renk havuz seramiklerinde beyaz 1054 Technoflex tercih edilir",
+            "rateMin": 4.0,
+            "rateMax": 5.0,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "4",
+            "role": "Havuz İçi Esnek Derz Dolgu",
+            "productId": "2300-fugaflex",
+            "note": "Havuz kimyasallarına ve suya dirençli 1 - 6 mm esnek CG2WA derz dolgu",
+            "rateMin": 0.5,
+            "rateMax": 0.8,
+            "unit": "kg"
+          }
+        ]
+      },
+      {
+        "id": "buyuk-ebat-granit",
+        "tabLabel": "Büyük Ebat Porselen ve Alttan Isıtma",
+        "surfaceNote": "60x120, 120x120 porselen, granit ve yerden ısıtmalı salon zeminleri",
+        "deptTarget": "kalekimTile",
+        "defaultArea": 80,
+        "image": "assets/dk-kalekim-sys-granit.jpg",
+        "imageAlt": "120x120 honlu grej porselen zemin kaplamalı çağdaş İzmir villası salonu",
+        "desc": "Su emmesi %0.5'in altındaki büyük ebat porselen karolar ve alttan ısıtmalı döşemeler için astar, C2TE / C2TE S1 çift taraflı tarama yapıştırıcı ve esnek derz sistemi.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "Şap Emicilik Dengeleme Astarı",
+            "productId": "4505-kalekim-astar",
+            "note": "Tozuyan şap ve emici yüzeylerde harcın suyunu erken çekmesini engeller",
+            "rateMin": 0.15,
+            "rateMax": 0.2,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "2",
+            "role": "Büyük Ebat Granit ve Porselen Yapıştırıcı",
+            "productId": "1055-granitech",
+            "note": "İç mekan porselende C2TE sınıfı, 60x60 üzeri karolarda çift taraflı taramayla uygulanır",
+            "rateMin": 4.0,
+            "rateMax": 5.0,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "3",
+            "role": "Esnek İnce Derz Dolgusu",
+            "productId": "2300-fugaflex",
+            "note": "Büyük ebatlı karolarda dar derzlerde çatlamayan CG2WA esnek dolgu",
+            "rateMin": 0.25,
+            "rateMax": 0.45,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "Alt",
+            "role": "Alttan Isıtmalı Zemin İçin S1 Esnek Seçenek",
+            "productId": "1054-technoflex",
+            "note": "Yerden ısıtma borusu geçen tüm zeminlerde 1055 yerine S1 esnek 1054 Technoflex zorunludur",
+            "rateMin": 4.0,
+            "rateMax": 5.0,
+            "unit": "kg"
+          }
+        ]
+      },
+      {
+        "id": "cephe-siva",
+        "tabLabel": "Hazır Duvar Sıvası ve Mineral Cephe",
+        "surfaceNote": "Brüt beton, tuğla ve bims duvarlarda hazır sıva ve dekoratif mineral kaplama",
+        "deptTarget": "kalekimFacade",
+        "defaultArea": 120,
+        "image": "assets/dk-kalekim-sys-cephe.jpg",
+        "imageAlt": "Ege güneşi altında ince mineral sıva dokulu çağdaş villa dış cephesi",
+        "desc": "Brüt beton ve kaba duvarlarda 4507 B-Tone aderans köprüsü, 4042/4043 Technoplast hazır duvar sıvası ve 4081/4084 Minart mineral cephe kaplamasıyla çatlamayan cephe sistemi.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "Brüt Beton Aderans Köprüsü",
+            "productId": "4507-b-tone",
+            "note": "Pürüzsüz kolon, kiriş ve perde betonlara sıvanın tutunmasını sağlayan kuartz dolgulu astar",
+            "rateMin": 0.2,
+            "rateMax": 0.25,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "2",
+            "role": "Hazır İnce Duvar Sıvası (3 - 7 mm)",
+            "productId": "4042-technoplast-micro-7-siva",
+            "note": "Kaba sıva veya düzgün duvar üstüne el ile uygulanan ince perdah sıvası (10 - 25 mm kaba sıva için 4043 Maxi Extra)",
+            "rateMin": 7.0,
+            "rateMax": 7.5,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "3",
+            "role": "Dekoratif Mineral Cephe Kaplaması",
+            "productId": "4081-minart-silver-100",
+            "note": "1.0 mm ince tane dokulu beyaz mineral kaplama (3.0 mm çizgi doku için 4084 Minart Dekor 300)",
+            "rateMin": 2.0,
+            "rateMax": 2.5,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "Alt",
+            "role": "Son Kat Kıyı Korumalı Dış Cephe Boyası",
+            "productId": "biboya-saf-akrilik-comfort",
+            "note": "Mineral kaplama kuruduktan sonra UV ve tuzlu neme karşı %100 saf akrilik dış cephe boyası (2 kat)",
+            "rateMin": 0.17,
+            "rateMax": 0.2,
+            "unit": "L"
+          }
+        ]
+      },
+      {
+        "id": "epoksi-zemin",
+        "tabLabel": "Endüstriyel Epoksi Zemin",
+        "surfaceNote": "Fabrika, lojistik depo, otopark ve showroom beton zeminleri",
+        "deptTarget": "kalekimFloor",
+        "defaultArea": 150,
+        "image": "assets/dk-kalekim-sys-epoksi.jpg",
+        "imageAlt": "Tecnica 242 SL self-levelling epoksi kaplamalı çağdaş endüstriyel showroom zemini",
+        "desc": "Mekanik silimi yapılmış endüstriyel betonlarda Tecnica 132 / 152 2K epoksi astar ve Tecnica 242 SL solventsiz self-levelling son kat ile hijyenik ve kimyasala dayanıklı zemin sistemi.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "2K Solventsiz Epoksi Astar",
+            "productId": "tecnica-132",
+            "note": "Beton nemi %4'ün altındaki kuru zeminlerde gözenek kapatan ve aderansı sağlayan 20 kg 2K astar",
+            "rateMin": 0.3,
+            "rateMax": 0.5,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "2",
+            "role": "Solventsiz Self-Levelling Epoksi Kaplama",
+            "productId": "tecnica-242-sl",
+            "note": "Kendiliğinden yayılan, eksiz ve kimyasallara dirençli 20 kg 2K son kat epoksi",
+            "rateMin": 1.5,
+            "rateMax": 2.5,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "Alt",
+            "role": "Nemli Betonlar İçin Nem Bariyeri Astar",
+            "productId": "tecnica-152",
+            "note": "Zemin nemi %4 üzerinde veya bodrum/zemin kat buhar basıncı riskinde Tecnica 132 yerine 2 kat uygulanır",
+            "rateMin": 0.6,
+            "rateMax": 0.9,
+            "unit": "kg"
+          }
+        ]
+      }
+    ],
+    "departments": [
+      {
+        "id": "kalekimTile",
+        "navLabel": "Yapıştırıcı & Derz",
+        "title": "Seramik Yapıştırıcı ve Derz Dolgu",
+        "subtitle": "EN 12004 C1TE, C2TE ve C2TE S1 yapıştırıcılar ile Ultrafuga ve Fugaflex derz dolgular"
+      },
+      {
+        "id": "kalekimWaterproof",
+        "navLabel": "Su Yalıtımı",
+        "title": "Su Yalıtım Sistemleri",
+        "subtitle": "İzolatex, İzolatex Plus, Ultralastic, İzolatex UV, İzoStop su tıkacı ve Elastikor"
+      },
+      {
+        "id": "kalekimFacade",
+        "navLabel": "Sıva & Mantolama",
+        "title": "Mantolama, Hazır Sıva ve Mineral Kaplama",
+        "subtitle": "Foamtech ve Mantotech levha yapıştırıcıları, Technoplast hazır sıvalar ve Minart mineral kaplama"
+      },
+      {
+        "id": "kalekimRepair",
+        "navLabel": "Tamir & Grout",
+        "title": "Tamir Harçları, Grout ve Beton Astarı",
+        "subtitle": "TamirArt 5, 30, S40 ve W tamir harçları, 4110 GroutArt EP ve 4507 B-Tone brüt beton astarı"
+      },
+      {
+        "id": "kalekimFloor",
+        "navLabel": "Tecnica Epoksi",
+        "title": "Tecnica Epoksi ve Endüstriyel Zemin",
+        "subtitle": "Tecnica 132/142/152 epoksi astarlar, 242 SL self-levelling epoksi, 32 DS sertleştirici ve 22 CW kür"
+      },
+      {
+        "id": "kalekimPaint",
+        "navLabel": "Bi'Boya & Astar",
+        "title": "Bi'Boya Cephe ve Astar Grubu",
+        "subtitle": "Kalekim Bi'Boya dış cephe ve iç cephe boyaları ile 4505 Kalekim çok amaçlı akrilik astar"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "1051 Kalekim, 1055 Granitech ve 1054 Technoflex arasındaki fark nedir?",
+        "a": "1051 Kalekim (C1TE) iç mekan standart seramikler içindir. 1055 Granitech (C2TE) su emmesi düşük iç mekan porselen ve granit karolarda yüksek tutunma sağlar. 1054 Technoflex (C2TE S1) ise esnek yapısıyla açık teras, balkon, yüzme havuzu, dış cephe ve alttan ısıtmalı zeminlerde zorunludur."
+      },
+      {
+        "q": "1 torba (25 kg) Kalekim seramik yapıştırıcı kaç m² alan kaplar?",
+        "a": "Resmi Kalekim TDS verilerine göre ortalama sarfiyat tarak diş ölçüsüne bağlı olarak 3 - 5 kg/m² aralığındadır. Bir adet 25 kg torba duvar seramiğinde ortalama 6 - 8 m², büyük ebatlı yer porseleninde (çift taraflı tarama ile) ortalama 5 m² alan kaplar."
+      },
+      {
+        "q": "3023 İzolatex ile 3024 İzolatex Plus arasındaki fark nedir?",
+        "a": "3023 İzolatex (20 kg toz + 5 L sıvı, 25 kg set) yarı esnek yapısıyla banyo, tuvalet ve kapalı ıslak hacimler için uygundur. 3024 İzolatex Plus (20 kg toz + 10 L sıvı, 30 kg set) ise tam esnek ve çatlak köprüleyen yapısıyla güneş ve soğuk farkı gören açık teras, balkon ve yüzme havuzları için tasarlanmıştır."
+      },
+      {
+        "q": "2200 Ultrafuga mı yoksa 2300 Fugaflex mi tercih etmeliyim?",
+        "a": "Her iki ürün de 1 - 6 mm derz aralığı ve CG2WA su itici standarttadır. İç mekan banyo ve mutfaklarda 2200 Ultrafuga yeterlidir; açık teras, balkon, havuz, yerden ısıtma ve yoğun trafikli alanlarda yüksek esneklik ve 32 renk seçeneği sunan 2300 Fugaflex seçilmelidir."
+      },
+      {
+        "q": "4042 ve 4043 Technoplast mantolama levha sıvası olarak kullanılır mı?",
+        "a": "Hayır. 4042 Technoplast Micro 7 (3 - 7 mm) ve 4043 Technoplast Maxi Extra (10 - 25 mm) tuğla, bims, gazbeton ve brüt beton duvarlar için geliştirilmiş çimento esaslı hazır duvar sıvalarıdır. EPS, XPS ve taşyünü mantolama levhaları için 1057 Foamtech ve 1169 Mantotech serisi kullanılır."
+      },
+      {
+        "q": "İzmir Balçova ve Urla depolarınızdan Kalekim paletli şantiye teslimi yapıyor musunuz?",
+        "a": "Evet. Pervan Yapı Balçova ve Urla depolarımızda 1051, 1054 Technoflex, 1055 Granitech, 2300 Fugaflex, 3024 İzolatex Plus, TamirArt ve Tecnica serileri stokludur. Tek torbadan komple palet sevkiyatına kadar İzmir, Urla, Güzelbahçe, Seferihisar ve Çeşme şantiyelerine aynı gün teslimat yapıyoruz."
+      }
+    ]
+  },
+  "products": [
+    {
+      "id": "1051-kalekim",
+      "name": "1051 Kalekim Standart Seramik Yapıştırıcısı",
+      "deptId": "kalekimTile",
+      "categoryLabel": "Seramik Yapıştırıcı ve Derz Dolgu",
+      "badge": "EN 12004 C1TE",
+      "tag": "İç mekan duvar ve zemin seramikleri için kayma özelliği azaltılmış C1TE yapıştırıcı",
+      "image": "assets/kalekim-official/1051-kalekim.webp",
+      "seoTitle": "1051 Kalekim Seramik Yapıştırıcısı (C1TE, 25 kg) | İzmir Bayi Pervan",
+      "seoDescription": "1051 Kalekim C1TE çimento esaslı seramik yapıştırma harcı (25 kg). 3 - 5 kg/m² sarfiyat, uzatılmış açık bekleme süresi. Balçova ve Urla depoda stoklu.",
+      "summary": "TS EN 12004 C1TE sınıfı, düşeyde kayma yapmayan ve uzatılmış açık bekleme süresine sahip çimento esaslı standart seramik yapıştırma harcı.",
+      "sizes": [
+        "25 kg Kraft Torba",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "İç mekan ıslak hacim, banyo ve mutfak duvar seramikleri",
+        "Standart ebatlı zemin seramiği ve fayans kaplamaları",
+        "Çimento esaslı sıva, şap ve brüt beton yüzeyler",
+        "Konut, ofis ve ticari iç mekan seramik işleri"
+      ],
+      "specs": {
+        "structure": "Çimento esaslı, polimer katkılı seramik yapıştırma harcı",
+        "packaging": "25 kg kraft torba",
+        "consumption": "3 - 5 kg/m² (tarak diş ölçüsüne göre)",
+        "coverage": "1 torba (25 kg) ile yaklaşık 5 - 8 m²",
+        "color": "Gri",
+        "curing": "Kap ömrü 4 saat, derz dolguya geçiş 24 saat",
+        "standard": "TS EN 12004 C1TE (kayma direnci T, uzatılmış açık süre E)",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "25 kg toz harç ortalama 6 - 6.5 L temiz su ile düşük devirli mikserle karıştırılıp 5 - 10 dakika dinlendirilir.",
+        "Seramik ebadına uygun taraklı mala ile taranır; açık bekleme süresi dolmadan karolar bastırarak yerleştirilir.",
+        "Büyük ebatlı porselen, teras ve alttan ısıtmalı zeminlerde 1054 Technoflex veya 1055 Granitech tercih edilmelidir."
+      ],
+      "relatedIds": [
+        "1052-kalekim",
+        "1054-technoflex",
+        "2200-ultrafuga",
+        "3023-izolatex"
+      ]
+    },
+    {
+      "id": "1052-kalekim",
+      "name": "1052 Kalekim Beyaz Seramik Yapıştırıcısı",
+      "deptId": "kalekimTile",
+      "categoryLabel": "Seramik Yapıştırıcı ve Derz Dolgu",
+      "badge": "EN 12004 C1TE Beyaz",
+      "tag": "Cam mozaik, açık renk doğal taş ve beyaz mermer için C1TE beyaz yapıştırıcı",
+      "image": "assets/kalekim-official/1052-kalekim.webp",
+      "seoTitle": "1052 Kalekim Beyaz Seramik Yapıştırıcısı (C1TE, 25 kg) | İzmir Pervan",
+      "seoDescription": "1052 Kalekim Beyaz C1TE seramik, mermer ve cam mozaik yapıştırma harcı (25 kg). Açık renkli kaplamalarda gölge yapmaz. Balçova ve Urla stoklarında.",
+      "summary": "Beyaz çimento esaslı, kayma özelliği azaltılmış ve açık bekleme süresi uzatılmış TS EN 12004 C1TE sınıfı seramik, açık renk mermer ve cam mozaik yapıştırıcısı.",
+      "sizes": [
+        "25 kg Kraft Torba",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Beyaz mermer, traverten ve açık renkli doğal taş kaplamalar",
+        "İç mekan cam mozaik ve açık renkli seramik uygulamaları",
+        "Banyo, mutfak duvarı ve dekoratif açık taş kaplamaları",
+        "Çimento esaslı sıva ve düzgün şap zeminler"
+      ],
+      "specs": {
+        "structure": "Beyaz çimento esaslı, polimer takviyeli yapıştırma harcı",
+        "packaging": "25 kg kraft torba",
+        "consumption": "3 - 5 kg/m² (tarak diş ölçüsüne göre)",
+        "coverage": "1 torba (25 kg) ile yaklaşık 5 - 8 m²",
+        "color": "Beyaz",
+        "curing": "Kap ömrü 4 saat, derz dolguya geçiş 24 saat",
+        "standard": "TS EN 12004 C1TE (beyaz çimento bazlı, kaymasız)",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Koyu gri harcın renk yansıtabileceği cam mozaik, beyaz mermer ve yarı saydam taşlarda temiz beyaz altlık sağlar.",
+        "Karışım temiz kapta hazırlanmalı, paslı veya koyu harç kalıntılı mala kullanılmamalıdır.",
+        "Havuz içi veya dış cephe büyük ebatlı mermerlerde 1054 Technoflex Beyaz kullanılmalıdır."
+      ],
+      "relatedIds": [
+        "1051-kalekim",
+        "1054-technoflex",
+        "2200-ultrafuga",
+        "4505-kalekim-astar"
+      ]
+    },
+    {
+      "id": "1054-technoflex",
+      "name": "1054 Technoflex Esnek Seramik ve Granit Yapıştırıcısı",
+      "deptId": "kalekimTile",
+      "categoryLabel": "Seramik Yapıştırıcı ve Derz Dolgu",
+      "badge": "EN 12004 C2TE S1",
+      "tag": "Teras, havuz, alttan ısıtma ve büyük ebat porselen için esnek S1 yapıştırıcı",
+      "image": "assets/kalekim-official/1054-technoflex.webp",
+      "seoTitle": "1054 Technoflex C2TE S1 Esnek Yapıştırıcı (25 kg) | İzmir Bayi Pervan",
+      "seoDescription": "Kalekim 1054 Technoflex C2TE S1 yüksek performanslı esnek seramik ve granit yapıştırıcısı. Teras, havuz ve alttan ısıtma için 25 kg Balçova ve Urla'da.",
+      "summary": "Yüksek yapışma gücü (C2) ve S1 esneklik sınıfıyla ani sıcaklık değişimi gören Ege terasları, yüzme havuzları, yerden ısıtmalı zeminler ve büyük ebat porselenler için geliştirilmiş profesyonel yapıştırma harcı.",
+      "sizes": [
+        "25 kg Kraft Torba (Gri)",
+        "25 kg Kraft Torba (Beyaz)",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Açık teras, balkon ve güneş gören dış cephe seramik kaplamaları",
+        "Yüzme havuzları, hamam ve su depoları (3024 / 3025 yalıtım üstü)",
+        "Alttan ısıtmalı konut ve villa zeminleri",
+        "Büyük ebatlı porselen, granit, kotto ve doğal taş kaplamalar",
+        "Mevcut sağlam seramik üstüne seramik uygulamaları (4505 astar sonrası)"
+      ],
+      "specs": {
+        "structure": "Çimento esaslı, yüksek polimer katkılı esnek yapıştırma harcı",
+        "packaging": "25 kg kraft torba (gri ve beyaz seçenek)",
+        "consumption": "3 - 5 kg/m² (büyük ebat çift taraflı taramada 4 - 5 kg/m²)",
+        "coverage": "1 torba (25 kg) ile yaklaşık 5 - 8 m²",
+        "color": "Gri ve Beyaz",
+        "curing": "Kap ömrü 4 saat, derz dolguya geçiş 24 saat (duvar) / 24 - 48 saat (zemin)",
+        "standard": "TS EN 12004 C2TE S1 (yüksek yapışma, kaymasız, esnek)",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "60x60 cm ve üzeri büyük ebatlı porselen ile teras uygulamalarında hem zemine hem karo arkasına çift taraflı tarama (buttering-floating) yapılmalıdır.",
+        "Su yalıtımı yapılan teras ve havuzlarda 3024 İzolatex Plus veya 3025 Ultralastic tamamen kuruduktan sonra uygulanır.",
+        "Yüksek genleşme farklarının yaşandığı İzmir ve Çeşme dış mekan kaplamalarında standart C1 harç yerine S1 sınıfı zorunludur."
+      ],
+      "relatedIds": [
+        "3024-izolatex-plus",
+        "2300-fugaflex",
+        "1055-granitech",
+        "3025-ultralastic"
+      ]
+    },
+    {
+      "id": "1055-granitech",
+      "name": "1055 Granitech Porselen ve Granit Yapıştırıcısı",
+      "deptId": "kalekimTile",
+      "categoryLabel": "Seramik Yapıştırıcı ve Derz Dolgu",
+      "badge": "EN 12004 C2TE",
+      "tag": "Su emmesi düşük porselen, granit ve büyük ebat seramikler için C2TE harç",
+      "image": "assets/kalekim-official/1055-granitech.webp",
+      "seoTitle": "1055 Granitech C2TE Porselen ve Granit Yapıştırıcı | İzmir Pervan",
+      "seoDescription": "Kalekim 1055 Granitech C2TE porselen ve granit seramik yapıştırma harcı (25 kg). Düşük su emmeli büyük ebat karolar için Balçova ve Urla stoklarında.",
+      "summary": "Su emme oranı düşük granit, teknik porselen, kotto ve doğal taş kaplamaların yüksek yapışma mukavemetiyle uygulanması için geliştirilmiş TS EN 12004 C2TE sınıfı yapıştırıcı.",
+      "sizes": [
+        "25 kg Kraft Torba (Gri)",
+        "25 kg Kraft Torba (Beyaz)",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "İç mekan büyük ebatlı granit ve porselen yer karoları",
+        "Banyo, salon ve koridor porselen duvar kaplamaları",
+        "Kotto, klinker ve doğal taş uygulamaları",
+        "Yoğun yaya trafiğine sahip mağaza, ofis ve showroom zeminleri"
+      ],
+      "specs": {
+        "structure": "Çimento esaslı, polimer takviyeli yüksek performanslı yapıştırma harcı",
+        "packaging": "25 kg kraft torba (gri ve beyaz seçenek)",
+        "consumption": "3 - 5 kg/m² (karo ebadına ve tarak ölçüsüne göre)",
+        "coverage": "1 torba (25 kg) ile yaklaşık 5 - 8 m²",
+        "color": "Gri ve Beyaz",
+        "curing": "Kap ömrü 4 saat, derz dolguya geçiş 24 saat",
+        "standard": "TS EN 12004 C2TE (yüksek yapışma C2, kayma direnci T, uzun açık süre E)",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Su emmesi %0.5'in altındaki granit ve porselenlerde standart C1 yapıştırıcılar aderans kaybı yaşar; C2TE sınıfı gereklidir.",
+        "Büyük ebat karolarda altlık düzlüğü kontrol edilmeli ve çift taraflı tarama yapılmalıdır.",
+        "Alttan ısıtma, güneş gören teras veya havuz uygulamalarında S1 esnekliğe sahip 1054 Technoflex seçilmelidir."
+      ],
+      "relatedIds": [
+        "1054-technoflex",
+        "2300-fugaflex",
+        "4505-kalekim-astar",
+        "1051-kalekim"
+      ]
+    },
+    {
+      "id": "2200-ultrafuga",
+      "name": "2200 Ultrafuga Silikon Katkılı Derz Dolgu",
+      "deptId": "kalekimTile",
+      "categoryLabel": "Seramik Yapıştırıcı ve Derz Dolgu",
+      "badge": "1 - 6 mm CG2WA",
+      "tag": "Banyo, mutfak ve iç mekan seramikleri için su itici silikon katkılı derz dolgu",
+      "image": "assets/kalekim-official/2200-ultrafuga.webp",
+      "seoTitle": "2200 Ultrafuga Silikon Katkılı Derz Dolgu (1 - 6 mm) | İzmir Pervan",
+      "seoDescription": "Kalekim 2200 Ultrafuga CG2WA 1 - 6 mm silikon katkılı derz dolgu (5 kg ve 20 kg). Küf ve su emmeye dirençli renk seçenekleriyle Balçova ve Urla'da.",
+      "summary": "1 - 6 mm derz aralıkları için geliştirilmiş, silikon katkılı su itici yapısı sayesinde banyo ve mutfaklarda kirlenmeye, suya ve aşınmaya dirençli çimento esaslı derz dolgu malzemesi.",
+      "sizes": [
+        "5 kg Poşet",
+        "20 kg Kraft Torba"
+      ],
+      "usageAreas": [
+        "Banyo, mutfak ve tuvalet duvar ile zemin seramik derzleri",
+        "Fayans, granit, mermer ve doğal taş 1 - 6 mm derz aralıkları",
+        "İç mekan konut, ofis ve mağaza kaplama derzleri",
+        "Pürüzsüz ve kolay temizlenen hijyenik ıslak hacim derzleri"
+      ],
+      "specs": {
+        "structure": "Çimento esaslı, silikon katkılı ince dokulu derz dolgu",
+        "packaging": "5 kg poşet ve 20 kg kraft torba",
+        "consumption": "0.2 - 0.7 kg/m² (karo ebadı ve derz genişliğine göre)",
+        "coverage": "5 kg ile ortalama 10 - 20 m² (karo ölçüsüne göre)",
+        "color": "Beyaz, Fildişi, Bahama Bej, Gri, Saten Gri, Uludağ Gri, Antrasit ve kartela tonları",
+        "curing": "Kap ömrü 1 saat, hafif yaya trafiği 24 saat",
+        "standard": "TS EN 13888 CG2WA (düşük su emme W, yüksek aşınma direnci A)",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Yapıştırıcı kuruduktan en az 24 saat sonra derz araları toz ve harç artıklarından tamamen temizlenmelidir.",
+        "Karışım suyu fazla koyulursa derz renginde dalgalanma (çiçeklenme) oluşur; TDS su oranına kesin uyulmalıdır.",
+        "Yüzeydeki fazla derz kauçuk mala ile çapraz çekilir, 15 - 30 dakika sonra sıkılmış nemli süngerle silinir."
+      ],
+      "relatedIds": [
+        "2300-fugaflex",
+        "1051-kalekim",
+        "1052-kalekim",
+        "3023-izolatex"
+      ]
+    },
+    {
+      "id": "2300-fugaflex",
+      "name": "2300 Fugaflex Esnek Derz Dolgu (1 - 6 mm)",
+      "deptId": "kalekimTile",
+      "categoryLabel": "Seramik Yapıştırıcı ve Derz Dolgu",
+      "badge": "CG2WA Esnek / 32 Renk",
+      "tag": "Teras, havuz ve alttan ısıtma için UV dayanımlı esnek derz dolgu (1 - 6 mm)",
+      "image": "assets/kalekim-official/2300-fugaflex.webp",
+      "seoTitle": "2300 Fugaflex Esnek Derz Dolgu (CG2WA, 1 - 6 mm) | İzmir Bayi Pervan",
+      "seoDescription": "Kalekim 2300 Fugaflex CG2WA 1 - 6 mm esnek ve su itici derz dolgu (5 kg ve 20 kg). Teras, havuz ve yerden ısıtma için Balçova ve Urla stoklarında.",
+      "summary": "Sıcaklık değişimlerine, UV ışınlarına ve donma çözünme döngülerine dayanıklı, 32 renk seçeneğine sahip TS EN 13888 CG2WA sınıfı yüksek performanslı esnek derz dolgu.",
+      "sizes": [
+        "5 kg Poşet",
+        "20 kg Kraft Torba"
+      ],
+      "usageAreas": [
+        "Güneş ve yağmur gören açık teras, balkon ve dış cephe derzleri",
+        "Yüzme havuzları, spa ve termal ıslak hacimler",
+        "Alttan ısıtmalı büyük ebatlı porselen ve granit zeminler",
+        "Yoğun yaya trafiğine sahip ticari mekanlar ve alışveriş alanları"
+      ],
+      "specs": {
+        "structure": "Çimento esaslı, polimer takviyeli esnek ve su itici derz dolgu",
+        "packaging": "5 kg poşet ve 20 kg kraft torba",
+        "consumption": "0.25 - 0.7 kg/m² (karo ebadı ve derz derinliğine göre)",
+        "coverage": "5 kg ile ortalama 8 - 18 m² (karo ölçüsüne göre)",
+        "color": "Kalekim 32 renk kartelası (Balçova ve Urla mağazalarımızda fiziksel kartela)",
+        "curing": "Kap ömrü 1 saat, yaya trafiğine açılma 24 saat",
+        "standard": "TS EN 13888 CG2WA (su itici, çatlamaz, UV dayanımlı)",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Teras ve havuz gibi kritik uygulamalarda 1054 Technoflex esnek yapıştırıcı ile sistem bütünlüğü sağlar.",
+        "Renk tonunun tüm yüzeyde eşit kuruması için her karışımda birebir aynı su oranı ve temiz su kullanılmalıdır.",
+        "Sıcak İzmir yaz günlerinde direkt öğle güneşi altında uygulama yapılmamalı, taze derz hızlı kurumadan korunmalıdır."
+      ],
+      "relatedIds": [
+        "1054-technoflex",
+        "1055-granitech",
+        "2200-ultrafuga",
+        "3024-izolatex-plus"
+      ]
+    },
+    {
+      "id": "3023-izolatex",
+      "name": "3023 İzolatex Çift Bileşenli Yarı Esnek Su Yalıtımı",
+      "deptId": "kalekimWaterproof",
+      "categoryLabel": "Su Yalıtım Sistemleri",
+      "badge": "2K Yarı Esnek / 25 kg Set",
+      "tag": "Banyo, ıslak hacim ve su depoları için 20 kg toz + 5 L sıvı çift bileşenli su yalıtımı",
+      "image": "assets/kalekim-official/3023-izolatex.webp",
+      "seoTitle": "3023 İzolatex Çift Bileşenli Su Yalıtımı (25 kg Set) | İzmir Pervan",
+      "seoDescription": "Kalekim 3023 İzolatex 25 kg set (20 kg toz + 5 L sıvı) çimento ve akrilik esaslı yarı esnek su yalıtım harcı. Banyo ve ıslak hacimler için Balçova ve Urla'da.",
+      "summary": "20 kg çimento esaslı toz ve 5 L polimer emülsiyon sıvı bileşenden oluşan (toplam 25 kg set), banyo, tuvalet, mutfak ve temel perdelerinde güvenilir su geçirimsizlik sağlayan yarı esnek su yalıtım harcı.",
+      "sizes": [
+        "25 kg Set (20 kg Toz Torba + 5 L Sıvı Bidon)",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Banyo, duşakabin, tuvalet ve mutfak seramik altı su yalıtımı",
+        "İçme suyu depoları ve betonarme su tankları",
+        "Temel ve perde duvarların pozitif yönden su yalıtımı",
+        "Kapalı balkon ve ıslak hacim şap altı koruma"
+      ],
+      "specs": {
+        "structure": "Çift bileşenli, çimento ve akrilik polimer emülsiyon esaslı yarı esnek harç",
+        "packaging": "25 kg set (20 kg kraft toz torba + 5 L plastik sıvı bidon; ürün görseli 20 kg toz bileşendir)",
+        "consumption": "1.7 kg/m² (1 mm kalınlık için); 2 katta ortalama 3 - 3.5 kg/m²",
+        "coverage": "1 set (25 kg) ile 2 katta yaklaşık 7 - 8 m²",
+        "color": "Gri",
+        "curing": "Kat arası 5 - 6 saat, seramik kaplamaya geçiş 3 gün, tam kürlenme 7 gün",
+        "standard": "TS EN 14891 CM, pozitif su basıncına dayanıklı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Sıvı bileşen (5 L) temiz kaba alınır, toz bileşen (20 kg) yavaşça eklenerek topaksız kıvama kadar karıştırılır; kesinlikle su eklenmez.",
+        "Duvar-zemin birleşim köşeleri yalıtım öncesi 4002 TamirArt 30 ile pahlanmalı ve yalıtım pah bandı ile güçlendirilmelidir.",
+        "Açık teras ve yüksek ısı farkı gören balkonlarda tam esnek 3024 İzolatex Plus tercih edilmelidir."
+      ],
+      "relatedIds": [
+        "3024-izolatex-plus",
+        "1051-kalekim",
+        "1054-technoflex",
+        "4002-tamirart-30"
+      ]
+    },
+    {
+      "id": "3024-izolatex-plus",
+      "name": "3024 İzolatex Plus Tam Esnek Su Yalıtım Harcı",
+      "deptId": "kalekimWaterproof",
+      "categoryLabel": "Su Yalıtım Sistemleri",
+      "badge": "2K Tam Esnek / 30 kg Set",
+      "tag": "Teras, balkon ve havuzlar için çatlak köprüleyen 20 kg toz + 10 L sıvı tam esnek yalıtım",
+      "image": "assets/kalekim-official/3024-izolatex-plus.webp",
+      "seoTitle": "3024 İzolatex Plus Tam Esnek Su Yalıtımı (30 kg Set) | İzmir Pervan",
+      "seoDescription": "Kalekim 3024 İzolatex Plus 30 kg set (20 kg toz + 10 L sıvı) tam esnek balkon, teras ve havuz su yalıtımı. 7 bar pozitif basınç dayanımı Balçova ve Urla'da.",
+      "summary": "20 kg toz ve 10 L sıvı bileşenden oluşan (30 kg set), yüksek çatlak köprüleme kabiliyetine ve 7 bar pozitif su basıncı direncine sahip tam esnek çimento esaslı su yalıtım malzemesi.",
+      "sizes": [
+        "30 kg Set (20 kg Toz Torba + 10 L Sıvı Bidon)",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Açık teras ve balkonlarda seramik kaplama altı tam esnek su yalıtımı",
+        "Yüzme havuzları, süs havuzları ve su depoları",
+        "Tuzlu deniz suyuna ve nem yüküne maruz kalan Ege kıyı yapıları",
+        "Temel, perde beton ve ıslak hacimlerin dıştan/içten yalıtımı"
+      ],
+      "specs": {
+        "structure": "Çift bileşenli, çimento ve elastik polimer esaslı tam esnek su yalıtım harcı",
+        "packaging": "30 kg set (20 kg kraft toz torba + 10 L plastik sıvı bidon)",
+        "consumption": "1.7 kg/m² (1 mm kalınlık için); 2 katta ortalama 3 - 3.5 kg/m²",
+        "coverage": "1 set (30 kg) ile 2 katta yaklaşık 8.5 - 10 m²",
+        "color": "Gri",
+        "curing": "Kat arası 5 - 6 saat, seramik kaplama 3 gün, su doldurma 7 gün",
+        "standard": "TS EN 14891 CM O1P, 7 bar pozitif su basıncı, çatlak köprüleme",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Sıvı ve toz bileşenler eksiksiz oranda karıştırılır; karışım oranı bozulmamalı ve harici su eklenmemelidir.",
+        "İlk kat fırça ile bir yönde, ikinci kat 5 - 6 saat sonra birinci kata dik yönde uygulanır; köşelerde pah bandı kullanılır.",
+        "Üzerine doğrudan UV ışığı almadan seramik veya koruyucu şap uygulanmalıdır; açıkta kalacaksa 3027 İzolatex UV seçilmelidir."
+      ],
+      "relatedIds": [
+        "1054-technoflex",
+        "2300-fugaflex",
+        "3025-ultralastic",
+        "3027-izolatex-uv"
+      ]
+    },
+    {
+      "id": "3001-izostop",
+      "name": "3001 İzoStop Şok Priz Su Tıkacı",
+      "deptId": "kalekimWaterproof",
+      "categoryLabel": "Su Yalıtım Sistemleri",
+      "badge": "Şok Priz / 5 kg Kova",
+      "tag": "Aktif su kaçaklarını saniyeler içinde kesen hızlı prizli su tıkaç harcı",
+      "image": "assets/kalekim-official/3001-izostop.webp",
+      "seoTitle": "3001 İzoStop Şok Priz Su Tıkacı (5 kg Kova) | İzmir Bayi Pervan",
+      "seoDescription": "Kalekim 3001 İzoStop 5 kg şok priz alan su tıkacı harcı. Bodrum, perde beton ve su deposu aktif su kaçaklarını anında durdurur. Balçova ve Urla stoklarında.",
+      "summary": "Basınçlı su sızıntılarını ve aktif kaçakları su altında dahi 1 - 2 dakika içinde priz alarak durduran, rötresiz ve çimento esaslı şok priz tıkaç harcı.",
+      "sizes": [
+        "5 kg Plastik Kova",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Bodrum kat, asansör kuyusu ve perde beton aktif su kaçakları",
+        "Su depoları, havuz çatlakları ve boru geçiş çevreleri",
+        "Negatif su yalıtımı öncesi sızıntıların geçici ve kalıcı tıkanması",
+        "Tij delikleri ve soğuk derz su sızıntılarının anlık kesilmesi"
+      ],
+      "specs": {
+        "structure": "Çimento esaslı, klorürsüz, ani priz alan hidrolik su tıkacı",
+        "packaging": "5 kg plastik kova",
+        "consumption": "1 kg toz harç için yaklaşık 200 ml su (delik hacmine göre)",
+        "coverage": "1 L boşluk hacmi için yaklaşık 1.8 - 2.0 kg toz harç",
+        "color": "Gri",
+        "curing": "Priz süresi 1 - 2 dakika (20°C ortam sıcaklığında)",
+        "standard": "Klorür içermez, donatıya zarar vermez, su altında sertleşir",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Çatlak veya delik en az 2 cm genişlik ve 3 cm derinlikte kırlangıç kuyruğu şeklinde açılarak gevşek parçalar temizlenir.",
+        "Sadece 1 dakikada bastırılabilecek kadar küçük miktar eldivenle karıştırılıp ısınmaya başladığı an kaçağa sertçe bastırılır.",
+        "Su akışı kesildikten sonra tüm yüzey 3023 İzolatex veya 3024 İzolatex Plus ile bütün olarak yalıtılmalıdır."
+      ],
+      "relatedIds": [
+        "3023-izolatex",
+        "3024-izolatex-plus",
+        "4004-tamirart-s40",
+        "4002-tamirart-30"
+      ]
+    },
+    {
+      "id": "3025-ultralastic",
+      "name": "3025 Ultralastic Süper Elastik Su Yalıtımı",
+      "deptId": "kalekimWaterproof",
+      "categoryLabel": "Su Yalıtım Sistemleri",
+      "badge": "Süper Elastik / 20 kg Set",
+      "tag": "Havuz, temel ve yüksek çatlak köprüleme gereken alanlar için 12 kg + 8 L süper elastik set",
+      "image": "assets/kalekim-official/3025-ultralastic.webp",
+      "seoTitle": "3025 Ultralastic Süper Elastik Su Yalıtımı (20 kg) | İzmir Pervan",
+      "seoDescription": "Kalekim 3025 Ultralastic 20 kg kova seti (12 kg toz + 8 L sıvı) süper elastik su yalıtımı. Yüksek çatlak köprüleme, havuz ve teras için Balçova ve Urla'da.",
+      "summary": "12 kg toz ve 8 L sıvı bileşeni tek 20 kg kova setinde sunan, düşük sıcaklıklarda dahi yüksek elastikiyet ve çatlak köprüleme sağlayan çift bileşenli süper elastik su yalıtım sistemi.",
+      "sizes": [
+        "20 kg Kova Seti (12 kg Toz + 8 L Sıvı)",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Yüzme havuzları, su depoları ve yüksek hidrostatik basınçlı alanlar",
+        "Büyük metrajlı teras, balkon ve ısıl harekete açık beton plaklar",
+        "Kılcal çatlak riski yüksek temel perde ve betonarme yüzeyler",
+        "Banyo, hamam, spa ve yoğun ıslak hacim kaplama altı yalıtımı"
+      ],
+      "specs": {
+        "structure": "Çift bileşenli, yüksek elastikiyetli polimer ve çimento esaslı su yalıtımı",
+        "packaging": "20 kg plastik kova seti (12 kg toz + 8 L sıvı)",
+        "consumption": "2.4 kg/m² (nem), 3.2 kg/m² (pozitif su basıncı, 2 kat), 4.5 kg/m² (yüksek basınç)",
+        "coverage": "1 set (20 kg) ile 2 katta ortalama 6 - 8 m²",
+        "color": "Gri",
+        "curing": "Kat arası 5 - 6 saat, kaplama 3 gün, su doldurma 7 gün",
+        "standard": "TS EN 14891 CM O2P (düşük sıcaklıkta süper esnek çatlak köprüleme)",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Kova içindeki 8 L sıvı ve 12 kg toz bileşen tamamen homojen olana kadar düşük devirli mikserle karıştırılır.",
+        "Havuz köşeleri ve dilatasyon geçişlerinde elastik yalıtım pah bandı fileli olarak ilk kata gömülür.",
+        "Havuz içi seramik veya cam mozaik kaplamada 1054 Technoflex ve 2300 Fugaflex ile birlikte uygulanmalıdır."
+      ],
+      "relatedIds": [
+        "1054-technoflex",
+        "2300-fugaflex",
+        "4004-tamirart-s40",
+        "3024-izolatex-plus"
+      ]
+    },
+    {
+      "id": "3027-izolatex-uv",
+      "name": "3027 İzolatex UV Güneş Dayanımlı Su Yalıtımı",
+      "deptId": "kalekimWaterproof",
+      "categoryLabel": "Su Yalıtım Sistemleri",
+      "badge": "UV Dayanımlı / 33 kg Set",
+      "tag": "Üzeri kaplanmadan açıkta kalabilen 25 kg toz + 8 L sıvı UV dayanımlı yalıtım",
+      "image": "assets/kalekim-official/3027-izolatex-uv.webp",
+      "seoTitle": "3027 İzolatex UV Su Yalıtımı (33 kg Set) | İzmir Bayi Pervan",
+      "seoDescription": "Kalekim 3027 İzolatex UV 33 kg set (25 kg toz + 8 L sıvı) açıkta kalabilen güneş dayanımlı beyaz esnek su yalıtım harcı. Teras ve çatı için Balçova ve Urla'da.",
+      "summary": "25 kg toz ve 8 L sıvı bileşenden oluşan (33 kg set), üzeri seramik veya şapla kaplanmadan doğrudan güneş ışığına ve açık hava koşullarına dayanabilen UV dirençli beyaz esnek su yalıtım harcı.",
+      "sizes": [
+        "33 kg Set (25 kg Toz Torba + 8 L Sıvı Bidon)",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Üzeri açık bırakılacak beton teras ve düz çatı su yalıtımları",
+        "Güneş ışığına doğrudan maruz kalan betonarme yağmur dereleri ve oluklar",
+        "Dış cephe parapet üstleri, saçaklar ve açık su kanalları",
+        "Hafif yaya trafiğine açık açık teras yenilemeleri"
+      ],
+      "specs": {
+        "structure": "Çift bileşenli, UV dirençli polimer ve çimento esaslı esnek su yalıtımı",
+        "packaging": "33 kg set (25 kg kraft toz torba + 8 L plastik sıvı bidon)",
+        "consumption": "2.5 - 3.5 kg/m² (2 kat fırça veya mala uygulamasında)",
+        "coverage": "1 set (33 kg) ile 2 katta ortalama 9.5 - 13 m²",
+        "color": "Beyaz",
+        "curing": "Kat arası 5 - 6 saat, yağmura dayanım 24 saat, tam kürlenme 7 gün",
+        "standard": "TS EN 14891, UV dayanımlı, su buharı geçirgen esnek kaplama",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Ege bölgesindeki yoğun güneş ışınlarına karşı beyaz rengiyle ısı yansıması sağlayarak teras plak ısınmasını azaltır.",
+        "Sıvı bileşenin (8 L) üzerine 25 kg toz eklenerek karıştırılır; katlar arası birbirine dik yönde minimum 2 kat sürülür.",
+        "Sürekli su göllenmesi olmaması için uygulama öncesi teras eğim şapı ve gider çevresi kontrol edilmelidir."
+      ],
+      "relatedIds": [
+        "3131-elastikor",
+        "3024-izolatex-plus",
+        "4002-tamirart-30",
+        "3001-izostop"
+      ]
+    },
+    {
+      "id": "3131-elastikor",
+      "name": "3131 Elastikor Likit Plastik Su Yalıtım Kaplaması",
+      "deptId": "kalekimWaterproof",
+      "categoryLabel": "Su Yalıtım Sistemleri",
+      "badge": "Kullanıma Hazır / UV Elastik",
+      "tag": "Teras, çatı, dere ve dış cephe için tek bileşenli kullanıma hazır akrilik yalıtım",
+      "image": "assets/kalekim-official/3131-elastikor.webp",
+      "seoTitle": "3131 Elastikor Likit Plastik Su Yalıtımı (20 kg Kova) | İzmir Pervan",
+      "seoDescription": "Kalekim 3131 Elastikor kullanıma hazır elastomerik akrilik çatı, teras ve dere su yalıtım kaplaması. UV dayanımlı beyaz likit membran Balçova ve Urla'da.",
+      "summary": "Elastomerik reçine esaslı, kullanıma hazır, yüksek esneklikte ve UV dayanımlı tek bileşenli likit membran su yalıtım kaplaması.",
+      "sizes": [
+        "1 kg Kova",
+        "3 kg Kova",
+        "10 kg Kova",
+        "20 kg Plastik Kova"
+      ],
+      "usageAreas": [
+        "Beton, sıva ve şap eğimli teraslar ile düz çatı yalıtımları",
+        "Galvaniz, çinko, alüminyum, PVC ve ahşap dere ve oluk kaplamaları",
+        "Kılcal çatlaklı dış cephe duvarları ve baca dipleri",
+        "Eski bitümlü membran tamir ve güneş yansıtıcı son kat yenilemeleri"
+      ],
+      "specs": {
+        "structure": "Tek bileşenli, elastomerik akrilik reçine esaslı likit membran",
+        "packaging": "20 kg, 10 kg, 3 kg ve 1 kg plastik kova",
+        "consumption": "1.5 - 2.0 kg/m² (2 - 3 kat toplam, yüzey emiciliğine göre)",
+        "coverage": "20 kg kova ile ortalama 10 - 13 m² (2 - 3 kat)",
+        "color": "Beyaz",
+        "curing": "Kat arası 4 - 6 saat, tam su dayanımı 3 - 7 gün",
+        "standard": "UV ışınlarına ve açık hava şartlarına tam dirençli, eksiz membran",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "İlk kat %20 - %30 temiz su ile inceltilerek astar gibi sürülür, ardından inceltilmeden en az 2 çapraz kat uygulanır.",
+        "Hareketli çatlaklar ve parapet köşelerinde katlar arasına polyester keçe veya alkali dayanımlı file yatırılması önerilir.",
+        "Sürekli su altında kalan havuz veya su deposu içleri için uygun değildir; bu alanlarda 3024 / 3025 seçilmelidir."
+      ],
+      "relatedIds": [
+        "3027-izolatex-uv",
+        "3024-izolatex-plus",
+        "4505-kalekim-astar",
+        "4002-tamirart-30"
+      ]
+    },
+    {
+      "id": "1057-foamtech",
+      "name": "1057 Foamtech EPS ve XPS Isı Yalıtım Levha Yapıştırıcısı",
+      "deptId": "kalekimFacade",
+      "categoryLabel": "Mantolama, Hazır Sıva ve Mineral Kaplama",
+      "badge": "EPS / XPS Yapıştırıcı",
+      "tag": "Polistiren (EPS ve XPS) mantolama levhaları için çimento esaslı yapıştırma harcı",
+      "image": "assets/kalekim-official/1057-foamtech.webp",
+      "seoTitle": "1057 Foamtech EPS ve XPS Levha Yapıştırıcısı (25 kg) | İzmir Pervan",
+      "seoDescription": "Kalekim 1057 Foamtech 25 kg EPS ve XPS ısı yalıtım levhası yapıştırma harcı. 4 - 5 kg/m² sarfiyat, yüksek aderans. Balçova ve Urla depoda stoklu.",
+      "summary": "Dış cephe mantolama sistemlerinde EPS ve XPS polistiren ısı yalıtım levhalarının tuğla, bims, gazbeton ve brüt beton duvarlara güvenle yapıştırılması için geliştirilmiş çimento esaslı harç.",
+      "sizes": [
+        "25 kg Kraft Torba",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "EPS (genleştirilmiş polistiren) ve karbonlu EPS levha yapıştırma",
+        "XPS (ekstrüde polistiren) ısı yalıtım levhası montajı",
+        "Tuğla, gazbeton, bims blok ve sıvalı cephe duvarları",
+        "Konut, site ve ticari bina dış cephe mantolama şantiyeleri"
+      ],
+      "specs": {
+        "structure": "Çimento esaslı, polimer katkılı ısı yalıtım levha yapıştırma harcı",
+        "packaging": "25 kg kraft torba",
+        "consumption": "4 - 5 kg/m² (yüzey düzgünlüğüne göre)",
+        "coverage": "1 torba (25 kg) ile yaklaşık 5 - 6 m²",
+        "color": "Gri",
+        "curing": "Kap ömrü 3 saat, mekanik dübellemeye geçiş en az 24 saat",
+        "standard": "TS 13566 / ETAG 004 mantolama sistem kriterlerine uygun",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Düzgün yüzeylerde tüm levha arkasına taraklı mala ile, pürüzlü duvarlarda levha çevresine çerçeve ve orta kısma öbekleme yöntemiyle uygulanır.",
+        "Levha yapıştırma sonrası dübelleme ve sıva işlemine geçmeden önce en az 24 saat priz beklenmelidir.",
+        "Taşyünü levhalar için 1169 Mantotech tercih edilmelidir."
+      ],
+      "relatedIds": [
+        "1169-mantotech",
+        "4081-minart-silver-100",
+        "4084-minart-dekor-300",
+        "4507-b-tone"
+      ]
+    },
+    {
+      "id": "1169-mantotech",
+      "name": "1169 Mantotech Taşyünü ve Levha Yapıştırıcısı",
+      "deptId": "kalekimFacade",
+      "categoryLabel": "Mantolama, Hazır Sıva ve Mineral Kaplama",
+      "badge": "Taşyünü / EPS / XPS",
+      "tag": "Taşyünü ve ağır yalıtım levhaları için güçlendirilmiş mantolama yapıştırıcısı",
+      "image": "assets/kalekim-official/1169-mantotech.webp",
+      "seoTitle": "1169 Mantotech Taşyünü Levha Yapıştırıcısı (25 kg) | İzmir Pervan",
+      "seoDescription": "Kalekim 1169 Mantotech 25 kg taşyünü, EPS ve XPS ısı yalıtım levhası yapıştırma harcı. 4 - 5 kg/m² sarfiyat, yüksek tutunma. Balçova ve Urla'da.",
+      "summary": "Özellikle taşyünü olmak üzere EPS ve XPS ısı yalıtım levhalarının yüksek ağırlık ve rüzgar yükü altında cepheye güvenle tutunması için güçlendirilmiş çimento esaslı levha yapıştırıcısı.",
+      "sizes": [
+        "25 kg Kraft Torba",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Yüksek yoğunluklu cephe taşyünü ısı ve ses yalıtım levhaları",
+        "EPS, karbonlu EPS ve XPS mantolama levhaları",
+        "Yüksek katlı bina ve rüzgar yükü fazla kıyı cepheleri",
+        "Tuğla, beton, bims ve kaba sıvalı dış cepheler"
+      ],
+      "specs": {
+        "structure": "Çimento esaslı, polimer takviyeli yüksek tutunmalı levha yapıştırıcısı",
+        "packaging": "25 kg kraft torba",
+        "consumption": "4 - 5 kg/m² (levha tipine ve yüzey pürüzlülüğüne göre)",
+        "coverage": "1 torba (25 kg) ile yaklaşık 5 - 6 m²",
+        "color": "Gri",
+        "curing": "Kap ömrü 3 saat, dübellemeye geçiş en az 24 saat",
+        "standard": "TS 13566 / ETAG 004 uyumlu, yüksek çekme aderansı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Taşyünü levhalarda harcın liflere kilitlenmesi için önce ince bir temas tabakası malayla levhaya yedirilir, ardından çerçeve ve öbek sürülür.",
+        "Levhalar şaşırtmalı (tuğla örgü) düzende ve aralarında boşluk kalmayacak şekilde yapıştırılır.",
+        "Yağışlı, don tehlikeli veya direkt aşırı sıcak rüzgarlı havalarda uygulama yapılmamalıdır."
+      ],
+      "relatedIds": [
+        "1057-foamtech",
+        "4081-minart-silver-100",
+        "4084-minart-dekor-300",
+        "4507-b-tone"
+      ]
+    },
+    {
+      "id": "4042-technoplast-micro-7-siva",
+      "name": "4042 Technoplast Micro 7 Hazır İnce Sıva",
+      "deptId": "kalekimFacade",
+      "categoryLabel": "Mantolama, Hazır Sıva ve Mineral Kaplama",
+      "badge": "Hazır İnce Sıva / 3 - 7 mm",
+      "tag": "İç ve dış mekan duvarlar için el ile uygulanabilen 3 - 7 mm hazır ince sıva",
+      "image": "assets/kalekim-official/4042-technoplast-micro-7-siva.webp",
+      "seoTitle": "4042 Technoplast Micro 7 Hazır İnce Sıva (25 kg) | İzmir Bayi Pervan",
+      "seoDescription": "Kalekim 4042 Technoplast Micro 7 çimento esaslı hazır ince duvar sıvası (3 - 7 mm, 25 kg). 1.4 - 1.5 kg/m²/mm sarfiyat. Balçova ve Urla stoklarında.",
+      "summary": "İç ve dış cephe kaba sıvalı duvar, tuğla, bims ve brüt beton yüzeylerde boya ve mineral kaplama öncesi 3 - 7 mm kalınlıkta el ile uygulanan çimento esaslı ince hazır duvar sıvası.",
+      "sizes": [
+        "25 kg Kraft Torba",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Kaba sıva veya makine sıvası üstüne boya öncesi ince perdah sıvası",
+        "İç ve dış mekan beton, gazbeton, bims ve tuğla duvar yüzey düzeltme",
+        "Minart dekoratif mineral kaplama ve dış cephe boyası altı düzgün altlık",
+        "Tadilat ve yenileme şantiyelerinde hızlı hazır harç çözümleri"
+      ],
+      "specs": {
+        "structure": "Çimento esaslı, polimer ve mineral dolgulu el ile uygulanan ince hazır sıva",
+        "packaging": "25 kg kraft torba",
+        "consumption": "1.4 - 1.5 kg/m² (1 mm kalınlık için); 5 mm katta yaklaşık 7 - 7.5 kg/m²",
+        "coverage": "1 torba (25 kg) ile 5 mm kalınlıkta yaklaşık 3.3 - 3.5 m²",
+        "color": "Gri",
+        "curing": "Kap ömrü 2 - 3 saat, boya/kaplama öncesi en az 7 gün kuruma",
+        "standard": "TS EN 998-1 GP CS II W1, 3 - 7 mm tek kat uygulama kalınlığı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Brüt beton yüzeylerde aderansı garantiye almak için uygulama öncesi 4507 B-Tone brüt beton astarı sürülmelidir.",
+        "Bu ürün hazır duvar ince sıvasıdır; EPS/XPS mantolama levha sıvası olarak kullanılmamalıdır.",
+        "Sıcak ve rüzgarlı Ege havasında ilk 24 - 48 saat su ile nemlendirilerek kürlenmesi rötre çatlaklarını önler."
+      ],
+      "relatedIds": [
+        "4043-technoplast-maxi-extra-siva",
+        "4507-b-tone",
+        "4081-minart-silver-100",
+        "4084-minart-dekor-300"
+      ]
+    },
+    {
+      "id": "4043-technoplast-maxi-extra-siva",
+      "name": "4043 Technoplast Maxi Extra Hazır Makine Sıvası",
+      "deptId": "kalekimFacade",
+      "categoryLabel": "Mantolama, Hazır Sıva ve Mineral Kaplama",
+      "badge": "Hazır Makine Sıvası / 10 - 25 mm",
+      "tag": "Tuğla, gazbeton ve brüt beton duvarlar için 10 - 25 mm el ve makine hazır sıvası",
+      "image": "assets/kalekim-official/4043-technoplast-maxi-extra-siva.webp",
+      "seoTitle": "4043 Technoplast Maxi Extra Hazır Makine Sıvası (25 kg) | İzmir Pervan",
+      "seoDescription": "Kalekim 4043 Technoplast Maxi Extra 10 - 25 mm el ve makine hazır kaba duvar sıvası (25 kg). 13 - 15 kg/m² (10 mm) sarfiyat. Balçova ve Urla'da.",
+      "summary": "İç ve dış cephe duvarlarda 10 - 25 mm kalınlık aralığında sıva makinesi veya el ile hızlı uygulanan, yüksek mukavemetli çimento esaslı hazır kaba duvar sıvası.",
+      "sizes": [
+        "25 kg Kraft Torba",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Tuğla, bims, gazbeton ve beton duvarların iç ve dış kaba sıvası",
+        "Makine sıvası ile yüksek metrajlı konut ve ticari bina cepheleri",
+        "Islak hacim seramik kaplama öncesi düzgün çimento sıva altlığı",
+        "4042 Micro 7 veya Minart mineral kaplama öncesi ana sıva katmanı"
+      ],
+      "specs": {
+        "structure": "Çimento esaslı, el ve makine uygulamasına uygun hazır kaba sıva",
+        "packaging": "25 kg kraft torba",
+        "consumption": "13 - 15 kg/m² (10 mm kalınlık için)",
+        "coverage": "1 torba (25 kg) ile 10 mm kalınlıkta yaklaşık 1.7 - 1.9 m²",
+        "color": "Gri",
+        "curing": "Tek katta 10 - 25 mm, ince sıva veya seramik öncesi tam kürlenme",
+        "standard": "TS EN 998-1 GP CS III W1, el ve makine uygulamasına uygun",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Brüt beton kolon ve perdelerde sıva tutunması için 4507 B-Tone brüt beton astarı uygulaması zorunludur.",
+        "Farklı malzeme birleşimlerinde (kolon-tuğla geçişleri) sıva filesi kullanılarak çatlama riski ortadan kaldırılır.",
+        "Bu ürün hazır duvar kaba sıvasıdır; ısı yalıtım levhası üstü mantolama sıvası değildir."
+      ],
+      "relatedIds": [
+        "4042-technoplast-micro-7-siva",
+        "4507-b-tone",
+        "4084-minart-dekor-300",
+        "1051-kalekim"
+      ]
+    },
+    {
+      "id": "4081-minart-silver-100",
+      "name": "4081 Minart Silver 100 İnce Tane Dokulu Mineral Sıva",
+      "deptId": "kalekimFacade",
+      "categoryLabel": "Mantolama, Hazır Sıva ve Mineral Kaplama",
+      "badge": "Tane Dokulu / 1.0 mm",
+      "tag": "Dış cephelerde ince tane dokulu, nefes alan beyaz mineral dekoratif kaplama",
+      "image": "assets/kalekim-official/4081-minart-silver-100.webp",
+      "seoTitle": "4081 Minart Silver 100 Mineral Cephe Sıvası (25 kg) | İzmir Pervan",
+      "seoDescription": "Kalekim 4081 Minart Silver 100 1.0 mm ince tane dokulu beyaz mineral dış cephe kaplaması (25 kg). Su itici, nefes alan cephe dokusu Balçova ve Urla'da.",
+      "summary": "Çimento esaslı, ince mineral agregalı, dış cephe sıva ve mantolama sistemlerinin son katında ince tane dokulu estetik doku ve hava koşulu direnci oluşturan beyaz mineral kaplama.",
+      "sizes": [
+        "25 kg Kraft Torba",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Hazır duvar sıvası (Technoplast) ve mantolama son kat dekoratif cephe dokusu",
+        "Ege ikliminde villa, site ve ticari yapıların dış cephe kaplamaları",
+        "Bi'Boya dış cephe boyası öncesi ince dokulu homojen mineral altlık",
+        "Su buharı geçirgenliği istenen nefes alan dış duvarlar"
+      ],
+      "specs": {
+        "structure": "Beyaz çimento esaslı, polimer katkılı ince mineral dekoratif sıva",
+        "packaging": "25 kg kraft torba",
+        "consumption": "2.0 - 2.5 kg/m² (1.0 mm ince tane doku)",
+        "coverage": "1 torba (25 kg) ile yaklaşık 10 - 12.5 m²",
+        "color": "Beyaz (üzeri dış cephe boyası ile boyanabilir)",
+        "curing": "Kap ömrü 2 saat, boyamaya geçiş ortalama 48 - 72 saat",
+        "standard": "TS EN 998-1, yüksek su buharı geçirgenliği ve dış etken direnci",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Düzgün ve astarlı cepheye çelik mala ile agrega kalınlığında yayılır, plastik mala ile dairesel hareketlerle tane doku verilir.",
+        "Cephe ek izi kalmaması için bir duvar yüzeyi kesintisiz şekilde tek seferde tamamlanmalıdır.",
+        "Kuruma tamamlandıktan sonra Bi'Boya Silikonlu Düz veya Saf Akrilik Comfort dış cephe boyası ile koruma tamamlanır."
+      ],
+      "relatedIds": [
+        "4084-minart-dekor-300",
+        "4042-technoplast-micro-7-siva",
+        "biboya-silikonlu-duz-trendy",
+        "biboya-saf-akrilik-comfort"
+      ]
+    },
+    {
+      "id": "4084-minart-dekor-300",
+      "name": "4084 Minart Dekor 300 Çizgi Dokulu Mineral Sıva",
+      "deptId": "kalekimFacade",
+      "categoryLabel": "Mantolama, Hazır Sıva ve Mineral Kaplama",
+      "badge": "Çizgi Dokulu / 3.0 mm",
+      "tag": "Dış cephelerde belirgin çizgi desenli (ağaç kabuğu) beyaz mineral kaplama",
+      "image": "assets/kalekim-official/4084-minart-dekor-300.webp",
+      "seoTitle": "4084 Minart Dekor 300 Çizgi Dokulu Mineral Sıva (25 kg) | İzmir Pervan",
+      "seoDescription": "Kalekim 4084 Minart Dekor 300 3.0 mm çizgi dokulu dış cephe mineral sıvası (25 kg). 3.0 - 3.5 kg/m² sarfiyat. Balçova ve Urla depoda stoklu.",
+      "summary": "3.0 mm mineral agrega yapısıyla dış cephelerde belirgin dikey, yatay veya dairesel çizgi (ağaç kabuğu) dokusu veren, dış hava koşullarına dirençli beyaz mineral dekoratif sıva.",
+      "sizes": [
+        "25 kg Kraft Torba",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Konut, villa ve ticari binaların çizgi desenli dış cephe kaplamaları",
+        "Hazır sıva ve mantolama sistemlerinin son kat dekoratif dokusu",
+        "Yüzeydeki hafif sıva dalgalanmalarını gizleyen derin dokulu cepheler",
+        "Dış cephe boyası öncesi dayanıklı mineral kaplama katmanı"
+      ],
+      "specs": {
+        "structure": "Beyaz çimento esaslı, polimer takviyeli 3.0 mm çizgi dokulu mineral sıva",
+        "packaging": "25 kg kraft torba",
+        "consumption": "3.0 - 3.5 kg/m²",
+        "coverage": "1 torba (25 kg) ile yaklaşık 7 - 8.3 m²",
+        "color": "Beyaz (üzeri dış cephe boyası ile boyanabilir)",
+        "curing": "Kap ömrü 2 saat, boyamaya geçiş ortalama 48 - 72 saat",
+        "standard": "TS EN 998-1, darbe ve dış etken dirençli çizgi doku",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Çelik mala ile 3 mm agrega kalınlığında uygulandıktan sonra plastik mala ile yatay, dikey veya dairesel desen verilir.",
+        "Sıcak güneş altında hızlı su kaybını önlemek için gölge cephe takibi yapılmalı ve yüzey önceden astarlanmalıdır.",
+        "Son katta Bi'Boya Silikonlu Düz Trendy veya Elastik Comfort ile renklendirilip su iticiliği artırılır."
+      ],
+      "relatedIds": [
+        "4081-minart-silver-100",
+        "4043-technoplast-maxi-extra-siva",
+        "biboya-elastik-comfort",
+        "biboya-silikonlu-duz-trendy"
+      ]
+    },
+    {
+      "id": "4001-tamirart-5",
+      "name": "4001 TamirArt 5 İnce Tamir Harcı (1 - 5 mm)",
+      "deptId": "kalekimRepair",
+      "categoryLabel": "Tamir Harçları, Grout ve Beton Astarı",
+      "badge": "EN 1504-3 R2 / 1 - 5 mm",
+      "tag": "Brüt beton ve sıva yüzeylerde 1 - 5 mm ince tamir ve yüzey düzeltme harcı",
+      "image": "assets/kalekim-official/4001-tamirart-5.webp",
+      "seoTitle": "4001 TamirArt 5 İnce Beton Tamir Harcı (R2, 25 kg) | İzmir Pervan",
+      "seoDescription": "Kalekim 4001 TamirArt 5 EN 1504-3 R2 ince yüzey tamir harcı (1 - 5 mm, 25 kg). 1.4 kg/m²/mm sarfiyat, pürüzsüz brüt beton düzeltme Balçova ve Urla'da.",
+      "summary": "TS EN 1504-3 R2 sınıfı, polimer takviyeli yapısıyla brüt beton, sıva ve prekast yüzeylerdeki 1 - 5 mm kalınlığındaki bozuklukları ve boşlukları pürüzsüz biçimde onaran ince tamir harcı.",
+      "sizes": [
+        "25 kg Kraft Torba",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Brüt beton yüzeylerdeki kalıp izi, hava boşluğu ve segregasyon düzeltmeleri",
+        "Boya, seramik veya su yalıtımı öncesi 1 - 5 mm ince yüzey tesviyesi",
+        "İç ve dış mekan duvar, tavan ve kolon yüzey tamiratları",
+        "Kırık köşe ve kenarların hassas bitiş düzeltmeleri"
+      ],
+      "specs": {
+        "structure": "Çimento esaslı, polimer takviyeli tek bileşenli ince tamir harcı",
+        "packaging": "25 kg kraft torba",
+        "consumption": "1.4 kg/m² (1 mm kalınlık için)",
+        "coverage": "1 torba (25 kg) ile 3 mm kalınlıkta yaklaşık 6 m²",
+        "color": "Gri",
+        "curing": "Kap ömrü 1 saat, boya/kaplama öncesi ortalama 24 - 48 saat",
+        "standard": "TS EN 1504-3 R2 sınıfı (1 - 5 mm uygulama kalınlığı)",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Uygulama öncesi gevşek beton ve kalıp yağı tamamen temizlenmeli, yüzey nemlendirilip suya doygun mat hale getirilmelidir.",
+        "5 mm'den derin bozukluklar önce 4002 TamirArt 30 ile doldurulup ardından 4001 TamirArt 5 ile son düzeltme yapılmalıdır.",
+        "Rüzgarlı ve güneşli dış mekanlarda ilk 24 saat nemli kür koruması çatlak oluşumunu önler."
+      ],
+      "relatedIds": [
+        "4002-tamirart-30",
+        "4004-tamirart-s40",
+        "4003-tamirart-w",
+        "4507-b-tone"
+      ]
+    },
+    {
+      "id": "4002-tamirart-30",
+      "name": "4002 TamirArt 30 Kalın Tamir Harcı (5 - 30 mm)",
+      "deptId": "kalekimRepair",
+      "categoryLabel": "Tamir Harçları, Grout ve Beton Astarı",
+      "badge": "Kalın Tamir / 5 - 30 mm",
+      "tag": "Derin beton tamiri, köşe pahı ve sıva onarımı için 5 - 30 mm tiksotropik harç",
+      "image": "assets/kalekim-official/4002-tamirart-30.webp",
+      "seoTitle": "4002 TamirArt 30 Kalın Tamir Harcı (5 - 30 mm, 25 kg) | İzmir Pervan",
+      "seoDescription": "Kalekim 4002 TamirArt 30 5 - 30 mm kalın beton tamir ve pah harcı (25 kg). Su yalıtımı öncesi köşe pahı ve derin onarımlar için Balçova ve Urla'da.",
+      "summary": "Tek katta 5 - 30 mm kalınlıkta sarkma yapmadan uygulanabilen, su yalıtımı öncesi köşe pahı yapımı ve derin beton/sıva onarımları için geliştirilmiş polimer takviyeli kalın tamir harcı.",
+      "sizes": [
+        "25 kg Kraft Torba",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Su yalıtımı öncesi teras, banyo ve havuz duvar-zemin pah (köşe) yapımı",
+        "Betonarme yüzeylerde 5 - 30 mm derinlikteki kırık ve boşlukların onarımı",
+        "Tij delikleri, boru geçiş boşlukları ve tesisat kırım tamiratları",
+        "Duvar, tavan ve zeminlerde sarkma yapmayan kalın düzeltme işleri"
+      ],
+      "specs": {
+        "structure": "Çimento esaslı, polimer takviyeli tiksotropik kalın tamir harcı",
+        "packaging": "25 kg kraft torba",
+        "consumption": "1.6 kg/m² (1 mm kalınlık için)",
+        "coverage": "1 torba (25 kg) ile 10 mm kalınlıkta yaklaşık 1.5 m²",
+        "color": "Gri",
+        "curing": "Kap ömrü 1 saat, yalıtım/kaplama öncesi en az 24 - 48 saat",
+        "standard": "TS EN 1504-3, 5 - 30 mm tek kat uygulama, rötresiz tiksotropik",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Su yalıtımı (3023 / 3024 / 3025) öncesi tüm 90 derece duvar-zemin birleşimleri en az 4 cm yarıçaplı pah ile yuvarlatılmalıdır.",
+        "30 mm'yi aşan derinlikler katlar halinde uygulanmalı veya yapısal güçlendirme gerekiyorsa 4004 TamirArt S40 seçilmelidir.",
+        "Boya altı pürüzsüz son kat için üzerine 4001 TamirArt 5 veya 4003 TamirArt W çekilebilir."
+      ],
+      "relatedIds": [
+        "4004-tamirart-s40",
+        "4001-tamirart-5",
+        "3023-izolatex",
+        "3024-izolatex-plus"
+      ]
+    },
+    {
+      "id": "4004-tamirart-s40",
+      "name": "4004 TamirArt S40 Yüksek Mukavemetli Yapısal Tamir Harcı",
+      "deptId": "kalekimRepair",
+      "categoryLabel": "Tamir Harçları, Grout ve Beton Astarı",
+      "badge": "Yapısal Tamir / 10 - 40 mm",
+      "tag": "Kolon, kiriş, deniz suyu ve sülfata maruz betonarme onarımları için fiber takviyeli harç",
+      "image": "assets/kalekim-official/4004-tamirart-s40.webp",
+      "seoTitle": "4004 TamirArt S40 Yapısal Tamir Harcı (25 kg) | İzmir Bayi Pervan",
+      "seoDescription": "Kalekim 4004 TamirArt S40 fiber takviyeli yapısal betonarme tamir harcı (25 kg). Sülfat, klor ve deniz suyuna dirençli onarım harcı Balçova ve Urla'da.",
+      "summary": "Sülfat, klor ve deniz suyuna maruz kalan betonarme elemanlar, kolon-kiriş onarımları, toprak/su altı betonlar ve havuz beton tamiri için fiber ve polimer takviyeli yüksek mukavemetli yapısal tamir harcı.",
+      "sizes": [
+        "25 kg Kraft Torba",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Kolon, kiriş, perde ve döşeme yapısal betonarme onarımları",
+        "Deniz suyuna, tuzlu kıyı havasına, sülfat ve klora maruz Ege yapıları",
+        "Toprak ve su altında kalan betonarme elemanlar, havuz ve su depoları",
+        "Tij delikleri, yüksek yük taşıyan kenarlar ve 10 - 40 mm tek kat tamirler"
+      ],
+      "specs": {
+        "structure": "Çimento esaslı, fiber ve polimer takviyeli yüksek mukavemetli yapısal tamir harcı",
+        "packaging": "25 kg kraft torba",
+        "consumption": "1.8 - 1.9 kg/m² (1 mm kalınlık için)",
+        "coverage": "1 torba (25 kg) ile 10 mm kalınlıkta yaklaşık 1.3 m²",
+        "color": "Gri",
+        "curing": "Kap ömrü 45 - 60 dakika, yüksek erken ve nihai basınç dayanımı",
+        "standard": "TS EN 1504-3 yapısal onarım (güncel Kalekim TDS: R4 sınıfı, 5 - 40 mm; sülfat/klor dirençli)",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Açığa çıkan paslı betonarme demirleri mekanik olarak temizlenip korozyon önleyici astar ile korunduktan sonra uygulanmalıdır.",
+        "Tek seferde 40 mm kalınlığa kadar sarkma yapmadan mala ile bastırılarak doldurulur.",
+        "Çeşme, Urla ve kıyı hattındaki tuzlu atmosfer hasarlı balkon alınları ve istinat perdelerinde standart sıva yerine tercih edilmelidir."
+      ],
+      "relatedIds": [
+        "4002-tamirart-30",
+        "3025-ultralastic",
+        "4110-groutart-ep",
+        "3001-izostop"
+      ]
+    },
+    {
+      "id": "4003-tamirart-w",
+      "name": "4003 TamirArt W Boya Altı Beyaz Yüzey Düzeltme Harcı",
+      "deptId": "kalekimRepair",
+      "categoryLabel": "Tamir Harçları, Grout ve Beton Astarı",
+      "badge": "EN 1504-3 R1 / 20 kg Beyaz",
+      "tag": "Boya öncesi iç ve dış cephelerde pürüzsüz beyaz yüzey oluşturan 1 - 5 mm düzeltme harcı",
+      "image": "assets/kalekim-official/4003-tamirart-w.webp",
+      "seoTitle": "4003 TamirArt W Beyaz Yüzey Düzeltme Harcı (20 kg) | İzmir Pervan",
+      "seoDescription": "Kalekim 4003 TamirArt W EN 1504-3 R1 beyaz çimento esaslı boya altı yüzey düzeltme harcı (1 - 5 mm, 20 kg). İç ve dış cephe pürüzsüz bitiş Balçova ve Urla'da.",
+      "summary": "Beyaz çimento esaslı, TS EN 1504-3 R1 sınıfı formülüyle iç ve dış cephe sıva ile brüt beton yüzeyleri boya öncesinde 1 - 5 mm kalınlıkta pürüzsüz beyaza hazırlayan yüzey düzeltme harcı.",
+      "sizes": [
+        "20 kg Kraft Torba",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "İç ve dış cephe boyası öncesi pürüzsüz beyaz yüzey hazırlığı",
+        "Brüt beton ve çimento sıva üzerindeki ince gözenek ve dalgalanmaların giderilmesi",
+        "Suya ve neme dayanıklı dış cephe macun/düzeltme katmanı",
+        "Açık renkli boyalarda yüksek örtücülük sağlayan beyaz altlık oluşturma"
+      ],
+      "specs": {
+        "structure": "Beyaz çimento esaslı, polimer katkılı ince yüzey düzeltme harcı",
+        "packaging": "20 kg kraft torba",
+        "consumption": "1.3 - 1.5 kg/m² (1 mm kalınlık için)",
+        "coverage": "1 torba (20 kg) ile 2 mm kalınlıkta yaklaşık 6.5 - 7.5 m²",
+        "color": "Beyaz",
+        "curing": "Kap ömrü 1 - 1.5 saat, boyamaya geçiş ortalama 48 saat",
+        "standard": "TS EN 1504-3 R1 sınıfı (1 - 5 mm uygulama kalınlığı, dış cephe uyumlu)",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Alçı bazlı iç mekan macunlarının aksine dış cephe nemine ve yağmuruna dayanıklı beyaz çimento esaslıdır.",
+        "Çelik mala ile ince katlar halinde çekilir; yüzey prizini almaya başladığında nemli sünger veya çelik mala ile perdahlanır.",
+        "Kuruma tamamlandıktan sonra 4505 Kalekim Astar veya uygun boya astarı sonrası son kat boyaya geçilir."
+      ],
+      "relatedIds": [
+        "4001-tamirart-5",
+        "4505-kalekim-astar",
+        "biboya-ipek-mat-comfort",
+        "biboya-silikonlu-duz-trendy"
+      ]
+    },
+    {
+      "id": "4110-groutart-ep",
+      "name": "4110 GroutArt EP Epoksi Esaslı Akıcı Grout Harcı",
+      "deptId": "kalekimRepair",
+      "categoryLabel": "Tamir Harçları, Grout ve Beton Astarı",
+      "badge": "3 Bileşenli Epoksi Grout",
+      "tag": "Ağır makine temelleri, dinamik yükler ve çelik ankrajlar için solventsiz epoksi grout",
+      "image": "assets/kalekim-official/4110-groutart-ep.webp",
+      "seoTitle": "4110 GroutArt EP Epoksi Grout Harcı (3 Bileşenli Set) | İzmir Pervan",
+      "seoDescription": "Kalekim 4110 GroutArt EP üç bileşenli solventsiz epoksi esaslı yüksek dayanımlı akıcı grout harcı. Makine temeli ve ankraj için Balçova ve Urla'da.",
+      "summary": "Solventsiz epoksi reçine, sertleştirici ve özel derecelendirilmiş mineral agregadan oluşan 3 bileşenli; ağır makine temelleri, titreşimli ekipmanlar ve çelik ankraj sabitlemeleri için yüksek mukavemetli akıcı grout harcı.",
+      "sizes": [
+        "12 kg Set (A: 1.6 kg + B: 0.4 kg + C: 10 kg; güncel stok ambalajı teyit edilir)",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Dinamik ve darbeli çalışan endüstriyel makine temelleri ve taban plakaları",
+        "Vinç rayları, çelik kolon ayakları ve ağır ankraj cıvata sabitlemeleri",
+        "Kimyasal etkiye ve yağlara maruz kalan fabrika ve tesis zemin boşlukları",
+        "Rötresiz ve yüksek erken basınç dayanımı gereken endüstriyel dolgular"
+      ],
+      "specs": {
+        "structure": "3 bileşenli (A+B+C), solventsiz epoksi reçine esaslı akıcı grout harcı",
+        "packaging": "12 kg resmi set (A: 1.6 kg + B: 0.4 kg + C: 10 kg; üretim partisine göre 24 kg endüstriyel kova)",
+        "consumption": "Yaklaşık 2.0 kg/L boşluk hacmi (yoğunluk ~2.0 g/cm³)",
+        "coverage": "12 kg set ile yaklaşık 6 litre boşluk hacmi",
+        "color": "Gri",
+        "curing": "Kap ömrü yaklaşık 40 - 60 dk (23°C), tam kimyasal ve mekanik kürlenme 7 gün",
+        "standard": "TS EN 1504-6 ankraj uyumlu, rötresiz, yüksek basınç ve çekme mukavemeti",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Önce A ve B sıvı bileşenleri düşük devirli karıştırıcıyla homojen hale getirilir, ardından C toz agrega yavaşça ilave edilir.",
+        "Döküm yapılacak beton yüzey tamamen kuru, yağsız ve tozsuz olmalı; kalıp sızdırmaz şekilde sabitlenmelidir.",
+        "Hava boşluğu kalmaması için döküm tek taraftan kesintisiz olarak yapılmalıdır."
+      ],
+      "relatedIds": [
+        "tecnica-132",
+        "tecnica-142",
+        "4004-tamirart-s40",
+        "tecnica-242-sl"
+      ]
+    },
+    {
+      "id": "4507-b-tone",
+      "name": "4507 B-Tone Brüt Beton Yüzey Astarı",
+      "deptId": "kalekimRepair",
+      "categoryLabel": "Tamir Harçları, Grout ve Beton Astarı",
+      "badge": "Brüt Beton Astarı / 12 kg",
+      "tag": "Pürüzsüz brüt beton kolon ve tavanlara sıva tutunmasını sağlayan kuartz dolgulu astar",
+      "image": "assets/kalekim-official/4507-b-tone.webp",
+      "seoTitle": "4507 B-Tone Brüt Beton Astarı (12 kg Kova) | İzmir Bayi Pervan",
+      "seoDescription": "Kalekim 4507 B-Tone 12 kg reçine esaslı dolgulu brüt beton astarı. Alçı ve çimento sıvanın pürüzsüz betona tutunmasını garanti eder. Balçova ve Urla'da.",
+      "summary": "Pürüzsüz brüt beton kolon, kiriş, perde ve tavan yüzeylerde alçı ve çimento esaslı sıvaların dökülmeden tutunması için pürüzlü aderans köprüsü oluşturan akrilik reçine esaslı beton astarı.",
+      "sizes": [
+        "12 kg Plastik Kova",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Tünel kalıp ve plywood kalıptan çıkmış parlak brüt beton tavan ve perdeler",
+        "4042 Technoplast Micro 7 ve 4043 Maxi Extra hazır sıva öncesi aderans köprüsü",
+        "Alçı sıva ve kireç-çimento sıva öncesi pürüzsüz beton kolon ve kirişler",
+        "İç ve dış mekan yatay ile düşey beton yüzey hazırlığı"
+      ],
+      "specs": {
+        "structure": "Akrilik polimer emülsiyon ve mineral agregalı dolgulu aderans astarı",
+        "packaging": "12 kg plastik kova",
+        "consumption": "0.18 - 0.25 kg/m² (yüzey emiciliğine göre tek kat)",
+        "coverage": "12 kg kova ile yaklaşık 48 - 65 m²",
+        "color": "Pembe / Kırmızımsı (uygulama kontrol rengi)",
+        "curing": "Kuruma süresi ortalama 24 saat (sıva uygulamasına hazır)",
+        "standard": "Solvent içermez, su bazlı, yüksek çekme aderans köprüsü",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Kullanım öncesi kova içindeki mineral dolgunun homojen dağılması için mikserle karıştırılır; su ile inceltme oranı TDS'e göre ayarlanır.",
+        "Kalıp yağı, toz ve gevşek tabakalar temizlendikten sonra posteki rulo ile tüm brüt beton yüzeye tek kat eşit sürülür.",
+        "Astar tamamen kuruyup pürüzlü film oluşturduktan sonra sıva uygulamasına geçilmelidir."
+      ],
+      "relatedIds": [
+        "4043-technoplast-maxi-extra-siva",
+        "4042-technoplast-micro-7-siva",
+        "4001-tamirart-5",
+        "4505-kalekim-astar"
+      ]
+    },
+    {
+      "id": "tecnica-132",
+      "name": "Tecnica 132 Epoksi Astar, Tesviye ve Harç Kaplama",
+      "deptId": "kalekimFloor",
+      "categoryLabel": "Tecnica Epoksi ve Endüstriyel Zemin",
+      "badge": "2K Solventsiz Epoksi / 20 kg Set",
+      "tag": "Beton zeminlerde epoksi astar, kuvars dolgulu tesviye ve tamir harcı bağlayıcısı",
+      "image": "assets/kalekim-official/tecnica-132.webp",
+      "seoTitle": "Tecnica 132 Solventsiz 2K Epoksi Astar ve Harç (20 kg) | İzmir Pervan",
+      "seoDescription": "Kalekim Tecnica 132 20 kg set (16.3 kg A + 3.7 kg B) solventsiz 2K epoksi astar, tesviye ve harç bağlayıcı. 0.3 - 0.6 kg/m² sarfiyat Balçova ve Urla'da.",
+      "summary": "Solventsiz, düşük viskoziteli, çift bileşenli (A: 16.3 kg + B: 3.7 kg) epoksi reçine; endüstriyel beton zeminlerde yüksek penetrasyonlu astar, silis kumu dolgulu ara tesviye ve epoksi tamir harcı olarak kullanılır.",
+      "sizes": [
+        "20 kg Set (A: 16.3 kg + B: 3.7 kg Metal Kova)",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Tecnica 242 SL self-levelling epoksi öncesi beton zemin astarı",
+        "Silis kumu ile karıştırılarak endüstriyel zemin ara kat tesviye harcı",
+        "Fabrika, depo, otopark ve gıda tesisi zemin hazırlıkları",
+        "Beton yüzey gözeneklerinin kapatılması ve aderans köprüsü oluşturulması"
+      ],
+      "specs": {
+        "structure": "Çift bileşenli, solventsiz, düşük viskoziteli epoksi reçine sistemi",
+        "packaging": "20 kg metal set (Bileşen A: 16.3 kg + Bileşen B: 3.7 kg)",
+        "consumption": "Astar olarak 0.3 - 0.6 kg/m² (yüzey emiciliğine göre)",
+        "coverage": "20 kg set ile astar uygulamasında yaklaşık 33 - 65 m²",
+        "color": "Şeffaf / Hafif sarımsı reçine",
+        "curing": "Üzerine kat uygulaması 12 - 24 saat (20°C), tam mekanik kür 7 gün",
+        "standard": "Solventsiz 2K epoksi, yüksek beton penetrasyon ve çekme dayanımı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Beton zemin nemi %4'ün altında olmalı, mekanik silim (elmas taşlama/shot-blast) ile şerbet tabakası alınmalıdır.",
+        "Zemin nemi %4'ün üzerinde veya yeraltı nem riski varsa astar olarak mutlaka Tecnica 152 seçilmelidir.",
+        "A ve B bileşenleri 300 - 400 dev/dk mikserle en az 3 dakika karıştırılıp bekletilmeden zemine dökülür."
+      ],
+      "relatedIds": [
+        "tecnica-242-sl",
+        "tecnica-152",
+        "tecnica-142",
+        "4110-groutart-ep"
+      ]
+    },
+    {
+      "id": "tecnica-142",
+      "name": "Tecnica 142 Çok Amaçlı 2K Epoksi Astar ve Harç",
+      "deptId": "kalekimFloor",
+      "categoryLabel": "Tecnica Epoksi ve Endüstriyel Zemin",
+      "badge": "2K Epoksi Astar & Tesviye / 20 kg",
+      "tag": "Endüstriyel zemin kaplamaları için yüksek dayanımlı 2K epoksi astar ve tesviye harcı",
+      "image": "assets/kalekim-official/tecnica-142.webp",
+      "seoTitle": "Tecnica 142 2K Epoksi Astar ve Tesviye Sistemi (20 kg) | İzmir Pervan",
+      "seoDescription": "Kalekim Tecnica 142 20 kg set (13.9 kg A + 6.1 kg B) 2K epoksi astar, tesviye ve harç bağlayıcı. 0.3 - 0.5 kg/m² sarfiyat Balçova ve Urla'da.",
+      "summary": "Çift bileşenli (A: 13.9 kg + B: 6.1 kg) epoksi reçine formülüyle endüstriyel beton zeminlerde astarlama, kuvars agregalı ağır yük harcı ve pürüzlü zemin ara tesviyesi sağlayan profesyonel epoksi sistem.",
+      "sizes": [
+        "20 kg Set (A: 13.9 kg + B: 6.1 kg Metal Kova)",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Ağır forklift ve yük trafiği gören fabrika ve lojistik depo zeminleri",
+        "Epoksi ve poliüretan zemin kaplamaları öncesi aderans astarı",
+        "Kuvars kumu katkılı yüksek dayanımlı epoksi tesviye ve tamir harcı",
+        "Endüstriyel tesislerde köşe pahı ve lokal çukur dolgusu"
+      ],
+      "specs": {
+        "structure": "Çift bileşenli, yüksek performanslı epoksi astar ve harç bağlayıcı",
+        "packaging": "20 kg metal set (Bileşen A: 13.9 kg + Bileşen B: 6.1 kg)",
+        "consumption": "Astar olarak 0.3 - 0.5 kg/m²",
+        "coverage": "20 kg set ile astar uygulamasında yaklaşık 40 - 65 m²",
+        "color": "Şeffaf / Kehribar tonlu reçine",
+        "curing": "Kat arası 12 - 24 saat (20°C), tam kimyasal dayanım 7 gün",
+        "standard": "Solventsiz 2K epoksi, ağır endüstriyel zeminlere uygun",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Mekanik yüzey hazırlığı (elmas silim ve endüstriyel vakum) yapılmamış parlak helikopterli betonlara doğrudan sürülmemelidir.",
+        "Katlar arası aderansı artırmak için taze astar üzerine 0.3 - 0.8 mm kuru kuvars kumu serpilebilir.",
+        "Uygulama sırasında ortam ve zemin sıcaklığı çiğlenme noktasının en az 3°C üzerinde olmalıdır."
+      ],
+      "relatedIds": [
+        "tecnica-242-sl",
+        "tecnica-132",
+        "tecnica-152",
+        "4110-groutart-ep"
+      ]
+    },
+    {
+      "id": "tecnica-152",
+      "name": "Tecnica 152 Nem Bariyeri 2K Epoksi Astar",
+      "deptId": "kalekimFloor",
+      "categoryLabel": "Tecnica Epoksi ve Endüstriyel Zemin",
+      "badge": "Nem Bariyeri 2K Epoksi / 20 kg",
+      "tag": "Nemli beton ve zemin altı buhar basıncına karşı nem toleranslı 2K epoksi astar",
+      "image": "assets/kalekim-official/tecnica-152.webp",
+      "seoTitle": "Tecnica 152 Nem Bariyeri 2K Epoksi Astar (20 kg Set) | İzmir Pervan",
+      "seoDescription": "Kalekim Tecnica 152 20 kg set (13.1 kg A + 6.9 kg B) nem toleranslı ve nem bariyeri 2K epoksi astar. 0.3 - 0.5 kg/m² sarfiyat Balçova ve Urla'da.",
+      "summary": "Zemin neminin standart %4 sınırını aştığı veya alttan yükselen buhar basıncı riski taşıyan betonlarda epoksi kaplamanın kabarmasını önleyen çift bileşenli (A: 13.1 kg + B: 6.9 kg) nem bariyeri epoksi astar.",
+      "sizes": [
+        "20 kg Set (A: 13.1 kg + B: 6.9 kg Metal Kova)",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Yüksek nemli beton zeminlerde epoksi ve poliüretan kaplama öncesi nem bariyeri",
+        "Zemin kat, bodrum otopark ve toprakla temaslı sanayi döşemeleri",
+        "Taze betonlarda hızlı kaplamaya geçiş gereken şantiye programları",
+        "Su yalıtımı bulunmayan eski fabrika zeminlerinde kabarma önleyici astar"
+      ],
+      "specs": {
+        "structure": "Çift bileşenli, nem toleranslı solventsiz epoksi nem bariyeri astarı",
+        "packaging": "20 kg metal set (Bileşen A: 13.1 kg + Bileşen B: 6.9 kg)",
+        "consumption": "Kat başına 0.3 - 0.5 kg/m² (nem bariyeri için 2 kat önerilir)",
+        "coverage": "20 kg set ile tek katta yaklaşık 40 - 65 m²",
+        "color": "Şeffaf / Açık kehribar",
+        "curing": "Kat arası 12 - 24 saat (20°C), son kat epoksiye geçiş 16 - 24 saat",
+        "standard": "Nem toleranslı 2K epoksi bariyer, ozmotik kabarma önleyici",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Yüzeyde serbest göllenmiş su olmamalıdır; mat nemli ve mekanik olarak pürüzlendirilmiş betonlarda yüksek tutunma sağlar.",
+        "Etkin nem bariyeri oluşturmak için gözeneksiz film elde edene kadar 2 çapraz kat uygulanması önerilir.",
+        "Son katta Tecnica 242 SL self-levelling epoksi kaplama ile sistem tamamlanır."
+      ],
+      "relatedIds": [
+        "tecnica-242-sl",
+        "tecnica-132",
+        "tecnica-142",
+        "3001-izostop"
+      ]
+    },
+    {
+      "id": "tecnica-22-cw",
+      "name": "Tecnica 22 CW Akrilik Beton Kür Malzemesi",
+      "deptId": "kalekimFloor",
+      "categoryLabel": "Tecnica Epoksi ve Endüstriyel Zemin",
+      "badge": "Beton Kür / 30 kg Bidon",
+      "tag": "Taze beton ve yüzey sertleştiricili saha betonlarında hızlı su kaybını önleyen kür sıvısı",
+      "image": "assets/kalekim-official/tecnica-22-cw.webp",
+      "seoTitle": "Tecnica 22 CW Akrilik Beton Kür Malzemesi (30 kg) | İzmir Pervan",
+      "seoDescription": "Kalekim Tecnica 22 CW 30 kg bidon akrilik emülsiyon esaslı beton kür malzemesi. 0.15 - 0.25 kg/m² sarfiyat, rötre çatlağı önler. Balçova ve Urla'da.",
+      "summary": "Taze dökülmüş beton ve yüzey sertleştirici uygulanmış endüstriyel saha zeminlerinin üzerinde buharlaşmayı kontrol eden film oluşturarak plastik rötre çatlaklarını ve tozlanmayı önleyen 30 kg akrilik beton kür sıvısı.",
+      "sizes": [
+        "30 kg Plastik Bidon",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Tecnica 32 DS kuvars yüzey sertleştirici uygulanmış fabrika ve depo betonları",
+        "Rüzgarlı ve sıcak Ege havasında dökülen açık saha betonları ve yollar",
+        "Otopark, hangar, köprü tabliyesi ve büyük metrajlı endüstriyel döşemeler",
+        "Su ile kürlemenin zor olduğu geniş beton plaklarda çatlak ve tozuma kontrolü"
+      ],
+      "specs": {
+        "structure": "Akrilik polimer emülsiyon esaslı, kullanıma hazır sıvı beton kür malzemesi",
+        "packaging": "30 kg plastik bidon",
+        "consumption": "0.15 - 0.25 kg/m² (tek kat püskürtme veya rulo)",
+        "coverage": "30 kg bidon ile yaklaşık 120 - 200 m²",
+        "color": "Süt beyazı sıvı (kuruyunca şeffaf film)",
+        "curing": "Yüzey kuruması 1 - 2 saat (ortam sıcaklığına göre)",
+        "standard": "Beton yüzeyinde su tutma ve tozuma önleyici akrilik kür filmi",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Taze betonun yüzey parlaklığı (terleme suyu) kaybolduktan hemen sonra alçak basınçlı pompa veya rulo ile eşit tabaka halinde uygulanır.",
+        "Tecnica 32 DS helikopter perdahı tamamlanır tamamlanmaz uygulanması yüzey dayanımını belirgin biçimde artırır.",
+        "Üzerine sonradan epoksi veya seramik kaplama yapılacaksa kür filmi mekanik olarak uzaklaştırılmalıdır."
+      ],
+      "relatedIds": [
+        "tecnica-32-ds",
+        "tecnica-132",
+        "tecnica-242-sl",
+        "4004-tamirart-s40"
+      ]
+    },
+    {
+      "id": "tecnica-32-ds",
+      "name": "Tecnica 32 DS Kuvars Agregalı Yüzey Sertleştirici",
+      "deptId": "kalekimFloor",
+      "categoryLabel": "Tecnica Epoksi ve Endüstriyel Zemin",
+      "badge": "Kuvars Sertleştirici / 25 kg",
+      "tag": "Fabrika, otopark ve depo taze saha betonları için aşınmaya dirençli kuvars sertleştirici",
+      "image": "assets/kalekim-official/tecnica-32-ds.webp",
+      "seoTitle": "Tecnica 32 DS Kuvars Yüzey Sertleştirici (25 kg) | İzmir Bayi Pervan",
+      "seoDescription": "Kalekim Tecnica 32 DS 25 kg kuvars agregalı toz yüzey sertleştirici. 4 - 6 kg/m² sarfiyat, otopark ve depo saha betonları için Balçova ve Urla'da.",
+      "summary": "Özel granülometrili kuvars agregaları ve çimento esaslı bağlayıcılarla taze beton yüzeyine kuru serpme yapılarak helikopter perdahla monolitik bütünleşen, yüksek aşınma dirençli toz yüzey sertleştirici.",
+      "sizes": [
+        "25 kg Kraft Torba",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Lojistik depolar, fabrika üretim alanları ve atölye saha betonları",
+        "Açık ve kapalı otoparklar, garajlar ve ticari yükleme rampaları",
+        "Alışveriş merkezleri ve mekanik aşınmaya açık ticari beton zeminler",
+        "Tozuma yapmayan dayanıklı beton döşemeler"
+      ],
+      "specs": {
+        "structure": "Çimento esaslı, kuvars agregalı kuru serpme yüzey sertleştirici",
+        "packaging": "25 kg kraft torba",
+        "consumption": "4 - 6 kg/m² (zemin trafik ve yük sınıfına göre)",
+        "coverage": "1 torba (25 kg) ile yaklaşık 4 - 6 m²",
+        "color": "Doğal Gri (proje bazlı renkli seçenekler)",
+        "curing": "Taze beton priziyle birlikte; perdah sonrası Tecnica 22 CW kür önerilir",
+        "standard": "TS EN 13813 CT, yüksek aşınma ve darbe direnci",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Taze beton üzerine ayak izi 3 - 5 mm kalacak kıvama geldiğinde iki aşamada (2/3 + 1/3) kuru serpme yapılır.",
+        "Serpilen malzemenin betonun kendi suyuyla koyulaşması beklenip tepsi ve bıçaklı helikopter perdah makineleriyle bütünleştirilir.",
+        "Son perdah bitiminde çatlakları önlemek için yüzeye hemen Tecnica 22 CW akrilik beton kür malzemesi püskürtülmelidir."
+      ],
+      "relatedIds": [
+        "tecnica-22-cw",
+        "tecnica-132",
+        "tecnica-242-sl",
+        "4110-groutart-ep"
+      ]
+    },
+    {
+      "id": "tecnica-242-sl",
+      "name": "Tecnica 242 SL Solventsiz Self-Levelling Epoksi Kaplama",
+      "deptId": "kalekimFloor",
+      "categoryLabel": "Tecnica Epoksi ve Endüstriyel Zemin",
+      "badge": "Self-Levelling 2K / 20 kg Set",
+      "tag": "Showroom, gıda, sağlık ve fabrika zeminleri için eksiz kendiliğinden yayılan epoksi",
+      "image": "assets/kalekim-official/tecnica-242-sl.webp",
+      "seoTitle": "Tecnica 242 SL Self-Levelling Epoksi (20 kg) | İzmir Bayi Pervan",
+      "seoDescription": "Kalekim Tecnica 242 SL 20 kg set (16.4 kg A + 3.6 kg B) solventsiz kendiliğinden yayılan epoksi zemin kaplaması. Hijyenik, eksiz zemin Balçova ve Urla'da.",
+      "summary": "Solventsiz, çift bileşenli (A: 16.4 kg + B: 3.6 kg), kendiliğinden yayılarak cam gibi pürüzsüz, eksiz, hijyenik ve kimyasallara dirençli son kat yüzey oluşturan profesyonel epoksi zemin kaplaması.",
+      "sizes": [
+        "20 kg Set (A: 16.4 kg + B: 3.6 kg Metal Kova)",
+        "Paletli Şantiye Teslim"
+      ],
+      "usageAreas": [
+        "Endüstriyel showroom, otopark, atölye ve lojistik tesis zeminleri",
+        "Hastane, laboratuvar, ilaç ve gıda üretim hijyenik zeminleri",
+        "Kimyasal direnç ve kolay temizlik istenen ticari mekanlar",
+        "Tecnica 132 veya Tecnica 152 epoksi astarı üstü son kat kaplama"
+      ],
+      "specs": {
+        "structure": "Çift bileşenli, solventsiz self-levelling epoksi zemin kaplaması",
+        "packaging": "20 kg metal set (Bileşen A: 16.4 kg + Bileşen B: 3.6 kg)",
+        "consumption": "1.5 - 2.5 kg/m² (sistem kalınlığına ve kuvars dolgu oranına göre; yoğunluk ~1.45 kg/L)",
+        "coverage": "20 kg set ile 1.5 - 2 mm kaplamada yaklaşık 8 - 13 m²",
+        "color": "RAL standart endüstriyel gri ve proje renkleri",
+        "curing": "Yaya trafiği 24 saat, mekanik yük 3 gün, tam kimyasal kür 7 gün",
+        "standard": "TS EN 13813 SR, solventsiz, eksiz, yüksek mekanik ve kimyasal dayanım",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Uygulama öncesi beton zemin elmas taşlama ile hazırlanıp mutlaka Tecnica 132 (kuru zemin) veya Tecnica 152 (nemli zemin) ile astarlanmalıdır.",
+        "Taraklı çelik mala ile istenen kalınlıkta yayıldıktan hemen sonra hava kabarcıklarını almak için kirpi rulo ile taranır.",
+        "Sürekli UV ışığına maruz kalan açık dış alanlarda renk stabilitesi için poliüretan alifatik son kat koruma önerilir."
+      ],
+      "relatedIds": [
+        "tecnica-132",
+        "tecnica-152",
+        "tecnica-142",
+        "4110-groutart-ep"
+      ]
+    },
+    {
+      "id": "biboya-silikonlu-duz-trendy",
+      "name": "Bi'Boya Silikonlu Düz Trendy Dış Cephe Boyası",
+      "deptId": "kalekimPaint",
+      "categoryLabel": "Bi'Boya Cephe ve Astar Grubu",
+      "badge": "Kalekim Bi'Boya / 15 L",
+      "tag": "Yağmur suyu itici, nefes alan silikon katkılı mat dış cephe boyası",
+      "image": "assets/kalekim-official/biboya-silikonlu-duz-trendy.webp",
+      "seoTitle": "Bi'Boya Silikonlu Düz Trendy Dış Cephe Boyası (15 L) | İzmir Pervan",
+      "seoDescription": "Kalekim Bi'Boya Silikonlu Düz Trendy 15 L dış cephe boyası. Su itici, nefes alan mat bitiş, tek katta 10 - 14 m²/L verim. Balçova ve Urla stoklarında.",
+      "summary": "Kalekim güvencesiyle geliştirilen, silikon katkısı sayesinde cepheye yağmur suyunu geçirmeyip içerideki nemin dışarı atılmasını sağlayan yüksek örtücülüklü mat dış cephe boyası.",
+      "sizes": [
+        "15 L Plastik Kova",
+        "Proje ve Toptan Teslim"
+      ],
+      "usageAreas": [
+        "Hazır sıva (Technoplast), mineral kaplama (Minart) ve beton dış cepheler",
+        "Konut, apartman, site ve ticari bina dış duvar yenilemeleri",
+        "Ege bölgesinin güneş ve rüzgarlı yağmur koşullarına açık cepheler",
+        "Eski su bazlı boyalı sağlam dış cephelerin yenilenmesi"
+      ],
+      "specs": {
+        "structure": "Su bazlı, silikon katkılı akrilik emülsiyon dış cephe boyası",
+        "packaging": "15 L plastik kova",
+        "consumption": "0.07 - 0.10 L/m² (tek kat, yüzey emiciliğine göre)",
+        "coverage": "15 L kova ile tek katta yaklaşık 150 - 210 m² (2 katta 75 - 105 m²)",
+        "color": "Beyaz ve Bi'Boya dış cephe renk kartelası",
+        "curing": "Kat arası 4 - 6 saat, tam kuruma 24 saat",
+        "standard": "Su itici silikonlu formül, yüksek su buharı geçirgenliği",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim, proje ve şantiye bazlı sevkiyat"
+      },
+      "applicationNotes": [
+        "Yeni mineral sıva ve tozuyan eski cephelerde boya öncesi mutlaka 4505 Kalekim Astar veya uygun dış cephe astarı sürülmelidir.",
+        "Temiz su ile %10 - %15 oranında inceltilerek fırça veya dış cephe rulosuyla 2 kat uygulanır.",
+        "Doğrudan yoğun öğle güneşi alan sıcak cephelerde ve yağmur beklentisinde uygulama yapılmamalıdır."
+      ],
+      "relatedIds": [
+        "4505-kalekim-astar",
+        "biboya-saf-akrilik-comfort",
+        "biboya-elastik-comfort",
+        "4081-minart-silver-100"
+      ]
+    },
+    {
+      "id": "biboya-elastik-comfort",
+      "name": "Bi'Boya Elastik Comfort Çatlak Köprüleyen Dış Cephe Boyası",
+      "deptId": "kalekimPaint",
+      "categoryLabel": "Bi'Boya Cephe ve Astar Grubu",
+      "badge": "Elastik / 15 L",
+      "tag": "Dış cephelerdeki kılcal sıva çatlaklarını köprüleyen yüksek esnek dış cephe boyası",
+      "image": "assets/kalekim-official/biboya-elastik-comfort.webp",
+      "seoTitle": "Bi'Boya Elastik Comfort Dış Cephe Boyası (15 L) | İzmir Bayi Pervan",
+      "seoDescription": "Kalekim Bi'Boya Elastik Comfort 15 L kılcal çatlak köprüleyen elastik dış cephe boyası. Yağmur ve sıcaklık farkına dirençli film Balçova ve Urla'da.",
+      "summary": "Yüksek elastikiyetli akrilik polimer yapısıyla cephedeki kılcal sıva çatlaklarını örten, sıcaklık farklarında esneyerek çatlama ve kabarma yapmayan su geçirimsiz dış cephe kaplaması.",
+      "sizes": [
+        "15 L Plastik Kova",
+        "Proje ve Toptan Teslim"
+      ],
+      "usageAreas": [
+        "Kılcal sıva çatlakları bulunan eski ve yeni dış cephe duvarları",
+        "Yüksek gece-gündüz sıcaklık farkı gören Ege yazlık ve villa cepheleri",
+        "Yağmur suyu sızıntı riski taşıyan rüzgar alan güney ve batı cepheleri",
+        "Brüt beton, çimento sıva ve sağlam mineral sıvalı dış duvarlar"
+      ],
+      "specs": {
+        "structure": "Su bazlı, yüksek elastikiyetli saf akrilik dış cephe boyası",
+        "packaging": "15 L plastik kova",
+        "consumption": "0.10 - 0.12 L/m² (düz uygulama tek kat)",
+        "coverage": "15 L kova ile tek katta yaklaşık 120 - 150 m²",
+        "color": "Beyaz ve Bi'Boya dış cephe renk kartelası",
+        "curing": "Kat arası 6 saat, tam kuruma 24 saat",
+        "standard": "Kılcal çatlak köprüleme, yüksek UV ve karbonatlaşma direnci",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim, proje ve şantiye bazlı sevkiyat"
+      },
+      "applicationNotes": [
+        "Derin yapısal çatlaklar uygulama öncesi 4003 TamirArt W veya 4001 TamirArt 5 ile onarılıp yüzey 4505 Kalekim Astar ile hazırlanır.",
+        "Elastik film kalınlığını korumak için ilk kat en fazla %10 inceltilir, son kat inceltilmeden veya en fazla %5 inceltilerek uygulanır.",
+        "Dış cephede çatlak köprüleme performansı için minimum 2 dolgun kat uygulanmalıdır."
+      ],
+      "relatedIds": [
+        "biboya-saf-akrilik-comfort",
+        "biboya-silikonlu-duz-trendy",
+        "4505-kalekim-astar",
+        "4003-tamirart-w"
+      ]
+    },
+    {
+      "id": "biboya-saf-akrilik-comfort",
+      "name": "Bi'Boya Saf Akrilik Comfort Dış Cephe Boyası",
+      "deptId": "kalekimPaint",
+      "categoryLabel": "Bi'Boya Cephe ve Astar Grubu",
+      "badge": "%100 Saf Akrilik / 15 L",
+      "tag": "Tuzlu deniz havası ve yoğun UV etkisine dirençli %100 saf akrilik dış cephe boyası",
+      "image": "assets/kalekim-official/biboya-saf-akrilik-comfort.webp",
+      "seoTitle": "Bi'Boya Saf Akrilik Comfort Dış Cephe Boyası (15 L) | İzmir Pervan",
+      "seoDescription": "Kalekim Bi'Boya Saf Akrilik Comfort 15 L %100 saf akrilik dış cephe boyası. Urla, Çeşme ve kıyı cepheleri için renk solmaz koruma Balçova ve Urla'da.",
+      "summary": "%100 saf akrilik emülsiyon reçinesiyle kıyı iklimindeki tuzlu nem, yoğun UV ışınları ve alkali etkisine karşı uzun ömürlü renk kararlılığı sunan üst sınıf dış cephe boyası.",
+      "sizes": [
+        "15 L Plastik Kova",
+        "Proje ve Toptan Teslim"
+      ],
+      "usageAreas": [
+        "Urla, Çeşme, Karaburun ve İzmir kıyı şeridindeki villa ve site cepheleri",
+        "Yüksek güneş alan cephelerde solmayan renk koruması gereken projeler",
+        "Sıva, brüt beton ve Minart mineral kaplama üstü uzun ömürlü son kat",
+        "Kir tutmayan, düşük bakım gerektiren prestijli dış cepheler"
+      ],
+      "specs": {
+        "structure": "Su bazlı, %100 saf akrilik emülsiyon esaslı dış cephe boyası",
+        "packaging": "15 L plastik kova",
+        "consumption": "0.085 - 0.100 L/m² (tek kat)",
+        "coverage": "15 L kova ile tek katta yaklaşık 150 - 175 m² (2 katta 75 - 90 m²)",
+        "color": "Beyaz ve Bi'Boya dış cephe renk kartelası",
+        "curing": "Kat arası 4 - 6 saat, tam kuruma 24 saat",
+        "standard": "%100 saf akrilik, yüksek UV, alkali ve kıyı nemi dayanımı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim, proje ve şantiye bazlı sevkiyat"
+      },
+      "applicationNotes": [
+        "Yüzeydeki toz, yosun ve kabarmış eski boyalar temizlenip 4505 Kalekim Astar ile emicilik dengelenir.",
+        "Su ile %10 - %15 inceltilerek 2 kat uygulanır; renk bütünlüğü için aynı üretim parti numaralı kovalar aynı cephede kullanılır.",
+        "Deniz kenarı tuzlu ortamlarda standart ekonomik boyalar yerine %100 saf akrilik bağlayıcı çok daha uzun ömür verir."
+      ],
+      "relatedIds": [
+        "biboya-silikonlu-duz-trendy",
+        "biboya-elastik-comfort",
+        "4505-kalekim-astar",
+        "4084-minart-dekor-300"
+      ]
+    },
+    {
+      "id": "biboya-ipek-mat-comfort",
+      "name": "Bi'Boya İpek Mat Comfort Silinebilir İç Cephe Boyası",
+      "deptId": "kalekimPaint",
+      "categoryLabel": "Bi'Boya Cephe ve Astar Grubu",
+      "badge": "İpek Mat Silinebilir / 15 L",
+      "tag": "Yüksek silinebilirlik ve düşük sarfiyatlı su bazlı ipek mat iç cephe duvar boyası",
+      "image": "assets/kalekim-official/biboya-ipek-mat-comfort.webp",
+      "seoTitle": "Bi'Boya İpek Mat Comfort İç Cephe Boyası (15 L) | İzmir Pervan",
+      "seoDescription": "Kalekim Bi'Boya İpek Mat Comfort silinebilir iç cephe boyası. 0.04 - 0.06 L/m² tek kat verim, kokusuz ipeksi bitiş. Balçova ve Urla stoklarında.",
+      "summary": "Satenimsi zarif ipek mat dokusu, leke tutmayan silinebilir film yapısı ve yüksek metraj verimi (tek katta 0.04 - 0.06 L/m²) ile konut ve ofis iç mekanları için su bazlı iç cephe boyası.",
+      "sizes": [
+        "15 L Plastik Kova",
+        "7.5 L Kova",
+        "2.5 L Kova"
+      ],
+      "usageAreas": [
+        "Salon, antre, çocuk odası ve koridor gibi sık temas edilen iç duvarlar",
+        "Ofis, okul ve ticari mekanların silinebilir iç duvar yüzeyleri",
+        "Alçı sıva, macun, saten alçı ve sağlam eski su bazlı boyalı duvarlar",
+        "4003 TamirArt W ile düzeltilmiş iç mekan duvarları"
+      ],
+      "specs": {
+        "structure": "Su bazlı, silikon katkılı akrilik kopolimer ipek mat iç cephe boyası",
+        "packaging": "15 L (stok amiral), 7.5 L ve 2.5 L plastik kova",
+        "consumption": "0.04 - 0.06 L/m² (tek kat, yüzey emiciliğine göre)",
+        "coverage": "15 L kova ile tek katta yaklaşık 240 - 360 m² (2 katta 120 - 180 m²)",
+        "color": "Beyaz ve Bi'Boya iç cephe renk seçenekleri",
+        "curing": "Dokunma 30 - 60 dk, kat arası 4 saat, tam silinebilirlik 7 - 14 gün",
+        "standard": "Su bazlı, kokusuz, yüksek silinebilirlik ve örtücülük",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim, proje ve şantiye bazlı sevkiyat"
+      },
+      "applicationNotes": [
+        "Alçı sıvalı ve ilk kez boyanacak emici yüzeylerde renk dalgalanması olmaması için önce 4505 Kalekim Astar ile astarlama yapılır.",
+        "Temiz su ile %10 - %15 inceltilip mikrofiber veya saten rulo ile homojen 2 kat uygulanır.",
+        "Tavan ve yüzey kusurlarını gizlemek istenen alanlarda Bi'Boya Mat Comfort tercih edilmelidir."
+      ],
+      "relatedIds": [
+        "biboya-mat-comfort",
+        "4505-kalekim-astar",
+        "4003-tamirart-w",
+        "biboya-silikonlu-duz-trendy"
+      ]
+    },
+    {
+      "id": "biboya-mat-comfort",
+      "name": "Bi'Boya Mat Comfort Kokusuz İç Cephe Boyası",
+      "deptId": "kalekimPaint",
+      "categoryLabel": "Bi'Boya Cephe ve Astar Grubu",
+      "badge": "Mat İç Cephe / 15 L",
+      "tag": "Yüzey kusurlarını gizleyen, yüksek örtücülüklü nefes alan mat iç mekan duvar boyası",
+      "image": "assets/kalekim-official/biboya-mat-comfort.webp",
+      "seoTitle": "Bi'Boya Mat Comfort Kokusuz İç Cephe Boyası (15 L) | İzmir Pervan",
+      "seoDescription": "Kalekim Bi'Boya Mat Comfort 15 L su bazlı mat iç cephe boyası. 0.05 - 0.07 L/m² sarfiyat, yüksek örtücülük, yansımasız mat bitiş Balçova ve Urla'da.",
+      "summary": "Işığı yansıtmayan tam mat dokusuyla alçı ve sıva yüzeylerindeki hafif dalgalanmaları gizleyen, kokusuz, nefes alan ve yüksek örtücülüklü su bazlı iç cephe duvar boyası.",
+      "sizes": [
+        "15 L Plastik Kova",
+        "7.5 L Kova",
+        "2.5 L Kova"
+      ],
+      "usageAreas": [
+        "Yatak odası, salon ve gün ışığını yandan alan duvarlar",
+        "Yüksek metrajlı konut ve şantiye iç mekan boya işleri",
+        "Alçı sıva, macun, beton ve eski su bazlı boyalı iç duvarlar",
+        "Parlama istenmeyen modern minimalist iç mekanlar"
+      ],
+      "specs": {
+        "structure": "Su bazlı, akrilik kopolimer esaslı mat iç cephe boyası",
+        "packaging": "15 L (stok amiral), 7.5 L ve 2.5 L plastik kova",
+        "consumption": "0.05 - 0.07 L/m² (tek kat, yüzey emiciliğine göre)",
+        "coverage": "15 L kova ile tek katta yaklaşık 210 - 300 m² (2 katta 105 - 150 m²)",
+        "color": "Beyaz ve Bi'Boya iç cephe renk seçenekleri",
+        "curing": "Dokunma 30 - 60 dk, kat arası 4 saat, tam kuruma 24 saat",
+        "standard": "Su bazlı, kokusuz, nefes alan yüksek örtücü mat film",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim, proje ve şantiye bazlı sevkiyat"
+      },
+      "applicationNotes": [
+        "Yeni sıva ve ham alçı yüzeylerde boyanın aşırı emilmemesi için öncesinde 4505 Kalekim Astar kullanılmalıdır.",
+        "Temiz su ile %15 - %20 oranında inceltilerek 2 kat uygulanır.",
+        "Sık silinmesi gereken koridor ve çocuk odalarında Bi'Boya İpek Mat Comfort tercih edilebilir."
+      ],
+      "relatedIds": [
+        "biboya-ipek-mat-comfort",
+        "4505-kalekim-astar",
+        "4003-tamirart-w",
+        "biboya-silikonlu-duz-trendy"
+      ]
+    },
+    {
+      "id": "4505-kalekim-astar",
+      "name": "4505 Kalekim Astar Akrilik Emülsiyon Esaslı Astar",
+      "deptId": "kalekimPaint",
+      "categoryLabel": "Bi'Boya Cephe ve Astar Grubu",
+      "badge": "Genel Amaçlı Astar / 5 L",
+      "tag": "Seramik yapıştırıcı, sıva ve boya öncesi yüzey emiciliğini dengeleyen akrilik astar",
+      "image": "assets/kalekim-official/4505-kalekim-astar.webp",
+      "seoTitle": "4505 Kalekim Astar Akrilik Yüzey Astarı (5 L) | İzmir Bayi Pervan",
+      "seoDescription": "Kalekim 4505 Astar 5 L akrilik emülsiyon esaslı genel amaçlı yüzey astarı. 150 g/m² sarfiyat, seramik, şap ve boya öncesi aderans artırır. Balçova ve Urla'da.",
+      "summary": "Gazbeton, alçı sıva, şap ve yüksek emiciliğe sahip mineral yüzeylerin su emişini dengeleyip tozunu bağlayan; seramik yapıştırıcı, kendiliğinden yayılan şap ve boya öncesi aderansı artıran 5 L akrilik astar.",
+      "sizes": [
+        "5 L Plastik Bidon",
+        "Proje ve Toptan Teslim"
+      ],
+      "usageAreas": [
+        "Büyük ebatlı seramik ve porselen yapıştırma öncesi emici şap/sıva hazırlığı",
+        "Alçı duvar ve alçıpan yüzeylerin çimento esaslı yapıştırıcıdan izolasyonu",
+        "İç ve dış cephe boyası öncesi tozuyan yüzeylerin sağlamlaştırılması",
+        "Gazbeton, bims, tuğla ve kuru beton yüzey emicilik dengelemesi"
+      ],
+      "specs": {
+        "structure": "Akrilik polimer emülsiyon esaslı, solvent içermeyen şeffaf yüzey astarı",
+        "packaging": "5 L plastik bidon",
+        "consumption": "Ortalama 150 g/m² (0.15 kg/m², yüzey emiciliğine göre)",
+        "coverage": "5 L bidon ile yaklaşık 30 - 35 m²",
+        "color": "Süt beyazı sıvı (kuruyunca şeffaf film)",
+        "curing": "Kuruma süresi 1 - 2 saat (sonraki kata hazır)",
+        "standard": "Solvent içermez, iç ve dış mekan çok amaçlı aderans astarı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan aynı gün teslim, proje ve şantiye bazlı sevkiyat"
+      },
+      "applicationNotes": [
+        "Alçı yüzeyler üzerine çimento esaslı seramik yapıştırıcısı (1051 / 1054 / 1055) uygulanmadan önce etrenjit reaksiyonunu önlemek için mutlaka astarlanmalıdır.",
+        "Kullanım öncesi bidon çalkalanır; fırça veya rulo ile yüzeye göllenme yapmadan eşit şekilde sürülür.",
+        "Pürüzsüz parlak brüt beton üzerine sıva yapılacaksa 4505 yerine dolgulu 4507 B-Tone tercih edilmelidir."
+      ],
+      "relatedIds": [
+        "1055-granitech",
+        "1054-technoflex",
+        "biboya-ipek-mat-comfort",
+        "4507-b-tone"
+      ]
+    }
+  ]
+}

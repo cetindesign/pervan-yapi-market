@@ -1,14 +1,16 @@
 {
-  "generatedCount": 142,
+  "generatedCount": 178,
   "catalogs": [
     "/katalog/isonem",
     "/katalog/filli-boya",
-    "/katalog/bianca-stella"
+    "/katalog/bianca-stella",
+    "/katalog/kalekim"
   ],
   "guides": [
     "/uygulama/isonem",
     "/uygulama/filli-boya",
-    "/uygulama/bianca-stella"
+    "/uygulama/bianca-stella",
+    "/uygulama/kalekim"
   ],
   "slugs": {
     "isonem-sb": {
@@ -1146,6 +1148,294 @@
       "guidePage": "/uygulama/bianca-stella",
       "canonical": "/urun/bianca-stella-maskeleme-bandi",
       "title": "Bianca Ekstra Maskeleme Bandı | İzmir Bayi Pervan"
+    },
+    "1051-kalekim": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/1051-kalekim",
+      "title": "1051 Kalekim Seramik Yapıştırıcısı (C1TE, 25 kg) | İzmir Bayi Pervan"
+    },
+    "1052-kalekim": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/1052-kalekim",
+      "title": "1052 Kalekim Beyaz Seramik Yapıştırıcısı (C1TE, 25 kg) | İzmir Pervan"
+    },
+    "1054-technoflex": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/1054-technoflex",
+      "title": "1054 Technoflex C2TE S1 Esnek Yapıştırıcı (25 kg) | İzmir Bayi Pervan"
+    },
+    "1055-granitech": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/1055-granitech",
+      "title": "1055 Granitech C2TE Porselen ve Granit Yapıştırıcı | İzmir Pervan"
+    },
+    "2200-ultrafuga": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/2200-ultrafuga",
+      "title": "2200 Ultrafuga Silikon Katkılı Derz Dolgu (1 - 6 mm) | İzmir Pervan"
+    },
+    "2300-fugaflex": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/2300-fugaflex",
+      "title": "2300 Fugaflex Esnek Derz Dolgu (CG2WA, 1 - 6 mm) | İzmir Bayi Pervan"
+    },
+    "3023-izolatex": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/3023-izolatex",
+      "title": "3023 İzolatex Çift Bileşenli Su Yalıtımı (25 kg Set) | İzmir Pervan"
+    },
+    "3024-izolatex-plus": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/3024-izolatex-plus",
+      "title": "3024 İzolatex Plus Tam Esnek Su Yalıtımı (30 kg Set) | İzmir Pervan"
+    },
+    "3001-izostop": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/3001-izostop",
+      "title": "3001 İzoStop Şok Priz Su Tıkacı (5 kg Kova) | İzmir Bayi Pervan"
+    },
+    "3025-ultralastic": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/3025-ultralastic",
+      "title": "3025 Ultralastic Süper Elastik Su Yalıtımı (20 kg) | İzmir Pervan"
+    },
+    "3027-izolatex-uv": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/3027-izolatex-uv",
+      "title": "3027 İzolatex UV Su Yalıtımı (33 kg Set) | İzmir Bayi Pervan"
+    },
+    "3131-elastikor": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/3131-elastikor",
+      "title": "3131 Elastikor Likit Plastik Su Yalıtımı (20 kg Kova) | İzmir Pervan"
+    },
+    "1057-foamtech": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/1057-foamtech",
+      "title": "1057 Foamtech EPS ve XPS Levha Yapıştırıcısı (25 kg) | İzmir Pervan"
+    },
+    "1169-mantotech": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/1169-mantotech",
+      "title": "1169 Mantotech Taşyünü Levha Yapıştırıcısı (25 kg) | İzmir Pervan"
+    },
+    "4042-technoplast-micro-7-siva": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/4042-technoplast-micro-7-siva",
+      "title": "4042 Technoplast Micro 7 Hazır İnce Sıva (25 kg) | İzmir Bayi Pervan"
+    },
+    "4043-technoplast-maxi-extra-siva": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/4043-technoplast-maxi-extra-siva",
+      "title": "4043 Technoplast Maxi Extra Hazır Makine Sıvası (25 kg) | İzmir Pervan"
+    },
+    "4081-minart-silver-100": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/4081-minart-silver-100",
+      "title": "4081 Minart Silver 100 Mineral Cephe Sıvası (25 kg) | İzmir Pervan"
+    },
+    "4084-minart-dekor-300": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/4084-minart-dekor-300",
+      "title": "4084 Minart Dekor 300 Çizgi Dokulu Mineral Sıva (25 kg) | İzmir Pervan"
+    },
+    "4001-tamirart-5": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/4001-tamirart-5",
+      "title": "4001 TamirArt 5 İnce Beton Tamir Harcı (R2, 25 kg) | İzmir Pervan"
+    },
+    "4002-tamirart-30": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/4002-tamirart-30",
+      "title": "4002 TamirArt 30 Kalın Tamir Harcı (5 - 30 mm, 25 kg) | İzmir Pervan"
+    },
+    "4004-tamirart-s40": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/4004-tamirart-s40",
+      "title": "4004 TamirArt S40 Yapısal Tamir Harcı (25 kg) | İzmir Bayi Pervan"
+    },
+    "4003-tamirart-w": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/4003-tamirart-w",
+      "title": "4003 TamirArt W Beyaz Yüzey Düzeltme Harcı (20 kg) | İzmir Pervan"
+    },
+    "4110-groutart-ep": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/4110-groutart-ep",
+      "title": "4110 GroutArt EP Epoksi Grout Harcı (3 Bileşenli Set) | İzmir Pervan"
+    },
+    "4507-b-tone": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/4507-b-tone",
+      "title": "4507 B-Tone Brüt Beton Astarı (12 kg Kova) | İzmir Bayi Pervan"
+    },
+    "tecnica-132": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/tecnica-132",
+      "title": "Tecnica 132 Solventsiz 2K Epoksi Astar ve Harç (20 kg) | İzmir Pervan"
+    },
+    "tecnica-142": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/tecnica-142",
+      "title": "Tecnica 142 2K Epoksi Astar ve Tesviye Sistemi (20 kg) | İzmir Pervan"
+    },
+    "tecnica-152": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/tecnica-152",
+      "title": "Tecnica 152 Nem Bariyeri 2K Epoksi Astar (20 kg Set) | İzmir Pervan"
+    },
+    "tecnica-22-cw": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/tecnica-22-cw",
+      "title": "Tecnica 22 CW Akrilik Beton Kür Malzemesi (30 kg) | İzmir Pervan"
+    },
+    "tecnica-32-ds": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/tecnica-32-ds",
+      "title": "Tecnica 32 DS Kuvars Yüzey Sertleştirici (25 kg) | İzmir Bayi Pervan"
+    },
+    "tecnica-242-sl": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/tecnica-242-sl",
+      "title": "Tecnica 242 SL Self-Levelling Epoksi (20 kg) | İzmir Bayi Pervan"
+    },
+    "biboya-silikonlu-duz-trendy": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/biboya-silikonlu-duz-trendy",
+      "title": "Bi'Boya Silikonlu Düz Trendy Dış Cephe Boyası (15 L) | İzmir Pervan"
+    },
+    "biboya-elastik-comfort": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/biboya-elastik-comfort",
+      "title": "Bi'Boya Elastik Comfort Dış Cephe Boyası (15 L) | İzmir Bayi Pervan"
+    },
+    "biboya-saf-akrilik-comfort": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/biboya-saf-akrilik-comfort",
+      "title": "Bi'Boya Saf Akrilik Comfort Dış Cephe Boyası (15 L) | İzmir Pervan"
+    },
+    "biboya-ipek-mat-comfort": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/biboya-ipek-mat-comfort",
+      "title": "Bi'Boya İpek Mat Comfort İç Cephe Boyası (15 L) | İzmir Pervan"
+    },
+    "biboya-mat-comfort": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/biboya-mat-comfort",
+      "title": "Bi'Boya Mat Comfort Kokusuz İç Cephe Boyası (15 L) | İzmir Pervan"
+    },
+    "4505-kalekim-astar": {
+      "brand": "Kalekim",
+      "brandPage": "/kalekim-yapi-kimyasallari",
+      "catalogPage": "/katalog/kalekim",
+      "guidePage": "/uygulama/kalekim",
+      "canonical": "/urun/4505-kalekim-astar",
+      "title": "4505 Kalekim Astar Akrilik Yüzey Astarı (5 L) | İzmir Bayi Pervan"
     }
   }
 }

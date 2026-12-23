@@ -2009,9 +2009,10 @@ body.rf-brand-page .bl-sheet-backdrop {
   }
 }
 
-/* Band 3 Mode B & C: RenXMatik & Bianca Stella Live Visualizers */
+/* Band 3 Mode B, C & D: RenXMatik, Bianca Stella & Kalekim Live Visualizers */
 .dk-mosaic-dark[data-dk-physics="renxmatik"],
-.dk-mosaic-dark[data-dk-physics="stella"] {
+.dk-mosaic-dark[data-dk-physics="stella"],
+.dk-mosaic-dark[data-dk-physics="kalekim"] {
   --rx-wall: #405E66;
   --rx-ink: #1C2127;
   --rx-ink-muted: #525D69;
@@ -2033,8 +2034,15 @@ body.rf-brand-page .bl-sheet-backdrop {
   --rx-ink-muted: #4C5E75;
 }
 
+.dk-mosaic-dark[data-dk-physics="kalekim"] {
+  --rx-wall: #45494D;
+  --rx-ink: #141922;
+  --rx-ink-muted: #4B5563;
+}
+
 .dk-mosaic-dark[data-dk-physics="renxmatik"]::after,
-.dk-mosaic-dark[data-dk-physics="stella"]::after {
+.dk-mosaic-dark[data-dk-physics="stella"]::after,
+.dk-mosaic-dark[data-dk-physics="kalekim"]::after {
   display: none;
 }
 
@@ -5717,4 +5725,98 @@ body.rf-guide-page .bl-index-link.active::after {
 .rx-tile-color.has-swatch {
   background-size: cover;
   background-position: center;
+}
+
+/* Band 3 Mode D: Kalekim EN 12004 Class + 2-Tile Live Grout Studio */
+@media (min-width: 960px) {
+  .kk-room {
+    aspect-ratio: 4 / 3;
+    min-height: clamp(360px, 34vw, 520px);
+  }
+}
+
+.kk-layer {
+  object-position: center center;
+}
+
+.kk-fg {
+  opacity: 0;
+  transition: opacity 0.28s ease;
+}
+
+.kk-fg.is-visible {
+  opacity: 1;
+}
+
+.kk-area-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rx-line);
+}
+
+.kk-area-presets {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.kk-area-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--rx-ink-muted);
+  margin-right: 4px;
+}
+
+.kk-area-btn {
+  appearance: none;
+  border: 1px solid rgba(20, 25, 34, 0.18);
+  background: transparent;
+  color: var(--rx-ink);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.kk-area-btn:hover {
+  border-color: rgba(20, 25, 34, 0.45);
+}
+
+.kk-area-btn.is-active {
+  background: #141922;
+  border-color: #141922;
+  color: #FFFFFF;
+}
+
+.kk-area-summary {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--rx-ink-muted);
+}
+
+.kk-area-summary strong {
+  color: var(--rx-ink);
+  font-weight: 700;
+}
+
+.kk-summary-sep {
+  opacity: 0.45;
+}
+
+.kk-guide-btn,
+.kk-guide-btn:visited {
+  text-decoration: none;
+  color: var(--rx-ink);
 }

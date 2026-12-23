@@ -3023,8 +3023,191 @@
     }
   }
 
+  /* =====================================================================
+     BAND 3 MODE D: KALEKIM EN 12004 + 2-TILE LIVE GROUT STUDIO
+     ===================================================================== */
+  function initKalekimStudio() {
+    var stage = document.querySelector('.dk-mosaic-dark[data-dk-physics="kalekim"]');
+    if (!stage) return;
+
+    var dataEl = document.getElementById("kkStudioData");
+    if (!dataEl) return;
+    var payload = null;
+    try { payload = JSON.parse(dataEl.textContent || "{}"); } catch (e) { return; }
+    var scenarios = Array.isArray(payload.scenarios) ? payload.scenarios : [];
+    var grouts = Array.isArray(payload.grouts) ? payload.grouts : [];
+    if (!scenarios.length || !grouts.length) return;
+
+    var waPhone = stage.getAttribute("data-wa-phone") || "905323844497";
+    var guideBase = stage.getAttribute("data-kk-guide") || "/uygulama/kalekim";
+
+    var badgeEl = stage.querySelector("[data-kk-badge]");
+    var nameEl = stage.querySelector("[data-kk-name]");
+    var noteEl = stage.querySelector("[data-kk-note]");
+    var bagPillEl = stage.querySelector("[data-kk-bag-pill]");
+    var summaryEl = stage.querySelector("[data-kk-summary]");
+    var guideLinkEl = stage.querySelector("[data-kk-guide-link]");
+    var waBtn = stage.querySelector("[data-kk-wa]");
+    var waLabelEl = stage.querySelector("[data-kk-wa-label]");
+
+    var tileBtns = stage.querySelectorAll("[data-kk-tile]");
+    var fgLight = stage.querySelector('[data-kk-fg="light"]');
+    var fgDark = stage.querySelector('[data-kk-fg="dark"]');
+    var scenBtns = stage.querySelectorAll("[data-kk-scen]");
+    var groutBtns = stage.querySelectorAll("[data-kk-grout]");
+    var areaBtns = stage.querySelectorAll("[data-kk-area]");
+    var viewportEl = stage.querySelector("[data-kk-viewport]");
+    var wallEl = stage.querySelector("[data-kk-wall]");
+    var prevBtn = stage.querySelector("[data-kk-prev]");
+    var nextBtn = stage.querySelector("[data-kk-next]");
+
+    var activeScen = scenarios[0];
+    var defaultGroutSlug = stage.getAttribute("data-kk-default") || "antrasit";
+    var activeGrout = grouts.find(function (g) { return g.slug === defaultGroutSlug; }) || grouts[0];
+    var activeArea = 50;
+    var activeTile = activeGrout.defaultTile || "light";
+    var tilePinnedByUser = false;
+
+    function setTileSurface(mode) {
+      activeTile = mode === "dark" ? "dark" : "light";
+      if (fgLight) fgLight.classList.toggle("is-visible", activeTile === "light");
+      if (fgDark) fgDark.classList.toggle("is-visible", activeTile === "dark");
+      tileBtns.forEach(function (btn) {
+        var on = btn.getAttribute("data-kk-tile") === activeTile;
+        btn.classList.toggle("is-active", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+
+    function syncOutputs() {
+      var bags = Math.ceil((activeArea * activeScen.adhRate) / 25);
+      var groutKg = Math.ceil(activeArea * activeScen.groutRate);
+
+      stage.style.setProperty("--rx-wall", activeGrout.hex);
+      if (badgeEl) badgeEl.textContent = activeScen.badge;
+      if (nameEl) nameEl.textContent = activeScen.product;
+      if (noteEl) noteEl.textContent = activeScen.note;
+      if (bagPillEl) bagPillEl.textContent = bags + " TORBA (25 KG)";
+
+      if (summaryEl) {
+        summaryEl.innerHTML =
+          "<span><strong>" + bags + "</strong> torba 25 kg</span>" +
+          '<span class="kk-summary-sep" aria-hidden="true">/</span>' +
+          "<span><strong>" + groutKg + " kg</strong> " + activeScen.groutProduct + " (" + activeGrout.name + ")</span>";
+      }
+
+      if (guideLinkEl) {
+        guideLinkEl.setAttribute("href", guideBase + "#" + activeScen.guideHash);
+      }
+
+      if (waBtn) {
+        var msg = "Merhaba, " + activeArea + " m² " + activeScen.tabLabel + " uygulaması için " +
+          activeScen.shortProduct + " (tahmini " + bags + " torba 25 kg) ve " +
+          activeScen.groutProduct + " " + activeGrout.name + " (tahmini " + groutKg + " kg) için Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.";
+        waBtn.setAttribute("href", "https://wa.me/" + waPhone + "?text=" + encodeURIComponent(msg));
+        if (waLabelEl) {
+          waLabelEl.textContent = activeScen.shortProduct + " + " + activeGrout.name + " (" + bags + " torba) stok sor \u2192";
+        }
+      }
+    }
+
+    function updateStripNav() {
+      if (!wallEl || !viewportEl) return;
+      var overflow = wallEl.scrollWidth - wallEl.clientWidth > 6;
+      viewportEl.classList.toggle("has-overflow", overflow);
+      if (prevBtn) prevBtn.disabled = !overflow || wallEl.scrollLeft <= 2;
+      if (nextBtn) nextBtn.disabled = !overflow || wallEl.scrollLeft >= wallEl.scrollWidth - wallEl.clientWidth - 2;
+    }
+
+    tileBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        tilePinnedByUser = true;
+        setTileSurface(btn.getAttribute("data-kk-tile"));
+      });
+    });
+
+    scenBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-kk-scen");
+        var hit = scenarios.find(function (s) { return s.id === id; });
+        if (!hit) return;
+        activeScen = hit;
+        scenBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-selected", on ? "true" : "false");
+        });
+        syncOutputs();
+      });
+    });
+
+    groutBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var slug = btn.getAttribute("data-kk-grout");
+        var hit = grouts.find(function (g) { return g.slug === slug; });
+        if (!hit) return;
+        activeGrout = hit;
+        groutBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        if (!tilePinnedByUser && hit.defaultTile) {
+          setTileSurface(hit.defaultTile);
+        }
+        syncOutputs();
+      });
+    });
+
+    areaBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var val = parseInt(btn.getAttribute("data-kk-area"), 10);
+        if (!val) return;
+        activeArea = val;
+        areaBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        syncOutputs();
+      });
+    });
+
+    if (wallEl) {
+      wallEl.addEventListener("scroll", updateStripNav, { passive: true });
+      window.addEventListener("resize", updateStripNav, { passive: true });
+    }
+    if (prevBtn && wallEl) {
+      prevBtn.addEventListener("click", function () {
+        wallEl.scrollBy({ left: -Math.max(180, Math.round(wallEl.clientWidth * 0.72)), behavior: "smooth" });
+      });
+    }
+    if (nextBtn && wallEl) {
+      nextBtn.addEventListener("click", function () {
+        wallEl.scrollBy({ left: Math.max(180, Math.round(wallEl.clientWidth * 0.72)), behavior: "smooth" });
+      });
+    }
+
+    if ("IntersectionObserver" in window) {
+      var kkObs = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            document.body.classList.toggle("rx-in-view", entry.isIntersecting);
+          });
+        },
+        { threshold: 0.12 }
+      );
+      kkObs.observe(stage);
+    }
+
+    setTileSurface(activeTile);
+    syncOutputs();
+    window.requestAnimationFrame(updateStripNav);
+  }
+
   initApplicationGuide();
   initHydrophobicStages();
   initRenxmatikStage();
   initStellaStudio();
+  initKalekimStudio();
 })();

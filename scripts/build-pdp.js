@@ -11,7 +11,8 @@ const ROOT_DIR = path.resolve(__dirname, "..");
 const DATA_FILES = [
   "data/isonem-products.json",
   "data/filli-boya-products.json",
-  "data/bianca-stella-products.json"
+  "data/bianca-stella-products.json",
+  "data/kalekim-products.json"
 ];
 
 function getSpecLabel(catalog, key, fallbackLabel) {
@@ -71,6 +72,14 @@ function resolveDisplayImage(relAssetPath) {
     return webpCandidate;
   }
   return clean;
+}
+
+function isOpaqueProductImage(catalog, prod) {
+  return Boolean(
+    (catalog && catalog.opaqueProductImages) ||
+    (prod && prod.opaqueBg) ||
+    /\.jpe?g$/i.test(String((prod && prod.image) || ""))
+  );
 }
 
 function classifySystemSteps(sys) {
@@ -630,9 +639,10 @@ function renderPdpHtml(catalog, p, productMap) {
   const kickerBrandHtml = brandLogoRel
     ? `<a href="${escapeHtml(catalog.brandPage)}" class="pdp-kicker-brand" aria-label="${escapeHtml(catalog.brandFull)}"><img src="../${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="pdp-kicker-logo" width="${logoW}" height="${logoH}" decoding="async" /></a>`
     : `<a href="${escapeHtml(catalog.brandPage)}">${escapeHtml(catalog.brand)}</a>`;
-  const matchedSystem = ((catalog.landing && catalog.landing.systems) || []).find(
-    (sys) => Array.isArray(sys.steps) && sys.steps.some((st) => st.productId === p.id)
-  );
+  const allSystems = (catalog.landing && catalog.landing.systems) || [];
+  const matchedSystem =
+    allSystems.find((sys) => Array.isArray(sys.steps) && sys.steps.some((st) => st.productId === p.id && /^\d+$/.test(String(st.stepNum || "").trim()))) ||
+    allSystems.find((sys) => Array.isArray(sys.steps) && sys.steps.some((st) => st.productId === p.id));
   const guidePageHref = catalog.guidePage || `${catalog.brandPage}#sistem-secici`;
   const coverageGuideHref = catalog.guidePage
     ? (matchedSystem ? `${catalog.guidePage}#${matchedSystem.id}` : catalog.guidePage)
@@ -688,7 +698,7 @@ function renderPdpHtml(catalog, p, productMap) {
     .filter(Boolean)
     .map((rel) => {
       const relImg = `../${resolveDisplayImage(rel.image)}`;
-      const relImgClass = /\.jpe?g$/i.test(rel.image) ? ` class="pdp-img--jpg"` : "";
+      const relImgClass = isOpaqueProductImage(catalog, rel) ? ` class="pdp-img--jpg"` : "";
       return `     <a href="/urun/${escapeHtml(rel.id)}" class="pdp-related-item">
       <div class="pdp-related-img">
        <img src="${escapeHtml(relImg)}"${relImgClass} alt="${escapeHtml(rel.name)} - ${escapeHtml(rel.tag)}" loading="lazy" decoding="async" width="240" height="240" />
@@ -699,7 +709,7 @@ function renderPdpHtml(catalog, p, productMap) {
     })
     .join("\n");
 
-  const mainImgClass = /\.jpe?g$/i.test(p.image) ? ` class="pdp-img--jpg"` : "";
+  const mainImgClass = isOpaqueProductImage(catalog, p) ? ` class="pdp-img--jpg"` : "";
   const waIcon = `<svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>`;
   const phoneIcon = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>`;
   const stepArrowIcon = `<svg class="pdp-system-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>`;
@@ -731,7 +741,7 @@ function renderPdpHtml(catalog, p, productMap) {
               primaryNames.push(sp.name);
             }
             const spImgRel = `../${resolveDisplayImage(sp.image)}`;
-            const spImgClass = /\.jpe?g$/i.test(sp.image) ? ` class="pdp-img--jpg"` : "";
+            const spImgClass = isOpaqueProductImage(catalog, sp) ? ` class="pdp-img--jpg"` : "";
             const isCurrent = sp.id === p.id;
             const inner = `       <div class="pdp-system-thumb">
         <img src="${escapeHtml(spImgRel)}"${spImgClass} alt="${escapeHtml(sp.name)}" width="48" height="48" loading="lazy" decoding="async" />
@@ -1200,7 +1210,7 @@ function renderBrandLandingHtml(catalog, productMap) {
     balcovaImgRel,
     urlaImgRel
   ];
-  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.physics !== "stella" && sc.mosaic.darkImage) {
+  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.physics !== "stella" && sc.mosaic.physics !== "kalekim" && sc.mosaic.darkImage) {
     requiredAssets.push(sc.mosaic.darkImage.replace(/^\/+/, ""));
   }
   if (sc.mosaic.physics === "renxmatik") {
@@ -1219,6 +1229,13 @@ function renderBrandLandingHtml(catalog, productMap) {
       "assets/stella-kitchen-shadow.webp",
       "assets/stella-kitchen-spec.webp",
       "assets/stella-kitchen-fg.webp"
+    );
+  }
+  if (sc.mosaic.physics === "kalekim") {
+    requiredAssets.push(
+      "assets/kalekim-tile-grout-shadow.webp",
+      "assets/kalekim-tile-light-fg.webp",
+      "assets/kalekim-tile-dark-fg.webp"
     );
   }
   if (sc.mosaic.colorDataFile) {
@@ -1305,7 +1322,7 @@ function renderBrandLandingHtml(catalog, productMap) {
     .map((dept) => {
       const cnt = byDeptCount.get(dept.id) || 0;
       return `       <a href="${escapeHtml(catalogPage)}#${escapeHtml(dept.id)}" class="dk-why-dept-link">
-        <span>${escapeHtml(dept.navLabel)}</span>
+        <span>${escapeHtml(dept.navLabel || dept.title)}</span>
         <span class="dk-why-dept-count">${cnt} ürün &rarr;</span>
        </a>`;
     })
@@ -1427,7 +1444,7 @@ ${processMetricsHtml}
             primaryNames.push(prod.name);
           }
           const pImgRel = resolveDisplayImage(prod.image);
-          const pImgClass = /\.jpe?g$/i.test(prod.image) ? ` class="bl-img--jpg"` : "";
+          const pImgClass = isOpaqueProductImage(catalog, prod) ? ` class="bl-img--jpg"` : "";
           return `     <a href="/urun/${escapeHtml(prod.id)}" class="bl-recipe-row">
       <div class="bl-recipe-thumb">
        <img src="${escapeHtml(pImgRel)}"${pImgClass} alt="${escapeHtml(prod.name)}" width="56" height="56" loading="lazy" decoding="async" />
@@ -1487,7 +1504,7 @@ ${sheetPanelsHtml}
       const prod = productMap.get(r.productId);
       const num = String(idx + 1).padStart(2, "0");
       const pImgRel = resolveDisplayImage(prod.image);
-      const pImgClass = /\.jpe?g$/i.test(prod.image) ? ` class="dk-rel-pack bl-img--jpg"` : ` class="dk-rel-pack"`;
+      const pImgClass = isOpaqueProductImage(catalog, prod) ? ` class="dk-rel-pack bl-img--jpg"` : ` class="dk-rel-pack"`;
       const specParts = String(r.tdsSpec || "").split(/\s*(?:\/|·)\s*/).map((s) => s.trim()).filter(Boolean);
       const specArea = specParts[0] || prod.badge || "";
       const prodWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(`Merhaba, ${prod.name} için Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`)}`;
@@ -1573,7 +1590,9 @@ ${sheetPanelsHtml}
     ? ` id="renxmatik" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-rx-default="${escapeHtml((sc.mosaic.featuredColors && sc.mosaic.featuredColors[0] && sc.mosaic.featuredColors[0].slug) || "irmak-65")}"`
     : (mosaicPhysics === "stella"
       ? ` id="stella-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-st-default="verde-1040"`
-      : "");
+      : (mosaicPhysics === "kalekim"
+        ? ` id="kalekim-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-kk-default="antrasit" data-kk-guide="${escapeHtml(catalog.guidePage || "/uygulama/kalekim")}"`
+        : ""));
   const mosaicImgRel = sc.mosaic.darkImage ? sc.mosaic.darkImage.replace(/^\/+/, "") : "";
   const mosaicImgW = sc.mosaic.darkImageWidth || 896;
   const mosaicImgH = sc.mosaic.darkImageHeight || 1200;
@@ -1787,6 +1806,145 @@ ${initTilesHtml}
     </div>
    </div>
    <script type="application/json" id="stColorIndex">${colorIndexJson}</script>`;
+  } else if (mosaicPhysics === "kalekim") {
+    const rawGrouts = sc.mosaic.colorDataFile
+      ? JSON.parse(fs.readFileSync(path.join(ROOT_DIR, sc.mosaic.colorDataFile.replace(/^\/+/, "")), "utf8"))
+      : [];
+    const initGrout = rawGrouts.find((c) => c.slug === "antrasit") || rawGrouts[0] || { slug: "antrasit", code: "1120", name: "Antrasit", hex: "#45494D", defaultTile: "light", mood: "Mimari koyu antrasit" };
+    const kkPrevIcon = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>`;
+    const kkNextIcon = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>`;
+    const kkScenarios = [
+      {
+        id: "teras",
+        tabLabel: "Teras & Isıtma",
+        badge: "1054 TECHNOFLEX / C2TE S1",
+        product: "1054 Technoflex (C2TE S1)",
+        shortProduct: "1054 Technoflex",
+        groutProduct: "2300 Fugaflex",
+        note: "Açık teras, balkon, alttan ısıtma ve büyük ebat porselenler için esnek S1 yapıştırıcı",
+        adhRate: 4.5,
+        groutRate: 0.5,
+        guideHash: "teras-balkon"
+      },
+      {
+        id: "ic-mekan",
+        tabLabel: "İç Seramik",
+        badge: "1051 KALEKİM / C1TE",
+        product: "1051 Kalekim (C1TE)",
+        shortProduct: "1051 Kalekim",
+        groutProduct: "2200 Ultrafuga",
+        note: "İç mekan duvar ve standart zemin seramikleri için kayma yapmayan C1TE yapıştırıcı",
+        adhRate: 4.0,
+        groutRate: 0.45,
+        guideHash: "banyo-seramik"
+      },
+      {
+        id: "granit",
+        tabLabel: "Büyük Ebat",
+        badge: "1055 GRANİTECH / C2TE",
+        product: "1055 Granitech (C2TE)",
+        shortProduct: "1055 Granitech",
+        groutProduct: "2300 Fugaflex",
+        note: "Su emmesi düşük iç mekan granit ve 60x120 / 120x120 porselen karolar için C2TE harç",
+        adhRate: 4.5,
+        groutRate: 0.35,
+        guideHash: "buyuk-ebat-granit"
+      },
+      {
+        id: "havuz",
+        tabLabel: "Havuz & Islak",
+        badge: "3024 PLUS + 1054 / S1",
+        product: "3024 İzolatex Plus + 1054 S1",
+        shortProduct: "3024 Plus + 1054 S1",
+        groutProduct: "2300 Fugaflex",
+        note: "Yüzme havuzu ve yoğun ıslak hacimler için tam esnek su yalıtımı ve S1 yapıştırıcı",
+        adhRate: 4.5,
+        groutRate: 0.6,
+        guideHash: "havuz-su-deposu"
+      }
+    ];
+    const initScen = kkScenarios[0];
+    const initArea = 50;
+    const initBags = Math.ceil((initArea * initScen.adhRate) / 25);
+    const initGroutKg = Math.ceil(initArea * initScen.groutRate);
+    const initWaMsg = `Merhaba, ${initArea} m² ${initScen.tabLabel} uygulaması için ${initScen.shortProduct} (tahmini ${initBags} torba 25 kg) ve ${initScen.groutProduct} ${initGrout.name} (tahmini ${initGroutKg} kg) için Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`;
+    const initWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(initWaMsg)}`;
+    const initGuideHref = `${catalog.guidePage || "/uygulama/kalekim"}#${initScen.guideHash}`;
+    const kkTabsHtml = kkScenarios
+      .map((s, idx) => `        <button type="button" class="rx-tab-btn${idx === 0 ? " is-active" : ""}" role="tab" aria-selected="${idx === 0 ? "true" : "false"}" data-kk-scen="${escapeHtml(s.id)}">${escapeHtml(s.tabLabel)}</button>`)
+      .join("\n");
+    const kkSwatchesHtml = rawGrouts
+      .map((g) => {
+        const isAct = g.slug === initGrout.slug;
+        return `       <button type="button" class="rx-tile${isAct ? " is-active" : ""}" data-kk-grout="${escapeHtml(g.slug)}" title="${escapeHtml(g.name)} (${escapeHtml(g.code)})" aria-label="${escapeHtml(g.name)} derz rengi" aria-pressed="${isAct ? "true" : "false"}">
+        <span class="rx-tile-color" style="background-color:${escapeHtml(g.hex)}" aria-hidden="true"></span>
+        <span class="rx-tile-label">${escapeHtml(g.name)}</span>
+       </button>`;
+      })
+      .join("\n");
+    const kkDataJson = JSON.stringify({ scenarios: kkScenarios, grouts: rawGrouts }).replace(/<\/script>/gi, "<\\/script>");
+    mosaicDarkBodyHtml = `   <div class="rx-room kk-room" data-kk-room>
+    <div class="rx-room-wall" aria-hidden="true"></div>
+    <img src="assets/kalekim-tile-grout-shadow.webp?v=1" alt="" class="rx-room-shadow kk-layer" width="1120" height="840" loading="lazy" decoding="async" aria-hidden="true" />
+    <img src="assets/kalekim-tile-light-fg.webp?v=1" alt="${escapeHtml(sc.mosaic.darkImageAlt)}" class="rx-room-fg kk-layer kk-fg kk-fg--light is-visible" data-kk-fg="light" width="1120" height="840" loading="lazy" decoding="async" />
+    <img src="assets/kalekim-tile-dark-fg.webp?v=1" alt="" class="rx-room-fg kk-layer kk-fg kk-fg--dark" data-kk-fg="dark" width="1120" height="840" loading="lazy" decoding="async" aria-hidden="true" />
+    <div class="rx-room-bar">
+     <span class="rx-room-badge" data-kk-badge>${escapeHtml(initScen.badge)}</span>
+     <div class="rx-light-switch" role="group" aria-label="Karo zemini seçimi">
+      <button type="button" class="rx-light-btn is-active" data-kk-tile="light" aria-pressed="true"><span>Açık Taş</span></button>
+      <button type="button" class="rx-light-btn" data-kk-tile="dark" aria-pressed="false"><span>Koyu Bazalt</span></button>
+     </div>
+    </div>
+   </div>
+
+   <div class="rx-deck kk-deck">
+    <div class="rx-info-row">
+     <div class="rx-info-main">
+      <h2 class="rx-active-name" data-kk-name>${escapeHtml(initScen.product)}</h2>
+      <p class="rx-active-mood" data-kk-note>${escapeHtml(initScen.note)}</p>
+     </div>
+     <span class="rx-lrv-pill" data-kk-bag-pill title="Tahmini 25 kg yapıştırıcı torba adedi">${initBags} TORBA (25 KG)</span>
+    </div>
+
+    <div class="rx-controls">
+     <div class="rx-tabs-bar">
+      <div class="rx-tabs" role="tablist" aria-label="Kalekim yüzey ve yapıştırıcı sınıfı">
+${kkTabsHtml}
+      </div>
+     </div>
+
+     <div class="rx-strip-viewport" data-kk-viewport>
+      <button type="button" class="rx-nav-btn rx-nav-prev" data-kk-prev aria-label="Önceki derz renkleri">${kkPrevIcon}</button>
+      <div class="rx-wall is-featured" data-kk-wall role="group" aria-label="Kalekim canlı derz renk şeridi">
+${kkSwatchesHtml}
+      </div>
+      <button type="button" class="rx-nav-btn rx-nav-next" data-kk-next aria-label="Sonraki derz renkleri">${kkNextIcon}</button>
+     </div>
+
+     <div class="kk-area-bar">
+      <div class="kk-area-presets" role="group" aria-label="Tahmini uygulama alanı">
+       <span class="kk-area-label">Alan</span>
+       <button type="button" class="kk-area-btn" data-kk-area="20" aria-pressed="false">20 m²</button>
+       <button type="button" class="kk-area-btn is-active" data-kk-area="50" aria-pressed="true">50 m²</button>
+       <button type="button" class="kk-area-btn" data-kk-area="100" aria-pressed="false">100 m²</button>
+      </div>
+      <div class="kk-area-summary" data-kk-summary>
+       <span><strong>${initBags}</strong> torba 25 kg</span>
+       <span class="kk-summary-sep" aria-hidden="true">/</span>
+       <span><strong>${initGroutKg} kg</strong> ${escapeHtml(initScen.groutProduct)} (${escapeHtml(initGrout.name)})</span>
+      </div>
+     </div>
+    </div>
+
+    <div class="rx-foot">
+     <div class="rx-action-row">
+      <a href="${escapeHtml(initGuideHref)}" class="rx-pin-btn kk-guide-btn" data-kk-guide-link>m² Reçetesini Aç &rarr;</a>
+      <a href="${escapeHtml(initWaHref)}" class="rx-wa-btn" data-kk-wa target="_blank" rel="noopener">${waIcon}<span data-kk-wa-label>${escapeHtml(initScen.shortProduct)} + ${escapeHtml(initGrout.name)} (${initBags} torba) stok sor &rarr;</span></a>
+     </div>
+     <p class="rx-foot-meta">Ekran derz tonları referanstır. 32 renkli fiziksel Kalekim Fugaflex kartelasını Balçova ve Urla mağazalarımızda inceleyebilirsiniz.</p>
+    </div>
+   </div>
+   <script type="application/json" id="kkStudioData">${kkDataJson}</script>`;
   } else {
     mosaicDarkBodyHtml = `   <h2 class="dk-mosaic-dark-title">${escapeHtml(sc.mosaic.darkTitle)}</h2>
    <div class="dk-mosaic-dark-media">
@@ -1829,7 +1987,7 @@ ${heroImgMobileRel
   ? `<link rel="preload" as="image" href="${escapeHtml(heroImgMobileRel)}" media="(max-width: 767px)" fetchpriority="high" />\n<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" media="(min-width: 768px)" fetchpriority="high" />`
   : `<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" fetchpriority="high" />`}
 ${heroLogoRel ? `<link rel="preload" as="image" href="${escapeHtml(heroLogoRel)}" fetchpriority="high" />\n` : ""}<link rel="stylesheet" href="css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.39.0" />
+<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.40.0" />
 
 <script type="application/ld+json">
 ${buildLandingJsonLd(catalog, featuredProducts)}
@@ -2039,7 +2197,7 @@ ${sheetDrawerHtml}
 ${renderFooter(catalog)}
 
 <script src="js/pervan.js?v=37.3.0" defer></script>
-<script src="js/pervan-brand-landing.js?v=20.7.0" defer></script>
+<script src="js/pervan-brand-landing.js?v=20.8.0" defer></script>
 </body>
 </html>
 `;
@@ -2074,7 +2232,7 @@ function renderBrandCatalogHtml(catalog) {
   const filterBtnsHtml = [
     `    <button type="button" class="bl-index-link active" role="tab" aria-selected="true" data-filter="all">Tümü</button>`,
     ...landing.departments.map(
-      (dept) => `    <button type="button" class="bl-index-link" role="tab" aria-selected="false" data-filter="${escapeHtml(dept.id)}">${escapeHtml(dept.navLabel)}</button>`
+      (dept) => `    <button type="button" class="bl-index-link" role="tab" aria-selected="false" data-filter="${escapeHtml(dept.id)}">${escapeHtml(dept.navLabel || dept.title)}</button>`
     )
   ].join("\n");
 
@@ -2082,7 +2240,7 @@ function renderBrandCatalogHtml(catalog) {
     .flatMap((dept) => byDept.get(dept.id))
     .map((p) => {
       const imgRel = `../${resolveDisplayImage(p.image)}`;
-      const imgClass = /\.jpe?g$/i.test(p.image) ? ` class="bl-img--jpg"` : "";
+      const imgClass = isOpaqueProductImage(catalog, p) ? ` class="bl-img--jpg"` : "";
       const searchHay = normalizeTrSearch([
         p.name,
         p.tag,
@@ -2135,7 +2293,7 @@ function renderBrandCatalogHtml(catalog) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.39.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.40.0" />
 
 <script type="application/ld+json">
 ${buildCatalogJsonLd(catalog)}
@@ -2223,7 +2381,7 @@ ${allCardsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.7.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.8.0" defer></script>
 </body>
 </html>
 `;
@@ -2360,7 +2518,7 @@ function renderBrandGuideHtml(catalog, productMap) {
       throw new Error(`[guide:${catalog.brand}] Unknown productId "${st.productId}"`);
     }
     const spImgRel = `../${resolveDisplayImage(sp.image)}`;
-    const spImgClass = /\.jpe?g$/i.test(sp.image) ? ` class="bl-img--jpg"` : "";
+    const spImgClass = isOpaqueProductImage(catalog, sp) ? ` class="bl-img--jpg"` : "";
     const isSeq = /^\d+$/.test(String(st.stepNum || "").trim());
     const codeLabel = isSeq ? String(st.stepNum).padStart(2, "0") : "ALT";
     const initQty = formatStepQty(st, area);
@@ -2554,7 +2712,7 @@ ${groupsHtml}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.39.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.40.0" />
 
 <script type="application/ld+json">
 ${buildGuideJsonLd(catalog, guideFaqs)}
@@ -2633,7 +2791,7 @@ ${guideFaqsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.7.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.8.0" defer></script>
 </body>
 </html>
 `;

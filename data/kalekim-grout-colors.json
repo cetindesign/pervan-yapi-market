@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "beyaz",
+    "code": "1101",
+    "name": "Beyaz",
+    "hex": "#F4F3EE",
+    "defaultTile": "dark",
+    "featured": true,
+    "mood": "Saf beyaz, koyu karoda keskin çizgi veya açık banyoda bütünlük"
+  },
+  {
+    "slug": "fildisi",
+    "code": "1104",
+    "name": "Fildişi",
+    "hex": "#EAE2D2",
+    "defaultTile": "dark",
+    "featured": true,
+    "mood": "Sıcak kırık krem ton, traverten ve açık taş seramikler"
+  },
+  {
+    "slug": "bahama-bej",
+    "code": "1118",
+    "name": "Bahama Bej",
+    "hex": "#C9B596",
+    "defaultTile": "dark",
+    "featured": true,
+    "mood": "Doğal Ege taş beji, krem ve sıcak porselen kaplamalar"
+  },
+  {
+    "slug": "saten-gri",
+    "code": "1112",
+    "name": "Saten Gri",
+    "hex": "#BEBFC0",
+    "defaultTile": "dark",
+    "featured": true,
+    "mood": "Yumuşak açık gri, modern mat duvar ve zemin seramikleri"
+  },
+  {
+    "slug": "gri",
+    "code": "1102",
+    "name": "Gri",
+    "hex": "#9A9C9B",
+    "defaultTile": "light",
+    "featured": true,
+    "mood": "Klasik çimento grisi, balkon, teras ve mutfak zeminleri"
+  },
+  {
+    "slug": "uludag-gri",
+    "code": "1116",
+    "name": "Uludağ Gri",
+    "hex": "#767A7E",
+    "defaultTile": "light",
+    "featured": true,
+    "mood": "Orta koyu mineral gri, büyük ebat granit ve porselenler"
+  },
+  {
+    "slug": "antrasit",
+    "code": "1120",
+    "name": "Antrasit",
+    "hex": "#45494D",
+    "defaultTile": "light",
+    "featured": true,
+    "mood": "Mimari koyu antrasit, açık taş karoda net derz vurgusu"
+  },
+  {
+    "slug": "siyah",
+    "code": "1103",
+    "name": "Siyah",
+    "hex": "#25282B",
+    "defaultTile": "light",
+    "featured": true,
+    "mood": "Tam koyu siyah, yüksek kontrastlı banyo ve modern mekanlar"
+  }
+]

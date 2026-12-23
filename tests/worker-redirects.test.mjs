@@ -48,7 +48,7 @@ test("9. Static assets should NEVER be redirected", () => {
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/js/catalogs/isonem-yalitim.js"), null);
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/robots.txt"), null);
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/sitemap.xml"), null);
-  assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/1051-kalekim.html"), null);
+  assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/weberkol-seramik.html"), null);
 });
 
 test("10. Active PDP .html URL should 301 redirect to clean /urun/<slug>", () => {
@@ -72,7 +72,7 @@ test("13. Legacy ?item= query for active PDP should 301 redirect to /urun/<slug>
 });
 
 test("14. Legacy ?item= query for non-PDP product should keep original brand behavior", () => {
-  const res = getCanonicalRedirect("https://pervanyapi.com/kalekim-yapi-kimyasallari?item=1051-kalekim");
+  const res = getCanonicalRedirect("https://pervanyapi.com/weber-yapi-kimyasallari?item=weberkol-seramik");
   assert.equal(res, null);
 });
 
@@ -204,4 +204,33 @@ test("26. Retired Bianca Stella ?item= params redirect in one hop to canonical t
     getCanonicalRedirect("https://pervanyapi.com/bianca-stella-boya?item=bianca-stella-beyaz-esya"),
     "https://pervanyapi.com/urun/bianca-stella-saf-akrilik"
   );
+});
+
+test("27. Kalekim active PDP, catalog, guide, and legacy ?item= redirect cleanly", () => {
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/urun/1051-kalekim.html"),
+    "https://pervanyapi.com/urun/1051-kalekim"
+  );
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/urun/1054-technoflex/"),
+    "https://pervanyapi.com/urun/1054-technoflex"
+  );
+  assert.equal(
+    getCanonicalRedirect("http://www.pervanyapi.com/kalekim-yapi-kimyasallari.html?item=1054-technoflex&utm_source=gsc"),
+    "https://pervanyapi.com/urun/1054-technoflex?utm_source=gsc"
+  );
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/kalekim-yapi-kimyasallari?item=tecnica-242-sl"),
+    "https://pervanyapi.com/urun/tecnica-242-sl"
+  );
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/katalog/kalekim/"),
+    "https://pervanyapi.com/katalog/kalekim"
+  );
+  assert.equal(
+    getCanonicalRedirect("https://pervanyapi.com/uygulama/kalekim.html"),
+    "https://pervanyapi.com/uygulama/kalekim"
+  );
+  assert.equal(getCanonicalRedirect("https://pervanyapi.com/katalog/kalekim"), null);
+  assert.equal(getCanonicalRedirect("https://pervanyapi.com/uygulama/kalekim"), null);
 });
