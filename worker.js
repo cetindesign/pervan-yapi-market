@@ -19,6 +19,26 @@ const LEGACY_SLUG_ALIASES = {
   "beyaz-portland-52-5": "/katalog/cimentas"
 };
 
+const CANONICAL_LANDING_PATHS = new Set([
+  "/isonem-yalitim",
+  "/filli-boya-renxmatik",
+  "/bianca-stella-boya",
+  "/kalekim-yapi-kimyasallari",
+  "/cimentas-cimento"
+]);
+
+const LEGACY_PAGE_REDIRECTS = {
+  "/bianca-stella": "/bianca-stella-boya",
+  "/bianca-stella.html": "/bianca-stella-boya",
+  "/bianca-stella/": "/bianca-stella-boya",
+  "/boya-renxmatik": "/filli-boya-renxmatik",
+  "/boya-renxmatik.html": "/filli-boya-renxmatik",
+  "/boya-renxmatik/": "/filli-boya-renxmatik",
+  "/capatect-dalmacyali-mantolama": "/filli-boya-renxmatik",
+  "/capatect-dalmacyali-mantolama.html": "/filli-boya-renxmatik",
+  "/capatect-dalmacyali-mantolama/": "/filli-boya-renxmatik"
+};
+
 function resolveAliasPath(aliasTarget) {
   return aliasTarget.startsWith("/") ? aliasTarget : `/urun/${aliasTarget}`;
 }
@@ -74,6 +94,12 @@ export function getCanonicalRedirect(url, headers) {
     target.searchParams.delete("item");
     target.searchParams.delete("product");
     target.searchParams.delete("id");
+    redirected = true;
+  } else if (LEGACY_PAGE_REDIRECTS[pathname]) {
+    target.pathname = LEGACY_PAGE_REDIRECTS[pathname];
+    redirected = true;
+  } else if (pathname.length > 1 && pathname.endsWith("/") && CANONICAL_LANDING_PATHS.has(pathname.slice(0, -1))) {
+    target.pathname = pathname.slice(0, -1);
     redirected = true;
   } else {
     // 4. Path normalization for root-level HTML pages

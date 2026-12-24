@@ -293,3 +293,36 @@ test("30. Expanded Filli Boya catalog (including dotted slugs) canonicalizes cle
     assert.equal(getCanonicalRedirect(expected.split("?")[0]), null);
   }
 });
+
+test("31. All 5 brand landing URLs strip trailing slash in a single 301 hop", () => {
+  const cases = [
+    ["https://pervanyapi.com/isonem-yalitim/", "https://pervanyapi.com/isonem-yalitim"],
+    ["https://pervanyapi.com/filli-boya-renxmatik/", "https://pervanyapi.com/filli-boya-renxmatik"],
+    ["https://pervanyapi.com/bianca-stella-boya/", "https://pervanyapi.com/bianca-stella-boya"],
+    ["https://pervanyapi.com/kalekim-yapi-kimyasallari/", "https://pervanyapi.com/kalekim-yapi-kimyasallari"],
+    ["https://pervanyapi.com/cimentas-cimento/", "https://pervanyapi.com/cimentas-cimento"],
+    ["http://www.pervanyapi.com/filli-boya-renxmatik/?utm_source=gsc", "https://pervanyapi.com/filli-boya-renxmatik?utm_source=gsc"]
+  ];
+  for (const [input, expected] of cases) {
+    assert.equal(getCanonicalRedirect(input), expected);
+    assert.equal(getCanonicalRedirect(expected.split("?")[0]), null);
+  }
+});
+
+test("32. Legacy root HTML/slug aliases redirect in a single 301 hop", () => {
+  const cases = [
+    ["https://pervanyapi.com/bianca-stella.html", "https://pervanyapi.com/bianca-stella-boya"],
+    ["https://pervanyapi.com/bianca-stella", "https://pervanyapi.com/bianca-stella-boya"],
+    ["https://pervanyapi.com/bianca-stella/", "https://pervanyapi.com/bianca-stella-boya"],
+    ["https://pervanyapi.com/boya-renxmatik.html", "https://pervanyapi.com/filli-boya-renxmatik"],
+    ["https://pervanyapi.com/boya-renxmatik", "https://pervanyapi.com/filli-boya-renxmatik"],
+    ["https://pervanyapi.com/capatect-dalmacyali-mantolama.html", "https://pervanyapi.com/filli-boya-renxmatik"],
+    ["https://pervanyapi.com/capatect-dalmacyali-mantolama", "https://pervanyapi.com/filli-boya-renxmatik"],
+    ["http://www.pervanyapi.com/bianca-stella.html?utm_source=gsc", "https://pervanyapi.com/bianca-stella-boya?utm_source=gsc"],
+    ["http://www.pervanyapi.com/boya-renxmatik.html?item=momento-silan", "https://pervanyapi.com/urun/momento-silan"]
+  ];
+  for (const [input, expected] of cases) {
+    assert.equal(getCanonicalRedirect(input), expected);
+    assert.equal(getCanonicalRedirect(expected.split("?")[0]), null);
+  }
+});
