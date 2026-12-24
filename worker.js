@@ -43,9 +43,9 @@ export function getCanonicalRedirect(url, headers) {
 
   // 3. Active static PDP canonicalization (/urun/<slug>) & legacy duplicate-slug aliases
   const pathname = target.pathname;
-  const pdpAliasMatch = pathname.match(/^\/urun\/([a-z0-9-]+?)(?:\.html|\/)?$/);
-  const pdpHtmlMatch = pathname.match(/^\/urun\/([a-z0-9-]+)\.html$/);
-  const pdpSlashMatch = pathname.match(/^\/urun\/([a-z0-9-]+)\/$/);
+  const pdpAliasMatch = pathname.match(/^\/urun\/([a-z0-9.-]+?)(?:\.html|\/)?$/);
+  const pdpHtmlMatch = pathname.match(/^\/urun\/([a-z0-9.-]+)\.html$/);
+  const pdpSlashMatch = pathname.match(/^\/urun\/([a-z0-9.-]+)\/$/);
   const brandSubdirSlashMatch = pathname.match(/^\/(katalog|uygulama)\/([a-z0-9-]+)\/$/);
   const itemParam = target.searchParams.get("item") || target.searchParams.get("product") || target.searchParams.get("id");
   const itemAliasTarget = itemParam && LEGACY_SLUG_ALIASES[itemParam] ? LEGACY_SLUG_ALIASES[itemParam] : null;

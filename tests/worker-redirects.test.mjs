@@ -277,3 +277,19 @@ test("29. Retired Cimentas competitor stub beyaz-portland-52-5 redirects in one 
     assert.equal(getCanonicalRedirect(expected.split("?")[0]), null);
   }
 });
+
+test("30. Expanded Filli Boya catalog (including dotted slugs) canonicalizes cleanly", () => {
+  const cases = [
+    ["https://pervanyapi.com/urun/filox-452.html", "https://pervanyapi.com/urun/filox-452"],
+    ["https://pervanyapi.com/urun/ipeksi-rulo/", "https://pervanyapi.com/urun/ipeksi-rulo"],
+    ["https://pervanyapi.com/urun/filli-boya-bitumfleks.html", "https://pervanyapi.com/urun/filli-boya-bitumfleks"],
+    ["https://pervanyapi.com/urun/super-poliuretan-h.00-parlak-boya.html", "https://pervanyapi.com/urun/super-poliuretan-h.00-parlak-boya"],
+    ["https://pervanyapi.com/urun/super-poliuretan-h.00-parlak-sprey-boya/", "https://pervanyapi.com/urun/super-poliuretan-h.00-parlak-sprey-boya"],
+    ["http://www.pervanyapi.com/filli-boya-renxmatik.html?item=super-poliuretan-h.00-parlak-boya&utm_source=gsc", "https://pervanyapi.com/urun/super-poliuretan-h.00-parlak-boya?utm_source=gsc"],
+    ["https://pervanyapi.com/filli-boya-renxmatik?item=filox-452", "https://pervanyapi.com/urun/filox-452"]
+  ];
+  for (const [input, expected] of cases) {
+    assert.equal(getCanonicalRedirect(input), expected);
+    assert.equal(getCanonicalRedirect(expected.split("?")[0]), null);
+  }
+});

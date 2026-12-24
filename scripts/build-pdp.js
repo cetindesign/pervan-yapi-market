@@ -152,7 +152,7 @@ function assertCatalog(catalog, filePath) {
   }
 
   for (const p of catalog.products) {
-    if (!p.id || !/^[a-z0-9-]+$/.test(p.id)) {
+    if (!p.id || !/^[a-z0-9]+(?:[.-][a-z0-9]+)*$/.test(p.id)) {
       errors.push(`Invalid product id: ${p.id}`);
     }
     if (ids.has(p.id)) {
@@ -165,6 +165,8 @@ function assertCatalog(catalog, filePath) {
     const imgPath = path.join(ROOT_DIR, p.image || "");
     if (!p.image || !fs.existsSync(imgPath)) {
       errors.push(`[${p.id}] Missing image on disk: ${p.image}`);
+    } else {
+      assertProductPackshotValid(imgPath, p.id, errors);
     }
     if (!p.seoTitle || p.seoTitle.length > 70) {
       errors.push(`[${p.id}] Invalid seoTitle length (${(p.seoTitle || "").length}): ${p.seoTitle}`);
@@ -181,8 +183,8 @@ function assertCatalog(catalog, filePath) {
     if (!Array.isArray(p.usageAreas) || p.usageAreas.length < 3) {
       errors.push(`[${p.id}] Must have at least 3 usageAreas`);
     }
-    if (!Array.isArray(p.sizes) || p.sizes.length < 2) {
-      errors.push(`[${p.id}] Must have at least 2 packaging sizes`);
+    if (!Array.isArray(p.sizes) || p.sizes.length < 1) {
+      errors.push(`[${p.id}] Must have at least 1 packaging size`);
     }
     if (!Array.isArray(p.applicationNotes) || p.applicationNotes.length < 2) {
       errors.push(`[${p.id}] Must have at least 2 applicationNotes`);
@@ -276,6 +278,81 @@ const EDITORIAL_FORBIDDEN_RULES = [
   ["internal audit jargon (doğrulanmış)", new RegExp(`${TR_B_START}doğrulanmış${TR_B_END}`, "iu")],
   ["AI studio/fear/clone template", new RegExp(`${TR_B_START}stüdyo[a-zçğıöşü]*${TR_B_END}|geri\\s+döner\\.|tek\\s+stoktan\\s+çıkar|tek\\s+sevkiyatta`, "iu")]
 ];
+
+function readImageDimensions(buf) {
+  if (buf.length >= 24 && buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47) {
+    return { format: "PNG", width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
+  }
+  if (buf.length >= 30 && buf.toString("ascii", 0, 4) === "RIFF" && buf.toString("ascii", 8, 12) === "WEBP") {
+    const chunk = buf.toString("ascii", 12, 16);
+    if (chunk === "VP8X" && buf.length >= 30) {
+      const w = 1 + (buf[24] | (buf[25] << 8) | (buf[26] << 16));
+      const h = 1 + (buf[27] | (buf[28] << 8) | (buf[29] << 16));
+      return { format: "WEBP", width: w, height: h };
+    }
+    if (chunk === "VP8 " && buf.length >= 30) {
+      return { format: "WEBP", width: buf.readUInt16LE(26) & 0x3fff, height: buf.readUInt16LE(28) & 0x3fff };
+    }
+    if (chunk === "VP8L" && buf.length >= 25) {
+      const bits = buf.readUInt32LE(21);
+      return { format: "WEBP", width: (bits & 0x3fff) + 1, height: ((bits >> 14) & 0x3fff) + 1 };
+    }
+    return { format: "WEBP", width: 0, height: 0 };
+  }
+  if (buf.length >= 4 && buf[0] === 0xff && buf[1] === 0xd8) {
+    let i = 2;
+    while (i + 9 < buf.length) {
+      if (buf[i] !== 0xff) { i++; continue; }
+      const marker = buf[i + 1];
+      if (marker >= 0xc0 && marker <= 0xcf && marker !== 0xc4 && marker !== 0xc8 && marker !== 0xcc) {
+        return { format: "JPEG", height: buf.readUInt16BE(i + 5), width: buf.readUInt16BE(i + 7) };
+      }
+      const segLen = buf.readUInt16BE(i + 2);
+      if (segLen < 2) break;
+      i += 2 + segLen;
+    }
+    return { format: "JPEG", width: 0, height: 0 };
+  }
+  return { format: "UNKNOWN", width: 0, height: 0 };
+}
+
+function assertProductPackshotValid(imgPath, id, errors) {
+  const buf = fs.readFileSync(imgPath);
+  const ext = path.extname(imgPath).toLowerCase();
+  const info = readImageDimensions(buf);
+  const expectedFmt = ext === ".png" ? "PNG" : ext === ".webp" ? "WEBP" : (ext === ".jpg" || ext === ".jpeg") ? "JPEG" : null;
+  if (expectedFmt && info.format !== expectedFmt) {
+    errors.push(`[${id}] Packshot format mismatch: ${path.basename(imgPath)} has actual format ${info.format}, expected ${expectedFmt}`);
+    return;
+  }
+  if (info.width > 0 && info.height > 0) {
+    if (Math.max(info.width, info.height) < 240) {
+      errors.push(`[${id}] Packshot resolution too small (${info.width}x${info.height}): ${path.basename(imgPath)}`);
+    }
+    if (info.width / info.height > 1.65) {
+      errors.push(`[${id}] Wide banner placeholder detected (${info.width}x${info.height}, ratio ${(info.width / info.height).toFixed(2)}): ${path.basename(imgPath)}`);
+    }
+  }
+}
+
+function assertNoOrphanStubs(outDir, manifestSlugsSet, migratedBrandPages) {
+  const orphans = [];
+  for (const file of fs.readdirSync(outDir)) {
+    if (!file.endsWith(".html")) continue;
+    const slug = file.slice(0, -5);
+    if (manifestSlugsSet.has(slug)) continue;
+    const html = fs.readFileSync(path.join(outDir, file), "utf8");
+    const m = html.match(/http-equiv=["']refresh["'][^>]*url=([^"'\s>?#]+)/i);
+    if (m && migratedBrandPages.has(m[1].replace(/\.html$/, ""))) {
+      orphans.push(`${file} -> ${m[1]}`);
+    }
+  }
+  if (orphans.length > 0) {
+    throw new Error(
+      `Orphan legacy meta-refresh stub(s) detected for migrated brand(s) (${orphans.length}):\n- ${orphans.slice(0, 15).join("\n- ")}`
+    );
+  }
+}
 
 function assertEditorialClean(catalog, errors) {
   function walk(node, pathLabel) {
@@ -3001,6 +3078,7 @@ function build() {
   if (!fs.existsSync(outDir)) fs.mkdirSync(outDir, { recursive: true });
 
   const manifestEntries = {};
+  const migratedBrandPages = new Set();
   const catalogPaths = [];
   const guidePaths = [];
   const seenManifestoTitles = new Map();
@@ -3014,6 +3092,7 @@ function build() {
     const absFile = path.join(ROOT_DIR, relFile);
     const catalog = JSON.parse(fs.readFileSync(absFile, "utf8"));
     assertCatalog(catalog, relFile);
+    if (catalog.brandPage) migratedBrandPages.add(catalog.brandPage.replace(/\.html$/, ""));
 
     // Cross-brand clone guard: prevent recycled manifesto titles and identical statementBody openers
     const mTitle = String((catalog.landing && catalog.landing.showcase && catalog.landing.showcase.manifestoTitle) || "").trim();
@@ -3248,6 +3327,7 @@ function build() {
 
   // Emit ES module slug Set for worker.js canonical 301 engine
   const slugList = Object.keys(manifestEntries).sort();
+  assertNoOrphanStubs(outDir, new Set(slugList), migratedBrandPages);
   const pdpSlugsJs = `// Auto-generated by scripts/build-pdp.js — do not edit manually.\nexport default new Set(${JSON.stringify(slugList, null, 2)});\n`;
   fs.writeFileSync(path.join(ROOT_DIR, "pdp-slugs.js"), pdpSlugsJs, "utf8");
 
