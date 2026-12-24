@@ -445,7 +445,8 @@
         "q": "Çimbeton hazır beton mikser hizmeti veya beyaz çimento satıyor musunuz?",
         "a": "Pervan Yapı'da mikserle dökme hazır beton (Çimbeton) hizmeti verilmemektedir; yalnızca Çimentaş'ın 50 kg ve 25 kg kraft torbalı gri çimento serileri perakende ve paletli şantiye sevkiyatıyla teslim edilir. Balçova ve Urla depolarımızdan İzmir geneline aynı gün araç planlanır."
       }
-    ]
+    ],
+    "guideHeading": "Dozaj Rehberi ve Torba Hesabı"
   },
   "products": [
     {
@@ -456,7 +457,7 @@
       "badge": "TS EN 197-1",
       "tag": "Betonarme, prekast ve yüksek erken dayanım gereken yapı işleri için Portland çimentosu",
       "image": "assets/cimentas-official/cem-1-42-5-r.webp",
-      "seoTitle": "Çimentaş CEM I 42,5 R Portland Çimento (50 & 25 kg) | İzmir Pervan",
+      "seoTitle": "Çimentaş CEM I 42,5 R Portland Çimento 50/25 kg | İzmir Pervan",
       "seoDescription": "Çimentaş CEM I 42,5 R Portland çimentosu. 2 gün >= 20 MPa, 28 gün 42,5 - 62,5 MPa dayanım. 50 kg ve 25 kg kraft torba Balçova ve Urla stokta.",
       "summary": "Yüksek erken dayanımlı TS EN 197-1 Portland çimentosu. Kolon, kiriş, tabliye, prekast elemanlar ve soğuk hava dökümlerinde 2 günde 20 MPa üzeri dayanım verir.",
       "sizes": [
@@ -500,7 +501,7 @@
       "badge": "52,5 R Yüksek",
       "tag": "2 günde >= 30 MPa erken dayanımlı prekast, öngerilmeli ve hızlı kalıp Portland çimentosu",
       "image": "assets/cimentas-official/cem-1-52-5-r.webp",
-      "seoTitle": "Çimentaş CEM I 52,5 R Yüksek Dayanımlı Çimento | İzmir Bayi Pervan",
+      "seoTitle": "Çimentaş CEM I 52,5 R Yüksek Dayanımlı Çimento | İzmir Pervan",
       "seoDescription": "Çimentaş CEM I 52,5 R yüksek dayanımlı Portland çimentosu. 2 gün >= 30 MPa, 28 gün >= 52,5 MPa. 50 kg ve 25 kg torba Balçova ve Urla depoda.",
       "summary": "2 günde en az 30 MPa, 28 günde 52,5 MPa üzeri basınç dayanımı veren yüksek performanslı Portland çimentosu. Prekast, öngerilmeli elemanlar ve hızlı kalıp sökümü gereken işler için üretilir.",
       "sizes": [

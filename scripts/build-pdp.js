@@ -7,6 +7,25 @@ const path = require("path");
 const SITE_ORIGIN = "https://pervanyapi.com";
 const ROOT_DIR = path.resolve(__dirname, "..");
 
+const CANONICAL_STORES = {
+  balcova: {
+    id: `${SITE_ORIGIN}/#store-balcova`,
+    type: "HardwareStore",
+    name: "Pervan Balçova Yapı Market & Müteahhitlik",
+    telephone: "+905323844497"
+  },
+  urla: {
+    id: `${SITE_ORIGIN}/#depo-urla`,
+    type: "HardwareStore",
+    name: "Pervan Urla Yapı Market & Müteahhitlik",
+    telephone: "+905323318763"
+  }
+};
+
+const MAX_SEO_TITLE_LEN = 65;
+const MAX_SEO_DESC_LEN = 160;
+const MAX_ASSET_BYTES = 250 * 1024;
+
 // Active canonical PDP data sources (add new brands here in subsequent phases)
 const DATA_FILES = [
   "data/isonem-products.json",
@@ -168,14 +187,14 @@ function assertCatalog(catalog, filePath) {
     } else {
       assertProductPackshotValid(imgPath, p.id, errors);
     }
-    if (!p.seoTitle || p.seoTitle.length > 70) {
-      errors.push(`[${p.id}] Invalid seoTitle length (${(p.seoTitle || "").length}): ${p.seoTitle}`);
+    if (!p.seoTitle || p.seoTitle.length > MAX_SEO_TITLE_LEN) {
+      errors.push(`[${p.id}] Invalid seoTitle length (${(p.seoTitle || "").length} > ${MAX_SEO_TITLE_LEN}): ${p.seoTitle}`);
     }
     if (p.seoTitle && !String(p.seoTitle).toLocaleLowerCase("tr-TR").includes("izmir")) {
       errors.push(`[${p.id}] seoTitle must include İzmir for local SEO: ${p.seoTitle}`);
     }
-    if (!p.seoDescription || p.seoDescription.length > 165) {
-      errors.push(`[${p.id}] Invalid seoDescription length (${(p.seoDescription || "").length})`);
+    if (!p.seoDescription || p.seoDescription.length > MAX_SEO_DESC_LEN) {
+      errors.push(`[${p.id}] Invalid seoDescription length (${(p.seoDescription || "").length} > ${MAX_SEO_DESC_LEN})`);
     }
     if (!p.summary || p.summary.trim().length < 40) {
       errors.push(`[${p.id}] Summary too short or missing`);
@@ -239,14 +258,35 @@ function assertCatalog(catalog, filePath) {
     }
   }
 
+  if (catalog.landing) {
+    const lt = catalog.landing.seoTitle || "";
+    const ld = catalog.landing.seoDescription || "";
+    if (!lt || lt.length > MAX_SEO_TITLE_LEN || !lt.toLocaleLowerCase("tr-TR").includes("izmir")) {
+      errors.push(`[landing:${catalog.brand}] Invalid seoTitle (must be <= ${MAX_SEO_TITLE_LEN} chars and include İzmir): "${lt}" (${lt.length})`);
+    }
+    if (!ld || ld.length > MAX_SEO_DESC_LEN) {
+      errors.push(`[landing:${catalog.brand}] Invalid seoDescription length (${ld.length} > ${MAX_SEO_DESC_LEN})`);
+    }
+    if (catalog.catalogPage) {
+      const ct = catalog.landing.catalogSeoTitle || "";
+      const cd = catalog.landing.catalogSeoDescription || "";
+      if (!ct || ct.length > MAX_SEO_TITLE_LEN || !ct.toLocaleLowerCase("tr-TR").includes("izmir")) {
+        errors.push(`[catalog:${catalog.brand}] Invalid catalogSeoTitle (must be <= ${MAX_SEO_TITLE_LEN} chars and include İzmir): "${ct}" (${ct.length})`);
+      }
+      if (!cd || cd.length > MAX_SEO_DESC_LEN) {
+        errors.push(`[catalog:${catalog.brand}] Invalid catalogSeoDescription length (${cd.length} > ${MAX_SEO_DESC_LEN})`);
+      }
+    }
+  }
+
   if (catalog.guidePage && catalog.landing) {
     const gt = catalog.landing.guideSeoTitle || "";
     const gd = catalog.landing.guideSeoDescription || "";
-    if (!gt || gt.length > 70 || !gt.toLocaleLowerCase("tr-TR").includes("izmir")) {
-      errors.push(`[guide:${catalog.brand}] Invalid guideSeoTitle (must be <= 70 chars and include İzmir): "${gt}"`);
+    if (!gt || gt.length > MAX_SEO_TITLE_LEN || !gt.toLocaleLowerCase("tr-TR").includes("izmir")) {
+      errors.push(`[guide:${catalog.brand}] Invalid guideSeoTitle (must be <= ${MAX_SEO_TITLE_LEN} chars and include İzmir): "${gt}" (${gt.length})`);
     }
-    if (!gd || gd.length > 165) {
-      errors.push(`[guide:${catalog.brand}] Invalid guideSeoDescription length (${gd.length})`);
+    if (!gd || gd.length > MAX_SEO_DESC_LEN) {
+      errors.push(`[guide:${catalog.brand}] Invalid guideSeoDescription length (${gd.length} > ${MAX_SEO_DESC_LEN})`);
     }
   }
 
@@ -354,6 +394,146 @@ function assertNoOrphanStubs(outDir, manifestSlugsSet, migratedBrandPages) {
   }
 }
 
+function decodeHtmlEntities(str) {
+  return String(str || "")
+    .replace(/&amp;/g, "&")
+    .replace(/&quot;/g, "\"")
+    .replace(/&#39;/g, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">");
+}
+
+function assertSeoStandards(allPages) {
+  const errors = [];
+  const checkedImages = new Map();
+  const checkedOgImages = new Map();
+
+  const expectedById = new Map([
+    [CANONICAL_STORES.balcova.id, CANONICAL_STORES.balcova],
+    [CANONICAL_STORES.urla.id, CANONICAL_STORES.urla]
+  ]);
+
+  const checkJsonLdStoreNodes = (node, label) => {
+    if (!node || typeof node !== "object") return;
+    if (Array.isArray(node)) {
+      for (const item of node) checkJsonLdStoreNodes(item, label);
+      return;
+    }
+    const exp = node["@id"] && expectedById.get(node["@id"]);
+    if (exp) {
+      if (node["@type"] !== exp.type) {
+        errors.push(`[seo:entity:${label}] ${exp.id} @type must be "${exp.type}", got "${node["@type"]}"`);
+      }
+      if (node.name !== exp.name) {
+        errors.push(`[seo:entity:${label}] ${exp.id} name drift: expected "${exp.name}", got "${node.name}"`);
+      }
+      if (node.telephone !== exp.telephone) {
+        errors.push(`[seo:entity:${label}] ${exp.id} telephone drift: expected "${exp.telephone}", got "${node.telephone}"`);
+      }
+    }
+    for (const child of Object.values(node)) {
+      if (child && typeof child === "object") checkJsonLdStoreNodes(child, label);
+    }
+  };
+
+  for (const pg of allPages) {
+    const { label, html, brand, isRootEntityOnly, forbidM2Heading } = pg;
+
+    // 1. Canonical HardwareStore entity lock across all JSON-LD blocks
+    const ldBlocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+    for (const m of ldBlocks) {
+      try {
+        checkJsonLdStoreNodes(JSON.parse(m[1]), label);
+      } catch (e) {
+        errors.push(`[seo:jsonld:${label}] Invalid JSON-LD block: ${e.message}`);
+      }
+    }
+    if (isRootEntityOnly) continue;
+
+    // 2. Title <= 65 chars (decoded) & İzmir presence; meta description <= 160 chars (decoded)
+    const tm = html.match(/<title>([\s\S]*?)<\/title>/i);
+    const titleText = decodeHtmlEntities(tm ? tm[1].trim() : "");
+    if (!titleText || titleText.length > MAX_SEO_TITLE_LEN) {
+      errors.push(`[seo:title:${label}] Title length ${titleText.length} > ${MAX_SEO_TITLE_LEN}: "${titleText}"`);
+    }
+    if (titleText && !titleText.toLocaleLowerCase("tr-TR").includes("izmir")) {
+      errors.push(`[seo:title:${label}] Title missing İzmir: "${titleText}"`);
+    }
+    const dm = html.match(/<meta\s+name="description"\s+content="([^"]*)"/i);
+    const descText = decodeHtmlEntities(dm ? dm[1].trim() : "");
+    if (!descText || descText.length > MAX_SEO_DESC_LEN) {
+      errors.push(`[seo:desc:${label}] Meta description length ${descText.length} > ${MAX_SEO_DESC_LEN}: "${descText.slice(0, 90)}"`);
+    }
+
+    // 3. Exactly one semantic H1 with real text (never bare <img>-only H1) + no m² leak on Cimentas
+    const h1Matches = [...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)];
+    if (h1Matches.length !== 1) {
+      errors.push(`[seo:h1:${label}] Expected exactly 1 <h1>, found ${h1Matches.length}`);
+    } else {
+      const h1Text = decodeHtmlEntities(h1Matches[0][1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim());
+      if (h1Text.length < 6) {
+        errors.push(`[seo:h1:${label}] <h1> lacks readable semantic text (img-only H1): "${h1Text}"`);
+      }
+      if (forbidM2Heading && /m²\s*hesabı/iu.test(h1Text)) {
+        errors.push(`[seo:h1:${label}] Non-m² brand guide <h1> contains "m² Hesabı": "${h1Text}"`);
+      }
+    }
+
+    // 4. Complete (and non-duplicated) 1200x630 Open Graph metadata on every landing, catalog, guide and PDP
+    const ogImgMatches = [...html.matchAll(/<meta\s+property="og:image"\s+content="([^"]+)"/gi)];
+    const ogWMatches = [...html.matchAll(/<meta\s+property="og:image:width"\s+content="(\d+)"/gi)];
+    const ogHMatches = [...html.matchAll(/<meta\s+property="og:image:height"\s+content="(\d+)"/gi)];
+    const ogSecMatches = [...html.matchAll(/<meta\s+property="og:image:secure_url"\s+content="([^"]+)"/gi)];
+    const ogImgM = ogImgMatches[0];
+    const ogWM = ogWMatches[0];
+    const ogHM = ogHMatches[0];
+    if (ogImgMatches.length !== 1 || ogWMatches.length !== 1 || ogHMatches.length !== 1 || ogSecMatches.length !== 1) {
+      errors.push(`[seo:og:${label}] Expected exactly 1 each of og:image / width / height / secure_url (got ${ogImgMatches.length}/${ogWMatches.length}/${ogHMatches.length}/${ogSecMatches.length})`);
+    } else if (!ogImgM || !ogWM || !ogHM || ogWM[1] !== "1200" || ogHM[1] !== "630") {
+      errors.push(`[seo:og:${label}] Missing 1200x630 og:image / width / height tags`);
+    } else {
+      const ogRel = ogImgM[1].replace(`${SITE_ORIGIN}/`, "").split("?")[0];
+      if (!checkedOgImages.has(ogRel)) {
+        const ogAbs = path.join(ROOT_DIR, ogRel);
+        if (!fs.existsSync(ogAbs)) {
+          checkedOgImages.set(ogRel, `missing on disk`);
+        } else {
+          const buf = fs.readFileSync(ogAbs);
+          const dim = readImageDimensions(buf);
+          if (dim.width !== 1200 || dim.height !== 630) {
+            checkedOgImages.set(ogRel, `expected 1200x630, got ${dim.width}x${dim.height}`);
+          } else if (buf.length > 300 * 1024) {
+            checkedOgImages.set(ogRel, `exceeds 300 KB (${(buf.length / 1024).toFixed(1)} KB)`);
+          } else {
+            checkedOgImages.set(ogRel, null);
+          }
+        }
+      }
+      const ogErr = checkedOgImages.get(ogRel);
+      if (ogErr) errors.push(`[seo:og:${label}] ${ogRel}: ${ogErr}`);
+    }
+
+    // 5. Asset weight budget <= 250 KB for every local raster image referenced in HTML / JSON-LD
+    const assetRefs = html.matchAll(/(?:src|href|content|"(?:image|url)")[=:]\s*"(?:\.\.\/|https:\/\/pervanyapi\.com\/)?(assets\/[^"?#]+\.(?:jpe?g|png|webp))(?:\?[^"]*)?"/gi);
+    for (const am of assetRefs) {
+      const rel = am[1];
+      if (!checkedImages.has(rel)) {
+        const abs = path.join(ROOT_DIR, rel);
+        checkedImages.set(rel, fs.existsSync(abs) ? fs.statSync(abs).size : -1);
+      }
+      const sz = checkedImages.get(rel);
+      if (sz > MAX_ASSET_BYTES) {
+        errors.push(`[seo:asset:${label}] ${rel} exceeds 250 KB budget (${(sz / 1024).toFixed(1)} KB)`);
+      }
+    }
+  }
+
+  if (errors.length > 0) {
+    const unique = [...new Set(errors)];
+    throw new Error(`Build-time SEO guard failed (${unique.length} violation(s)):\n- ${unique.slice(0, 25).join("\n- ")}`);
+  }
+}
+
 function assertEditorialClean(catalog, errors) {
   function walk(node, pathLabel) {
     if (typeof node === "string") {
@@ -379,17 +559,16 @@ function assertEditorialClean(catalog, errors) {
   walk(catalog, catalog.brand || "catalog");
 }
 
-function buildStoreEntities(catalog, withBrandSuffix) {
-  const suffix = withBrandSuffix ? ` (${catalog.brand} Yetkili Bayi)` : "";
+function buildStoreEntities(catalog) {
   return [
     {
-      "@type": "HardwareStore",
-      "@id": `${SITE_ORIGIN}/#store-balcova`,
-      "name": `Pervan Balçova Yapı Market & Müteahhitlik${suffix}`,
+      "@type": CANONICAL_STORES.balcova.type,
+      "@id": CANONICAL_STORES.balcova.id,
+      "name": CANONICAL_STORES.balcova.name,
       "image": `${SITE_ORIGIN}/assets/rf-balcova-store-2026.jpg`,
       "url": `${SITE_ORIGIN}/balcova-showroom`,
       "hasMap": "https://maps.app.goo.gl/kzQmwcW6uG4f1mGN6",
-      "telephone": catalog.balcovaPhone,
+      "telephone": CANONICAL_STORES.balcova.telephone,
       "priceRange": "₺₺",
       "address": {
         "@type": "PostalAddress",
@@ -432,13 +611,13 @@ function buildStoreEntities(catalog, withBrandSuffix) {
       ]
     },
     {
-      "@type": "HardwareStore",
-      "@id": `${SITE_ORIGIN}/#depo-urla`,
-      "name": `Pervan Urla Yapı Market & Müteahhitlik${suffix}`,
+      "@type": CANONICAL_STORES.urla.type,
+      "@id": CANONICAL_STORES.urla.id,
+      "name": CANONICAL_STORES.urla.name,
       "image": `${SITE_ORIGIN}/assets/rf-urla-depot.jpg`,
       "url": `${SITE_ORIGIN}/urla-lojistik-depo`,
       "hasMap": "https://www.google.com/maps/search/?api=1&query=38.3540547,26.8064487",
-      "telephone": catalog.urlaPhone,
+      "telephone": CANONICAL_STORES.urla.telephone,
       "priceRange": "₺₺",
       "address": {
         "@type": "PostalAddress",
@@ -927,14 +1106,16 @@ ${sysStepsHtml}
           const surfaceList = ((catalog.landing && catalog.landing.systems) || [])
             .map((s) => s.tabLabel)
             .join(", ");
-          return `\n  <section class="pdp-guide-band" aria-label="${escapeHtml(catalog.brand)} Uygulama Rehberi ve m² Hesabı">
+          const guideHeading = (catalog.landing && catalog.landing.guideHeading) || "Uygulama Rehberi ve m² Hesabı";
+          const guideEyebrow = guideHeading.toLocaleUpperCase("tr-TR");
+          return `\n  <section class="pdp-guide-band" aria-label="${escapeHtml(catalog.brand)} ${escapeHtml(guideHeading)}">
    <div class="pdp-guide-band-inner">
     <div>
-     <p class="pdp-system-eyebrow">UYGULAMA REHBERİ VE m² HESABI</p>
+     <p class="pdp-system-eyebrow">${escapeHtml(guideEyebrow)}</p>
      <h2 class="pdp-guide-band-title">Yüzeyinize göre katman sırası ve metrajı hesaplayın.</h2>
-     <p class="pdp-guide-band-desc">${escapeHtml(surfaceList)} uygulamaları için ${escapeHtml(catalog.brand)} katman reçeteleri ve canlı m² sarfiyat hesaplayıcı.</p>
+     <p class="pdp-guide-band-desc">${escapeHtml(surfaceList)} uygulamaları için ${escapeHtml(catalog.brand)} sistem reçeteleri ve canlı sarfiyat hesaplayıcı.</p>
     </div>
-    <a href="${escapeHtml(catalog.guidePage)}" class="pdp-btn pdp-btn-primary pdp-guide-band-cta">Uygulama Rehberi &amp; m² Hesabı &rarr;</a>
+    <a href="${escapeHtml(catalog.guidePage)}" class="pdp-btn pdp-btn-primary pdp-guide-band-cta">${escapeHtml(guideHeading)} &rarr;</a>
    </div>
   </section>\n`;
         })()
@@ -1559,11 +1740,12 @@ ${processMetricsHtml}
     })
     .join("\n");
 
+  const landingGuideHeading = landing.guideHeading || "Uygulama Rehberi ve m² Hesabı";
   const appsFootHtml = hasGuidePage
     ? `\n  <div class="dk-wrap">
    <div class="dk-apps-foot">
     <p class="dk-apps-foot-note">Tüm ${(landing.systems || []).length} yüzey için katman sırası, alternatif ürün ayrımı ve canlı metraj hesabı.</p>
-    <a href="${escapeHtml(catalog.guidePage)}" class="dk-apps-foot-link"><span>${escapeHtml(catalog.brand)} Uygulama Rehberi ve m² Hesabı</span><span aria-hidden="true">&rarr;</span></a>
+    <a href="${escapeHtml(catalog.guidePage)}" class="dk-apps-foot-link"><span>${escapeHtml(catalog.brand)} ${escapeHtml(landingGuideHeading)}</span><span aria-hidden="true">&rarr;</span></a>
    </div>
   </div>`
     : "";
@@ -1715,7 +1897,7 @@ ${sheetPanelsHtml}
   const bodyHeroClass = isLightHero ? " rf-hero-light" : "";
   const heroToneClass = isLightHero ? " dk-hero--light" : "";
   const heroMarkHtml = heroLogoRel
-    ? `   <img src="${escapeHtml(heroLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="dk-hero-logo" width="${logoW}" height="${logoH}" fetchpriority="high" decoding="async" />`
+    ? `   <img src="${escapeHtml(heroLogoRel)}" alt="" aria-hidden="true" class="dk-hero-logo" width="${logoW}" height="${logoH}" fetchpriority="high" decoding="async" /><span class="sr-only">${escapeHtml(landing.h1 || catalog.brandFull)}</span>`
     : `   <span class="dk-hero-wordmark">${escapeHtml(sc.heroWordmark)}</span>`;
   const manifestoMarkHtml = (!isLightHero && brandLogoRel)
     ? `    <div class="dk-manifesto-brand"><img src="${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="dk-manifesto-logo" width="${logoW}" height="${logoH}" loading="lazy" decoding="async" /></div>`
@@ -2247,7 +2429,12 @@ ${cmTabsHtml}
 <meta property="og:title" content="${escapeHtml(landing.seoTitle)}" />
 <meta property="og:description" content="${escapeHtml(landing.seoDescription)}" />
 <meta property="og:url" content="${escapeHtml(canonicalUrl)}" />
-<meta property="og:image" content="${escapeHtml(ogImageAbs)}" />${hasDedicatedShareOg ? `\n<meta property="og:image:secure_url" content="${escapeHtml(ogImageAbs)}" />\n<meta property="og:image:type" content="image/jpeg" />\n<meta property="og:image:width" content="1200" />\n<meta property="og:image:height" content="630" />\n<meta property="og:image:alt" content="${escapeHtml(`Pervan Yapı | ${catalog.brand}`)}" />` : ""}
+<meta property="og:image" content="${escapeHtml(ogImageAbs)}" />
+<meta property="og:image:secure_url" content="${escapeHtml(ogImageAbs)}" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="${escapeHtml(`Pervan Yapı | ${catalog.brand}`)}" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
@@ -2482,7 +2669,7 @@ ${renderFooter(catalog)}
 function renderBrandCatalogHtml(catalog) {
   const landing = catalog.landing;
   const canonicalUrl = `${SITE_ORIGIN}${catalog.catalogPage}`;
-  const ogImageAbs = `${SITE_ORIGIN}/${landing.ogImage.replace(/^\/+/, "")}`;
+  const ogImageAbs = `${SITE_ORIGIN}/${(landing.shareOgImage || landing.ogImage).replace(/^\/+/, "")}`;
   const brandLogoRel = landing.logo ? landing.logo.replace(/^\/+/, "") : "";
   const logoW = landing.logoWidth || 1120;
   const logoH = landing.logoHeight || 249;
@@ -2557,6 +2744,11 @@ function renderBrandCatalogHtml(catalog) {
 <meta property="og:description" content="${escapeHtml(landing.catalogSeoDescription || landing.seoDescription)}" />
 <meta property="og:url" content="${escapeHtml(canonicalUrl)}" />
 <meta property="og:image" content="${escapeHtml(ogImageAbs)}" />
+<meta property="og:image:secure_url" content="${escapeHtml(ogImageAbs)}" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="${escapeHtml(`Pervan Yapı | ${catalog.brand} Ürün Kataloğu`)}" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
@@ -2765,7 +2957,8 @@ function renderBrandGuideHtml(catalog, productMap) {
   const systems = landing.systems || [];
   const canonicalUrl = `${SITE_ORIGIN}${catalog.guidePage}`;
   const catalogPage = catalog.catalogPage || catalog.brandPage;
-  const ogImageAbs = `${SITE_ORIGIN}/${landing.ogImage.replace(/^\/+/, "")}`;
+  const ogImageAbs = `${SITE_ORIGIN}/${(landing.shareOgImage || landing.ogImage).replace(/^\/+/, "")}`;
+  const guideHeading = landing.guideHeading || "Uygulama Rehberi ve m² Hesabı";
   const brandLogoRel = landing.logo ? landing.logo.replace(/^\/+/, "") : "";
   const logoW = landing.logoWidth || 1120;
   const logoH = landing.logoHeight || 249;
@@ -2976,6 +3169,11 @@ ${groupsHtml}
 <meta property="og:description" content="${escapeHtml(landing.guideSeoDescription || landing.seoDescription)}" />
 <meta property="og:url" content="${escapeHtml(canonicalUrl)}" />
 <meta property="og:image" content="${escapeHtml(ogImageAbs)}" />
+<meta property="og:image:secure_url" content="${escapeHtml(ogImageAbs)}" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="${escapeHtml(`Pervan Yapı | ${catalog.brand} ${guideHeading}`)}" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
@@ -3014,7 +3212,7 @@ ${renderHeader(catalog)}
    </nav>
    <div class="gd-context-row">
     <div class="gd-context-left">
-${brandLogoRel ? `     <a href="${escapeHtml(catalog.brandPage)}" class="gd-brand-link" aria-label="${escapeHtml(catalog.brandFull)} Vitrini"><img src="../${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="gd-brand-mini" width="${logoW}" height="${logoH}" decoding="async" /></a>\n     <span class="gd-context-sep" aria-hidden="true">/</span>\n     <h1 class="gd-context-h1"><span class="sr-only">${escapeHtml(catalog.brand)} </span>Uygulama Rehberi ve m² Hesabı</h1>` : `     <h1 class="gd-context-h1">${escapeHtml(catalog.brand)} Uygulama Rehberi ve m² Hesabı</h1>`}
+${brandLogoRel ? `     <a href="${escapeHtml(catalog.brandPage)}" class="gd-brand-link" aria-label="${escapeHtml(catalog.brandFull)} Vitrini"><img src="../${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="gd-brand-mini" width="${logoW}" height="${logoH}" decoding="async" /></a>\n     <span class="gd-context-sep" aria-hidden="true">/</span>\n     <h1 class="gd-context-h1"><span class="sr-only">${escapeHtml(catalog.brand)} </span>${escapeHtml(guideHeading)}</h1>` : `     <h1 class="gd-context-h1">${escapeHtml(catalog.brand)} ${escapeHtml(guideHeading)}</h1>`}
     </div>
     <a href="${escapeHtml(catalogPage)}" class="gd-context-catalog">Tüm ${catalog.products.length} Ürün Kataloğu &rarr;</a>
    </div>
@@ -3079,6 +3277,7 @@ function build() {
 
   const manifestEntries = {};
   const migratedBrandPages = new Set();
+  const allSeoCheckPages = [];
   const catalogPaths = [];
   const guidePaths = [];
   const seenManifestoTitles = new Map();
@@ -3316,7 +3515,29 @@ function build() {
         throw new Error(`[graph:${catalog.brand}] Dangling JSON-LD ${ref.rel} @id from ${ref.from} -> ${ref.target}`);
       }
     }
+    const isNonM2Brand = Boolean(catalog.landing && catalog.landing.showcase && catalog.landing.showcase.mosaic && catalog.landing.showcase.mosaic.physics === "cimentas");
+    for (const pg of brandPagesForGraph) {
+      allSeoCheckPages.push({
+        label: pg.label,
+        html: pg.html,
+        brand: catalog.brand,
+        forbidM2Heading: isNonM2Brand
+      });
+    }
   }
+
+  // Also include root store pages in canonical HardwareStore entity lock check
+  for (const rootFile of ["index.html", "balcova-showroom.html", "urla-lojistik-depo.html"]) {
+    const abs = path.join(ROOT_DIR, rootFile);
+    if (fs.existsSync(abs)) {
+      allSeoCheckPages.push({
+        label: `root:${rootFile}`,
+        html: fs.readFileSync(abs, "utf8"),
+        isRootEntityOnly: true
+      });
+    }
+  }
+  assertSeoStandards(allSeoCheckPages);
 
   const manifestPath = path.join(ROOT_DIR, "data", "pdp-manifest.json");
   fs.writeFileSync(
