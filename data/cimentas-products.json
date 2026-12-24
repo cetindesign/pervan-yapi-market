@@ -38,6 +38,7 @@
     "logoWidth": 1205,
     "logoHeight": 355,
     "catalogSearchPlaceholder": "Çimento sınıfı veya uygulama ara (örn: CEM I 42,5 R, 52,5 R, SR sülfat, İDEALCEM)",
+    "catalogIntro": "İzmir ve Yarımada şantiyeleri için stokladığımız 6 TS EN 197-1 Çimentaş çimentosu bu katalogda yer alır. Yapısal betonarme işlerinde erken dayanım için CEM I 42,5 R ve CEM I 52,5 R Portland serileri, zemin şapı ile kaba sıvada işlenebilirlik için CEM II/B-M (L-W) 42,5 R ve CEM II/B-M (P-L) 32,5 N kompoze sınıfları, kıyı temelleri ve tuzlu yeraltı suyu temasında CEM IV/B (P) 32,5 R-SR sülfata dayanıklı puzolanik seri, pratik harç ve tamir uygulamalarında İDEALCEM seçilir. Tüm seriler Balçova ve Urla depolarımızda 50 kg ve 25 kg kraft torba olarak taze fabrika partileriyle stokludur.",
     "heroImage": "assets/dk-cimentas-hero-v2.jpg",
     "heroImageMobile": "assets/dk-cimentas-hero-mobile-v2.jpg",
     "heroImageAlt": "Gün ışığında brüt beton kolonlar, kalıp dokulu yapı duvarları ve zeytin ağaçlı çağdaş Ege avlusu",

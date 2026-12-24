@@ -3,7 +3,7 @@
   <!-- 00. Ana Sayfa -->
   <url>
     <loc>https://pervanyapi.com/</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -11,7 +11,7 @@
   <!-- 01. Yetkili Bayilikler ve Marka Dunyalari -->
   <url>
     <loc>https://pervanyapi.com/yetkili-bayilikler</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>

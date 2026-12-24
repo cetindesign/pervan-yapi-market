@@ -915,6 +915,19 @@ body.rf-brand-page .bl-sheet-backdrop {
   text-underline-offset: 3px;
 }
 
+.bl-crumb--landing {
+  margin: 0 0 22px 0;
+  font-size: 12.5px;
+}
+
+.bl-cat-intro {
+  margin: 12px 0 0 0;
+  max-width: 740px;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--dk-ink-muted, #4B5D73);
+}
+
 .bl-cat-hero-row {
   display: flex;
   flex-direction: column;

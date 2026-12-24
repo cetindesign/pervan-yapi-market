@@ -440,16 +440,82 @@ function assertSeoStandards(allPages) {
   for (const pg of allPages) {
     const { label, html, brand, isRootEntityOnly, forbidM2Heading } = pg;
 
-    // 1. Canonical HardwareStore entity lock across all JSON-LD blocks
+    // 1. Canonical HardwareStore entity lock + legacy phone ban across all JSON-LD blocks
     const ldBlocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+    const foundStoreIds = new Set();
+    let hasBreadcrumbLd = false;
+    let hasOpeningHoursLd = false;
     for (const m of ldBlocks) {
+      if (/2784340/.test(m[1])) {
+        errors.push(`[seo:phone:${label}] Legacy landline 2784340 found in JSON-LD`);
+      }
+      if (m[1].includes('"BreadcrumbList"')) hasBreadcrumbLd = true;
+      if (m[1].includes('"openingHoursSpecification"')) hasOpeningHoursLd = true;
+      if (m[1].includes(CANONICAL_STORES.balcova.id)) foundStoreIds.add(CANONICAL_STORES.balcova.id);
+      if (m[1].includes(CANONICAL_STORES.urla.id)) foundStoreIds.add(CANONICAL_STORES.urla.id);
       try {
         checkJsonLdStoreNodes(JSON.parse(m[1]), label);
       } catch (e) {
         errors.push(`[seo:jsonld:${label}] Invalid JSON-LD block: ${e.message}`);
       }
     }
+
+    // 1b. Unused image preload gate across all audited pages (generated + root)
+    const headPart = html.split("</head>")[0] || "";
+    const bodyPart = html.split("</head>")[1] || "";
+    for (const pm of headPart.matchAll(/<link\b[^>]*rel="preload"[^>]*>/gi)) {
+      if (!/\bas="image"/i.test(pm[0])) continue;
+      const hm = pm[0].match(/\bhref="([^"]+)"/i);
+      if (!hm) continue;
+      const assetPath = hm[1].split("?")[0];
+      if (!bodyPart.includes(assetPath)) {
+        errors.push(`[seo:preload:${label}] Unused image preload not referenced in body: ${assetPath}`);
+      }
+    }
+
+    // 1c. Forbidden Çimbeton dealer-claim leak ban across all audited pages (allows explicit negative FAQ disclaimer only)
+    for (const cm of html.matchAll(/çimbeton/giu)) {
+      const ctx = html.slice(Math.max(0, cm.index - 80), cm.index + 120);
+      if (!/(verilmemektedir|satıyor musunuz|hizmeti yoktur|satılmamaktadır)/iu.test(ctx)) {
+        errors.push(`[seo:copy:${label}] Forbidden "Çimbeton" claim found: "${ctx.replace(/\s+/g, " ").trim().slice(0, 90)}"`);
+      }
+    }
+
+    // 1d. Hub-specific invariants on yetkili-bayilikler.html
+    if (label === "root:yetkili-bayilikler.html") {
+      if (!foundStoreIds.has(CANONICAL_STORES.balcova.id) || !foundStoreIds.has(CANONICAL_STORES.urla.id)) {
+        errors.push(`[seo:hub:${label}] JSON-LD must include both #store-balcova and #depo-urla`);
+      }
+      if (!hasOpeningHoursLd) {
+        errors.push(`[seo:hub:${label}] JSON-LD missing openingHoursSpecification`);
+      }
+      if (!hasBreadcrumbLd) {
+        errors.push(`[seo:hub:${label}] JSON-LD missing BreadcrumbList`);
+      }
+      const mainHub = (html.match(/<main\b[\s\S]*?<\/main>/i) || [""])[0];
+      const firstHubImg = (mainHub.match(/<img\b[^>]*>/i) || [""])[0];
+      if (firstHubImg && /\bloading="lazy"/i.test(firstHubImg)) {
+        errors.push(`[seo:lcp:${label}] First <main> image must not have loading="lazy"`);
+      }
+      const hubImgs = [...html.matchAll(/<img\b[^>]*>/gi)].map((x) => x[0]);
+      const hubMissingWH = hubImgs.filter((t) => !/\bwidth="/i.test(t) || !/\bheight="/i.test(t)).length;
+      if (hubMissingWH > 0) {
+        errors.push(`[seo:cls:${label}] ${hubMissingWH} <img> tag(s) missing width/height`);
+      }
+      if (/<p\s+class="brand-title">/i.test(mainHub)) {
+        errors.push(`[seo:heading:${label}] Brand titles must use <h2>, found <p class="brand-title">`);
+      }
+    }
     if (isRootEntityOnly) continue;
+
+    // 1e. Landing BreadcrumbList <-> visible <main> link parity
+    if (label.startsWith("landing:")) {
+      const mainPart = (html.match(/<main\b[\s\S]*?<\/main>/i) || [""])[0];
+      const ldAll = ldBlocks.map((m) => m[1]).join("\n");
+      if (ldAll.includes(`${SITE_ORIGIN}/yetkili-bayilikler`) && !/<a\b[^>]*href="\/yetkili-bayilikler"/i.test(mainPart)) {
+        errors.push(`[seo:crumb:${label}] BreadcrumbList references /yetkili-bayilikler without visible link in <main>`);
+      }
+    }
 
     // 2. Title <= 65 chars (decoded) & İzmir presence; meta description <= 160 chars (decoded)
     const tm = html.match(/<title>([\s\S]*?)<\/title>/i);
@@ -2454,7 +2520,7 @@ ${heroImgMobileRel
   ? `<link rel="preload" as="image" href="${escapeHtml(heroImgMobileRel)}" media="(max-width: 767px)" fetchpriority="high" />\n<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" media="(min-width: 768px)" fetchpriority="high" />`
   : `<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" fetchpriority="high" />`}
 ${heroLogoRel ? `<link rel="preload" as="image" href="${escapeHtml(heroLogoRel)}" fetchpriority="high" />\n` : ""}<link rel="stylesheet" href="css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.42.0" />
+<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.43.0" />
 
 <script type="application/ld+json">
 ${buildLandingJsonLd(catalog, featuredProducts)}
@@ -2483,6 +2549,15 @@ ${heroMarkHtml}
  <section class="dk-manifesto dk-reveal" id="manifesto" aria-label="${escapeHtml(sc.manifestoEyebrow)}">
   <div class="dk-wrap">
    <div class="dk-manifesto-inner">
+    <nav aria-label="Sayfa Yolu">
+     <ol class="bl-crumb bl-crumb--landing">
+      <li><a href="/">Ana Sayfa</a></li>
+      <li aria-hidden="true">/</li>
+      <li><a href="/yetkili-bayilikler">Yetkili Bayilikler</a></li>
+      <li aria-hidden="true">/</li>
+      <li aria-current="page">${escapeHtml(catalog.brand)}</li>
+     </ol>
+    </nav>
 ${manifestoMarkHtml}
     <h2 class="dk-manifesto-title">${escapeHtml(sc.manifestoTitle)}</h2>
 ${manifestoParagraphsHtml}
@@ -2765,7 +2840,7 @@ function renderBrandCatalogHtml(catalog) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.42.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.43.0" />
 
 <script type="application/ld+json">
 ${buildCatalogJsonLd(catalog)}
@@ -2791,10 +2866,10 @@ ${renderHeader(catalog)}
    <div class="bl-cat-hero-row">
     <div>
 ${brandLogoRel ? `     <div class="bl-cat-brand"><a href="${escapeHtml(catalog.brandPage)}" class="bl-cat-brand-link" aria-label="${escapeHtml(catalog.brandFull)} Vitrini"><img src="../${escapeHtml(brandLogoRel)}" alt="${escapeHtml(catalog.brand)}" class="bl-cat-logo" width="${logoW}" height="${logoH}" decoding="async" /></a></div>\n     <h1 class="bl-cat-h1"><span class="sr-only">${escapeHtml(catalog.brand)} </span>Ürün Kataloğu</h1>` : `     <h1 class="bl-cat-h1">${escapeHtml(catalog.brand)} Ürün Kataloğu</h1>`}
-     <p class="bl-chapter-sub" id="blCatalogCount">${catalog.products.length} ürün, Balçova ve Urla stoklarında</p>
+     <p class="bl-chapter-sub" id="blCatalogCount">${catalog.products.length} ürün, Balçova ve Urla stoklarında</p>${landing.catalogIntro ? `\n     <p class="bl-cat-intro">${escapeHtml(landing.catalogIntro)}</p>` : ""}
     </div>
     <div class="bl-cat-hero-actions">
-     <a href="${escapeHtml(catalog.guidePage || `${catalog.brandPage}#sistem-secici`)}" class="bl-chapter-action">${catalog.guidePage ? "Uygulama rehberi ve m² hesabı &rarr;" : "Uygulama rehberine dön"}</a>
+     <a href="${escapeHtml(catalog.guidePage || `${catalog.brandPage}#sistem-secici`)}" class="bl-chapter-action">${catalog.guidePage ? `${escapeHtml(landing.guideHeading || "Uygulama rehberi ve m² hesabı")} &rarr;` : "Uygulama rehberine dön"}</a>
     </div>
    </div>
   </div>
@@ -2841,7 +2916,7 @@ ${allCardsHtml}
     <p class="bl-chapter-sub">${escapeHtml(catalogSystemsSummary.charAt(0).toLocaleUpperCase("tr-TR") + catalogSystemsSummary.slice(1))} reçeteleri için uygulama rehberini inceleyin veya WhatsApp&#39;tan sorun.</p>
    </div>
    <div class="bl-cat-foot-actions">
-    <a href="${escapeHtml(catalog.guidePage || `${catalog.brandPage}#sistem-secici`)}" class="bl-btn bl-btn-outline">${catalog.guidePage ? "Uygulama Rehberi &amp; m² Hesabı" : "Uygulama Rehberi"}</a>
+    <a href="${escapeHtml(catalog.guidePage || `${catalog.brandPage}#sistem-secici`)}" class="bl-btn bl-btn-outline">${catalog.guidePage ? escapeHtml(landing.guideHeading || "Uygulama Rehberi & m² Hesabı") : "Uygulama Rehberi"}</a>
     <a href="${escapeHtml(waHref)}" class="bl-btn bl-btn-primary" target="_blank" rel="noopener">${waIcon}<span>WhatsApp Stok Sor</span></a>
     <a href="${escapeHtml(catalog.brandPage)}" class="bl-cat-hub-link">${escapeHtml(catalog.brandFull)} Vitrini</a>
    </div>
@@ -3190,7 +3265,7 @@ ${groupsHtml}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.42.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.43.0" />
 
 <script type="application/ld+json">
 ${buildGuideJsonLd(catalog, guideFaqs)}
@@ -3530,8 +3605,8 @@ function build() {
     }
   }
 
-  // Also include root store pages in canonical HardwareStore entity lock check
-  for (const rootFile of ["index.html", "balcova-showroom.html", "urla-lojistik-depo.html"]) {
+  // Also include root store & hub pages in canonical HardwareStore entity lock + SEO gates
+  for (const rootFile of ["index.html", "balcova-showroom.html", "urla-lojistik-depo.html", "yetkili-bayilikler.html"]) {
     const abs = path.join(ROOT_DIR, rootFile);
     if (fs.existsSync(abs)) {
       allSeoCheckPages.push({
