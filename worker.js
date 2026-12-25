@@ -16,7 +16,25 @@ const LEGACY_SLUG_ALIASES = {
   "bianca-profesyonel-tavan": "bianca-vals-mat",
   "bianca-rutubetkes-boya": "/katalog/bianca-stella",
   "bianca-stella-komple-donusum-seti": "/uygulama/bianca-stella",
-  "beyaz-portland-52-5": "/katalog/cimentas"
+  "beyaz-portland-52-5": "/katalog/cimentas",
+  "akrikor-anti-alkali-örtücü-astar": "akrikor-anti-alkali-ortucu-astar",
+  "akrikor-silikonlu-örtücü-astar": "akrikor-silikonlu-ortucu-astar",
+  "akrikor-su-kalkanı-elyaflı": "akrikor-su-kalkani-elyafli",
+  "akrikor-su-kalkanı": "akrikor-su-kalkani",
+  "cuprinol-ultra-vernikli-ahşap-bakım": "cuprinol-ultra-vernikli-ahsap-bakim",
+  "fit-extra-tavan-boyası": "fit-extra-tavan-boyasi",
+  "fit-örtücü-iç-cephe-astarı": "fit-ortucu-ic-cephe-astari",
+  "geçiş-astarı": "gecis-astari",
+  "hammerite-düz-metal-boyası": "hammerite-duz-metal-boyasi",
+  "hammerite-çekiçlenmiş-metal-boyası": "hammerite-cekiclenmis-metal-boyasi",
+  "izolasyon-astarı": "izolasyon-astari",
+  "luksima-silikonlu-özel-mat": "luksima-silikonlu-ozel-mat",
+  "macun-dış-cephe": "macun-dis-cephe",
+  "macun-iç-cephe": "macun-ic-cephe",
+  "pastel-yarı-mat": "pastel-yari-mat",
+  "saten-alçı-astarı": "saten-alci-astari",
+  "silikonlu-özel-mat": "silikonlu-ozel-mat",
+  "tavan-boyası": "tavan-boyasi"
 };
 
 const CANONICAL_LANDING_PATHS = new Set([
@@ -26,7 +44,8 @@ const CANONICAL_LANDING_PATHS = new Set([
   "/bianca-stella-boya",
   "/kalekim-yapi-kimyasallari",
   "/cimentas-cimento",
-  "/weber-yapi-kimyasallari"
+  "/weber-yapi-kimyasallari",
+  "/marshall-boya"
 ]);
 
 const LEGACY_PAGE_REDIRECTS = {
@@ -43,6 +62,23 @@ const LEGACY_PAGE_REDIRECTS = {
 
 function resolveAliasPath(aliasTarget) {
   return aliasTarget.startsWith("/") ? aliasTarget : `/urun/${aliasTarget}`;
+}
+
+function safeDecodePathname(pathname) {
+  try {
+    return decodeURIComponent(pathname);
+  } catch (_) {
+    return pathname;
+  }
+}
+
+function normalizeLegacySlug(raw) {
+  if (!raw) return "";
+  return String(raw)
+    .normalize("NFC")
+    .replace(/İ/g, "i")
+    .toLowerCase()
+    .replace(/\u0307/g, "");
 }
 
 export function getCanonicalRedirect(url, headers) {
@@ -63,24 +99,22 @@ export function getCanonicalRedirect(url, headers) {
     redirected = true;
   }
 
-  // 3. Active static PDP canonicalization (/urun/<slug>) & legacy duplicate-slug aliases
+  // 3. Active static PDP canonicalization (/urun/<slug>) & legacy duplicate/Unicode-slug aliases
   const pathname = target.pathname;
-  const pdpAliasMatch = pathname.match(/^\/urun\/([a-z0-9.-]+?)(?:\.html|\/)?$/);
-  const pdpHtmlMatch = pathname.match(/^\/urun\/([a-z0-9.-]+)\.html$/);
-  const pdpSlashMatch = pathname.match(/^\/urun\/([a-z0-9.-]+)\/$/);
+  const decodedPathname = safeDecodePathname(pathname);
+  const pdpAnyMatch = decodedPathname.match(/^\/urun\/([^/]+?)(?:\.html|\/)?$/);
+  const pdpNormSlug = pdpAnyMatch ? normalizeLegacySlug(pdpAnyMatch[1]) : null;
   const brandSubdirSlashMatch = pathname.match(/^\/(katalog|uygulama)\/([a-z0-9-]+)\/$/);
-  const itemParam = target.searchParams.get("item") || target.searchParams.get("product") || target.searchParams.get("id");
-  const itemAliasTarget = itemParam && LEGACY_SLUG_ALIASES[itemParam] ? LEGACY_SLUG_ALIASES[itemParam] : null;
-  const itemCanonical = itemAliasTarget && !itemAliasTarget.startsWith("/") ? itemAliasTarget : itemParam;
+  const itemParamRaw = target.searchParams.get("item") || target.searchParams.get("product") || target.searchParams.get("id");
+  const itemNorm = itemParamRaw ? normalizeLegacySlug(itemParamRaw) : null;
+  const itemAliasTarget = itemNorm && LEGACY_SLUG_ALIASES[itemNorm] ? LEGACY_SLUG_ALIASES[itemNorm] : null;
+  const itemCanonical = itemAliasTarget && !itemAliasTarget.startsWith("/") ? itemAliasTarget : itemNorm;
 
-  if (pdpAliasMatch && LEGACY_SLUG_ALIASES[pdpAliasMatch[1]]) {
-    target.pathname = resolveAliasPath(LEGACY_SLUG_ALIASES[pdpAliasMatch[1]]);
+  if (pdpNormSlug && LEGACY_SLUG_ALIASES[pdpNormSlug]) {
+    target.pathname = resolveAliasPath(LEGACY_SLUG_ALIASES[pdpNormSlug]);
     redirected = true;
-  } else if (pdpHtmlMatch && pdpSlugs.has(pdpHtmlMatch[1])) {
-    target.pathname = `/urun/${pdpHtmlMatch[1]}`;
-    redirected = true;
-  } else if (pdpSlashMatch && pdpSlugs.has(pdpSlashMatch[1])) {
-    target.pathname = `/urun/${pdpSlashMatch[1]}`;
+  } else if (pdpNormSlug && pdpSlugs.has(pdpNormSlug) && pathname !== `/urun/${pdpNormSlug}`) {
+    target.pathname = `/urun/${pdpNormSlug}`;
     redirected = true;
   } else if (brandSubdirSlashMatch) {
     target.pathname = `/${brandSubdirSlashMatch[1]}/${brandSubdirSlashMatch[2]}`;

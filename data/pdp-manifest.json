@@ -1,12 +1,13 @@
 {
-  "generatedCount": 373,
+  "generatedCount": 418,
   "catalogs": [
     "/katalog/isonem",
     "/katalog/filli-boya",
     "/katalog/bianca-stella",
     "/katalog/kalekim",
     "/katalog/cimentas",
-    "/katalog/weber"
+    "/katalog/weber",
+    "/katalog/marshall"
   ],
   "guides": [
     "/uygulama/isonem",
@@ -14,7 +15,8 @@
     "/uygulama/bianca-stella",
     "/uygulama/kalekim",
     "/uygulama/cimentas",
-    "/uygulama/weber"
+    "/uygulama/weber",
+    "/uygulama/marshall"
   ],
   "slugs": {
     "isonem-sb": {
@@ -3000,6 +3002,366 @@
       "guidePage": "/uygulama/weber",
       "canonical": "/urun/weberfloor-protect",
       "title": "Weberfloor Protect 2K Zemin Cilası | İzmir Pervan Yapı"
+    },
+    "sil-pak-plus": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/sil-pak-plus",
+      "title": "Marshall SİL-PAK Plus Silinebilir Boya | İzmir Pervan"
+    },
+    "sil-pak": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/sil-pak",
+      "title": "Marshall SİL-PAK Silinebilir İç Cephe Boyası | İzmir"
+    },
+    "luksima-silikonlu-ozel-mat": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/luksima-silikonlu-ozel-mat",
+      "title": "Marshall Luksima Silikonlu Özel Mat Boya | İzmir Pervan"
+    },
+    "maximum": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/maximum",
+      "title": "Marshall Maximum İç Cephe Boyası (15 L) | İzmir Pervan"
+    },
+    "maximum-mat": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/maximum-mat",
+      "title": "Marshall Maximum Mat İç Cephe Boyası | İzmir Pervan"
+    },
+    "antibakteriyel-hijyen": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/antibakteriyel-hijyen",
+      "title": "Marshall Antibakteriyel Hijyen Boya | İzmir Pervan"
+    },
+    "silikonlu-ipek-mat": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/silikonlu-ipek-mat",
+      "title": "Marshall Silikonlu İpek Mat Boya (15 L) | İzmir Pervan"
+    },
+    "silikonlu-ozel-mat": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/silikonlu-ozel-mat",
+      "title": "Marshall Silikonlu Özel Mat Boya | İzmir Pervan Yapı"
+    },
+    "silikonlu-mat": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/silikonlu-mat",
+      "title": "Marshall Silikonlu Mat İç Cephe Boyası | İzmir Pervan"
+    },
+    "plastik-mat": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/plastik-mat",
+      "title": "Marshall Plastik Mat İç Cephe Boyası | İzmir Pervan"
+    },
+    "pastel-yari-mat": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/pastel-yari-mat",
+      "title": "Marshall Pastel Yarı Mat Sentetik Boya | İzmir Pervan"
+    },
+    "fit-silikonlu-ipek-mat": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/fit-silikonlu-ipek-mat",
+      "title": "Marshall Fit Silikonlu İpek Mat (3,5 / 10 kg) | İzmir"
+    },
+    "fit-silikonlu": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/fit-silikonlu",
+      "title": "Marshall Fit Silikonlu İç Cephe Boyası (20 kg) | İzmir"
+    },
+    "fit-plastik": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/fit-plastik",
+      "title": "Marshall Fit Plastik İç Cephe Boyası (20 kg) | İzmir"
+    },
+    "tavan-boyasi": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/tavan-boyasi",
+      "title": "Marshall Tavan Boyası (3,5 / 10 / 17,5 kg) | İzmir"
+    },
+    "fit-extra-tavan-boyasi": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/fit-extra-tavan-boyasi",
+      "title": "Marshall Fit Extra Tavan Boyası (17,5 kg) | İzmir"
+    },
+    "akrikor-saf-akrilik": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/akrikor-saf-akrilik",
+      "title": "Marshall Akrikor Saf Akrilik Dış Cephe Boyası | İzmir"
+    },
+    "akrikor-silikonlu-akrilik": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/akrikor-silikonlu-akrilik",
+      "title": "Marshall Akrikor Silikonlu Akrilik Cephe Boyası | İzmir"
+    },
+    "akrikor-silikonlu-akrilik-grenli": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/akrikor-silikonlu-akrilik-grenli",
+      "title": "Marshall Akrikor Grenli Dış Cephe Kaplama 20 kg | İzmir"
+    },
+    "akrikor-su-kalkani": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/akrikor-su-kalkani",
+      "title": "Marshall Akrikor Su Kalkanı Dış Cephe (20 kg) | İzmir"
+    },
+    "akrikor-su-kalkani-elyafli": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/akrikor-su-kalkani-elyafli",
+      "title": "Marshall Akrikor Su Kalkanı Elyaflı (20 kg) | İzmir"
+    },
+    "protect-silikonlu-flat": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/protect-silikonlu-flat",
+      "title": "Marshall Protect Silikonlu Flat Cephe Boyası | İzmir"
+    },
+    "fit-silikonlu-flat": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/fit-silikonlu-flat",
+      "title": "Marshall Fit Silikonlu Flat Dış Cephe Boyası | İzmir"
+    },
+    "macun-dis-cephe": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/macun-dis-cephe",
+      "title": "Marshall Dış Cephe Macunu (4,5 / 25 kg) | İzmir Pervan"
+    },
+    "izolasyon-astari": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/izolasyon-astari",
+      "title": "Marshall İzolasyon Astarı (2,5 / 7,5 / 15 L) | İzmir"
+    },
+    "gecis-astari": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/gecis-astari",
+      "title": "Marshall Geçiş Astarı (2,5 / 7,5 / 15 L) | İzmir Pervan"
+    },
+    "saten-alci-astari": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/saten-alci-astari",
+      "title": "Marshall Saten Alçı Astarı (4 L / 15 L) | İzmir Pervan"
+    },
+    "konsantre-astar": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/konsantre-astar",
+      "title": "Marshall Konsantre Astar 1:7 (2,5 / 15 L) | İzmir"
+    },
+    "akrikor-anti-alkali-ortucu-astar": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/akrikor-anti-alkali-ortucu-astar",
+      "title": "Marshall Akrikor Anti Alkali Örtücü Astar | İzmir Pervan"
+    },
+    "akrikor-silikonlu-ortucu-astar": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/akrikor-silikonlu-ortucu-astar",
+      "title": "Marshall Akrikor Silikonlu Örtücü Astar | İzmir Pervan"
+    },
+    "akrikor-silikonlu-astar": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/akrikor-silikonlu-astar",
+      "title": "Marshall Akrikor Silikonlu Astar (4 / 12,5 L) | İzmir"
+    },
+    "fit-ortucu-ic-cephe-astari": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/fit-ortucu-ic-cephe-astari",
+      "title": "Marshall Fit Örtücü İç Cephe Astarı (20 kg) | İzmir"
+    },
+    "enamel-sentetik-astar": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/enamel-sentetik-astar",
+      "title": "Marshall Enamel Sentetik Astar (2,5 L / 20 kg) | İzmir"
+    },
+    "fit-sentetik-astar": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/fit-sentetik-astar",
+      "title": "Marshall Fit Sentetik Astar (1 / 3 / 18 kg) | İzmir"
+    },
+    "macun-ic-cephe": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/macun-ic-cephe",
+      "title": "Marshall İç Cephe Macunu (4,5 / 25 kg) | İzmir Pervan"
+    },
+    "hammerite-duz-metal-boyasi": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/hammerite-duz-metal-boyasi",
+      "title": "Marshall Hammerite Düz Metal Boyası | İzmir Pervan"
+    },
+    "hammerite-cekiclenmis-metal-boyasi": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/hammerite-cekiclenmis-metal-boyasi",
+      "title": "Marshall Hammerite Çekiçlenmiş Metal Boyası | İzmir"
+    },
+    "cuprinol-ultra-vernikli-ahsap-bakim": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/cuprinol-ultra-vernikli-ahsap-bakim",
+      "title": "Marshall Cuprinol Ultra Vernikli Ahşap Bakım | İzmir"
+    },
+    "marshall-ozel-cam-cila": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/marshall-ozel-cam-cila",
+      "title": "Marshall Özel Cam Cila Parlak (0,75 / 2,5 L) | İzmir"
+    },
+    "luxe-parlak": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/luxe-parlak",
+      "title": "Marshall Luxe Parlak Sentetik Boya (2,5 L) | İzmir"
+    },
+    "fit-parlak": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/fit-parlak",
+      "title": "Marshall Fit Parlak Sentetik Boya (2,5 / 15 L) | İzmir"
+    },
+    "enamel-antipas": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/enamel-antipas",
+      "title": "Marshall Enamel Antipas Metal Astarı (2,5 / 15 L) | İzmir"
+    },
+    "cw-krom-efektli-sprey": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/cw-krom-efektli-sprey",
+      "title": "Marshall CW Krom Efektli Sprey Boya 400 ml | İzmir"
+    },
+    "cw-vernik-sprey-parlak": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/cw-vernik-sprey-parlak",
+      "title": "Marshall CW Parlak Vernik Sprey 400 ml | İzmir Pervan"
+    },
+    "tiner-sentetik": {
+      "brand": "Marshall",
+      "brandPage": "/marshall-boya",
+      "catalogPage": "/katalog/marshall",
+      "guidePage": "/uygulama/marshall",
+      "canonical": "/urun/tiner-sentetik",
+      "title": "Marshall Tiner Sentetik (500 ml - 15 L) | İzmir Pervan"
     }
   }
 }

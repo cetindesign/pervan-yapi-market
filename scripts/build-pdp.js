@@ -36,7 +36,8 @@ const DATA_FILES = [
   "data/bianca-stella-products.json",
   "data/kalekim-products.json",
   "data/cimentas-products.json",
-  "data/weber-products.json"
+  "data/weber-products.json",
+  "data/marshall-products.json"
 ];
 
 function getSpecLabel(catalog, key, fallbackLabel) {
@@ -317,7 +318,7 @@ const EDITORIAL_FORBIDDEN_RULES = [
   ["em/en-dash", /[—–]/],
   ["broken mail-merge join", /yüzey[a-zçğıöşü]*\s+yüzey|üzeri[a-zçğıöşü]*\s+yüzey|verim\/sarfiyat değeriyle geliştirilmiştir|renk hazırlama desteği sunar\./iu],
   ["duplicate consecutive word", new RegExp(`${TR_B_START}(?!tekrar\\s+tekrar|zaman\\s+zaman|yavaş\\s+yavaş|ince\\s+ince)([a-zçğıöşü]{4,})\\s+\\1${TR_B_END}`, "iu")],
-  ["AI armor/shield cliché (kalkan/zırh)", new RegExp(`${TR_B_START}(?:kalkan|zırh)[a-zçğıöşü]*${TR_B_END}`, "iu")],
+  ["AI armor/shield cliché (kalkan/zırh)", new RegExp(`${TR_B_START}(?:(?<!Su\\s)kalkan|zırh)[a-zçğıöşü]*${TR_B_END}`, "iu")],
   ["AI hype cliché (sıfır risk/amiral/kusursuz/mükemmel/üstün/efsanevi)", new RegExp(`${TR_B_START}(?:sıfır\\s+risk[a-zçğıöşü]*|amiral|kusursuz|mükemmel|eşsiz|benzersiz|efsanevi|üstün|şıp\\s+diye)${TR_B_END}`, "iu")],
   ["internal audit jargon (doğrulanmış)", new RegExp(`${TR_B_START}doğrulanmış${TR_B_END}`, "iu")],
   ["AI studio/fear/clone template", new RegExp(`${TR_B_START}stüdyo[a-zçğıöşü]*${TR_B_END}|geri\\s+döner\\.|tek\\s+stoktan\\s+çıkar|tek\\s+sevkiyatta`, "iu")]
@@ -1597,7 +1598,7 @@ function renderBrandLandingHtml(catalog, productMap) {
     balcovaImgRel,
     urlaImgRel
   ];
-  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.physics !== "stella" && sc.mosaic.physics !== "kalekim" && sc.mosaic.physics !== "cimentas" && sc.mosaic.darkImage) {
+  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.physics !== "stella" && sc.mosaic.physics !== "kalekim" && sc.mosaic.physics !== "cimentas" && sc.mosaic.physics !== "weber" && sc.mosaic.physics !== "marshall" && sc.mosaic.darkImage) {
     requiredAssets.push(sc.mosaic.darkImage.replace(/^\/+/, ""));
   }
   if (sc.mosaic.physics === "renxmatik") {
@@ -1640,6 +1641,16 @@ function renderBrandLandingHtml(catalog, productMap) {
       "assets/dk-weber-sys-teras.jpg",
       "assets/dk-weber-sys-temel.jpg",
       "assets/dk-weber-sys-zemin.jpg"
+    );
+  }
+  if (sc.mosaic.physics === "marshall") {
+    requiredAssets.push(
+      "assets/dk-marshall-sys-silinebilir.jpg",
+      "assets/dk-marshall-sys-renk-gecis.jpg",
+      "assets/dk-marshall-sys-akrikor.jpg",
+      "assets/dk-marshall-sys-su-kalkani.jpg",
+      "assets/dk-marshall-sys-hammerite.jpg",
+      "assets/dk-marshall-sys-ahsap.jpg"
     );
   }
   if (sc.mosaic.colorDataFile) {
@@ -2001,7 +2012,9 @@ ${sheetPanelsHtml}
           ? ` id="cimentas-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-cm-guide="${escapeHtml(catalog.guidePage || "/uygulama/cimentas")}"`
           : (mosaicPhysics === "weber"
             ? ` id="weber-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-wb-guide="${escapeHtml(catalog.guidePage || "/uygulama/weber")}"`
-            : ""))));
+            : (mosaicPhysics === "marshall"
+              ? ` id="marshall-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-mr-guide="${escapeHtml(catalog.guidePage || "/uygulama/marshall")}"`
+              : "")))));
   const mosaicImgRel = sc.mosaic.darkImage ? sc.mosaic.darkImage.replace(/^\/+/, "") : "";
   const mosaicImgW = sc.mosaic.darkImageWidth || 896;
   const mosaicImgH = sc.mosaic.darkImageHeight || 1200;
@@ -2654,6 +2667,170 @@ ${wbTabsHtml}
     </div>
    </div>
    <script type="application/json" id="wbStudioData">${wbDataJson}</script>`;
+  } else if (mosaicPhysics === "marshall") {
+    const mrScenarios = [
+      {
+        id: "silinebilir",
+        tabLabel: "Silinebilir Salon",
+        badge: "SİL-PAK PLUS / 2 KAT",
+        product: "Saten Alçı Astarı + SİL-PAK Plus",
+        shortProduct: "SİL-PAK Plus",
+        note: "Çocuk odası, koridor ve mutfaklarda su ve yağ bazlı lekeleri iten, çizilmeye dirençli mat iç cephe sistemi",
+        primaryName: "SİL-PAK Plus",
+        primaryRate: 0.21,
+        primaryUnitQty: 15,
+        primaryUnitLabel: "kova (15 L)",
+        secondaryName: "Saten Alçı Astarı",
+        secondaryRate: 0.05,
+        secondaryUnitLabel: "L",
+        specLine: "2 kat ~0,21 L/m² (15 L kova ~70 m²) / + Saten Alçı Astarı (20-25 m²/L)",
+        scene: "assets/dk-marshall-sys-silinebilir.jpg",
+        sceneAlt: "Sabah ışığında ipeksi mat beyaz boyalı çağdaş Ege villası salon duvarları",
+        guideHash: "silinebilir-ic-cephe"
+      },
+      {
+        id: "renkgecis",
+        tabLabel: "Renk Dönüşüm",
+        badge: "GEÇİŞ ASTARI + LUKSİMA",
+        product: "Geçiş Astarı + Luksima Özel Mat",
+        shortProduct: "Geçiş Astarı + Luksima",
+        note: "Koyu duvardan açığa veya eski yağlı boyadan su bazlı kadifemsi özel mat dokuya geçiş reçetesi",
+        primaryName: "Luksima Özel Mat",
+        primaryRate: 0.19,
+        primaryUnitQty: 15,
+        primaryUnitLabel: "kova (15 L)",
+        secondaryName: "Geçiş Astarı",
+        secondaryRate: 0.08,
+        secondaryUnitLabel: "L",
+        specLine: "2 kat ~0,19 L/m² (15 L kova ~80 m²) / Tek kat Geçiş Astarı (24 saat)",
+        scene: "assets/dk-marshall-sys-renk-gecis.jpg",
+        sceneAlt: "Lacivert ve sıcak taş beyazı özel mat iç mekan duvar köşesi",
+        guideHash: "renk-donusum-gecis"
+      },
+      {
+        id: "akrikor",
+        tabLabel: "Sahil Dış Cephe",
+        badge: "AKRİKOR %100 SAF AKRİLİK",
+        product: "Anti Alkali Astar + Akrikor Saf Akrilik",
+        shortProduct: "Akrikor Saf Akrilik",
+        note: "Urla ve Çeşme kıyısında deniz tuzu serpintisine ve yoğun Ege güneşine dirençli %100 saf akrilik cephe",
+        primaryName: "Akrikor Saf Akrilik",
+        primaryRate: 0.16,
+        primaryUnitQty: 15,
+        primaryUnitLabel: "kova (15 L)",
+        secondaryName: "Anti Alkali Astar",
+        secondaryRate: 0.08,
+        secondaryUnitLabel: "L",
+        specLine: "2 kat ~0,16 L/m² (15 L kova ~90 m²) / + Akrikor Anti Alkali+Örtücü Astar",
+        scene: "assets/dk-marshall-sys-akrikor.jpg",
+        sceneAlt: "Çeşme kıyısında güneş ve deniz nemine dayanıklı mat beyaz boyalı çağdaş Ege villası",
+        guideHash: "sahil-dis-cephe-akrikor"
+      },
+      {
+        id: "sukalkani",
+        tabLabel: "Cephe Su Kalkanı",
+        badge: "ELASTİK SU YALITIMI / 20 KG",
+        product: "Akrikor Silikonlu Astar + Su Kalkanı",
+        shortProduct: "Akrikor Su Kalkanı",
+        note: "Lodos yağmuru alan güney-batı cephelerde kılcal sıva çatlaklarını kapatıp su geçişini kesen elastik sistem",
+        primaryName: "Akrikor Su Kalkanı",
+        primaryRate: 0.9,
+        primaryUnitQty: 20,
+        primaryUnitLabel: "kova (20 kg)",
+        secondaryName: "Akrikor Silikonlu Astar",
+        secondaryRate: 0.08,
+        secondaryUnitLabel: "L",
+        specLine: "2-3 kat ~0,9 kg/m² (20 kg kova ~22 m²) / Katlar arası 24 saat kuruma",
+        scene: "assets/dk-marshall-sys-su-kalkani.jpg",
+        sceneAlt: "Yağmur sonrası su itici elastik kaplamalı beyaz İzmir sahil konutu",
+        guideHash: "cephe-su-kalkani"
+      },
+      {
+        id: "metal",
+        tabLabel: "Metal & Ahşap",
+        badge: "HAMMERİTE / DİREKT PAS ÜSTÜNE",
+        product: "Hammerite Düz Metal / Cuprinol Ultra",
+        shortProduct: "Hammerite Metal",
+        note: "Paslı demir kapı ve ferforjelere ayrı antipas çekmeden direkt 2 kat uygulanan korozyon dirençli metal boyası",
+        primaryName: "Hammerite Düz Metal",
+        primaryRate: 0.2,
+        primaryUnitQty: 2.5,
+        primaryUnitLabel: "kutu (2,5 L)",
+        secondaryName: "Cuprinol Ultra (Ahşap)",
+        secondaryRate: 0.16,
+        secondaryUnitLabel: "L",
+        specLine: "Direct to Rust 2 kat ~5 m²/L (0,20 L/m²) / 250 ml, 750 ml, 2,5 L",
+        scene: "assets/dk-marshall-sys-hammerite.jpg",
+        sceneAlt: "Urla villasında antrasit pürüzsüz metal boyalı giriş kapısı ve bahçe korkuluğu",
+        guideHash: "pas-ustu-hammerite"
+      }
+    ];
+    const initMr = mrScenarios[0];
+    const initArea = 60;
+    const initUnits = Math.ceil((initArea * initMr.primaryRate) / initMr.primaryUnitQty);
+    const initSecQty = Math.max(1, Math.ceil(initArea * initMr.secondaryRate));
+    const initWaMsg = `Merhaba, ${initArea} m² ${initMr.tabLabel} uygulaması için ${initMr.primaryName} (tahmini ${initUnits} ${initMr.primaryUnitLabel}) ve ${initMr.secondaryName} (tahmini ${initSecQty} ${initMr.secondaryUnitLabel}) Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`;
+    const initWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(initWaMsg)}`;
+    const initGuideHref = `${catalog.guidePage || "/uygulama/marshall"}#${initMr.guideHash}`;
+    const mrScenesHtml = mrScenarios
+      .map((s, idx) => `    <img src="${escapeHtml(s.scene)}?v=1" alt="${idx === 0 ? escapeHtml(s.sceneAlt) : ""}" class="cm-scene${idx === 0 ? " is-visible" : ""}" data-mr-scene="${escapeHtml(s.id)}" width="1200" height="900" loading="lazy" decoding="async"${idx === 0 ? "" : ' aria-hidden="true"'} />`)
+      .join("\n");
+    const mrTabsHtml = mrScenarios
+      .map((s, idx) => `        <button type="button" class="rx-tab-btn${idx === 0 ? " is-active" : ""}" role="tab" aria-selected="${idx === 0 ? "true" : "false"}" data-mr-scen="${escapeHtml(s.id)}">${escapeHtml(s.tabLabel)}</button>`)
+      .join("\n");
+    const mrDataJson = JSON.stringify({ scenarios: mrScenarios }).replace(/<\/script>/gi, "<\\/script>");
+    mosaicDarkBodyHtml = `   <div class="rx-room cm-room" data-mr-room>
+${mrScenesHtml}
+    <div class="rx-room-bar">
+     <span class="rx-room-badge" data-mr-badge>${escapeHtml(initMr.badge)}</span>
+    </div>
+   </div>
+
+   <div class="rx-deck cm-deck">
+    <div class="rx-info-row">
+     <div class="rx-info-main">
+      <h2 class="rx-active-name" data-mr-name>${escapeHtml(initMr.product)}</h2>
+      <p class="rx-active-mood" data-mr-note>${escapeHtml(initMr.note)}</p>
+     </div>
+     <span class="rx-lrv-pill" data-mr-unit-pill title="Tahmini ana ürün ambalaj adedi">${initUnits} ${escapeHtml(initMr.primaryUnitLabel.toUpperCase())}</span>
+    </div>
+
+    <div class="rx-controls">
+     <div class="rx-tabs-bar">
+      <div class="rx-tabs" role="tablist" aria-label="Marshall boya uygulama senaryosu">
+${mrTabsHtml}
+      </div>
+     </div>
+
+     <div class="cm-spec-strip wb-spec-strip" data-mr-spec>
+      <span class="cm-spec-tag">Sistem Verisi:</span>
+      <span class="cm-spec-val">${escapeHtml(initMr.specLine)}</span>
+     </div>
+
+     <div class="kk-area-bar wb-area-bar">
+      <div class="kk-area-presets" role="group" aria-label="Tahmini uygulama alanı">
+       <span class="kk-area-label">Alan</span>
+       <button type="button" class="kk-area-btn" data-mr-area="25" aria-pressed="false">25 m²</button>
+       <button type="button" class="kk-area-btn is-active" data-mr-area="60" aria-pressed="true">60 m²</button>
+       <button type="button" class="kk-area-btn" data-mr-area="120" aria-pressed="false">120 m²</button>
+      </div>
+      <div class="kk-area-summary" data-mr-summary>
+       <span><strong>${initUnits}</strong> ${escapeHtml(initMr.primaryUnitLabel)} ${escapeHtml(initMr.primaryName)}</span>
+       <span class="kk-summary-sep" aria-hidden="true">/</span>
+       <span><strong>${initSecQty} ${escapeHtml(initMr.secondaryUnitLabel)}</strong> ${escapeHtml(initMr.secondaryName)}</span>
+      </div>
+     </div>
+    </div>
+
+    <div class="rx-foot">
+     <div class="rx-action-row">
+      <a href="${escapeHtml(initGuideHref)}" class="rx-pin-btn kk-guide-btn" data-mr-guide-link>m² Reçetesini Aç &rarr;</a>
+      <a href="${escapeHtml(initWaHref)}" class="rx-wa-btn" data-mr-wa target="_blank" rel="noopener">${waIcon}<span data-mr-wa-label>${escapeHtml(initMr.shortProduct)} (${initUnits} ${escapeHtml(initMr.primaryUnitLabel.split(" ")[0])}) stok sor &rarr;</span></a>
+     </div>
+     <p class="rx-foot-meta">Sarfiyat değerleri Marshall teknik veri ortalamalarıdır. 45 Marshall ürününü Balçova ve Urla şubelerimizden tedarik edebilirsiniz.</p>
+    </div>
+   </div>
+   <script type="application/json" id="mrStudioData">${mrDataJson}</script>`;
   } else {
     mosaicDarkBodyHtml = `   <h2 class="dk-mosaic-dark-title">${escapeHtml(sc.mosaic.darkTitle)}</h2>
    <div class="dk-mosaic-dark-media">
@@ -2701,7 +2878,7 @@ ${heroImgMobileRel
   ? `<link rel="preload" as="image" href="${escapeHtml(heroImgMobileRel)}" media="(max-width: 767px)" fetchpriority="high" />\n<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" media="(min-width: 768px)" fetchpriority="high" />`
   : `<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" fetchpriority="high" />`}
 ${heroLogoRel ? `<link rel="preload" as="image" href="${escapeHtml(heroLogoRel)}" fetchpriority="high" />\n` : ""}<link rel="stylesheet" href="css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.44.0" />
+<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.45.0" />
 
 <script type="application/ld+json">
 ${buildLandingJsonLd(catalog, featuredProducts)}
@@ -2920,7 +3097,7 @@ ${sheetDrawerHtml}
 ${renderFooter(catalog)}
 
 <script src="js/pervan.js?v=37.3.0" defer></script>
-<script src="js/pervan-brand-landing.js?v=20.10.0" defer></script>
+<script src="js/pervan-brand-landing.js?v=20.11.0" defer></script>
 </body>
 </html>
 `;
@@ -3021,7 +3198,7 @@ function renderBrandCatalogHtml(catalog) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.44.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.45.0" />
 
 <script type="application/ld+json">
 ${buildCatalogJsonLd(catalog)}
@@ -3109,7 +3286,7 @@ ${allCardsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.10.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.11.0" defer></script>
 </body>
 </html>
 `;
@@ -3446,7 +3623,7 @@ ${groupsHtml}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.44.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.45.0" />
 
 <script type="application/ld+json">
 ${buildGuideJsonLd(catalog, guideFaqs)}
@@ -3525,7 +3702,7 @@ ${guideFaqsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.10.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.11.0" defer></script>
 </body>
 </html>
 `;

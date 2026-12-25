@@ -1,0 +1,2586 @@
+{
+  "brand": "Marshall",
+  "brandFull": "Marshall Boya (AkzoNobel)",
+  "brandPage": "/marshall-boya",
+  "catalogPage": "/katalog/marshall",
+  "guidePage": "/uygulama/marshall",
+  "brandAnchor": "#marshallInterior",
+  "productImageVersion": "1",
+  "whatsappNumber": "905323844497",
+  "balcovaPhone": "+905323844497",
+  "balcovaPhoneDisplay": "0532 384 44 97",
+  "urlaPhone": "+905323318763",
+  "urlaPhoneDisplay": "0532 331 87 63",
+  "specsLabels": {
+    "structure": "Yapı / Formül",
+    "packaging": "Ambalaj",
+    "consumption": "Verim / Sarfiyat",
+    "coverage": "Kaplama Alanı",
+    "color": "Renk / Bitiş",
+    "curing": "Kuruma Süresi",
+    "standard": "Standart / Seri",
+    "logistics": "Stok ve Teslimat"
+  },
+  "landing": {
+    "outputFile": "marshall-boya.html",
+    "catalogOutputFile": "katalog/marshall.html",
+    "guideOutputFile": "uygulama/marshall.html",
+    "seoTitle": "Marshall Boya İzmir Yetkili Bayisi | Pervan Yapı",
+    "seoDescription": "İzmir Marshall Boya yetkili bayisi Pervan Yapı. SİL-PAK Plus, Luksima, Akrikor dış cephe, Hammerite metal ve Cuprinol ahşap boyaları Balçova ve Urla'da.",
+    "catalogSeoTitle": "Marshall Boya Kataloğu (45 Ürün) | Pervan İzmir",
+    "catalogSeoDescription": "Marshall SİL-PAK Plus, Luksima, Maximum, Akrikor dış cephe ve Su Kalkanı, astarlar, Hammerite ve Cuprinol Balçova ile Urla mağazalarında stokta.",
+    "guideSeoTitle": "Marshall Boya Uygulama Rehberi ve m² Hesabı | İzmir",
+    "guideSeoDescription": "Silinebilir iç cephe, renk geçişi, sahil dış cephe Akrikor, cephe su yalıtımı, pas üstü Hammerite ve ahşap için Marshall katman reçeteleri ve m² hesabı.",
+    "ogImage": "assets/dk-marshall-hero-v1.jpg",
+    "shareOgImage": "assets/og-marshall-v1.jpg",
+    "logo": "assets/marshall-logo-color.png",
+    "logoLight": "assets/marshall-logo-light.png",
+    "logoWidth": 1100,
+    "logoHeight": 221,
+    "catalogSearchPlaceholder": "Ürün, yüzey veya seri ara (örn: SİL-PAK, Akrikor, Hammerite, Luksima, astar)",
+    "catalogIntro": "İzmir, Balçova ve Urla şubelerimizde stokladığımız 45 resmi AkzoNobel Marshall, Hammerite ve Cuprinol ürünü bu katalogda toplanır. İç cephede SİL-PAK Plus, SİL-PAK, Luksima, Maximum, Antibakteriyel Hijyen, Silikonlu ve Fit serileri; Ege sahil iklimine yönelik dış cephede %100 saf akrilik Akrikor, silikonlu, grenli, Protect ve elastik Su Kalkanı sistemleri; zemin hazırlığında Saten Alçı, Geçiş, İzolasyon, Anti Alkali astarlar ve hazır macunlar; metal ve ahşapta direkt pas üstü Hammerite, Cuprinol ve Özel Cam Cila stoktan teslim edilir.",
+    "heroImage": "assets/dk-marshall-hero-v1.jpg",
+    "heroImageMobile": "assets/dk-marshall-hero-mobile-v1.jpg",
+    "heroImageAlt": "Urla kıyısında alacakaranlıkta ipeksi mat beyaz sıvalı çağdaş Ege villası, antrasit doğramalar ve traverten avlu",
+    "metaLabel": "Marshall (AkzoNobel) Yetkili Bayi, İzmir",
+    "h1": "Marshall İç ve Dış Cephe Boyaları, Akrikor ve Hammerite Sistemleri",
+    "lead": "Balçova ve Urla depolarımızdan perakende ve proje bazlı stok teslimi; İzmir, Urla ve Çeşme şantiyelerine aynı gün sevkiyat.",
+    "whatsappText": "Merhaba, Marshall boya, Akrikor dış cephe veya Hammerite ürünleri hakkında Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.",
+    "statementTitle": "İç cepheden sahil cephesine ve pas üstü metale tam boya sistemi.",
+    "statementBody": "SİL-PAK Plus ve Luksima iç mekan serileri, %100 saf akrilik Akrikor dış cephe boyaları, elastik Su Kalkanı, geçiş ve izolasyon astarları ile Hammerite metal ve Cuprinol ahşap ürünleri Balçova ve Urla stoklarımızdadır.",
+    "statementStats": [
+      {
+        "value": "45 Ürün",
+        "label": "4 grupta resmi AkzoNobel Marshall stoğu"
+      },
+      {
+        "value": "İç / Dış / Metal",
+        "label": "SİL-PAK, Akrikor, Hammerite ve Cuprinol"
+      },
+      {
+        "value": "Balçova & Urla",
+        "label": "Perakende kovadan proje sevkiyatına teslim"
+      }
+    ],
+    "featuredTitle": "Öne Çıkan Marshall Ürünleri",
+    "featuredSub": "İzmir konut yenilemelerinde ve kıyı projelerinde en sık seçilen 6 Marshall sistem ürünü.",
+    "featuredProductIds": [
+      "sil-pak-plus",
+      "luksima-silikonlu-ozel-mat",
+      "akrikor-saf-akrilik",
+      "akrikor-su-kalkani",
+      "hammerite-duz-metal-boyasi",
+      "cuprinol-ultra-vernikli-ahsap-bakim"
+    ],
+    "catalogCtaTitle": "Marshall'ın 45 ürününü katalogda inceleyin",
+    "catalogCtaSub": "İç cephe ve tavan boyaları, Akrikor dış cephe ve Su Kalkanı, astar ve macunlar, Hammerite metal ve Cuprinol ahşap ürünleri.",
+    "showcase": {
+      "theme": {
+        "mosaicDarkBg": "#0F2547",
+        "tileLight": "#F6F5F2",
+        "tileLightInk": "#0F2547",
+        "tileAccent": "#FDECEF",
+        "tileAccentInk": "#0F2547",
+        "tileDeep": "#162E54",
+        "tileDeepInk": "#FFFFFF",
+        "processBg": "#F6F5F2",
+        "processBarMid": "#C8102E",
+        "processInk": "#0F2547",
+        "surfaceTint": "#F5F7FA",
+        "primary": "#0F2547",
+        "primaryHover": "#1A3764",
+        "accent": "#C8102E",
+        "ink": "#0F2547",
+        "inkMuted": "#4C586B",
+        "deepBg": "#0F2547",
+        "scrimRgb": "15, 37, 71"
+      },
+      "heroTone": "dark",
+      "floatCtaLabel": "Fiyat & Stok Sor",
+      "heroWordmark": "MARSHALL",
+      "heroTagline": "AKZONOBEL BOYA SİSTEMLERİ / İZMİR YETKİLİ BAYİ",
+      "manifestoEyebrow": "MARSHALL NEDİR?",
+      "manifestoTitle": "ASTARDAN SON KATA AKZONOBEL BOYA SİSTEMİ",
+      "manifestoParagraphs": [
+        "İç mekanda silinince parlayan duvarlar, yeni alçıda emicilik farkıyla dalgalanan boya veya Çeşme güneşinde erken tebeşirlenen dış cephe çoğu zaman yanlış astar ve boya eşleşmesinden çıkar. Tek kova seçimi yerine yüzeyin kimyasına uygun sistem kurmak gerekir.",
+        "Balçova showroom ve Urla depomuzda SİL-PAK Plus, Luksima ve Maximum iç cephe boyalarını, %100 saf akrilik Akrikor ile elastik Su Kalkanı cephe sistemlerini, Saten Alçı, Geçiş ve Anti Alkali astarları, direkt pas üstü Hammerite ve Cuprinol ahşap koruyucuları bir arada stokluyoruz."
+      ],
+      "mosaic": {
+        "darkTitle": "Marshall yüzey ve m² litre hesabı seçici",
+        "darkImageAlt": "Marshall iç cephe, dış cephe, su yalıtımı, metal ve ahşap için canlı litre ve astar seçici",
+        "physics": "marshall",
+        "tiles": [
+          {
+            "tone": "light",
+            "title": "SİL-PAK Plus ve Luksima iç cephe",
+            "body": "Su ve yağ bazlı lekeleri iten SİL-PAK Plus ile parlama yapmayan kadifemsi Luksima Özel Mat, Saten Alçı ve Geçiş Astarı desteğiyle uzun yıllar temiz duvar verir."
+          },
+          {
+            "tone": "ice",
+            "title": "Akrikor Saf Akrilik ve Su Kalkanı",
+            "body": "Ege sahilinin UV güneşine ve deniz tuzu nemine karşı %100 saf akrilik Akrikor ile lodos yağışlarına direnen elastik Su Kalkanı cepheleri korur."
+          },
+          {
+            "tone": "slate",
+            "title": "Hammerite metal ve Cuprinol ahşap",
+            "body": "Ayrı antipas gerektirmeden direkt pas üstüne sürülen Hammerite metal boyaları ile pergola ve panjurlar için UV filtreli Cuprinol tek adreste stokludur."
+          }
+        ]
+      },
+      "splits": [
+        {
+          "title": "İç Cephe, Tavan ve Astar Sistemleri",
+          "formula": "SİL-PAK Plus, Luksima Özel Mat, Maximum, Saten Alçı ve Geçiş Astarı",
+          "ctaLabel": "İç Cephe & Astar",
+          "href": "/katalog/marshall#marshallInterior",
+          "image": "assets/dk-marshall-sys-silinebilir.jpg",
+          "imageAlt": "Sabah ışığında ipeksi mat beyaz boyalı çağdaş Ege villası salon duvarları"
+        },
+        {
+          "title": "Akrikor Sahil Dış Cephe & Su Kalkanı",
+          "formula": "Akrikor Saf Akrilik, Silikonlu+Akrilik, Grenli ve Elastik Su Kalkanı",
+          "ctaLabel": "Dış Cephe Sistemleri",
+          "href": "/katalog/marshall#marshallExterior",
+          "image": "assets/dk-marshall-sys-akrikor.jpg",
+          "imageAlt": "Çeşme kıyısında güneş ve deniz nemine dayanıklı mat beyaz boyalı çağdaş Ege villası"
+        }
+      ],
+      "whyEyebrow": "NEDEN MARSHALL?",
+      "whyLabels": {
+        "advantages": "HANGİ BOYA SORUNLARINI ÇÖZER?",
+        "options": "ÜRÜN GRUPLARI",
+        "surfaceGuide": "DOĞRU MARSHALL SİSTEMİ NASIL SEÇİLİR?"
+      },
+      "whyAdvantages": [
+        {
+          "title": "Leke Silinirken Mat Dokuyu ve Rengi Korur",
+          "desc": "SİL-PAK Plus ve Luksima Özel Mat, mutfak, çocuk odası ve koridorlarda nemli bezle silindiğinde parlayan lekeler ve renk solması bırakmadan temizlenir."
+        },
+        {
+          "title": "Kıyı Güneşinde ve Lodos Yağmurunda Cepheyi Tutar",
+          "desc": "Akrikor Saf Akrilik %100 akrilik bağlayıcısıyla UV solmasını ve tuz kusmasını sınırlar; Akrikor Su Kalkanı kılcal çatlaklı lodos cephelerinde su geçişini keser."
+        },
+        {
+          "title": "Yağlı Boya, İs Lekesi ve Yeni Alçıyı Tek Astarla Çözer",
+          "desc": "Geçiş Astarı solventten su bazlıya geçişte, İzolasyon Astarı is ve su lekelerinde, Saten Alçı Astarı ise yeni alçıda boya kabarmasını ve dalgalanmayı engeller."
+        },
+        {
+          "title": "Paslı Demirde ve Güneş Gören Ahşapta Uzun Bakım Aralığı",
+          "desc": "Hammerite gevşek pası alınmış demir kapı ve korkuluklara direkt uygulanır; Cuprinol Ultra ahşap pergola ve panjurları UV ışınlarına karşı esnek filmle korur."
+        }
+      ],
+      "whySurfaceGuide": [
+        {
+          "title": "SİL-PAK Plus, Luksima ve Maximum Arasındaki Seçim",
+          "desc": "En yüksek leke iticilik ve çizilme direnci için SİL-PAK Plus; parlama yapmayan kadifemsi özel mat doku için Luksima; geniş metrajda litre başına maksimum alan için Maximum serisi seçilir."
+        },
+        {
+          "title": "Yeni Sıva ile Eski Boyalı Dış Cephede Astar Ayrımı",
+          "desc": "Yeni çimento sıvalı sahil cephelerinde tuz kusmasına karşı Akrikor Anti Alkali+Örtücü Astar; eski boyalı ve renk değiştiren cephelerde Akrikor Silikonlu+Örtücü Astar tercih edilir."
+        },
+        {
+          "title": "Yağlı Boyadan Su Bazlıya Geçişte Köprü Astarı",
+          "desc": "Eski Pastel veya sentetik yağlı boyalı duvarların üzerine doğrudan su bazlı boya sürüldüğünde soyulma olur; önce tek kat Marshall Geçiş Astarı uygulanıp 24 saat beklenmelidir."
+        },
+        {
+          "title": "Demir Yüzeyde Hammerite ile Enamel Antipas Farkı",
+          "desc": "Paslanmış ferforje ve bahçe kapılarında ayrı antipas çekmeden hızlı restorasyon için Hammerite; yeni kaynaklanmış çıplak çelik profillerde klasik sistem için Enamel Antipas + Luxe Parlak seçilir."
+        }
+      ],
+      "appsEyebrow": "UYGULAMALAR",
+      "appsTitle": "Her yüzey için hazır Marshall reçeteleri.",
+      "releasesEyebrow": "ÖNE ÇIKANLAR",
+      "releasesTitle": "En çok kullanılan 6 Marshall sistem ürünü",
+      "releases": [
+        {
+          "productId": "sil-pak-plus",
+          "tabRole": "Leke İtici Mat",
+          "tabLabel": "SİL-PAK Plus",
+          "tdsSpec": "8 - 12 m²/L / 2,5 - 15 L",
+          "sceneImage": "assets/dk-marshall-sys-silinebilir.jpg",
+          "sceneAlt": "Sabah ışığında ipeksi mat beyaz boyalı çağdaş Ege villası salon duvarları",
+          "sceneCaption": "Su ve yağ bazlı lekeleri iten, çizilmeye dirençli tam silinebilir mat iç cephe boyası."
+        },
+        {
+          "productId": "luksima-silikonlu-ozel-mat",
+          "tabRole": "Özel Mat",
+          "tabLabel": "Luksima",
+          "tdsSpec": "8 - 14 m²/L / 1 - 15 L",
+          "sceneImage": "assets/dk-marshall-sys-renk-gecis.jpg",
+          "sceneAlt": "Lacivert ve sıcak taş beyazı özel mat iç mekan duvar köşesi",
+          "sceneCaption": "Parlama ve rulo izi yapmayan kadifemsi özel mat bitişli silikonlu iç cephe boyası."
+        },
+        {
+          "productId": "akrikor-saf-akrilik",
+          "tabRole": "Sahil Cephe",
+          "tabLabel": "Akrikor Saf Akrilik",
+          "tdsSpec": "%100 Saf Akrilik / 15 - 25 L",
+          "sceneImage": "assets/dk-marshall-sys-akrikor.jpg",
+          "sceneAlt": "Çeşme kıyısında Akrikor Saf Akrilik ile boyanmış modern beyaz Ege villası",
+          "sceneCaption": "Ege güneşine ve deniz tuzu serpintisine karşı uzun ömürlü %100 saf akrilik dış cephe boyası."
+        },
+        {
+          "productId": "akrikor-su-kalkani",
+          "tabRole": "Cephe Yalıtımı",
+          "tabLabel": "Akrikor Su Kalkanı",
+          "tdsSpec": "Elastik Yalıtım / 3 - 20 kg",
+          "sceneImage": "assets/dk-marshall-sys-su-kalkani.jpg",
+          "sceneAlt": "Yağmur sonrası su itici elastik kaplamalı beyaz İzmir sahil konutu",
+          "sceneCaption": "Lodos yağmuru alan cephelerde kılcal çatlakları kapatıp su geçişini kesen elastik kaplama."
+        },
+        {
+          "productId": "hammerite-duz-metal-boyasi",
+          "tabRole": "Pas Üstüne",
+          "tabLabel": "Hammerite Düz",
+          "tdsSpec": "Direct to Rust / 250 ml - 2,5 L",
+          "sceneImage": "assets/dk-marshall-sys-hammerite.jpg",
+          "sceneAlt": "Urla villasında antrasit pürüzsüz metal boyalı giriş kapısı ve bahçe korkuluğu",
+          "sceneCaption": "Ayrı antipas gerektirmeden direkt paslı demir yüzeylere uygulanan korozyon dirençli metal boyası."
+        },
+        {
+          "productId": "cuprinol-ultra-vernikli-ahsap-bakim",
+          "tabRole": "UV Ahşap",
+          "tabLabel": "Cuprinol Ultra",
+          "tdsSpec": "12 - 15 m²/L / 0,75 L",
+          "sceneImage": "assets/dk-marshall-sys-ahsap.jpg",
+          "sceneAlt": "Alaçatı villasında UV filtreli ahşap koruyucu uygulanmış pergola ve panjur",
+          "sceneCaption": "Pergola, ahşap panjur ve dış doğramalarda ahşabın damarını koruyan UV filtreli vernikli bakım."
+        }
+      ],
+      "dealerEyebrow": "YETKİLİ BAYİ",
+      "dealerTitle": "Balçova ve Urla mağazalarımız",
+      "faqEyebrow": "SIKÇA SORULANLAR",
+      "faqTitle": "Marshall Boya hakkında merak edilenler"
+    },
+    "proofStrip": [
+      {
+        "value": "45 Ürün",
+        "label": "4 Grupta Marshall Stok"
+      },
+      {
+        "value": "SİL-PAK / Akrikor",
+        "label": "İç ve Sahil Dış Cephe"
+      },
+      {
+        "value": "Hammerite & Cuprinol",
+        "label": "Pas Üstü Metal ve Ahşap"
+      },
+      {
+        "value": "Balçova & Urla",
+        "label": "Perakende & Proje Teslim"
+      }
+    ],
+    "systems": [
+      {
+        "id": "silinebilir-ic-cephe",
+        "tabLabel": "Silinebilir İç Cephe ve Tavan",
+        "surfaceNote": "Yeni alçı, salon, çocuk odası, koridor duvarları ve tavan",
+        "deptTarget": "marshallInterior",
+        "defaultArea": 80,
+        "image": "assets/dk-marshall-sys-silinebilir.jpg",
+        "imageAlt": "Sabah ışığında ipeksi mat beyaz boyalı çağdaş Ege villası salon duvarları",
+        "desc": "Yeni veya yenilenen iç duvarlarda saten alçı tozunu bağlayan astar, leke itici iki kat SİL-PAK Plus ve damlatmayan tavan boyası reçetesi.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "Alçı ve Emicilik Dengeleme Astarı",
+            "productId": "saten-alci-astari",
+            "note": "Yeni saten alçı ve alçıpanda tozumayı durdurmak için tek kat 0,04 - 0,06 L/m²",
+            "rateMin": 0.04,
+            "rateMax": 0.06,
+            "unit": "L"
+          },
+          {
+            "stepNum": "2",
+            "role": "Leke İtici Silinebilir Son Kat (2 Kat)",
+            "productId": "sil-pak-plus",
+            "note": "İki kat toplamında yaklaşık 0,18 - 0,24 L/m² (15 L kova ~60 - 85 m²)",
+            "rateMin": 0.18,
+            "rateMax": 0.24,
+            "unit": "L"
+          },
+          {
+            "stepNum": "3",
+            "role": "Ultra Mat Tavan Boyası (2 Kat)",
+            "productId": "tavan-boyasi",
+            "note": "Tavan alanı için iki kat toplamında yaklaşık 0,20 - 0,26 kg/m²",
+            "rateMin": 0.2,
+            "rateMax": 0.26,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "Alt",
+            "role": "Yüksek Metraj Ekonomik Alternatif",
+            "productId": "maximum",
+            "note": "Büyük metrajlı konutlarda 16 m²/L verimle iki katta ~0,13 - 0,15 L/m²",
+            "rateMin": 0.13,
+            "rateMax": 0.15,
+            "unit": "L"
+          }
+        ]
+      },
+      {
+        "id": "renk-donusum-gecis",
+        "tabLabel": "Koyu Renk veya Yağlı Boya Dönüşümü",
+        "surfaceNote": "Koyu tondan açığa dönüş, eski yağlı boyalı duvarlar ve lekeli tavanlar",
+        "deptTarget": "marshallPrimers",
+        "defaultArea": 60,
+        "image": "assets/dk-marshall-sys-renk-gecis.jpg",
+        "imageAlt": "Lacivert ve sıcak taş beyazı özel mat iç mekan duvar köşesi",
+        "desc": "Eski solvent bazlı duvar boyasını veya koyu rengi kapatarak kadifemsi özel mat Luksima son kata geçiş sağlayan aderans köprüsü sistemi.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "Yüzey Yoklama Dolgu Macunu",
+            "productId": "macun-ic-cephe",
+            "note": "Çivi deliği ve yüzey kusurlarında ince yoklama tamiri için",
+            "rateMin": 0.15,
+            "rateMax": 0.35,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "2",
+            "role": "Solvent -> Su Bazlı / Renk Geçiş Astarı",
+            "productId": "gecis-astari",
+            "note": "Eski yağlı boya ve koyu tonu bağlayan tek kat köprü astarı (24 saat kuruma)",
+            "rateMin": 0.07,
+            "rateMax": 0.09,
+            "unit": "L"
+          },
+          {
+            "stepNum": "3",
+            "role": "Kadifemsi Özel Mat Son Kat (2 Kat)",
+            "productId": "luksima-silikonlu-ozel-mat",
+            "note": "Rulo izi ve ışık parlaması yapmayan iki kat silikonlu özel mat bitiş",
+            "rateMin": 0.16,
+            "rateMax": 0.22,
+            "unit": "L"
+          },
+          {
+            "stepNum": "Alt",
+            "role": "İs ve Su Lekesi Varsa İzolasyon Astarı",
+            "productId": "izolasyon-astari",
+            "note": "Sigara, is veya kurumuş su lekesi bulunan duvarlarda Geçiş Astarı yerine uygulanır",
+            "rateMin": 0.06,
+            "rateMax": 0.08,
+            "unit": "L"
+          }
+        ]
+      },
+      {
+        "id": "sahil-dis-cephe-akrikor",
+        "tabLabel": "Ege Sahil Dış Cephe (Akrikor)",
+        "surfaceNote": "Urla, Çeşme, Güzelbahçe güneş ve deniz tuzu alan bina cepheleri",
+        "deptTarget": "marshallExterior",
+        "defaultArea": 140,
+        "image": "assets/dk-marshall-sys-akrikor.jpg",
+        "imageAlt": "Çeşme kıyısında güneş ve deniz nemine dayanıklı mat beyaz boyalı çağdaş Ege villası",
+        "desc": "Kıyı iklimindeki tuz kusması ve yoğun UV radyasyonuna karşı dış cephe macunu, Anti Alkali örtücü astar ve %100 saf akrilik Akrikor reçetesi.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "Dış Cephe Çatlak ve Sıva Yoklama Macunu",
+            "productId": "macun-dis-cephe",
+            "note": "Sıva gözenekleri ve yüzey tamirleri için kullanıma hazır dış macun",
+            "rateMin": 0.2,
+            "rateMax": 0.4,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "2",
+            "role": "Anti Alkali ve Örtücü Dış Cephe Astarı",
+            "productId": "akrikor-anti-alkali-ortucu-astar",
+            "note": "Tuz kusmasını sınırlayan tek kat pigmentli astar (en az 12 saat kuruma)",
+            "rateMin": 0.07,
+            "rateMax": 0.09,
+            "unit": "L"
+          },
+          {
+            "stepNum": "3",
+            "role": "%100 Saf Akrilik Dış Cephe Boyası (2 Kat)",
+            "productId": "akrikor-saf-akrilik",
+            "note": "UV solma ve deniz tuzu direncinde iki kat toplam 0,14 - 0,18 L/m²",
+            "rateMin": 0.14,
+            "rateMax": 0.18,
+            "unit": "L"
+          },
+          {
+            "stepNum": "Alt",
+            "role": "Silikonlu Su İtici Dış Cephe Alternatifi",
+            "productId": "akrikor-silikonlu-akrilik",
+            "note": "Yüksek su iticilik ve buhar geçirgenliği istenen apartman cephelerinde",
+            "rateMin": 0.14,
+            "rateMax": 0.18,
+            "unit": "L"
+          }
+        ]
+      },
+      {
+        "id": "cephe-su-kalkani",
+        "tabLabel": "Lodos ve Çatlak Cephe Su Yalıtımı",
+        "surfaceNote": "Şiddetli yağmur alan dış duvarlar, parapetler ve kılcal çatlaklı sıvalar",
+        "deptTarget": "marshallExterior",
+        "defaultArea": 90,
+        "image": "assets/dk-marshall-sys-su-kalkani.jpg",
+        "imageAlt": "Yağmur sonrası su itici elastik kaplamalı beyaz İzmir sahil konutu",
+        "desc": "Güney-batı lodos cephelerinde içe rutubet geçişini kesen dış cephe macunu, silikonlu astar ve iki-üç kat elastik Akrikor Su Kalkanı sistemi.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "Sıva ve Çatlak Düzeltme Macunu",
+            "productId": "macun-dis-cephe",
+            "note": "1 mm üzeri çatlak ve kırık kenarların tamiri (36 saat tam kuruma)",
+            "rateMin": 0.25,
+            "rateMax": 0.5,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "2",
+            "role": "Silikonlu Dış Cephe Bağlayıcı Astarı",
+            "productId": "akrikor-silikonlu-astar",
+            "note": "Emici sıva ve macunlu yüzeyde aderansı sabitleyen tek kat astar",
+            "rateMin": 0.07,
+            "rateMax": 0.09,
+            "unit": "L"
+          },
+          {
+            "stepNum": "3",
+            "role": "Elastik Dış Cephe Su Kalkanı (2 - 3 Kat)",
+            "productId": "akrikor-su-kalkani",
+            "note": "Katlar arası 24 saat beklenerek dik yönlerde toplam 0,8 - 1,0 kg/m²",
+            "rateMin": 0.8,
+            "rateMax": 1,
+            "unit": "kg"
+          },
+          {
+            "stepNum": "Alt",
+            "role": "Yoğun Kılcal Çatlakta Elyaflı Versiyon",
+            "productId": "akrikor-su-kalkani-elyafli",
+            "note": "Mikro elyaf takviyesiyle hareketli kılcal sıva çatlaklarında 1,0 - 1,3 kg/m²",
+            "rateMin": 1,
+            "rateMax": 1.3,
+            "unit": "kg"
+          }
+        ]
+      },
+      {
+        "id": "pas-ustu-hammerite",
+        "tabLabel": "Pas Üstü Demir ve Ferforje Boyama",
+        "surfaceNote": "Bahçe kapıları, ferforje korkuluklar, metal pergola ve çelik doğramalar",
+        "deptTarget": "marshallWoodMetal",
+        "defaultArea": 25,
+        "image": "assets/dk-marshall-sys-hammerite.jpg",
+        "imageAlt": "Urla villasında antrasit pürüzsüz metal boyalı giriş kapısı ve bahçe korkuluğu",
+        "desc": "Paslanmış demir doğramalarda ayrı antipas gerektirmeyen Hammerite direkt pas üstü çözümü ile yeni çelikte klasik Enamel Antipas + Luxe Parlak sistemi.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "Direkt Pas Üstü Düz Metal Boyası (2 Kat)",
+            "productId": "hammerite-duz-metal-boyasi",
+            "note": "Gevşek pası tel fırçalanmış demire antipassız 2 dolgun kat (toplam ~0,20 L/m²)",
+            "rateMin": 0.18,
+            "rateMax": 0.22,
+            "unit": "L"
+          },
+          {
+            "stepNum": "Alt",
+            "role": "Kusur Gizleyen Çekiçlenmiş Doku",
+            "productId": "hammerite-cekiclenmis-metal-boyasi",
+            "note": "Kaynak izli ve pürüzlü eski demirlerde çekiçlenmiş dekoratif metal bitiş",
+            "rateMin": 0.18,
+            "rateMax": 0.22,
+            "unit": "L"
+          },
+          {
+            "stepNum": "2",
+            "role": "Yeni Çelik İçin Klasik Sistem: Antipas",
+            "productId": "enamel-antipas",
+            "note": "Yeni kaynaklanmış çıplak demirde korozyon astarı (Luxe Parlak öncesi tek kat)",
+            "rateMin": 0.05,
+            "rateMax": 0.07,
+            "unit": "L"
+          },
+          {
+            "stepNum": "3",
+            "role": "Klasik Sistem Son Kat: Luxe Parlak",
+            "productId": "luxe-parlak",
+            "note": "Antipas üzerine %5 - %10 sentetik tinerle inceltilerek iki kat uygulanır",
+            "rateMin": 0.1,
+            "rateMax": 0.13,
+            "unit": "L"
+          }
+        ]
+      },
+      {
+        "id": "ahsap-cuprinol-cam-cila",
+        "tabLabel": "Dış Mekan Ahşap Pergola ve Parke Cila",
+        "surfaceNote": "Ahşap pergola, panjur, dış doğrama, masif parke ve merdivenler",
+        "deptTarget": "marshallWoodMetal",
+        "defaultArea": 30,
+        "image": "assets/dk-marshall-sys-ahsap.jpg",
+        "imageAlt": "Alaçatı villasında UV filtreli ahşap koruyucu uygulanmış pergola ve panjur",
+        "desc": "Dış mekan ahşap pergola ve panjurlar için UV filtreli Cuprinol Ultra Vernikli Bakım; iç mekan masif parke ve mobilya için sararmayan Özel Cam Cila reçetesi.",
+        "steps": [
+          {
+            "stepNum": "1",
+            "role": "Dış Mekan UV Filtreli Ahşap Bakım (2 - 3 Kat)",
+            "productId": "cuprinol-ultra-vernikli-ahsap-bakim",
+            "note": "Pergola, panjur ve dış doğramalarda damar yönünde 24 saat arayla iki-üç ince kat",
+            "rateMin": 0.14,
+            "rateMax": 0.2,
+            "unit": "L"
+          },
+          {
+            "stepNum": "2",
+            "role": "İç Mekan Parke ve Mobilya Parlak Cila",
+            "productId": "marshall-ozel-cam-cila",
+            "note": "Masif parke ve merdivenlerde sararmayan çizilme dirençli poliüretan parlak cila",
+            "rateMin": 0.11,
+            "rateMax": 0.15,
+            "unit": "L"
+          },
+          {
+            "stepNum": "3",
+            "role": "Kıvam Ayarı ve Fırça Temizliği",
+            "productId": "tiner-sentetik",
+            "note": "Özel Cam Cila ilk kat inceltmesi (%10) ve fırça temizliği için saf sentetik tiner",
+            "rateMin": 0.02,
+            "rateMax": 0.04,
+            "unit": "L"
+          },
+          {
+            "stepNum": "Alt",
+            "role": "Küçük Ahşap Objelerde Pratik Sprey Vernik",
+            "productId": "cw-vernik-sprey-parlak",
+            "note": "Detaylı mobilya ve hobi parçalarında fırça izsiz 400 ml parlak akrilik sprey vernik",
+            "rateMin": 0.4,
+            "rateMax": 0.6,
+            "unit": "adet"
+          }
+        ]
+      }
+    ],
+    "departments": [
+      {
+        "id": "marshallInterior",
+        "navLabel": "İç Cephe & Tavan",
+        "title": "İç Cephe ve Tavan Boyaları",
+        "subtitle": "SİL-PAK Plus, SİL-PAK, Luksima, Maximum, Antibakteriyel Hijyen, Silikonlu, Plastik, Pastel, Fit ve Tavan Boyaları"
+      },
+      {
+        "id": "marshallExterior",
+        "navLabel": "Akrikor & Dış Cephe",
+        "title": "Akrikor ve Dış Cephe Sistemleri",
+        "subtitle": "Akrikor Saf Akrilik, Silikonlu+Akrilik, Grenli, Su Kalkanı, Su Kalkanı Elyaflı, Protect, Fit Flat ve Dış Cephe Macunu"
+      },
+      {
+        "id": "marshallPrimers",
+        "navLabel": "Astar & Macun",
+        "title": "Astar ve Macun Sistemleri",
+        "subtitle": "İzolasyon, Geçiş, Saten Alçı, Konsantre 1:7, Akrikor Anti Alkali ve Silikonlu astarlar, Enamel sentetik astar ve İç Cephe Macunu"
+      },
+      {
+        "id": "marshallWoodMetal",
+        "navLabel": "Ahşap & Hammerite",
+        "title": "Ahşap, Metal ve Hammerite",
+        "subtitle": "Hammerite Düz ve Çekiçlenmiş metal boyaları, Cuprinol Ultra ahşap bakım, Özel Cam Cila, Luxe/Fit Parlak, Antipas, Sprey ve Tiner"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Marshall SİL-PAK Plus ile Luksima Silikonlu Özel Mat arasındaki fark nedir?",
+        "a": "Her ikisi de silinebilir su bazlı iç cephe boyasıdır. SİL-PAK Plus su ve yağ bazlı lekeleri iten ve çizilme direnci artırılmış yapısıyla çocuk odası, mutfak ve koridorlar için öne çıkar; Luksima Silikonlu Özel Mat ise ışığı yansıtmayan kadifemsi özel mat bitişiyle geniş pencereli salonlarda duvar kusurlarını gizler."
+      },
+      {
+        "q": "15 L bir kova Marshall iç cephe boyası kaç m² duvar boyar?",
+        "a": "Yüzey emiciliğine ve astar kullanımına göre SİL-PAK ve Silikonlu seriler tek katta yaklaşık 14 m²/L, iki katta 15 L kova ile ortalama 95 - 105 m² alan boyar. SİL-PAK Plus iki katta yaklaşık 60 - 90 m², yüksek metrajlı Maximum serisi ise iki katta 110 - 120 m² alana ulaşır."
+      },
+      {
+        "q": "Eski yağlı boyalı duvarın üzerine Marshall su bazlı boya nasıl uygulanır?",
+        "a": "Eski sentetik (yağlı) boya üzerine doğrudan su bazlı boya sürülürse zamanla kabarma ve soyulma yaşanır. Yüzey temizlendikten sonra tek kat Marshall Geçiş Astarı uygulanıp 24 saat kuruma beklenir, ardından SİL-PAK Plus veya Luksima iki kat olarak sürülür."
+      },
+      {
+        "q": "Urla ve Çeşme sahil villalarında hangi Marshall dış cephe boyası seçilmelidir?",
+        "a": "Deniz tuzu nemi, rüzgar ve yüksek Ege güneşi alan sahil cephelerinde yeni sıva üzerine Marshall Akrikor Anti Alkali+Örtücü Astar ardından %100 saf akrilik Marshall Akrikor Saf Akrilik önerilir. Şiddetli lodos yağmuru ve kılcal sıva çatlağı olan duvarlarda elastik Marshall Akrikor Su Kalkanı veya Elyaflı versiyonu su geçişini keser."
+      },
+      {
+        "q": "Hammerite metal boyası gerçekten antipas olmadan paslı demire sürülür mü?",
+        "a": "Evet. Hammerite Düz ve Çekiçlenmiş metal boyaları Direct to Rust formülüyle gevşek pas pulları tel fırçayla alındıktan sonra doğrudan paslı demir ve çelik yüzeylere ayrı antipas çekmeden iki dolgun kat uygulanır. Yeni çıplak demir veya klasik parlak sistemde ise Marshall Enamel Antipas üzerine Luxe Parlak tercih edilir."
+      },
+      {
+        "q": "Balçova ve Urla mağazalarınızdan Marshall boya renk ve stok teyidini nasıl alabilirim?",
+        "a": "Balçova showroom (Eğitim Mah., her gün 08:30 - 19:30, 0532 384 44 97) ve Urla ana depomuzda (Kalabak Mah., Pzt - Cmt 07:30 - 18:30, 0532 331 87 63) 45 Marshall ürününü takip ediyoruz. Renk kartelası, güncel stok ve İzmir içi şantiye sevkiyatı için WhatsApp hattımızdan metraj ve ürün bilgisini iletebilirsiniz."
+      }
+    ]
+  },
+  "products": [
+    {
+      "id": "sil-pak-plus",
+      "name": "Marshall SİL-PAK Plus",
+      "deptId": "marshallInterior",
+      "categoryLabel": "İç Cephe ve Tavan Boyaları",
+      "badge": "Güçlü Çizilme Direnci",
+      "tag": "Su ve yağ bazlı lekelere dayanıklı, mat bitişli tam silinebilir iç cephe boyası",
+      "seoTitle": "Marshall SİL-PAK Plus Silinebilir Boya | İzmir Pervan",
+      "seoDescription": "Marshall SİL-PAK Plus su ve yağ itici, çizilmeye dayanıklı mat silinebilir iç cephe boyası (2,5 L, 7,5 L, 15 L). Balçova ve Urla mağazalarında stokta.",
+      "summary": "Su ve yağ bazlı ev lekelerinin boya filmine işlemesini engelleyen, sürtünme ve çizilmeye karşı dirençli mat bitişli silikonlu iç cephe boyası.",
+      "sizes": [
+        "2,5 L",
+        "7,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Çocuk odası, koridor, antre ve yoğun temas gören salon duvarları",
+        "Mutfak, yemek alanı ve temizlik sıklığı yüksek yaşam alanları",
+        "Sıva, alçıpan, macun ve eski boyalı iç cephe yüzeyleri",
+        "Okul, ofis, klinik ve ticari iç mekan duvar uygulamaları"
+      ],
+      "specs": {
+        "structure": "Su bazlı, silikon katkılı, leke itici ve çizilmeye dirençli mat iç cephe boyası",
+        "packaging": "2,5 L, 7,5 L, 15 L",
+        "consumption": "8 - 12 m²/L (tek katta, yüzey emiciliğine bağlı)",
+        "coverage": "15 L kova ile iki katta yaklaşık 60 - 90 m²",
+        "color": "Beyaz ve Marshall iç cephe renk kartelası",
+        "curing": "Katlar arası 2 saat, tam kuruma 24 saat (20 °C, %50 nem)",
+        "standard": "TS 5808 / AkzoNobel iç cephe silinebilirlik standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Temiz ve kuru yüzeylerde %5 - %10 temiz su ile inceltilerek iki kat rulo veya fırça ile uygulanır.",
+        "Yeni alçı ve emici yüzeylerde boya öncesi Marshall Saten Alçı Astarı veya Konsantre Astar kullanılmalıdır.",
+        "Leke silme performansı tam film sertleşmesinin ardından (yaklaşık 7 gün sonra) en yüksek seviyeye ulaşır."
+      ],
+      "relatedIds": [
+        "sil-pak",
+        "luksima-silikonlu-ozel-mat",
+        "saten-alci-astari",
+        "tavan-boyasi"
+      ],
+      "image": "assets/marshall-cutouts/sil-pak-plus.png"
+    },
+    {
+      "id": "sil-pak",
+      "name": "Marshall SİL-PAK",
+      "deptId": "marshallInterior",
+      "categoryLabel": "İç Cephe ve Tavan Boyaları",
+      "badge": "Kolay Temizlenen",
+      "tag": "Leke tutmayan silikonlu formülüyle kolay silinen iç cephe duvar boyası",
+      "seoTitle": "Marshall SİL-PAK Silinebilir İç Cephe Boyası | İzmir",
+      "seoDescription": "Marshall SİL-PAK kolay temizlenen silikonlu iç cephe boyası (2,5 L, 7,5 L, 15 L). Tek katta 14 m²/L verim. Balçova ve Urla mağazalarında stokta.",
+      "summary": "Günlük ev lekelerinin nemli bezle iz bırakmadan temizlenmesini sağlayan, örtücülüğü yüksek ve kolay yayılan silikonlu iç cephe boyası.",
+      "sizes": [
+        "2,5 L",
+        "7,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Salon, oturma odası, yatak odası ve çocuk odası duvarları",
+        "Apartman içi holler, merdiven boşlukları ve yoğun kullanılan odalar",
+        "Düzgün sıvalı, saten alçılı ve eski boyalı iç duvarlar",
+        "Konut tadilatları ve hızlı yenileme uygulamaları"
+      ],
+      "specs": {
+        "structure": "Su bazlı, silikon modifiyeli, kolay temizlenen iç cephe boyası",
+        "packaging": "2,5 L, 7,5 L, 15 L",
+        "consumption": "Tek katta yaklaşık 14 m²/L (28 mikron kuru film)",
+        "coverage": "15 L kova ile iki katta yaklaşık 95 - 105 m²",
+        "color": "Beyaz ve Marshall iç cephe renk seçenekleri",
+        "curing": "Katlar arası en az 2 saat, tam kuruma 24 saat",
+        "standard": "TS 5808 / AkzoNobel kalite standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "İlk ve son katta %10 oranına kadar temiz su ile inceltilip homojen karıştırılır.",
+        "Koyu tondan açık tona geçişlerde Marshall Geçiş Astarı veya Fit Örtücü Astar ile tek zemin oluşturulmalıdır.",
+        "Uygulama sıcaklığı +5 °C ile +30 °C arasında olmalıdır."
+      ],
+      "relatedIds": [
+        "sil-pak-plus",
+        "silikonlu-ipek-mat",
+        "gecis-astari",
+        "tavan-boyasi"
+      ],
+      "image": "assets/marshall-cutouts/sil-pak.png"
+    },
+    {
+      "id": "luksima-silikonlu-ozel-mat",
+      "name": "Marshall Luksima Silikonlu Özel Mat",
+      "deptId": "marshallInterior",
+      "categoryLabel": "İç Cephe ve Tavan Boyaları",
+      "badge": "Silikonlu Özel Mat",
+      "tag": "Kadifemsi özel mat dokulu, parlama yapmayan silinebilir iç cephe boyası",
+      "seoTitle": "Marshall Luksima Silikonlu Özel Mat Boya | İzmir Pervan",
+      "seoDescription": "Marshall Luksima Silikonlu Özel Mat iç cephe boyası (1 L, 2,5 L, 7,5 L, 15 L). Parlama yapmayan kadifemsi doku ve kolay silinme. Balçova ve Urla'da.",
+      "summary": "Işık yansımalarını ve sıva dalgalarını yumuşatan kadifemsi özel mat bitişe sahip, silikon katkısıyla kolay temizlenen iç cephe duvar boyası.",
+      "sizes": [
+        "1 L",
+        "2,5 L",
+        "7,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Geniş pencereli ve gün ışığı alan salon duvarları",
+        "Rulo izi ve duvar kusurlarının gizlenmesi istenen alçılı mekanlar",
+        "Yatak odası, çalışma odası ve butik konut iç duvarları",
+        "Özel mat doku tercih edilen mimari yenileme projeleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı, silikon katkılı, özel mat iç cephe boyası",
+        "packaging": "1 L, 2,5 L, 7,5 L, 15 L",
+        "consumption": "8 - 14 m²/L (tek katta, yüzey emiciliğine göre)",
+        "coverage": "15 L kova ile iki katta yaklaşık 65 - 95 m²",
+        "color": "Beyaz ve Marshall iç cephe renk kartelası",
+        "curing": "Katlar arası 2 saat, tam kuruma 24 saat",
+        "standard": "TS 5808 / AkzoNobel iç cephe standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Homojen özel mat görünüm için kısa veya orta tüylü mikrofiber rulo tercih edilmelidir.",
+        "Katlar arasında en az 2 saat beklenerek çapraz taramayla 2 kat uygulanır.",
+        "Yeni saten alçılı duvarlarda Marshall Saten Alçı Astarı ile tozuma kilitlenmelidir."
+      ],
+      "relatedIds": [
+        "sil-pak-plus",
+        "silikonlu-ozel-mat",
+        "saten-alci-astari",
+        "tavan-boyasi"
+      ],
+      "image": "assets/marshall-cutouts/luksima-silikonlu-ozel-mat.png"
+    },
+    {
+      "id": "maximum",
+      "name": "Marshall Maximum",
+      "deptId": "marshallInterior",
+      "categoryLabel": "İç Cephe ve Tavan Boyaları",
+      "badge": "Örtücülük + Metraj",
+      "tag": "Yüksek metraj ve örtücülük avantajı sunan silikonlu iç cephe boyası",
+      "seoTitle": "Marshall Maximum İç Cephe Boyası (15 L) | İzmir Pervan",
+      "seoDescription": "Marshall Maximum yüksek metrajlı ve örtücü silikonlu iç cephe boyası (2,5 L, 7,5 L, 15 L). Tek katta 16 m²/L verim. Balçova ve Urla mağazalarında.",
+      "summary": "Yüksek pigment yoğunluğu sayesinde birim litrede geniş metraj boyayan, örtücülüğü güçlü ve silinebilir silikonlu iç cephe duvar boyası.",
+      "sizes": [
+        "2,5 L",
+        "7,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Geniş metrajlı konut, villa ve toplu daire iç cephe boyamaları",
+        "Az katta yüksek kapatıcılık istenen yenileme işleri",
+        "Salon, koridor, ofis ve ticari iç duvarlar",
+        "Astarlanmış alçı, sıva ve eski boyalı yüzeyler"
+      ],
+      "specs": {
+        "structure": "Su bazlı, yüksek örtücülüklü silikonlu iç cephe boyası",
+        "packaging": "2,5 L, 7,5 L, 15 L",
+        "consumption": "Tek katta yaklaşık 16 m²/L",
+        "coverage": "15 L kova ile iki katta yaklaşık 110 - 120 m²",
+        "color": "Beyaz ve Marshall iç cephe renk seçenekleri",
+        "curing": "Katlar arası 2 saat, tam kuruma 24 saat",
+        "standard": "TS 5808 / AkzoNobel kalite standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Temiz su ile %10 oranına kadar inceltilerek iki kat halinde uygulanır.",
+        "Yüksek metraj verimi için boya öncesi emici yüzeylerin uygun Marshall astarı ile doyurulması gerekir.",
+        "Aynı duvarda ton farkı olmaması için tek parti üretim kovaları birleştirilerek uygulanmalıdır."
+      ],
+      "relatedIds": [
+        "maximum-mat",
+        "sil-pak-plus",
+        "konsantre-astar",
+        "tavan-boyasi"
+      ],
+      "image": "assets/marshall-cutouts/maximum.png"
+    },
+    {
+      "id": "maximum-mat",
+      "name": "Marshall Maximum Mat",
+      "deptId": "marshallInterior",
+      "categoryLabel": "İç Cephe ve Tavan Boyaları",
+      "badge": "Mat Metraj Avantajı",
+      "tag": "Tam mat bitişte yüksek örtücülük ve metraj avantajı sağlayan iç cephe boyası",
+      "seoTitle": "Marshall Maximum Mat İç Cephe Boyası | İzmir Pervan",
+      "seoDescription": "Marshall Maximum Mat yüksek örtücülüklü ve metraj avantajlı tam mat iç cephe boyası (2,5 L, 7,5 L, 15 L). 16 m²/L verim. Balçova ve Urla stokta.",
+      "summary": "Mat bitiş arayan geniş metrajlı projelerde rulo izi bırakmadan yüksek kapatıcılık ve metraj verimi sağlayan su bazlı iç cephe boyası.",
+      "sizes": [
+        "2,5 L",
+        "7,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Büyük metrajlı daire, site ve ticari ofis duvarları",
+        "Yansıma yapmayan mat doku istenen gün ışıklı odalar",
+        "Saten alçılı, sıvalı ve eski boyalı iç duvar yüzeyleri",
+        "Hızlı teslim gerektiren boya badana uygulamaları"
+      ],
+      "specs": {
+        "structure": "Su bazlı, yüksek örtücülüklü mat iç cephe boyası",
+        "packaging": "2,5 L, 7,5 L, 15 L",
+        "consumption": "Tek katta yaklaşık 16 m²/L",
+        "coverage": "15 L kova ile iki katta yaklaşık 110 - 120 m²",
+        "color": "Beyaz ve Marshall iç cephe renk seçenekleri",
+        "curing": "Katlar arası 2 saat, tam kuruma 24 saat",
+        "standard": "TS 5808 / AkzoNobel kalite standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "%10 oranına kadar temiz su ile inceltilerek iki kat uygulanır.",
+        "Saten alçı ve yeni sıva üzerinde Marshall Saten Alçı Astarı ile tozuma önlenmelidir.",
+        "Katlar arası en az 2 saat beklenmeli, soğuk ve nemli havalarda kuruma süresi uzatılmalıdır."
+      ],
+      "relatedIds": [
+        "maximum",
+        "luksima-silikonlu-ozel-mat",
+        "saten-alci-astari",
+        "tavan-boyasi"
+      ],
+      "image": "assets/marshall-cutouts/maximum-mat.png"
+    },
+    {
+      "id": "antibakteriyel-hijyen",
+      "name": "Marshall Antibakteriyel Hijyen",
+      "deptId": "marshallInterior",
+      "categoryLabel": "İç Cephe ve Tavan Boyaları",
+      "badge": "Gümüş İyon Hijyen",
+      "tag": "Gümüş iyon katkısıyla bakteri ve küf oluşumuna dirençli iç cephe boyası",
+      "seoTitle": "Marshall Antibakteriyel Hijyen Boya | İzmir Pervan",
+      "seoDescription": "Marshall Antibakteriyel Hijyen gümüş iyonlu su bazlı iç cephe boyası (2,5 L, 15 L). Bebek odası, klinik ve mutfak için. Balçova ve Urla'da stokta.",
+      "summary": "Boya filminde bakteri ve küf üremesini sınırlandıran gümüş iyon teknolojisine sahip, silinebilir su bazlı hijyenik iç cephe duvar boyası.",
+      "sizes": [
+        "2,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Bebek ve çocuk odaları, kreşler ve eğitim alanları",
+        "Hastane, muayenehane, klinik ve eczane iç duvarları",
+        "Mutfak, yemekhane ve gıda hazırlık alanları",
+        "Nemli iklimde küf riski taşıyan kuzey cepheli iç odalar"
+      ],
+      "specs": {
+        "structure": "Su bazlı, gümüş iyon katkılı, silinebilir hijyenik iç cephe boyası",
+        "packaging": "2,5 L, 15 L",
+        "consumption": "Tek katta yaklaşık 14 m²/L",
+        "coverage": "15 L kova ile iki katta yaklaşık 95 - 105 m²",
+        "color": "Beyaz ve açık iç cephe tonları",
+        "curing": "Katlar arası 2 saat, tam kuruma 24 saat",
+        "standard": "ISO 22196 antibakteriyel etkinlik / TS 5808",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Mevcut küf veya mantar lekesi varsa uygulama öncesi mekanik temizlik ve dezenfeksiyon tamamlanmalıdır.",
+        "Temiz su ile %5 - %10 inceltilerek iki tam kat uygulanır.",
+        "Doğrudan rutubet gelen duvarlarda önce su kaynağı giderilmeli ve Marshall İzolasyon Astarı uygulanmalıdır."
+      ],
+      "relatedIds": [
+        "sil-pak-plus",
+        "izolasyon-astari",
+        "saten-alci-astari",
+        "tavan-boyasi"
+      ],
+      "image": "assets/marshall-cutouts/antibakteriyel-hijyen.png"
+    },
+    {
+      "id": "silikonlu-ipek-mat",
+      "name": "Marshall Silikonlu İpek Mat",
+      "deptId": "marshallInterior",
+      "categoryLabel": "İç Cephe ve Tavan Boyaları",
+      "badge": "İpek Mat Silikonlu",
+      "tag": "Hafif ipeksi parlaklıkta, silinebilir ve sürtünmeye dirençli iç cephe boyası",
+      "seoTitle": "Marshall Silikonlu İpek Mat Boya (15 L) | İzmir Pervan",
+      "seoDescription": "Marshall Silikonlu İpek Mat iç cephe duvar boyası (2,5 L, 7,5 L, 15 L). Silinebilir ipeksi doku, 14 m²/L verim. Balçova ve Urla mağazalarında stokta.",
+      "summary": "Işığı yumuşak biçimde yansıtan ipek mat dokusu ve silikonlu yapısıyla konut ve ofis duvarlarında temizliği kolaylaştıran iç cephe boyası.",
+      "sizes": [
+        "2,5 L",
+        "7,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Salon, koridor ve antre duvarları",
+        "Sık temas gören kapı çevreleri ve yaşam alanları",
+        "Saten alçılı düzgün iç mekan duvarları",
+        "Ofis, mağaza ve apartman iç ortak alanları"
+      ],
+      "specs": {
+        "structure": "Su bazlı, akrilik kopolimer esaslı, silikonlu ipek mat boya",
+        "packaging": "2,5 L, 7,5 L, 15 L",
+        "consumption": "Tek katta yaklaşık 14 m²/L",
+        "coverage": "15 L kova ile iki katta yaklaşık 95 - 105 m²",
+        "color": "Beyaz ve Marshall renk kartelası",
+        "curing": "Katlar arası 2 saat, tam kuruma 24 saat",
+        "standard": "TS 5808 / AkzoNobel kalite standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "İpek mat bitiş yüzey hatalarını mat boyaya kıyasla daha net gösterir; zemin düzgünlüğü macun ve zımpara ile sağlanmalıdır.",
+        "%10 oranına kadar temiz su ile inceltilerek saten rulo ile iki kat uygulanır.",
+        "Saten alçı üzerinde boya öncesi Marshall Saten Alçı Astarı kullanılması önerilir."
+      ],
+      "relatedIds": [
+        "silikonlu-ozel-mat",
+        "silikonlu-mat",
+        "saten-alci-astari",
+        "macun-ic-cephe"
+      ],
+      "image": "assets/marshall-cutouts/silikonlu-ipek-mat.png"
+    },
+    {
+      "id": "silikonlu-ozel-mat",
+      "name": "Marshall Silikonlu Özel Mat",
+      "deptId": "marshallInterior",
+      "categoryLabel": "İç Cephe ve Tavan Boyaları",
+      "badge": "Özel Mat",
+      "tag": "Rulo izini gizleyen özel mat bitişli, silinebilir silikonlu iç cephe boyası",
+      "seoTitle": "Marshall Silikonlu Özel Mat Boya | İzmir Pervan Yapı",
+      "seoDescription": "Marshall Silikonlu Özel Mat iç cephe boyası (750 ml, 1 L, 2,5 L, 7,5 L, 15 L). Rulo izi bırakmayan özel mat bitiş. Balçova ve Urla stoklarında.",
+      "summary": "Geniş ambalaj yelpazesiyle rötuştan tam daire boyamasına kadar uyum sağlayan, parlama yapmayan özel mat silikonlu iç cephe boyası.",
+      "sizes": [
+        "750 ml",
+        "1 L",
+        "2,5 L",
+        "7,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Salon, yatak odası ve oturma odası iç duvarları",
+        "Rötuş veya küçük oda yenileme işleri (750 ml ve 1 L seçenekleriyle)",
+        "Gün ışığı altında parlaması istenmeyen geniş duvar yüzeyleri",
+        "Eski boyalı ve alçılı iç cephe yüzeyleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı, silikon katkılı özel mat iç cephe boyası",
+        "packaging": "750 ml, 1 L, 2,5 L, 7,5 L, 15 L",
+        "consumption": "Tek katta yaklaşık 14 m²/L",
+        "coverage": "15 L kova ile iki katta yaklaşık 95 - 105 m²",
+        "color": "Beyaz ve Marshall renk kartelası",
+        "curing": "Katlar arası 2 saat, tam kuruma 24 saat",
+        "standard": "TS 5808 / AkzoNobel kalite standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Yüzey toz, kir ve kabarmış eski boyadan arındırıldıktan sonra uygun astar uygulanır.",
+        "%10 oranına kadar temiz su ile inceltilerek iki kat rulo ile sürülür.",
+        "Katlar arasında en az 2 saat kuruma beklenir."
+      ],
+      "relatedIds": [
+        "luksima-silikonlu-ozel-mat",
+        "silikonlu-mat",
+        "silikonlu-ipek-mat",
+        "tavan-boyasi"
+      ],
+      "image": "assets/marshall-cutouts/silikonlu-ozel-mat.png"
+    },
+    {
+      "id": "silikonlu-mat",
+      "name": "Marshall Silikonlu Mat",
+      "deptId": "marshallInterior",
+      "categoryLabel": "İç Cephe ve Tavan Boyaları",
+      "badge": "Silikonlu Mat",
+      "tag": "Parlamayı engelleyen tam mat ve silikon katkılı iç cephe duvar boyası",
+      "seoTitle": "Marshall Silikonlu Mat İç Cephe Boyası | İzmir Pervan",
+      "seoDescription": "Marshall Silikonlu Mat iç cephe duvar boyası (2,5 L, 7,5 L, 15 L). Parlama yapmayan tam mat bitiş, nefes alan silikonlu yapı. Balçova ve Urla'da.",
+      "summary": "Işık parlamasını ortadan kaldıran tam mat dokusu, nefes alan yapısı ve silikon katkısıyla günlük temizliğe uygun iç cephe duvar boyası.",
+      "sizes": [
+        "2,5 L",
+        "7,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Konut, daire ve yazlık iç mekan duvarları",
+        "Sıva dalgalanmalarının gizlenmesi istenen duvarlar",
+        "Yatak odası, çalışma odası ve tavan-duvar uyumu aranan alanlar",
+        "İç cephe yenileme ve kiralık daire boya işleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı, silikon katkılı tam mat iç cephe boyası",
+        "packaging": "2,5 L, 7,5 L, 15 L",
+        "consumption": "Tek katta yaklaşık 14 m²/L",
+        "coverage": "15 L kova ile iki katta yaklaşık 95 - 105 m²",
+        "color": "Beyaz ve Marshall renk seçenekleri",
+        "curing": "Katlar arası 2 saat, tam kuruma 24 saat",
+        "standard": "TS 5808 / AkzoNobel kalite standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Uygulama öncesi yüzey kuru ve sağlam olmalı, gevşek boya tabakaları kazınmalıdır.",
+        "%10 oranına kadar su ile inceltilerek iki kat uygulanır.",
+        "Koyu renkten açık renge dönülürken Marshall Geçiş Astarı kat sayısını azaltır."
+      ],
+      "relatedIds": [
+        "silikonlu-ozel-mat",
+        "plastik-mat",
+        "gecis-astari",
+        "tavan-boyasi"
+      ],
+      "image": "assets/marshall-cutouts/silikonlu-mat.png"
+    },
+    {
+      "id": "plastik-mat",
+      "name": "Marshall Plastik Mat",
+      "deptId": "marshallInterior",
+      "categoryLabel": "İç Cephe ve Tavan Boyaları",
+      "badge": "Klasik Plastik",
+      "tag": "Nefes alabilen, derin mat mineral dokulu klasik iç cephe plastik boyası",
+      "seoTitle": "Marshall Plastik Mat İç Cephe Boyası | İzmir Pervan",
+      "seoDescription": "Marshall Plastik Mat nefes alan klasik iç cephe duvar boyası (2,5 L, 7,5 L, 15 L). Derin mat doku ve yüksek örtücülük. Balçova ve Urla stoklarında.",
+      "summary": "Yüksek su buharı geçirgenliğiyle duvarların nefes almasını destekleyen, derin mat dokulu klasik su bazlı iç cephe plastik boyası.",
+      "sizes": [
+        "2,5 L",
+        "7,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Yüksek buhar geçirgenliği istenen iç mekan sıvalı duvarlar",
+        "Yatak odası, çalışma odası ve az temas gören iç duvarlar",
+        "Mevcut plastik boyalı yüzeylerin yenilenmesi",
+        "Ekonomik mat iç mekan boya uygulamaları"
+      ],
+      "specs": {
+        "structure": "Su bazlı, kopolimer bağlayıcılı mat iç cephe plastik boyası",
+        "packaging": "2,5 L, 7,5 L, 15 L",
+        "consumption": "Tek katta yaklaşık 14 m²/L",
+        "coverage": "15 L kova ile iki katta yaklaşık 95 - 105 m²",
+        "color": "Beyaz ve açık iç cephe tonları",
+        "curing": "Katlar arası 2 saat, tam kuruma 24 saat",
+        "standard": "TS 5808 / AkzoNobel kalite standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "İlk katta %15, ikinci katta %10 temiz su ile inceltilerek iki kat rulo veya fırça ile uygulanır.",
+        "Emici yeni sıva veya alçıda Marshall Konsantre Astar veya Saten Alçı Astarı ile zemin doyurulmalıdır.",
+        "Koyu plastik boya üzerine silikonlu boya geçilecekse astar katı atlanmamalıdır."
+      ],
+      "relatedIds": [
+        "fit-plastik",
+        "silikonlu-mat",
+        "konsantre-astar",
+        "tavan-boyasi"
+      ],
+      "image": "assets/marshall-cutouts/plastik-mat.png"
+    },
+    {
+      "id": "pastel-yari-mat",
+      "name": "Marshall Pastel Yarı Mat",
+      "deptId": "marshallInterior",
+      "categoryLabel": "İç Cephe ve Tavan Boyaları",
+      "badge": "Solvent Bazlı Yarı Mat",
+      "tag": "Yoğun sirkülasyonlu duvarlar için sentetik yarı mat iç cephe boyası",
+      "seoTitle": "Marshall Pastel Yarı Mat Sentetik Boya | İzmir Pervan",
+      "seoDescription": "Marshall Pastel Yarı Mat solvent bazlı iç cephe yağlı boyası (1 L, 2,5 L, 7,5 L, 15 L). Okul, merdiven ve koridorlar için. Balçova ve Urla'da stokta.",
+      "summary": "Darbelere, el izine ve sık yıkamaya karşı dayanıklı film oluşturan, alkid reçine esaslı solvent bazlı yarı mat iç cephe boyası.",
+      "sizes": [
+        "1 L",
+        "2,5 L",
+        "7,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Okul, hastane ve apartman merdiven boşlukları",
+        "Yoğun el temasına maruz kalan koridor alt bantları ve lambriler",
+        "Eski sentetik (yağlı) boyalı iç cephe duvarlarının yenilenmesi",
+        "Ahşap kapı kasaları ve iç doğrama yüzeyleri"
+      ],
+      "specs": {
+        "structure": "Alkid reçine esaslı, solvent bazlı yarı mat sentetik iç cephe boyası",
+        "packaging": "1 L, 2,5 L, 7,5 L, 15 L",
+        "consumption": "Tek katta yaklaşık 16 - 20 m²/L",
+        "coverage": "2,5 L teneke ile iki katta yaklaşık 20 - 25 m²",
+        "color": "Beyaz ve Marshall sentetik renk seçenekleri",
+        "curing": "Katlar arası 24 saat, tam kuruma 48 saat",
+        "standard": "TS 39 / AkzoNobel sentetik boya standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Marshall Tiner Sentetik ile %5 - %10 oranında inceltilerek iki kat uygulanır; kesinlikle su karıştırılmaz.",
+        "Uygulama sırasında ve kuruma boyunca ortam iyi havalandırılmalıdır.",
+        "İleride su bazlı boyaya dönülecekse üzerine doğrudan su bazlı boya yerine Marshall Geçiş Astarı çekilmelidir."
+      ],
+      "relatedIds": [
+        "tiner-sentetik",
+        "enamel-sentetik-astar",
+        "gecis-astari",
+        "luxe-parlak"
+      ],
+      "image": "assets/marshall-cutouts/pastel-yari-mat.png"
+    },
+    {
+      "id": "fit-silikonlu-ipek-mat",
+      "name": "Marshall Fit Silikonlu İpek Mat",
+      "deptId": "marshallInterior",
+      "categoryLabel": "İç Cephe ve Tavan Boyaları",
+      "badge": "Fit Silikonlu Seri",
+      "tag": "Silinebilir ipeksi mat dokulu ekonomik silikonlu iç cephe boyası",
+      "seoTitle": "Marshall Fit Silikonlu İpek Mat (3,5 / 10 kg) | İzmir",
+      "seoDescription": "Marshall Fit Silikonlu İpek Mat iç cephe duvar boyası (3,5 kg, 10 kg). Ekonomik ve silinebilir ipeksi mat doku. Balçova ve Urla mağazalarında stokta.",
+      "summary": "Ekonomik bütçeyle silinebilir ipek mat doku sunan, kolay yayılan ve yüksek örtücülüklü Marshall Fit serisi iç cephe duvar boyası.",
+      "sizes": [
+        "3,5 kg",
+        "10 kg"
+      ],
+      "usageAreas": [
+        "Kiralık daire, yazlık ve ekonomik konut yenilemeleri",
+        "Salon, oda ve koridor iç duvarları",
+        "Saten alçılı ve sıvalı iç mekan yüzeyleri",
+        "Hızlı teslim gerektiren boya tadilatları"
+      ],
+      "specs": {
+        "structure": "Su bazlı, silikon katkılı ipek mat iç cephe boyası",
+        "packaging": "3,5 kg, 10 kg",
+        "consumption": "Tek katta yaklaşık 8 - 10 m²/kg (14 m²/L)",
+        "coverage": "10 kg kova ile iki katta yaklaşık 40 - 50 m²",
+        "color": "Beyaz ve hazır Fit serisi iç cephe tonları",
+        "curing": "Katlar arası en az 2 saat, tam kuruma 24 saat (20 °C, %50 nem)",
+        "standard": "TS 5808 / AkzoNobel kalite standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "%10 oranına kadar temiz su ile inceltilerek iki kat rulo veya fırça ile uygulanır.",
+        "Alçı ve emici duvarlarda boya öncesi Marshall Fit Örtücü İç Cephe Astarı veya Saten Alçı Astarı kullanılmalıdır.",
+        "Katlar arası en az 2 saat beklenmelidir."
+      ],
+      "relatedIds": [
+        "fit-silikonlu",
+        "fit-ortucu-ic-cephe-astari",
+        "fit-extra-tavan-boyasi",
+        "silikonlu-ipek-mat"
+      ],
+      "image": "assets/marshall-cutouts/fit-silikonlu-ipek-mat.png"
+    },
+    {
+      "id": "fit-silikonlu",
+      "name": "Marshall Fit Silikonlu",
+      "deptId": "marshallInterior",
+      "categoryLabel": "İç Cephe ve Tavan Boyaları",
+      "badge": "Fit Ekonomik Seri",
+      "tag": "Silikon katkılı, mat ve örtücü ekonomik iç cephe duvar boyası",
+      "seoTitle": "Marshall Fit Silikonlu İç Cephe Boyası (20 kg) | İzmir",
+      "seoDescription": "Marshall Fit Silikonlu mat iç cephe duvar boyası (3,5 kg, 10 kg, 20 kg). Proje ve daire yenilemeleri için ekonomik çözüm. Balçova ve Urla'da stokta.",
+      "summary": "Proje ve konut yenilemelerinde yüksek kapatıcılık, kolay uygulanabilirlik ve silikon katkılı mat doku sunan Marshall Fit iç cephe boyası.",
+      "sizes": [
+        "3,5 kg",
+        "10 kg",
+        "20 kg"
+      ],
+      "usageAreas": [
+        "Toplu daire, şantiye ve kiralık konut boya yenilemeleri",
+        "İç mekan sıva, alçıpan ve eski boyalı duvarlar",
+        "Ekonomik silikonlu mat boya aranan ofis ve mağazalar",
+        "Tavan ve duvar uyumlu bütçe dostu tadilatlar"
+      ],
+      "specs": {
+        "structure": "Su bazlı, silikon katkılı mat iç cephe boyası",
+        "packaging": "3,5 kg, 10 kg, 20 kg",
+        "consumption": "Tek katta yaklaşık 8 - 10 m²/kg (14 m²/L)",
+        "coverage": "20 kg kova ile iki katta yaklaşık 80 - 100 m²",
+        "color": "Beyaz ve Fit serisi hazır iç cephe renkleri",
+        "curing": "Katlar arası 2 saat, tam kuruma 24 saat",
+        "standard": "TS 5808 / AkzoNobel kalite standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "%10 - %15 temiz su ile inceltilerek iki kat halinde uygulanır.",
+        "Koyu renkli veya lekeli yüzeylerde boya tüketimini düşürmek için Marshall Fit Örtücü Astar kullanılmalıdır.",
+        "Paletli şantiye alımlarında Urla depomuzdan aynı gün sevkiyat yapılır."
+      ],
+      "relatedIds": [
+        "fit-silikonlu-ipek-mat",
+        "fit-plastik",
+        "fit-ortucu-ic-cephe-astari",
+        "fit-extra-tavan-boyasi"
+      ],
+      "image": "assets/marshall-cutouts/fit-silikonlu.png"
+    },
+    {
+      "id": "fit-plastik",
+      "name": "Marshall Fit Plastik",
+      "deptId": "marshallInterior",
+      "categoryLabel": "İç Cephe ve Tavan Boyaları",
+      "badge": "Ekonomik Plastik",
+      "tag": "Nefes alan, yüksek kapatıcılı ekonomik mat plastik iç cephe boyası",
+      "seoTitle": "Marshall Fit Plastik İç Cephe Boyası (20 kg) | İzmir",
+      "seoDescription": "Marshall Fit Plastik mat iç cephe boyası (3,5 kg, 10 kg, 20 kg). Nefes alan ekonomik plastik duvar boyası. Balçova ve Urla depolarımızda stokta.",
+      "summary": "Bütçe odaklı iç mekan boyamalarında nefes alabilen mat bitiş ve pratik rulo sürümü sunan Marshall Fit serisi plastik duvar boyası.",
+      "sizes": [
+        "3,5 kg",
+        "10 kg",
+        "20 kg"
+      ],
+      "usageAreas": [
+        "Kiralık daire, depo, bodrum ve ofis yenileme işleri",
+        "Yeni sıvalı veya eski plastik boyalı iç mekan duvarları",
+        "Nefes alma özelliği aranan mineral sıvalı odalar",
+        "Büyük metrajlı ekonomik şantiye boyamaları"
+      ],
+      "specs": {
+        "structure": "Su bazlı, kopolimer esaslı ekonomik mat plastik iç cephe boyası",
+        "packaging": "3,5 kg, 10 kg, 20 kg",
+        "consumption": "Tek katta yaklaşık 8 - 10 m²/kg (14 m²/L)",
+        "coverage": "20 kg kova ile iki katta yaklaşık 80 - 100 m²",
+        "color": "Beyaz ve temel açık iç cephe renkleri",
+        "curing": "Katlar arası 2 saat, tam kuruma 24 saat",
+        "standard": "TS 5808 / AkzoNobel kalite standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "%15 temiz su ile inceltilerek iki kat rulo veya fırça ile uygulanır.",
+        "Tozuyan veya yeni alçı yüzeylerde Marshall Konsantre Astar veya Fit Örtücü Astar ile zemin sağlamlaştırılır.",
+        "Sıcak yaz günlerinde hava akımına maruz kalan duvarlarda hızlı kurumayı önlemek için gölgede uygulanmalıdır."
+      ],
+      "relatedIds": [
+        "plastik-mat",
+        "fit-silikonlu",
+        "fit-extra-tavan-boyasi",
+        "konsantre-astar"
+      ],
+      "image": "assets/marshall-cutouts/fit-plastik.png"
+    },
+    {
+      "id": "tavan-boyasi",
+      "name": "Marshall Tavan Boyası",
+      "deptId": "marshallInterior",
+      "categoryLabel": "İç Cephe ve Tavan Boyaları",
+      "badge": "Ultra Mat Tavan",
+      "tag": "Sararmayan, damlatmayan ve nefes alan yüksek beyazlıklı tavan boyası",
+      "seoTitle": "Marshall Tavan Boyası (3,5 / 10 / 17,5 kg) | İzmir",
+      "seoDescription": "Marshall Tavan Boyası yüksek beyazlıklı, sararmayan ve damlatmayan ultra mat tavan boyası (3,5 kg, 10 kg, 17,5 kg). Balçova ve Urla'da stokta.",
+      "summary": "Işık yansımalarını ve rulo ek izlerini örten ultra mat yapısıyla konut ve ıslak hacim tavanlarında yüksek beyazlık sağlayan su bazlı tavan boyası.",
+      "sizes": [
+        "3,5 kg",
+        "10 kg",
+        "17,5 kg"
+      ],
+      "usageAreas": [
+        "Salon, oda, koridor ve ofis iç mekan tavanları",
+        "Banyo ve mutfak gibi nem oluşumu görülen tavan yüzeyleri",
+        "Alçıpan asma tavan, kartonpiyer ve tavan çıtaları",
+        "Kireç hariç eski boyalı tüm iç tavan yenilemeleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı, kopolimer esaslı, yüksek beyazlıklı ultra mat tavan boyası",
+        "packaging": "3,5 kg, 10 kg, 17,5 kg",
+        "consumption": "Tek katta yaklaşık 8 - 10 m²/kg",
+        "coverage": "17,5 kg kova ile iki katta yaklaşık 70 - 85 m²",
+        "color": "Mat Beyaz",
+        "curing": "Katlar arası 2 saat, tam kuruma 24 saat",
+        "standard": "TS 5808 / AkzoNobel tavan boyası standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Kıvamlı yapısı sıçrama ve damlatmayı azaltır; %10 - %15 temiz su ile inceltilerek iki kat uygulanır.",
+        "İs, sigara dumanı veya su akıntısı lekesi olan tavanlarda önce Marshall İzolasyon Astarı çekilmelidir.",
+        "Eski badana (kireç) tavanlar mutlaka kazınarak sağlam zemine inilmelidir."
+      ],
+      "relatedIds": [
+        "fit-extra-tavan-boyasi",
+        "izolasyon-astari",
+        "sil-pak-plus",
+        "saten-alci-astari"
+      ],
+      "image": "assets/marshall-cutouts/tavan-boyasi.png"
+    },
+    {
+      "id": "fit-extra-tavan-boyasi",
+      "name": "Marshall Fit Extra Tavan Boyası",
+      "deptId": "marshallInterior",
+      "categoryLabel": "İç Cephe ve Tavan Boyaları",
+      "badge": "Ekstra Beyaz Tavan",
+      "tag": "Ekstra beyazlık ve yüksek örtücülük sağlayan ekonomik mat tavan boyası",
+      "seoTitle": "Marshall Fit Extra Tavan Boyası (17,5 kg) | İzmir",
+      "seoDescription": "Marshall Fit Extra Tavan Boyası ekstra beyaz, damlatmayan ve nefes alan mat tavan boyası (3,5 kg, 17,5 kg). Balçova ve Urla mağazalarında stokta.",
+      "summary": "Büyük metrajlı konut ve şantiye tavanlarında ekstra beyazlık, yüksek kapatıcılık ve düşük sıçrama sunan Marshall Fit serisi tavan boyası.",
+      "sizes": [
+        "3,5 kg",
+        "17,5 kg"
+      ],
+      "usageAreas": [
+        "Toplu konut, kiralık daire ve hızlı tadilat tavanları",
+        "Alçıpan, alçı sıva ve beton tavan yüzeyleri",
+        "Mutfak, koridor ve yüksek tavanlı ticari alanlar",
+        "Fit iç cephe serisiyle uyumlu tam daire boyamaları"
+      ],
+      "specs": {
+        "structure": "Su bazlı, ekstra beyaz ve yüksek örtücülüklü mat tavan boyası",
+        "packaging": "3,5 kg, 17,5 kg",
+        "consumption": "Tek katta yaklaşık 8 - 10 m²/kg",
+        "coverage": "17,5 kg kova ile iki katta yaklaşık 70 - 85 m²",
+        "color": "Ekstra Mat Beyaz",
+        "curing": "Katlar arası 2 saat, tam kuruma 24 saat",
+        "standard": "TS 5808 / AkzoNobel kalite standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "%15 temiz su ile inceltilerek rulo ile iki kat uygulanır.",
+        "Emici yeni alçıpan tavanlarda önce Marshall Saten Alçı Astarı veya Konsantre Astar uygulanması önerilir.",
+        "Katlar arası en az 2 saat kuruma beklenir."
+      ],
+      "relatedIds": [
+        "tavan-boyasi",
+        "fit-silikonlu",
+        "fit-plastik",
+        "saten-alci-astari"
+      ],
+      "image": "assets/marshall-cutouts/fit-extra-tavan-boyasi.png"
+    },
+    {
+      "id": "akrikor-saf-akrilik",
+      "name": "Marshall Akrikor Saf Akrilik",
+      "deptId": "marshallExterior",
+      "categoryLabel": "Akrikor ve Dış Cephe Sistemleri",
+      "badge": "%100 Saf Akrilik",
+      "tag": "Sahil iklimi, tuzlu nem ve UV güneşine dayanıklı %100 saf akrilik dış cephe boyası",
+      "seoTitle": "Marshall Akrikor Saf Akrilik Dış Cephe Boyası | İzmir",
+      "seoDescription": "Marshall Akrikor Saf Akrilik dış cephe boyası (2,5 L, 15 L, 25 L). Urla ve Çeşme sahil ikliminde UV ve tuz direnci. Balçova ve Urla'da stokta.",
+      "summary": "Ege sahil şeridindeki yoğun güneş ışığına, deniz tuzu serpintisine ve alkali sıva ortamına karşı uzun ömürlü renk koruma sunan %100 saf akrilik dış cephe boyası.",
+      "sizes": [
+        "2,5 L",
+        "15 L",
+        "25 L"
+      ],
+      "usageAreas": [
+        "Urla, Çeşme, Alaçatı, Seferihisar ve Güzelbahçe sahil villaları",
+        "Yoğun güneş ve rüzgar gören güney ve batı bina cepheleri",
+        "Mineral sıva, beton, brüt beton ve eski boyalı dış cepheler",
+        "Mantolama son kat sıva üzeri dış cephe yenilemeleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı, %100 saf akrilik bağlayıcılı dış cephe boyası",
+        "packaging": "2,5 L, 15 L, 25 L",
+        "consumption": "Tek katta yaklaşık 12 - 15 m²/L (yüzey pürüzüne bağlı)",
+        "coverage": "15 L kova ile iki katta yaklaşık 85 - 105 m²",
+        "color": "Beyaz ve Marshall dış cephe renk kartelası",
+        "curing": "Katlar arası 4 - 8 saat, tam kuruma 24 saat",
+        "standard": "TS 7847 / AkzoNobel dış cephe UV ve alkali dayanım standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Yeni sıvalı cephelerde kür süresi (en az 28 gün) tamamlandıktan sonra Marshall Akrikor Anti Alkali+Örtücü Astar çekilmelidir.",
+        "%5 - %10 temiz su ile inceltilerek iki kat rulo ile uygulanır.",
+        "Doğrudan kızgın güneş altında ve şiddetli rüzgarda uygulama yapılmamalı, gölge saatler tercih edilmelidir."
+      ],
+      "relatedIds": [
+        "akrikor-anti-alkali-ortucu-astar",
+        "akrikor-silikonlu-akrilik",
+        "akrikor-su-kalkani",
+        "macun-dis-cephe"
+      ],
+      "image": "assets/marshall-cutouts/akrikor-saf-akrilik.png"
+    },
+    {
+      "id": "akrikor-silikonlu-akrilik",
+      "name": "Marshall Akrikor Silikonlu+Akrilik",
+      "deptId": "marshallExterior",
+      "categoryLabel": "Akrikor ve Dış Cephe Sistemleri",
+      "badge": "Silikonlu Dış Cephe",
+      "tag": "Su itici silikonlu ve nefes alabilen uzun ömürlü akrilik dış cephe boyası",
+      "seoTitle": "Marshall Akrikor Silikonlu Akrilik Cephe Boyası | İzmir",
+      "seoDescription": "Marshall Akrikor Silikonlu+Akrilik dış cephe boyası (2,5 L, 7,5 L, 15 L, 25 L). Su iticilik, buhar geçirgenliği ve solma direnci. Balçova ve Urla'da.",
+      "summary": "Yağmur suyunu yüzeyden uzaklaştıran silikon teknolojisiyle duvarın nefes almasını birleştiren, kir tutmayan mat akrilik dış cephe boyası.",
+      "sizes": [
+        "2,5 L",
+        "7,5 L",
+        "15 L",
+        "25 L"
+      ],
+      "usageAreas": [
+        "Apartman, site, villa ve ticari bina dış cepheleri",
+        "Isı yalıtım (mantolama) dekoratif sıva üzeri boyamaları",
+        "Rüzgarlı ve yağış alan dış duvarlar ile bahçe duvarları",
+        "Eski akrilik veya silikonlu dış cephe yenileme işleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı, silikon modifiyeli akrilik dış cephe boyası",
+        "packaging": "2,5 L, 7,5 L, 15 L, 25 L",
+        "consumption": "Tek katta yaklaşık 12 - 15 m²/L",
+        "coverage": "15 L kova ile iki katta yaklaşık 85 - 105 m²",
+        "color": "Beyaz ve Marshall dış cephe renk seçenekleri",
+        "curing": "Katlar arası 4 - 8 saat, tam kuruma 24 saat",
+        "standard": "TS 7847 / AkzoNobel dış cephe standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Uygulama öncesi Marshall Akrikor Silikonlu Astar veya Akrikor Silikonlu+Örtücü Astar ile zemin hazırlanmalıdır.",
+        "%5 - %10 temiz su ile inceltilip iki kat uygulanır.",
+        "Yağmur beklentisi olan günlerde uygulama ertelenmelidir."
+      ],
+      "relatedIds": [
+        "akrikor-saf-akrilik",
+        "akrikor-silikonlu-astar",
+        "akrikor-silikonlu-ortucu-astar",
+        "akrikor-silikonlu-akrilik-grenli"
+      ],
+      "image": "assets/marshall-cutouts/akrikor-silikonlu-akrilik.png"
+    },
+    {
+      "id": "akrikor-silikonlu-akrilik-grenli",
+      "name": "Marshall Akrikor Silikonlu+Akrilik Grenli",
+      "deptId": "marshallExterior",
+      "categoryLabel": "Akrikor ve Dış Cephe Sistemleri",
+      "badge": "Grenli Cephe Kaplama",
+      "tag": "Sıva kusurlarını örten silikonlu akrilik dokulu grenli dış cephe kaplaması",
+      "seoTitle": "Marshall Akrikor Grenli Dış Cephe Kaplama 20 kg | İzmir",
+      "seoDescription": "Marshall Akrikor Silikonlu+Akrilik Grenli dış cephe kaplaması (20 kg). Sıva hatalarını gizleyen dokulu ve su itici cephe boyası. Balçova ve Urla'da.",
+      "summary": "İçerdiği özel dolgu granülleriyle kaba sıva ve yüzey dalgalanmalarını örten, rulo ile istenen dokuyu veren silikonlu dış cephe kaplaması.",
+      "sizes": [
+        "20 kg"
+      ],
+      "usageAreas": [
+        "Sıva hataları ve kılcal yüzey kusurları bulunan bina cepheleri",
+        "Brüt beton, eski boyalı cepheler ve bahçe istinat duvarları",
+        "Mercan rulo ile dekoratif dokulu görünüm istenen dış duvarlar",
+        "Yağışa ve Ege güneşine açık apartman ile villa cepheleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı, silikon modifiyeli, granüllü kalın dokulu dış cephe kaplaması",
+        "packaging": "20 kg",
+        "consumption": "Desen kalınlığına göre yaklaşık 0,6 - 1,0 kg/m² (1 - 1,6 m²/kg)",
+        "coverage": "20 kg kova ile tek/çift kat dokuya bağlı yaklaşık 20 - 30 m²",
+        "color": "Beyaz ve dış cephe renk seçenekleri",
+        "curing": "Katlar arası 4 - 8 saat, tam kuruma 24 saat",
+        "standard": "TS 7847 / AkzoNobel dış cephe kaplama standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Uygulama öncesi Marshall Akrikor Silikonlu+Örtücü Astar ile zemin tonu eşitlenmelidir.",
+        "İstenen doku derinliğine göre inceltilmeden veya en fazla %5 su ile post rulo ya da mercan rulo ile uygulanır.",
+        "Desen bütünlüğü için aynı cephe yüzü kesintisiz bitirilmelidir."
+      ],
+      "relatedIds": [
+        "akrikor-silikonlu-ortucu-astar",
+        "akrikor-silikonlu-akrilik",
+        "macun-dis-cephe",
+        "akrikor-su-kalkani"
+      ],
+      "image": "assets/marshall-cutouts/akrikor-silikonlu-akrilik-grenli.png"
+    },
+    {
+      "id": "akrikor-su-kalkani",
+      "name": "Marshall Akrikor Su Kalkanı",
+      "deptId": "marshallExterior",
+      "categoryLabel": "Akrikor ve Dış Cephe Sistemleri",
+      "badge": "Elastik Su Yalıtımı",
+      "tag": "Şiddetli yağmur ve nem sızıntılarına karşı elastik dış cephe su yalıtım boyası",
+      "seoTitle": "Marshall Akrikor Su Kalkanı Dış Cephe (20 kg) | İzmir",
+      "seoDescription": "Marshall Akrikor Su Kalkanı elastik dış cephe su yalıtım kaplaması (3 kg, 10 kg, 20 kg). Yağmur alan lodos cepheleri için. Balçova ve Urla'da stokta.",
+      "summary": "Binaların rüzgarlı yağış ve lodos alan dış cephelerinde kılcal çatlakları kapatarak su geçişini durduran, UV dayanımlı elastik dış cephe su yalıtım kaplaması.",
+      "sizes": [
+        "3 kg",
+        "10 kg",
+        "20 kg"
+      ],
+      "usageAreas": [
+        "İzmir'de lodos ve şiddetli sağanak alan güney-batı bina cepheleri",
+        "Kılcal sıva çatlağı nedeniyle içe rutubet alan dış duvarlar",
+        "Parapet duvarları, saçak alınları ve baca çevreleri",
+        "Beton, sıva ve eski boyalı dış cephe yüzeyleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı, yüksek elastikiyetli akrilik dış cephe su yalıtım kaplaması",
+        "packaging": "3 kg, 10 kg, 20 kg",
+        "consumption": "2 - 3 kat toplamında yaklaşık 0,8 - 1,0 kg/m² (1 - 1,25 m²/kg)",
+        "coverage": "20 kg kova ile iki-üç katta yaklaşık 20 - 25 m²",
+        "color": "Beyaz ve açık dış cephe renkleri",
+        "curing": "Katlar arası en az 24 saat, tam su direnci 7 gün",
+        "standard": "AkzoNobel elastik cephe su yalıtım standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "İlk kat %20 - %30 su ile inceltilerek astar gibi uygulanır veya öncesinde Marshall Akrikor Silikonlu Astar çekilir.",
+        "İkinci ve üçüncü katlar inceltilmeden, birbirine dik yönde en az 24 saat arayla uygulanır.",
+        "Derin yapısal çatlaklar uygulama öncesi Marshall Macun Dış Cephe veya elastik tamir macunuyla doldurulmalıdır."
+      ],
+      "relatedIds": [
+        "akrikor-su-kalkani-elyafli",
+        "akrikor-silikonlu-astar",
+        "macun-dis-cephe",
+        "akrikor-saf-akrilik"
+      ],
+      "image": "assets/marshall-cutouts/akrikor-su-kalkani.png"
+    },
+    {
+      "id": "akrikor-su-kalkani-elyafli",
+      "name": "Marshall Akrikor Su Kalkanı Elyaflı",
+      "deptId": "marshallExterior",
+      "categoryLabel": "Akrikor ve Dış Cephe Sistemleri",
+      "badge": "Elyaf Takviyeli Yalıtım",
+      "tag": "Mikro elyaf katkısıyla kılcal çatlak köprüleyen elastik dış cephe su yalıtımı",
+      "seoTitle": "Marshall Akrikor Su Kalkanı Elyaflı (20 kg) | İzmir",
+      "seoDescription": "Marshall Akrikor Su Kalkanı Elyaflı mikro lif takviyeli elastik dış cephe su yalıtımı (3 kg, 10 kg, 20 kg). Çatlak köprüleme. Balçova ve Urla'da.",
+      "summary": "Bünyesindeki mikro elyaflar sayesinde sıva gerilmelerine ve kılcal çatlak hareketlerine karşı film bütünlüğünü koruyan elastik dış cephe su yalıtım kaplaması.",
+      "sizes": [
+        "3 kg",
+        "10 kg",
+        "20 kg"
+      ],
+      "usageAreas": [
+        "Kılcal sıva çatlakları yoğunlaşmış eski ve yeni bina cepheleri",
+        "Deniz rüzgarı ve sağanak yağmur gören sahil yapıları",
+        "Parapet iç-dış yüzeyleri, balkon alınları ve baca dipleri",
+        "Sıcaklık farkı yüksek çatlama eğilimli dış sıva yüzeyleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı, mikro elyaf takviyeli elastik akrilik su yalıtım kaplaması",
+        "packaging": "3 kg, 10 kg, 20 kg",
+        "consumption": "2 - 3 kat toplamında yaklaşık 1,0 - 1,3 kg/m²",
+        "coverage": "20 kg kova ile iki katta yaklaşık 16 - 20 m²",
+        "color": "Beyaz ve açık cephe tonları",
+        "curing": "Katlar arası en az 24 saat, tam kür 7 gün",
+        "standard": "AkzoNobel elyaf takviyeli elastik kaplama standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Kova içindeki mikro elyafların homojen dağılması için uygulama öncesi düşük devirde iyice karıştırılır.",
+        "Sağlam ve astarlanmış yüzeye inceltilmeden fırça veya rulo ile çapraz iki tam kat sürülür.",
+        "Göletlenme yapan yatay teras zeminleri yerine dikey ve eğimli dış cephe/parapet yüzeyleri için tasarlanmıştır."
+      ],
+      "relatedIds": [
+        "akrikor-su-kalkani",
+        "akrikor-silikonlu-astar",
+        "macun-dis-cephe",
+        "akrikor-saf-akrilik"
+      ],
+      "image": "assets/marshall-cutouts/akrikor-su-kalkani-elyafli.png"
+    },
+    {
+      "id": "protect-silikonlu-flat",
+      "name": "Marshall Protect Silikonlu Flat",
+      "deptId": "marshallExterior",
+      "categoryLabel": "Akrikor ve Dış Cephe Sistemleri",
+      "badge": "Mat Dış Cephe",
+      "tag": "Atmosferik etkilere ve güneş ışığına dirençli mat silikonlu dış cephe boyası",
+      "seoTitle": "Marshall Protect Silikonlu Flat Cephe Boyası | İzmir",
+      "seoDescription": "Marshall Protect Silikonlu Flat su bazlı mat dış cephe boyası (2,5 L, 7,5 L, 15 L). Yüksek su iticilik ve 15 m²/L verim. Balçova ve Urla'da stokta.",
+      "summary": "Dış cephede güneş ışığına, yağışa ve atmosferik kirliliğe karşı uzun süreli koruma sunan, su itici ve mat dokulu silikonlu dış cephe boyası.",
+      "sizes": [
+        "2,5 L",
+        "7,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Konut, apartman ve site dış cephe boyamaları",
+        "Mantolama sıvası, mineral sıva ve brüt beton yüzeyler",
+        "Bahçe duvarları, balkon içleri ve dış mekan sütunları",
+        "Mat görünümlü cephe yenileme projeleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı, silikon katkılı mat (flat) dış cephe boyası",
+        "packaging": "2,5 L, 7,5 L, 15 L",
+        "consumption": "Tek katta yaklaşık 12 - 15 m²/L",
+        "coverage": "15 L kova ile iki katta yaklaşık 90 - 105 m²",
+        "color": "Beyaz ve Marshall dış cephe renk seçenekleri",
+        "curing": "Katlar arası 4 - 8 saat, tam kuruma 24 saat",
+        "standard": "TS 7847 / AkzoNobel dış cephe standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Eski boyalı veya ham sıvalı cephelerde öncesinde Marshall Akrikor Silikonlu Astar kullanılmalıdır.",
+        "%5 - %10 temiz su ile inceltilerek iki kat rulo ile uygulanır.",
+        "Uygulama sırasında cephe sıcaklığı aşırı yüksek olmamalıdır."
+      ],
+      "relatedIds": [
+        "fit-silikonlu-flat",
+        "akrikor-silikonlu-akrilik",
+        "akrikor-silikonlu-astar",
+        "macun-dis-cephe"
+      ],
+      "image": "assets/marshall-cutouts/protect-silikonlu-flat.png"
+    },
+    {
+      "id": "fit-silikonlu-flat",
+      "name": "Marshall Fit Silikonlu Flat",
+      "deptId": "marshallExterior",
+      "categoryLabel": "Akrikor ve Dış Cephe Sistemleri",
+      "badge": "Fit Dış Cephe",
+      "tag": "Mat dokulu ve hava koşullarına dayanıklı ekonomik silikonlu dış cephe boyası",
+      "seoTitle": "Marshall Fit Silikonlu Flat Dış Cephe Boyası | İzmir",
+      "seoDescription": "Marshall Fit Silikonlu Flat su bazlı ekonomik silikonlu dış cephe boyası (2,5 L, 7,5 L, 15 L). Bahçe duvarı ve cephe için. Balçova ve Urla stokta.",
+      "summary": "Bütçe kontrollü dış cephe ve bahçe duvarı boyamalarında mat doku, su itici silikon katkısı ve pratik uygulama sunan Marshall Fit dış cephe boyası.",
+      "sizes": [
+        "2,5 L",
+        "7,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Bahçe duvarları, istinat duvarları ve site çevre duvarları",
+        "Ekonomik apartman ve depo dış cephe yenilemeleri",
+        "Balkon iç duvarları ve yarı açık dış mekan alanları",
+        "Mineral sıvalı ve eski boyalı dış cepheler"
+      ],
+      "specs": {
+        "structure": "Su bazlı, silikon katkılı ekonomik mat dış cephe boyası",
+        "packaging": "2,5 L, 7,5 L, 15 L",
+        "consumption": "Tek katta yaklaşık 12 - 15 m²/L",
+        "coverage": "15 L kova ile iki katta yaklaşık 90 - 105 m²",
+        "color": "Beyaz ve temel dış cephe tonları",
+        "curing": "Katlar arası 4 - 8 saat, tam kuruma 24 saat",
+        "standard": "TS 7847 / AkzoNobel kalite standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Yüzeydeki toz, yosun ve gevşek kabarmalar tel fırça veya basınçlı su ile temizlenmelidir.",
+        "Emici ham sıvalarda Marshall Akrikor Silikonlu Astar sonrası %5 - %10 su ile inceltilerek iki kat sürülür.",
+        "Katlar arasında en az 4 saat beklenmelidir."
+      ],
+      "relatedIds": [
+        "protect-silikonlu-flat",
+        "akrikor-silikonlu-astar",
+        "akrikor-silikonlu-akrilik",
+        "macun-dis-cephe"
+      ],
+      "image": "assets/marshall-cutouts/fit-silikonlu-flat.png"
+    },
+    {
+      "id": "macun-dis-cephe",
+      "name": "Marshall Macun Dış Cephe",
+      "deptId": "marshallExterior",
+      "categoryLabel": "Akrikor ve Dış Cephe Sistemleri",
+      "badge": "Hazır Cephe Macunu",
+      "tag": "Dış cephe çatlaklarını ve sıva bozukluklarını dolduran hava şartlarına dirençli macun",
+      "seoTitle": "Marshall Dış Cephe Macunu (4,5 / 25 kg) | İzmir Pervan",
+      "seoDescription": "Marshall Macun Dış Cephe kullanıma hazır akrilik dış cephe dolgu ve düzeltme macunu (4,5 kg, 25 kg). Balçova ve Urla mağazalarında stokta.",
+      "summary": "Boya öncesi dış cephedeki sıva gözeneklerini, küçük çatlakları ve yüzey bozukluklarını doldurarak düzgün boya zemini oluşturan kullanıma hazır dış cephe macunu.",
+      "sizes": [
+        "4,5 kg",
+        "25 kg"
+      ],
+      "usageAreas": [
+        "Dış cephe boyası öncesi kılcal çatlak ve sıva gözenek dolgusu",
+        "Pencere sövesi, parapet ve balkon kenarı yüzey düzeltmeleri",
+        "Beton, çimento sıva ve eski boyalı sağlam dış duvarlar",
+        "Akrikor ve Protect dış cephe sistemleri altı yüzey hazırlığı"
+      ],
+      "specs": {
+        "structure": "Su bazlı, akrilik kopolimer esaslı kullanıma hazır dış cephe macunu",
+        "packaging": "4,5 kg, 25 kg",
+        "consumption": "1 mm kalınlıkta yaklaşık 1 kg/m² (yüzey bozukluğuna göre)",
+        "coverage": "25 kg kova ile yaklaşık 20 - 25 m² (ince yoklama katı)",
+        "color": "Beyaz",
+        "curing": "Katlar arası en az 12 saat, tam kuruma 36 saat (20 °C, %50 nem)",
+        "standard": "AkzoNobel dış cephe yüzey hazırlık standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Kullanıma hazırdır, inceltme gerektirmez; çelik mala veya spatula ile tek seferde en fazla 2 mm kalınlıkta çekilir.",
+        "Derin çatlaklar ince katlar halinde katlar arası kuruma beklenerek doldurulmalıdır.",
+        "Kuruma ve hafif zımpara sonrası boya öncesinde mutlaka Marshall Akrikor Silikonlu Astar çekilmelidir."
+      ],
+      "relatedIds": [
+        "akrikor-silikonlu-astar",
+        "akrikor-saf-akrilik",
+        "akrikor-su-kalkani",
+        "macun-ic-cephe"
+      ],
+      "image": "assets/marshall-cutouts/macun-dis-cephe.png"
+    },
+    {
+      "id": "izolasyon-astari",
+      "name": "Marshall İzolasyon Astarı",
+      "deptId": "marshallPrimers",
+      "categoryLabel": "Astar ve Macun Sistemleri",
+      "badge": "Leke & Nem Bariyeri",
+      "tag": "İs, nikotin ve su lekelerini bloke eden, tutunmayı artıran izolasyon astarı",
+      "seoTitle": "Marshall İzolasyon Astarı (2,5 / 7,5 / 15 L) | İzmir",
+      "seoDescription": "Marshall İzolasyon Astarı is, sigara ve nem lekelerini kapatan izolasyon astarı (750 ml, 2,5 L, 7,5 L, 15 L). Balçova ve Urla'da stokta.",
+      "summary": "Eski su akıntısı, is, nikotin ve kurumuş rutubet lekelerinin yeni boya katına kusmasını önleyen, yüksek örtücülü ve tutunma güçlü izolasyon astarı.",
+      "sizes": [
+        "750 ml",
+        "2,5 L",
+        "7,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Su sızıntısı giderilmiş ancak sarı leke kalmış tavan ve duvarlar",
+        "Sigara dumanı, şömine veya mutfak isi sinmiş iç mekanlar",
+        "Leke kusması riski taşıyan eski boyalı ve tadilatlı yüzeyler",
+        "İç cephe ve tavan boyaları öncesi problemli zemin izolasyonu"
+      ],
+      "specs": {
+        "structure": "Leke bloke edici özel reçine esaslı izolasyon astarı",
+        "packaging": "750 ml, 2,5 L, 7,5 L, 15 L",
+        "consumption": "Tek katta yaklaşık 15 - 20 m²/L",
+        "coverage": "2,5 L ambalaj ile tek katta yaklaşık 35 - 50 m²",
+        "color": "Beyaz",
+        "curing": "Son kat boya uygulaması için en az 24 saat kuruma beklenir",
+        "standard": "AkzoNobel leke izolasyon astar standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Aktif su sızıntısı varsa önce tesisat veya çatı kaçağı onarılmalı, yüzey kuruduktan sonra astar uygulanmalıdır.",
+        "İzolasyon astarı üzerine su bazlı son kat boya için mutlaka 24 saat tam kuruma beklenmelidir.",
+        "Uygulama sırasında ortam iyi havalandırılmalıdır."
+      ],
+      "relatedIds": [
+        "tavan-boyasi",
+        "antibakteriyel-hijyen",
+        "gecis-astari",
+        "sil-pak-plus"
+      ],
+      "image": "assets/marshall-cutouts/izolasyon-astari.png"
+    },
+    {
+      "id": "gecis-astari",
+      "name": "Marshall Geçiş Astarı",
+      "deptId": "marshallPrimers",
+      "categoryLabel": "Astar ve Macun Sistemleri",
+      "badge": "Solvent -> Su Geçiş",
+      "tag": "Yağlı boyadan su bazlı boyaya ve koyu tondan açığa geçişte köprü duvar astarı",
+      "seoTitle": "Marshall Geçiş Astarı (2,5 / 7,5 / 15 L) | İzmir Pervan",
+      "seoDescription": "Marshall Geçiş Astarı yağlı boyadan su bazlı boyaya ve koyu renkten açığa geçiş için yüksek tutunmalı duvar astarı. Balçova ve Urla'da stokta.",
+      "summary": "Eski solvent bazlı (yağlı) duvar boyası üzerine su bazlı boya geçişlerinde aderans köprüsü kuran, koyu renk değişimlerinde örtücülüğü hızlandıran pigmentli geçiş astarı.",
+      "sizes": [
+        "2,5 L",
+        "7,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Eski sentetik (yağlı) boyalı duvarların su bazlı boyaya dönüştürülmesi",
+        "Koyu renkli duvarlardan beyaz veya pastel tonlara geçiş",
+        "Parlak eski boyalı iç duvar ve koridor yüzeyleri",
+        "Zımpara zahmetini azaltan hızlı daire yenileme işleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı, yüksek aderanslı pigmentli geçiş duvar astarı",
+        "packaging": "2,5 L, 7,5 L, 15 L",
+        "consumption": "Tek katta yaklaşık 12 - 15 m²/L",
+        "coverage": "15 L kova ile tek katta yaklaşık 180 - 220 m²",
+        "color": "Beyaz",
+        "curing": "Son kat boya uygulaması için 24 saat kuruma önerilir",
+        "standard": "AkzoNobel iç mekan aderans astarı standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Eski yağlı boya yüzeyindeki yağ, sabun ve kir tabakası deterjanlı bezle silinip durulandıktan sonra uygulanır.",
+        "Tek katta homojen biçimde sürülür; çok koyu tonlarda tam örtme için ikinci ince kat atılabilir.",
+        "Üzerine SİL-PAK Plus, Luksima veya Silikonlu seriler 24 saat sonra uygulanır."
+      ],
+      "relatedIds": [
+        "sil-pak-plus",
+        "luksima-silikonlu-ozel-mat",
+        "pastel-yari-mat",
+        "fit-ortucu-ic-cephe-astari"
+      ],
+      "image": "assets/marshall-cutouts/gecis-astari.png"
+    },
+    {
+      "id": "saten-alci-astari",
+      "name": "Marshall Saten Alçı Astarı",
+      "deptId": "marshallPrimers",
+      "categoryLabel": "Astar ve Macun Sistemleri",
+      "badge": "Alçı & Alçıpan Astarı",
+      "tag": "Saten alçı ve alçıpan yüzeylerde tozumayı durduran, kullanıma hazır dolgu astarı",
+      "seoTitle": "Marshall Saten Alçı Astarı (4 L / 15 L) | İzmir Pervan",
+      "seoDescription": "Marshall Saten Alçı Astarı saten alçı, alçıpan ve emici duvarlarda tozumayı önleyen şeffaf astar (750 ml, 4 L, 15 L). Balçova ve Urla'da stokta.",
+      "summary": "Yeni çekilmiş saten alçı, alçıpan ve macunlu duvarların aşırı emiciliğini dengeleyip yüzey tozunu bağlayarak son kat boyanın dalgalanmasını önleyen astar.",
+      "sizes": [
+        "750 ml",
+        "4 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Yeni uygulanmış ve zımparalanmış saten alçı duvarlar",
+        "Alçıpan bölme duvarlar ve asma tavan birleşimleri",
+        "Macun tamiri yapılmış yüksek emicilikli iç yüzeyler",
+        "SİL-PAK Plus, Luksima ve Maximum öncesi zemin doyurma"
+      ],
+      "specs": {
+        "structure": "Su bazlı, akrilik kopolimer esaslı penetrasyon ve alçı astarı",
+        "packaging": "750 ml, 4 L, 15 L",
+        "consumption": "Tek katta yaklaşık 20 - 25 m²/L (alçı emiciliğine bağlı)",
+        "coverage": "15 L kova ile tek katta yaklaşık 300 - 375 m²",
+        "color": "Şeffaf / Kuruyunca renksiz",
+        "curing": "Son kat boya öncesi 24 saat kuruma önerilir",
+        "standard": "AkzoNobel iç mekan alçı astarı standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Zımpara sonrası duvardaki gevşek alçı tozu kuru fırça veya nemli bezle mutlaka alınmalıdır.",
+        "Kullanıma hazırdır; ince tek kat uygulanmalı, yüzeyde parlak camsı film oluşturacak aşırı yüklemeden kaçınılmalıdır.",
+        "Astar sonrası son kat boya sarfiyatı belirgin ölçüde düşer ve rulo ek izi oluşmaz."
+      ],
+      "relatedIds": [
+        "sil-pak-plus",
+        "luksima-silikonlu-ozel-mat",
+        "konsantre-astar",
+        "macun-ic-cephe"
+      ],
+      "image": "assets/marshall-cutouts/saten-alci-astari.png"
+    },
+    {
+      "id": "konsantre-astar",
+      "name": "Marshall Konsantre Astar",
+      "deptId": "marshallPrimers",
+      "categoryLabel": "Astar ve Macun Sistemleri",
+      "badge": "1:7 Konsantre",
+      "tag": "Su ile 1:7 inceltilerek geniş metrajlı tozuyan yüzeyleri bağlayan konsantre astar",
+      "seoTitle": "Marshall Konsantre Astar 1:7 (2,5 / 15 L) | İzmir",
+      "seoDescription": "Marshall Konsantre Astar 1:7 su ile inceltilen yüksek penetrasyonlu iç ve dış yüzey bağlayıcı astar (0,75 L, 2,5 L, 7,5 L, 15 L). Balçova ve Urla'da.",
+      "summary": "Yüksek yoğunluklu formülü su ile 1'e 7 oranında seyreltilerek kullanılan, emici ve tozuyan sıva yüzeylerini ekonomik biçimde boyaya hazırlayan şeffaf konsantre astar.",
+      "sizes": [
+        "0,75 L",
+        "2,5 L",
+        "7,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Büyük metrajlı şantiye, apartman ve site sıva astarlamaları",
+        "Tozuyan mineral sıva, kaba alçı, gazbeton ve brüt beton",
+        "Emiciliği yüksek eski mat plastik boyalı duvarlar",
+        "Son kat boya tüketimini azaltmak istenen projeler"
+      ],
+      "specs": {
+        "structure": "Su bazlı, konsantre akrilik emülsiyon bağlayıcı astar",
+        "packaging": "0,75 L, 2,5 L, 7,5 L, 15 L",
+        "consumption": "1:7 sulandırıldığında 1 L konsantre ile yaklaşık 60 - 80 m²",
+        "coverage": "2,5 L konsantre ambalaj ile yaklaşık 150 - 200 m²",
+        "color": "Şeffaf / Kuruyunca renksiz",
+        "curing": "Son kat boya uygulaması için en az 4 - 6 saat beklenir",
+        "standard": "AkzoNobel konsantre astar standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "1 hacim Marshall Konsantre Astar 7 hacim temiz su ile iyice karıştırılarak tek kat uygulanır.",
+        "Aşırı sulandırılmamış konsantre doğrudan sürülmemelidir; yüzeyde parlak film tabakası oluşturursa son kat tutunması zayıflar.",
+        "Yeni alçı ve sıvalarda boya öncesi 4 - 6 saat kuruma beklenir."
+      ],
+      "relatedIds": [
+        "saten-alci-astari",
+        "maximum",
+        "fit-silikonlu",
+        "plastik-mat"
+      ],
+      "image": "assets/marshall-cutouts/konsantre-astar.png"
+    },
+    {
+      "id": "akrikor-anti-alkali-ortucu-astar",
+      "name": "Marshall Akrikor Anti Alkali+Örtücü Astar",
+      "deptId": "marshallPrimers",
+      "categoryLabel": "Astar ve Macun Sistemleri",
+      "badge": "Anti Alkali Dış Astar",
+      "tag": "Yeni sıvalı dış cephelerde alkali ve tuz kusmasını önleyen örtücü cephe astarı",
+      "seoTitle": "Marshall Akrikor Anti Alkali Örtücü Astar | İzmir Pervan",
+      "seoDescription": "Marshall Akrikor Anti Alkali+Örtücü Astar dış cephede tuz kusması ve alkaliye dirençli pigmentli astar (2,5 L, 12,5 L). Balçova ve Urla'da stokta.",
+      "summary": "Çimento esaslı yeni sıva ve beton cephelerdeki yüksek alkali etkisini ve tuz kusmasını sınırlandıran, pigmentli yapısıyla son kat örtücülüğünü artıran dış cephe astarı.",
+      "sizes": [
+        "2,5 L",
+        "12,5 L"
+      ],
+      "usageAreas": [
+        "Yeni sıvanmış çimento esaslı dış cepheler ve brüt beton",
+        "Deniz tuzu ve nem etkisi yüksek Urla, Çeşme, Foça yapıları",
+        "Mantolama son kat mineral sıva üzeri dış cephe astarlaması",
+        "Marshall Akrikor Saf Akrilik öncesi sistem astarı"
+      ],
+      "specs": {
+        "structure": "Su bazlı, alkali dayanımlı pigmentli akrilik dış cephe astarı",
+        "packaging": "2,5 L, 12,5 L",
+        "consumption": "Tek katta yaklaşık 12 - 15 m²/L",
+        "coverage": "12,5 L kova ile tek katta yaklaşık 150 - 185 m²",
+        "color": "Beyaz (pigmentli)",
+        "curing": "Son kat boya uygulaması için en az 12 saat kuruma beklenir",
+        "standard": "AkzoNobel anti-alkali dış cephe astar standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Taze çimento sıva ve beton en az 28 gün prizini aldıktan sonra uygulanmalıdır.",
+        "%10 oranına kadar temiz su ile inceltilerek tek kat rulo ile sürülür.",
+        "Üzerine Marshall Akrikor Saf Akrilik veya Silikonlu+Akrilik 12 saat sonra uygulanır."
+      ],
+      "relatedIds": [
+        "akrikor-saf-akrilik",
+        "akrikor-silikonlu-akrilik",
+        "akrikor-silikonlu-ortucu-astar",
+        "macun-dis-cephe"
+      ],
+      "image": "assets/marshall-cutouts/akrikor-anti-alkali-ortucu-astar.png"
+    },
+    {
+      "id": "akrikor-silikonlu-ortucu-astar",
+      "name": "Marshall Akrikor Silikonlu+Örtücü Astar",
+      "deptId": "marshallPrimers",
+      "categoryLabel": "Astar ve Macun Sistemleri",
+      "badge": "Silikonlu Örtücü Astar",
+      "tag": "Renk değişimli dış cepheler ve grenli kaplama altı silikonlu örtücü astar",
+      "seoTitle": "Marshall Akrikor Silikonlu Örtücü Astar | İzmir Pervan",
+      "seoDescription": "Marshall Akrikor Silikonlu+Örtücü Astar eski boyalı dış cephe ve grenli kaplama altı pigmentli astar (2,5 L, 10 kg, 20 kg). Balçova ve Urla'da.",
+      "summary": "Eski boyalı veya koyu tondan renk değiştiren dış cephelerde alt rengi perdeleyen, su itici silikon katkısıyla son kat tüketimini azaltan pigmentli cephe astarı.",
+      "sizes": [
+        "2,5 L",
+        "10 kg",
+        "20 kg"
+      ],
+      "usageAreas": [
+        "Renk değişimi yapılacak eski boyalı bina dış cepheleri",
+        "Marshall Akrikor Grenli dış cephe kaplaması altı zemin hazırlığı",
+        "Sıva ve macun tamiri sonrası ton farklılığı oluşan cepheler",
+        "Akrikor Silikonlu+Akrilik ve Protect dış cephe sistemleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı, silikon katkılı pigmentli örtücü dış cephe astarı",
+        "packaging": "2,5 L, 10 kg, 20 kg",
+        "consumption": "Tek katta yaklaşık 8 - 10 m²/kg (9,25 m²/kg)",
+        "coverage": "20 kg kova ile tek katta yaklaşık 160 - 185 m²",
+        "color": "Beyaz",
+        "curing": "Son kat boya öncesi en az 12 saat kuruma beklenir",
+        "standard": "AkzoNobel silikonlu dış cephe astar standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "%10 oranına kadar temiz su ile inceltilerek tek kat uygulanır.",
+        "Grenli kaplama öncesi kullanıldığında cephedeki koyu yamaların desenden yansımasını engeller.",
+        "Uygulama sonrası en az 12 saat beklenip son kata geçilir."
+      ],
+      "relatedIds": [
+        "akrikor-silikonlu-akrilik-grenli",
+        "akrikor-silikonlu-akrilik",
+        "akrikor-silikonlu-astar",
+        "protect-silikonlu-flat"
+      ],
+      "image": "assets/marshall-cutouts/akrikor-silikonlu-ortucu-astar.png"
+    },
+    {
+      "id": "akrikor-silikonlu-astar",
+      "name": "Marshall Akrikor Silikonlu Astar",
+      "deptId": "marshallPrimers",
+      "categoryLabel": "Astar ve Macun Sistemleri",
+      "badge": "Şeffaf Dış Astar",
+      "tag": "Dış cephelerde su emiciliği dengeleyen şeffaf silikonlu bağlayıcı cephe astarı",
+      "seoTitle": "Marshall Akrikor Silikonlu Astar (4 / 12,5 L) | İzmir",
+      "seoDescription": "Marshall Akrikor Silikonlu Astar dış cephelerde emiciliği dengeleyen şeffaf silikonlu astar (4 L, 12,5 L). 15 m²/L verim. Balçova ve Urla stokta.",
+      "summary": "Mineral sıvalı ve emici dış cephe yüzeylerine derinlemesine nüfuz ederek tozuyan tabakayı sabitleyen, su itici silikon katkılı şeffaf dış cephe astarı.",
+      "sizes": [
+        "4 L",
+        "12,5 L"
+      ],
+      "usageAreas": [
+        "Ham sıva, çimento sıva ve mineral esaslı dış duvarlar",
+        "Bahçe duvarları, parapetler ve dış cephe macun tamirleri sonrası",
+        "Akrikor Su Kalkanı, Protect ve Fit Silikonlu Flat altı astarlama",
+        "Boya sarfiyatını düşürmek istenen yüksek emicilikli cepheler"
+      ],
+      "specs": {
+        "structure": "Su bazlı, silikon modifiyeli şeffaf dış cephe bağlayıcı astarı",
+        "packaging": "4 L, 12,5 L",
+        "consumption": "Tek katta yaklaşık 12 - 15 m²/L",
+        "coverage": "12,5 L kova ile tek katta yaklaşık 150 - 185 m²",
+        "color": "Şeffaf",
+        "curing": "Son kat boya öncesi en az 12 saat kuruma önerilir",
+        "standard": "AkzoNobel silikonlu dış cephe astar standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Kullanıma hazırdır; aşırı emici yüzeylerde ince tek kat rulo veya fırça ile uygulanır.",
+        "Yüzeyde parlak tabaka oluşmamasına dikkat edilmelidir.",
+        "En az 12 saat kuruma ardından son kat dış cephe boyasına geçilir."
+      ],
+      "relatedIds": [
+        "akrikor-silikonlu-akrilik",
+        "akrikor-su-kalkani",
+        "protect-silikonlu-flat",
+        "fit-silikonlu-flat"
+      ],
+      "image": "assets/marshall-cutouts/akrikor-silikonlu-astar.png"
+    },
+    {
+      "id": "fit-ortucu-ic-cephe-astari",
+      "name": "Marshall Fit Örtücü İç Cephe Astarı",
+      "deptId": "marshallPrimers",
+      "categoryLabel": "Astar ve Macun Sistemleri",
+      "badge": "Fit Örtücü Astar",
+      "tag": "Renk geçişlerinde koyu tonu perdeleyen ekonomik pigmentli iç cephe astarı",
+      "seoTitle": "Marshall Fit Örtücü İç Cephe Astarı (20 kg) | İzmir",
+      "seoDescription": "Marshall Fit Örtücü İç Cephe Astarı renk değişimi ve emici duvarlar için pigmentli astar (3,5 kg, 20 kg). Balçova ve Urla mağazalarında stokta.",
+      "summary": "İç cephe renk dönüşümlerinde alttaki eski tonu perdeleyerek son kat boya sarfiyatını düşüren, dolgu ve tutunma sağlayan ekonomik pigmentli astar.",
+      "sizes": [
+        "3,5 kg",
+        "20 kg"
+      ],
+      "usageAreas": [
+        "Koyu renkten açık renge dönülen iç mekan duvarları",
+        "Yeni alçı ve sıva üzeri ekonomik proje astarlamaları",
+        "Fit Silikonlu ve Fit Plastik serileri öncesi zemin hazırlığı",
+        "Toplu daire ve kiralık konut yenileme şantiyeleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı, pigmentli örtücü iç cephe astarı",
+        "packaging": "3,5 kg, 20 kg",
+        "consumption": "Tek katta yaklaşık 8 - 10 m²/kg",
+        "coverage": "20 kg kova ile tek katta yaklaşık 160 - 200 m²",
+        "color": "Beyaz",
+        "curing": "Son kat boya uygulaması için 24 saat kuruma önerilir",
+        "standard": "AkzoNobel iç cephe astar standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "%10 temiz su ile inceltilerek tek kat rulo ile uygulanır.",
+        "Yüzeydeki alçı tozu uygulama öncesi mutlaka temizlenmelidir.",
+        "Astar tamamen kuruduktan sonra iki kat son kat boyaya geçilir."
+      ],
+      "relatedIds": [
+        "fit-silikonlu",
+        "fit-silikonlu-ipek-mat",
+        "fit-plastik",
+        "gecis-astari"
+      ],
+      "image": "assets/marshall-cutouts/fit-ortucu-ic-cephe-astari.png"
+    },
+    {
+      "id": "enamel-sentetik-astar",
+      "name": "Marshall Enamel Sentetik Astar",
+      "deptId": "marshallPrimers",
+      "categoryLabel": "Astar ve Macun Sistemleri",
+      "badge": "Sentetik Astar",
+      "tag": "Sentetik son kat boyalar altında dolgun zemin oluşturan alkid bazlı astar",
+      "seoTitle": "Marshall Enamel Sentetik Astar (2,5 L / 20 kg) | İzmir",
+      "seoDescription": "Marshall Enamel Sentetik Astar ahşap ve metalde sentetik son kat boya altı alkid astar (750 ml, 2,5 L, 20 kg). Balçova ve Urla'da stokta.",
+      "summary": "Luxe Parlak ve Pastel Yarı Mat gibi solvent bazlı sentetik boyalar öncesinde ahşap ve antipaslı metal yüzeylerde dolgun, pürüzsüz zemin oluşturan sentetik astar.",
+      "sizes": [
+        "750 ml",
+        "2,5 L",
+        "20 kg"
+      ],
+      "usageAreas": [
+        "Ham veya zımparalanmış iç ve dış ahşap kapı, pencere ve doğramalar",
+        "Enamel Antipas uygulanmış demir korkuluk ve metal kapılar",
+        "Luxe Parlak ve Fit Parlak öncesi ara kat dolgu astarı",
+        "Sentetik duvar boyası öncesi emici yüzey hazırlığı"
+      ],
+      "specs": {
+        "structure": "Alkid reçine esaslı, solvent bazlı mat sentetik astar",
+        "packaging": "750 ml, 2,5 L, 20 kg",
+        "consumption": "Tek katta yaklaşık 18 - 24 m²/L",
+        "coverage": "2,5 L teneke ile tek katta yaklaşık 45 - 60 m²",
+        "color": "Beyaz",
+        "curing": "Katlar arası 24 saat, tam kuruma 48 saat",
+        "standard": "TS 39 / AkzoNobel sentetik astar standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Marshall Tiner Sentetik ile %5 - %10 oranında inceltilerek fırça veya rulo ile uygulanır.",
+        "Ham demir yüzeylerde önce mutlaka Marshall Enamel Antipas çekilmelidir.",
+        "Kuruma sonrası hafif zımpara yapılıp tozu alınarak son kata geçilir."
+      ],
+      "relatedIds": [
+        "enamel-antipas",
+        "luxe-parlak",
+        "tiner-sentetik",
+        "fit-sentetik-astar"
+      ],
+      "image": "assets/marshall-cutouts/enamel-sentetik-astar.png"
+    },
+    {
+      "id": "fit-sentetik-astar",
+      "name": "Marshall Fit Sentetik Astar",
+      "deptId": "marshallPrimers",
+      "categoryLabel": "Astar ve Macun Sistemleri",
+      "badge": "Fit Sentetik Astar",
+      "tag": "Ahşap ve metalde sentetik boya tutunmasını artıran ekonomik sentetik astar",
+      "seoTitle": "Marshall Fit Sentetik Astar (1 / 3 / 18 kg) | İzmir",
+      "seoDescription": "Marshall Fit Sentetik Astar ahşap ve metal yüzeyler için ekonomik sentetik astar (1 kg, 3 kg, 18 kg). Balçova ve Urla mağazalarında stokta.",
+      "summary": "İç ve dış mekan ahşap doğrama ile antipas uygulanmış metal yüzeylerde sentetik son kat boyanın tutunmasını ve örtücülüğünü destekleyen ekonomik sentetik astar.",
+      "sizes": [
+        "1 kg",
+        "3 kg",
+        "18 kg"
+      ],
+      "usageAreas": [
+        "Ahşap kapı, pencere, dolap ve pervaz yenilemeleri",
+        "Antipaslı demir doğrama ve bahçe korkulukları",
+        "Marshall Fit Parlak altı ekonomik sistem astarı",
+        "Atölye ve şantiye sentetik boya hazırlık işleri"
+      ],
+      "specs": {
+        "structure": "Alkid reçine esaslı, solvent bazlı ekonomik sentetik astar",
+        "packaging": "1 kg, 3 kg, 18 kg",
+        "consumption": "Tek katta yaklaşık 14 - 18 m²/kg",
+        "coverage": "3 kg teneke ile tek katta yaklaşık 40 - 50 m²",
+        "color": "Beyaz",
+        "curing": "Katlar arası 24 saat, tam kuruma 48 saat",
+        "standard": "AkzoNobel sentetik astar standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Marshall Tiner Sentetik ile %5 - %10 inceltilerek uygulanır.",
+        "Kuruduktan sonra ince zımpara ile pürüzler alınıp üzerine Fit Parlak uygulanır.",
+        "İyi havalandırılan ortamlarda uygulanmalıdır."
+      ],
+      "relatedIds": [
+        "fit-parlak",
+        "enamel-sentetik-astar",
+        "enamel-antipas",
+        "tiner-sentetik"
+      ],
+      "image": "assets/marshall-cutouts/fit-sentetik-astar.png"
+    },
+    {
+      "id": "macun-ic-cephe",
+      "name": "Marshall Macun İç Cephe",
+      "deptId": "marshallPrimers",
+      "categoryLabel": "Astar ve Macun Sistemleri",
+      "badge": "Hazır İç Macun",
+      "tag": "İç mekan sıva ve alçı yüzeyleri pürüzsüzleştiren kullanıma hazır dolgu macunu",
+      "seoTitle": "Marshall İç Cephe Macunu (4,5 / 25 kg) | İzmir Pervan",
+      "seoDescription": "Marshall Macun İç Cephe kullanıma hazır, kolay zımparalanan akrilik iç mekan dolgu macunu (4,5 kg, 25 kg). Balçova ve Urla mağazalarında stokta.",
+      "summary": "Boya öncesi iç mekan duvarlarındaki çivi deliklerini, sıva gözeneklerini ve küçük çatlakları doldurarak kolay zımparalanan düzgün zemin hazırlayan kullanıma hazır macun.",
+      "sizes": [
+        "4,5 kg",
+        "25 kg"
+      ],
+      "usageAreas": [
+        "İç cephe boya öncesi duvar tamir ve yoklama işleri",
+        "Alçı sıva, çimento sıva ve alçıpan yüzey kusurlarının giderilmesi",
+        "İpek mat ve özel mat boya öncesi pürüzsüz zemin hazırlığı",
+        "Kapı kenarı, süpürgelik üstü ve köşe düzeltmeleri"
+      ],
+      "specs": {
+        "structure": "Su bazlı, akrilik kopolimer esaslı kullanıma hazır iç cephe macunu",
+        "packaging": "4,5 kg, 25 kg",
+        "consumption": "1 mm kalınlıkta yaklaşık 1 kg/m²",
+        "coverage": "4,5 kg kova ile ince yoklamada yaklaşık 4 - 5 m²",
+        "color": "Beyaz",
+        "curing": "Katlar arası 2 saat, tam kuruma 24 saat (20 °C, %50 nem)",
+        "standard": "AkzoNobel iç mekan yüzey hazırlık standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Kullanıma hazırdır, su eklenmeden çelik spatula veya mala ile ince katlar halinde uygulanır.",
+        "24 saat tam kuruma sonrası ince zımpara ile düzeltilip tozu silinir.",
+        "Boya öncesi mutlaka Marshall Saten Alçı Astarı ile emicilik dengelenmelidir."
+      ],
+      "relatedIds": [
+        "saten-alci-astari",
+        "macun-dis-cephe",
+        "silikonlu-ipek-mat",
+        "sil-pak-plus"
+      ],
+      "image": "assets/marshall-cutouts/macun-ic-cephe.png"
+    },
+    {
+      "id": "hammerite-duz-metal-boyasi",
+      "name": "Marshall Hammerite Düz Metal Boyası",
+      "deptId": "marshallWoodMetal",
+      "categoryLabel": "Ahşap, Metal ve Hammerite",
+      "badge": "Direkt Pas Üstüne",
+      "tag": "Astar ve antipas gerektirmeden pas üstüne uygulanan düz dokulu metal boyası",
+      "seoTitle": "Marshall Hammerite Düz Metal Boyası | İzmir Pervan",
+      "seoDescription": "Marshall Hammerite Düz Metal Boyası direkt pas üstüne uygulanan korozyon önleyici metal boyası (250 ml, 750 ml, 2,5 L). Balçova ve Urla'da stokta.",
+      "summary": "DualTech formülüyle su iticilik ve pas blokajını birleştiren, gevşek pası alınmış demir ve çelik yüzeylere ayrı antipas veya astar gerektirmeden uygulanan düz dokulu metal boyası.",
+      "sizes": [
+        "250 ml",
+        "750 ml",
+        "2,5 L"
+      ],
+      "usageAreas": [
+        "Villa giriş kapıları, ferforje korkuluklar ve bahçe çitleri",
+        "Deniz nemine maruz kalan metal pergola ve çelik doğramalar",
+        "Balkon demirleri, metal bahçe mobilyaları ve garaj kapıları",
+        "Paslanmış demir yüzeylerin hızlı restorasyonu"
+      ],
+      "specs": {
+        "structure": "Solvent bazlı, pas önleyici DualTech alkid metal boyası (düz doku)",
+        "packaging": "250 ml, 750 ml, 2,5 L",
+        "consumption": "Fırça ile 2 kat toplamında yaklaşık 5 m²/L",
+        "coverage": "750 ml kutu ile iki katta yaklaşık 3,5 - 4 m²",
+        "color": "Siyah, Beyaz, Antrasit ve metal renk seçenekleri",
+        "curing": "Katlar arası 4 saat, tam sertleşme 2 hafta",
+        "standard": "AkzoNobel Hammerite Direct to Rust standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Gevşek pas pulları tel fırça ile uzaklaştırılıp yağ ve toz temizlendikten sonra doğrudan paslı demire uygulanır.",
+        "Etkili pas koruması için fırça ile toplam 2 dolgun kat (en az 100 mikron kuru film) uygulanmalıdır.",
+        "Galvaniz, alüminyum veya paslanmaz çelikte doğrudan sürülmez; uygun demir dışı metal astarı gerekir."
+      ],
+      "relatedIds": [
+        "hammerite-cekiclenmis-metal-boyasi",
+        "enamel-antipas",
+        "luxe-parlak",
+        "tiner-sentetik"
+      ],
+      "image": "assets/marshall-cutouts/hammerite-duz-metal-boyasi.png"
+    },
+    {
+      "id": "hammerite-cekiclenmis-metal-boyasi",
+      "name": "Marshall Hammerite Çekiçlenmiş Metal Boyası",
+      "deptId": "marshallWoodMetal",
+      "categoryLabel": "Ahşap, Metal ve Hammerite",
+      "badge": "Çekiçlenmiş Doku",
+      "tag": "Direkt pas üstüne uygulanan, yüzey kusurlarını gizleyen çekiçlenmiş metal boyası",
+      "seoTitle": "Marshall Hammerite Çekiçlenmiş Metal Boyası | İzmir",
+      "seoDescription": "Marshall Hammerite Çekiçlenmiş Metal Boyası direkt pas üstüne uygulanan dekoratif dokulu metal boyası (250 ml, 750 ml, 2,5 L). Balçova ve Urla'da.",
+      "summary": "Paslı ve kaynak izli demir yüzeylerdeki pürüzleri karakteristik çekiçlenmiş metalik dokusuyla gizleyen, ayrı astar gerektirmeyen korozyon dirençli metal boyası.",
+      "sizes": [
+        "250 ml",
+        "750 ml",
+        "2,5 L"
+      ],
+      "usageAreas": [
+        "Ferforje bahçe kapıları, korkuluklar ve pencere parmaklıkları",
+        "Kaynak izli veya hafif çukurlaşmış eski demir doğramalar",
+        "Atölye makineleri, metal panolar ve döküm bahçe ayakları",
+        "Ege sahilinde pas riski taşıyan dış mekan demir aksamları"
+      ],
+      "specs": {
+        "structure": "Solvent bazlı, çekiçlenmiş efektli direkt pas üstü metal boyası",
+        "packaging": "250 ml, 750 ml, 2,5 L",
+        "consumption": "Fırça ile 2 kat toplamında yaklaşık 5 m²/L",
+        "coverage": "750 ml kutu ile iki katta yaklaşık 3,5 - 4 m²",
+        "color": "Siyah, Gri, Koyu Yeşil, Kahve ve metalik tonlar",
+        "curing": "Katlar arası 4 saat",
+        "standard": "AkzoNobel Hammerite Hammered Metal standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Çekiçlenmiş desenin homojen oluşması için kutu çalkalanmaz, çubukla yavaşça karıştırılır.",
+        "İkinci kat ilk kattan en az 4 saat sonra uygulanır; 24 saat geçerse yeniden boyama için 6 hafta beklenmelidir.",
+        "Fırça temizliği için sentetik tiner değil Hammerite tineri/uygun temizleyici kullanılmalıdır."
+      ],
+      "relatedIds": [
+        "hammerite-duz-metal-boyasi",
+        "enamel-antipas",
+        "cw-krom-efektli-sprey",
+        "luxe-parlak"
+      ],
+      "image": "assets/marshall-cutouts/hammerite-cekiclenmis-metal-boyasi.png"
+    },
+    {
+      "id": "cuprinol-ultra-vernikli-ahsap-bakim",
+      "name": "Marshall Cuprinol Ultra Vernikli Ahşap Bakım",
+      "deptId": "marshallWoodMetal",
+      "categoryLabel": "Ahşap, Metal ve Hammerite",
+      "badge": "UV Ahşap Koruma",
+      "tag": "Dış mekan pergola, panjur ve ahşap doğramalar için UV filtreli vernikli koruyucu",
+      "seoTitle": "Marshall Cuprinol Ultra Vernikli Ahşap Bakım | İzmir",
+      "seoDescription": "Marshall Cuprinol Ultra Vernikli Ahşap Bakım boyası (0,75 L). Pergola, ahşap panjur ve dış doğramalarda UV ve suya direnç. Balçova ve Urla stokta.",
+      "summary": "Ahşabın doğal damar dokusunu kapatmadan güneşin UV ışınlarına, yağmura ve çatlamaya karşı esnek vernikli film oluşturan dış mekan ahşap bakım ürünü.",
+      "sizes": [
+        "0,75 L"
+      ],
+      "usageAreas": [
+        "Alaçatı ve Urla tarzı ahşap panjurlar, pergoleler ve sundurmalar",
+        "Dış cephe ahşap lambri, kapı ve pencere doğramaları",
+        "Ahşap bahçe mobilyaları, çitler ve korkuluklar",
+        "Yarı şeffaf damar görünümü istenen iç-dış masif ahşaplar"
+      ],
+      "specs": {
+        "structure": "Alkid reçine esaslı, UV filtreli şeffaf/renkli vernikli ahşap koruyucu",
+        "packaging": "0,75 L",
+        "consumption": "Tek katta yaklaşık 12 - 15 m²/L (ahşap emiciliğine bağlı)",
+        "coverage": "0,75 L kutu ile iki katta yaklaşık 4,5 - 5,5 m²",
+        "color": "Meşe, Ceviz, Tik, Maun ve doğal ahşap tonları",
+        "curing": "Katlar arası 24 saat, tam kuruma 48 saat",
+        "standard": "AkzoNobel Cuprinol Wood Care dış mekan standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Ham ahşapta zımpara ve toz temizliği sonrası fırça ile ahşap damar yönünde 2 - 3 ince kat uygulanır.",
+        "Eski vernikli yüzeylerde kabaran eski katman tamamen zımparalanmalıdır.",
+        "Güneş gören güney cephe ahşaplarda UV dayanımı için renksiz yerine pigmentli ahşap tonları tercih edilmelidir."
+      ],
+      "relatedIds": [
+        "marshall-ozel-cam-cila",
+        "cw-vernik-sprey-parlak",
+        "luxe-parlak",
+        "tiner-sentetik"
+      ],
+      "image": "assets/marshall-cutouts/cuprinol-ultra-vernikli-ahsap-bakim.png"
+    },
+    {
+      "id": "marshall-ozel-cam-cila",
+      "name": "Marshall Özel Cam Cila",
+      "deptId": "marshallWoodMetal",
+      "categoryLabel": "Ahşap, Metal ve Hammerite",
+      "badge": "Sararmayan Parlak",
+      "tag": "Parke, merdiven ve ahşap mobilyalar için çizilmeye dirençli poliüretan parlak cila",
+      "seoTitle": "Marshall Özel Cam Cila Parlak (0,75 / 2,5 L) | İzmir",
+      "seoDescription": "Marshall Özel Cam Cila sararmayan, çizilmeye ve neme dayanıklı parlak poliüretan ahşap ve parke cilası (0,75 L, 2,5 L). Balçova ve Urla'da stokta.",
+      "summary": "Masif ahşap parke, merdiven basamağı ve iç mekan mobilyalarında yüksek parlaklık, çizilme direnci ve sararmaya karşı uzun ömürlü koruma sunan poliüretan cila.",
+      "sizes": [
+        "0,75 L",
+        "2,5 L"
+      ],
+      "usageAreas": [
+        "Masif ahşap parke, rabıta zemin ve ahşap merdiven basamakları",
+        "Ahşap yemek masaları, tezgahlar, kapılar ve dolaplar",
+        "Deniz nemine maruz kalan iç ahşap lambri ve korkuluklar",
+        "Yüksek parlaklık ve deterjan direnci istenen ahşap yüzeyler"
+      ],
+      "specs": {
+        "structure": "Poliüretan modifiyeli alkid esaslı sararmayan parlak ahşap cilası",
+        "packaging": "0,75 L, 2,5 L",
+        "consumption": "Tek katta yaklaşık 15 - 18 m²/L",
+        "coverage": "2,5 L kutu ile iki katta yaklaşık 18 - 22 m²",
+        "color": "Şeffaf Parlak",
+        "curing": "Dokunma 2 - 3 saat, katlar arası 24 saat, tam kuruma 24 - 48 saat",
+        "standard": "AkzoNobel poliüretan ahşap cila standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "İlk katta emiciliği dengelemek için %10 Marshall Tiner Sentetik ile inceltilerek, son katlarda inceltilmeden sürülür.",
+        "Katlar arasında çok ince zımpara (220 - 320 kum) yapılıp tozu nemli bezle alındığında cam gibi pürüzsüz yüzey elde edilir.",
+        "Doğrudan yoğun yağmur ve güneş alan dış cephe zeminleri yerine iç mekan parke ve mobilyalarda önerilir."
+      ],
+      "relatedIds": [
+        "cuprinol-ultra-vernikli-ahsap-bakim",
+        "cw-vernik-sprey-parlak",
+        "tiner-sentetik",
+        "luxe-parlak"
+      ],
+      "image": "assets/marshall-cutouts/marshall-ozel-cam-cila.png"
+    },
+    {
+      "id": "luxe-parlak",
+      "name": "Marshall Luxe Parlak",
+      "deptId": "marshallWoodMetal",
+      "categoryLabel": "Ahşap, Metal ve Hammerite",
+      "badge": "Yüksek Parlaklık",
+      "tag": "Ahşap ve metal yüzeylerde çizilmeye dayanıklı, yüksek parlaklıklı sentetik boya",
+      "seoTitle": "Marshall Luxe Parlak Sentetik Boya (2,5 L) | İzmir",
+      "seoDescription": "Marshall Luxe Parlak iç ve dış ahşap ile metal yüzeyler için yüksek parlaklıklı sentetik son kat boya (2,5 L). Balçova ve Urla mağazalarında stokta.",
+      "summary": "Yüksek örtücülük, pürüzsüz yayılma ve uzun süre kalıcı parlaklık sunan, iç ve dış mekan ahşap ile metal doğramalara yönelik alkid sentetik son kat boya.",
+      "sizes": [
+        "2,5 L"
+      ],
+      "usageAreas": [
+        "Ahşap kapı, pencere, pervaz ve dekoratif mobilyalar",
+        "Enamel Antipas uygulanmış demir korkuluk ve bahçe kapıları",
+        "İç ve dış mekan metal doğramalar ile radyatör boruları",
+        "Yüksek parlaklık ve kolay silinme aranan sentetik boya işleri"
+      ],
+      "specs": {
+        "structure": "Alkid reçine esaslı, solvent bazlı yüksek parlaklıklı sentetik son kat boya",
+        "packaging": "2,5 L",
+        "consumption": "Tek katta yaklaşık 16 - 20 m²/L",
+        "coverage": "2,5 L teneke ile iki katta yaklaşık 20 - 25 m²",
+        "color": "Beyaz ve Marshall sentetik renk seçenekleri",
+        "curing": "Katlar arası 24 saat, tam kuruma 48 saat",
+        "standard": "TS 39 / AkzoNobel sentetik son kat standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Metal yüzeylerde önce Marshall Enamel Antipas, ahşap yüzeylerde Enamel Sentetik Astar uygulanmalıdır.",
+        "Marshall Tiner Sentetik ile %5 - %10 inceltilerek iki kat fırça veya kadife rulo ile sürülür.",
+        "Katlar arasında 24 saat beklenmelidir."
+      ],
+      "relatedIds": [
+        "enamel-sentetik-astar",
+        "enamel-antipas",
+        "tiner-sentetik",
+        "fit-parlak"
+      ],
+      "image": "assets/marshall-cutouts/luxe-parlak.png"
+    },
+    {
+      "id": "fit-parlak",
+      "name": "Marshall Fit Parlak",
+      "deptId": "marshallWoodMetal",
+      "categoryLabel": "Ahşap, Metal ve Hammerite",
+      "badge": "Fit Sentetik Boya",
+      "tag": "Ahşap ve metal yüzeyler için ekonomik, parlak sentetik son kat boya",
+      "seoTitle": "Marshall Fit Parlak Sentetik Boya (2,5 / 15 L) | İzmir",
+      "seoDescription": "Marshall Fit Parlak iç ve dış ahşap ile metal yüzeyler için ekonomik sentetik son kat boya (2,5 L, 15 L). Balçova ve Urla mağazalarında stokta.",
+      "summary": "Demir doğrama, kapı, korkuluk ve ahşap yüzeylerde bütçe dostu, örtücü ve kalıcı parlaklık sağlayan Marshall Fit serisi sentetik son kat boya.",
+      "sizes": [
+        "2,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Demir bahçe kapıları, balkon korkulukları ve çelik konstrüksiyonlar",
+        "İç ve dış mekan ahşap kapı, pencere ve doğramalar",
+        "Atölye, depo ve şantiye metal boyama işleri",
+        "Fit Sentetik Astar ve Enamel Antipas üzeri son kat"
+      ],
+      "specs": {
+        "structure": "Alkid reçine esaslı, solvent bazlı ekonomik parlak sentetik boya",
+        "packaging": "2,5 L, 15 L",
+        "consumption": "Tek katta yaklaşık 16 - 20 m²/L",
+        "coverage": "2,5 L teneke ile iki katta yaklaşık 20 - 25 m²",
+        "color": "Beyaz ve temel sentetik renk seçenekleri",
+        "curing": "Katlar arası 24 saat, tam kuruma 48 saat",
+        "standard": "TS 39 / AkzoNobel kalite standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Marshall Tiner Sentetik ile %5 - %10 inceltilerek iki kat halinde uygulanır.",
+        "Ham demirde pas koruma için önce Marshall Enamel Antipas uygulanması gerekir.",
+        "15 L büyük ambalaj seçeneğiyle şantiye ve demir doğrama atölyeleri için ekonomiktir."
+      ],
+      "relatedIds": [
+        "fit-sentetik-astar",
+        "enamel-antipas",
+        "tiner-sentetik",
+        "luxe-parlak"
+      ],
+      "image": "assets/marshall-cutouts/fit-parlak.png"
+    },
+    {
+      "id": "enamel-antipas",
+      "name": "Marshall Enamel Antipas",
+      "deptId": "marshallWoodMetal",
+      "categoryLabel": "Ahşap, Metal ve Hammerite",
+      "badge": "Korozyon Astarı",
+      "tag": "Demir ve çelik yüzeylerde pas oluşumunu önleyen sentetik antipas astar",
+      "seoTitle": "Marshall Enamel Antipas Metal Astarı (2,5 / 15 L) | İzmir",
+      "seoDescription": "Marshall Enamel Antipas demir ve çelik yüzeylerde pası önleyen yüksek tutunmalı sentetik antipas (750 ml, 2,5 L, 15 L). Balçova ve Urla'da stokta.",
+      "summary": "Ham demir, çelik profil ve ferforje yüzeylerde korozyona karşı güçlü tutunma bariyeri oluşturan, sentetik son kat boyalara hazır zemin sağlayan alkid antipas astar.",
+      "sizes": [
+        "750 ml",
+        "2,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Yeni kaynaklanmış çelik profiller, demir kapılar ve korkuluklar",
+        "Ege sahilinde korozyon riski yüksek dış mekan metal aksamlar",
+        "Luxe Parlak ve Fit Parlak öncesi demir-çelik koruyucu astarı",
+        "Atölye, sundurma ve depo çelik taşıyıcı sistemleri"
+      ],
+      "specs": {
+        "structure": "Alkid reçine ve korozyon önleyici pigment esaslı sentetik antipas",
+        "packaging": "750 ml, 2,5 L, 15 L",
+        "consumption": "Tek katta yaklaşık 18 - 24 m²/L (28 mikron kuru film)",
+        "coverage": "2,5 L teneke ile tek katta yaklaşık 45 - 55 m²",
+        "color": "Gri, Kırmızı Oksit",
+        "curing": "Katlar arası 24 saat, tam kuruma 48 saat",
+        "standard": "TS 11651 / AkzoNobel metal antipas standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Metal yüzeydeki yağ, kaynak cürufu ve gevşek pas tinerle silinip tel fırça ile arındırılmalıdır.",
+        "Marshall Tiner Sentetik ile %5 - %10 inceltilerek fırça, rulo veya tabanca ile 1 - 2 kat sürülür.",
+        "Antipas tek başına uzun süre güneş ve yağmura bırakılmamalı, 24 - 48 saat içinde sentetik son kat ile kapatılmalıdır."
+      ],
+      "relatedIds": [
+        "luxe-parlak",
+        "fit-parlak",
+        "enamel-sentetik-astar",
+        "tiner-sentetik"
+      ],
+      "image": "assets/marshall-cutouts/enamel-antipas.png"
+    },
+    {
+      "id": "cw-krom-efektli-sprey",
+      "name": "Marshall CW Krom Efektli Sprey",
+      "deptId": "marshallWoodMetal",
+      "categoryLabel": "Ahşap, Metal ve Hammerite",
+      "badge": "400 ml Sprey",
+      "tag": "Metal, ahşap ve dekoratif objelerde parlak krom efektli hızlı kuruyan sprey boya",
+      "seoTitle": "Marshall CW Krom Efektli Sprey Boya 400 ml | İzmir",
+      "seoDescription": "Marshall CW Krom Efektli Sprey 400 ml metal, ahşap ve dekoratif yüzeyler için hızlı kuruyan parlak krom sprey boya. Balçova ve Urla'da stokta.",
+      "summary": "İç mekan metal aksesuarlar, ahşap objeler ve dekoratif yüzeylerde parlak krom metalik görünüm oluşturan, kullanıma hazır hızlı kuruyan aerosol sprey boya.",
+      "sizes": [
+        "400 ml"
+      ],
+      "usageAreas": [
+        "Dekoratif metal aksesuarlar, çerçeveler ve aydınlatma gövdeleri",
+        "Ahşap, cam, seramik ve sert plastik hobi ile tasarım objeleri",
+        "Kuru iç mekan metalik efekt rötuş uygulamaları",
+        "Mobilya kulp ve küçük donanım yenilemeleri"
+      ],
+      "specs": {
+        "structure": "Aerosol sprey, yüksek parlaklıklı krom efektli dekoratif boya",
+        "packaging": "400 ml aerosol tüp",
+        "consumption": "1 tüp (400 ml) ile yüzey emiciliğine bağlı yaklaşık 1,5 - 2 m²",
+        "coverage": "1 adet 400 ml tüp ile yaklaşık 1,5 - 2 m² (ince çok kat)",
+        "color": "Parlak Krom Efekt",
+        "curing": "Katlar arası 4 - 5 dk, dokunma 30 dk, tam kuruma 16 saat",
+        "standard": "AkzoNobel dekoratif aerosol sprey standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Kullanıma hazırdır, inceltme yapılmaz; uygulama öncesi bilye sesi duyulduktan sonra 2 dakika iyice çalkalanır.",
+        "Yüzeyden 25 - 30 cm mesafeden akma yapmadan ince çapraz pasolar halinde püskürtülür.",
+        "Krom efektin parlaklığını kaybetmemesi için doğrudan el teması yoğun dış yüzeyler yerine dekoratif objelerde önerilir."
+      ],
+      "relatedIds": [
+        "cw-vernik-sprey-parlak",
+        "hammerite-duz-metal-boyasi",
+        "hammerite-cekiclenmis-metal-boyasi",
+        "luxe-parlak"
+      ],
+      "image": "assets/marshall-cutouts/cw-krom-efektli-sprey.png"
+    },
+    {
+      "id": "cw-vernik-sprey-parlak",
+      "name": "Marshall CW Vernik Sprey Parlak",
+      "deptId": "marshallWoodMetal",
+      "categoryLabel": "Ahşap, Metal ve Hammerite",
+      "badge": "400 ml Akrilik Vernik",
+      "tag": "Ahşap, metal ve hobi yüzeyleri için sararmayan parlak koruyucu akrilik sprey vernik",
+      "seoTitle": "Marshall CW Parlak Vernik Sprey 400 ml | İzmir Pervan",
+      "seoDescription": "Marshall CW Vernik Sprey Parlak 400 ml ahşap, metal ve hobi yüzeyleri için sararmayan hızlı kuruyan akrilik sprey vernik. Balçova ve Urla'da stokta.",
+      "summary": "Boyalı veya doğal ahşap, metal ve el sanatları yüzeylerini çizilmeye ve neme karşı koruyan, sararmayan şeffaf parlak akrilik aerosol vernik.",
+      "sizes": [
+        "400 ml"
+      ],
+      "usageAreas": [
+        "Ahşap dekoratif objeler, çerçeveler ve küçük mobilya yenilemeleri",
+        "Boyalı metal parçaların şeffaf parlak koruma katmanı",
+        "Hobi, maket ve seramik yüzeylerin parlak verniklenmesi",
+        "Fırça izi istenmeyen detaylı girintili yüzeyler"
+      ],
+      "specs": {
+        "structure": "Aerosol sprey, sararmayan şeffaf parlak akrilik vernik",
+        "packaging": "400 ml aerosol tüp",
+        "consumption": "1 tüp (400 ml) ile yüzey emiciliğine bağlı yaklaşık 1,5 - 2 m²",
+        "coverage": "1 adet 400 ml tüp ile yaklaşık 1,5 - 2 m² (ince 2 kat)",
+        "color": "Şeffaf Parlak",
+        "curing": "Katlar arası 3 - 5 dk (30 dk geçmeden), tam kuruma 24 saat",
+        "standard": "AkzoNobel akrilik sprey vernik standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Kullanıma hazırdır; bilye sesi duyulduktan sonra 2 dakika çalkalanıp 25 - 30 cm mesafeden ince katlar halinde uygulanır.",
+        "İkinci kat 3 - 5 dakika içinde atılmalıdır; 30 dakikayı aşarsa tam kuruma (24 saat) beklenmelidir.",
+        "İşlem bitiminde nozulun tıkanmaması için tüp baş aşağı çevrilip temiz gaz çıkana kadar kısa süre püskürtülür."
+      ],
+      "relatedIds": [
+        "cw-krom-efektli-sprey",
+        "marshall-ozel-cam-cila",
+        "cuprinol-ultra-vernikli-ahsap-bakim",
+        "luxe-parlak"
+      ],
+      "image": "assets/marshall-cutouts/cw-vernik-sprey-parlak.png"
+    },
+    {
+      "id": "tiner-sentetik",
+      "name": "Marshall Tiner Sentetik",
+      "deptId": "marshallWoodMetal",
+      "categoryLabel": "Ahşap, Metal ve Hammerite",
+      "badge": "Solvent İnceltici",
+      "tag": "Sentetik boya, astar, antipas ve vernik kıvamı ile fırça temizliği için sentetik tiner",
+      "seoTitle": "Marshall Tiner Sentetik (500 ml - 15 L) | İzmir Pervan",
+      "seoDescription": "Marshall Tiner Sentetik alkid bazlı boya, antipas, astar ve vernik inceltme ile fırça temizliği için (500 ml, 1 L, 2,5 L, 15 L). Balçova ve Urla'da.",
+      "summary": "Alkid esaslı sentetik boya, astar, antipas ve verniklerin kuruma ve yayılma dengesini bozmadan uygulama kıvamına getiren saf sentetik tiner.",
+      "sizes": [
+        "500 ml",
+        "1 L",
+        "2,5 L",
+        "15 L"
+      ],
+      "usageAreas": [
+        "Luxe Parlak, Fit Parlak ve Pastel Yarı Mat sentetik boyaların inceltilmesi",
+        "Enamel Antipas, Enamel Sentetik Astar ve Özel Cam Cila kıvam ayarı",
+        "Uygulama sonrası fırça, rulo ve boya tabancası temizliği",
+        "Boya öncesi metal yüzeylerdeki yağ ve kir kalıntılarının silinmesi"
+      ],
+      "specs": {
+        "structure": "Alifatik hidrokarbon esaslı saf sentetik boya incelticisi",
+        "packaging": "500 ml, 1 L, 2,5 L, 15 L",
+        "consumption": "Sentetik boya ve astarlarda genellikle hacimce %5 - %10 oranında",
+        "coverage": "1 L tiner ile yaklaşık 10 - 15 L sentetik boya inceltilir",
+        "color": "Berrak / Renksiz",
+        "curing": "Uygulama kıvamına göre hızlı ve dengeli buharlaşma",
+        "standard": "AkzoNobel sentetik inceltici standardı",
+        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+      },
+      "applicationNotes": [
+        "Yalnızca solvent (alkid) bazlı boya, astar, antipas ve verniklerde kullanılır; su bazlı boyalara eklenmez.",
+        "Selülozik veya epoksi sistemler için uygun değildir.",
+        "Yanıcı sıvıdır; ateş, kıvılcım ve ısı kaynaklarından uzak, serin ve havalandırılan alanda saklanmalıdır."
+      ],
+      "relatedIds": [
+        "luxe-parlak",
+        "enamel-antipas",
+        "enamel-sentetik-astar",
+        "pastel-yari-mat"
+      ],
+      "image": "assets/marshall-cutouts/tiner-sentetik.png"
+    }
+  ]
+}

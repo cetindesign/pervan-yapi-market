@@ -2022,12 +2022,13 @@ body.rf-brand-page .bl-sheet-backdrop {
   }
 }
 
-/* Band 3 Mode B, C, D, E & F: RenXMatik, Bianca Stella, Kalekim, Cimentas & Weber Live Visualizers */
+/* Band 3 Mode B, C, D, E, F & G: RenXMatik, Bianca Stella, Kalekim, Cimentas, Weber & Marshall Live Visualizers */
 .dk-mosaic-dark[data-dk-physics="renxmatik"],
 .dk-mosaic-dark[data-dk-physics="stella"],
 .dk-mosaic-dark[data-dk-physics="kalekim"],
 .dk-mosaic-dark[data-dk-physics="cimentas"],
-.dk-mosaic-dark[data-dk-physics="weber"] {
+.dk-mosaic-dark[data-dk-physics="weber"],
+.dk-mosaic-dark[data-dk-physics="marshall"] {
   --rx-wall: #405E66;
   --rx-ink: #1C2127;
   --rx-ink-muted: #525D69;
@@ -2067,11 +2068,18 @@ body.rf-brand-page .bl-sheet-backdrop {
   --rx-ink-muted: #52504A;
 }
 
+.dk-mosaic-dark[data-dk-physics="marshall"] {
+  --rx-wall: #C8102E;
+  --rx-ink: #0F2547;
+  --rx-ink-muted: #4C586B;
+}
+
 .dk-mosaic-dark[data-dk-physics="renxmatik"]::after,
 .dk-mosaic-dark[data-dk-physics="stella"]::after,
 .dk-mosaic-dark[data-dk-physics="kalekim"]::after,
 .dk-mosaic-dark[data-dk-physics="cimentas"]::after,
-.dk-mosaic-dark[data-dk-physics="weber"]::after {
+.dk-mosaic-dark[data-dk-physics="weber"]::after,
+.dk-mosaic-dark[data-dk-physics="marshall"]::after {
   display: none;
 }
 

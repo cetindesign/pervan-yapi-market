@@ -303,6 +303,7 @@ test("31. Brand landing URLs and /yetkili-bayilikler/ strip trailing slash in a 
     ["https://pervanyapi.com/kalekim-yapi-kimyasallari/", "https://pervanyapi.com/kalekim-yapi-kimyasallari"],
     ["https://pervanyapi.com/cimentas-cimento/", "https://pervanyapi.com/cimentas-cimento"],
     ["https://pervanyapi.com/weber-yapi-kimyasallari/", "https://pervanyapi.com/weber-yapi-kimyasallari"],
+    ["https://pervanyapi.com/marshall-boya/", "https://pervanyapi.com/marshall-boya"],
     ["http://www.pervanyapi.com/filli-boya-renxmatik/?utm_source=gsc", "https://pervanyapi.com/filli-boya-renxmatik?utm_source=gsc"],
     ["http://www.pervanyapi.com/yetkili-bayilikler/?utm_source=gsc", "https://pervanyapi.com/yetkili-bayilikler?utm_source=gsc"]
   ];
@@ -345,4 +346,64 @@ test("33. Saint-Gobain Weber active PDP, catalog, guide, and legacy ?item= redir
     assert.equal(getCanonicalRedirect(input), expected);
     assert.equal(getCanonicalRedirect(expected.split("?")[0]), null);
   }
+});
+
+test("34. Marshall Boya active ASCII PDP, catalog, guide, and legacy ?item= redirect cleanly", () => {
+  const cases = [
+    ["https://pervanyapi.com/urun/akrikor-saf-akrilik.html", "https://pervanyapi.com/urun/akrikor-saf-akrilik"],
+    ["https://pervanyapi.com/urun/marshall-ozel-cam-cila/", "https://pervanyapi.com/urun/marshall-ozel-cam-cila"],
+    ["https://pervanyapi.com/katalog/marshall.html", "https://pervanyapi.com/katalog/marshall"],
+    ["https://pervanyapi.com/katalog/marshall/", "https://pervanyapi.com/katalog/marshall"],
+    ["https://pervanyapi.com/uygulama/marshall.html", "https://pervanyapi.com/uygulama/marshall"],
+    ["https://pervanyapi.com/uygulama/marshall/", "https://pervanyapi.com/uygulama/marshall"],
+    ["http://www.pervanyapi.com/marshall-boya.html?item=akrikor-saf-akrilik&utm_source=gsc", "https://pervanyapi.com/urun/akrikor-saf-akrilik?utm_source=gsc"],
+    ["https://pervanyapi.com/marshall-boya?item=maximum-mat", "https://pervanyapi.com/urun/maximum-mat"]
+  ];
+  for (const [input, expected] of cases) {
+    assert.equal(getCanonicalRedirect(input), expected);
+    assert.equal(getCanonicalRedirect(expected.split("?")[0]), null);
+  }
+});
+
+test("35. All 22 legacy Marshall Unicode, NFD, U+0307, and ?item= slugs redirect 1-hop to clean ASCII PDPs without crashing on malformed %", () => {
+  const unicodeCases = [
+    ["akrikor-anti-alkali-örtücü-astar", "akrikor-anti-alkali-ortucu-astar"],
+    ["akrikor-silikonlu-örtücü-astar", "akrikor-silikonlu-ortucu-astar"],
+    ["akrikor-su-kalkanı-elyaflı", "akrikor-su-kalkani-elyafli"],
+    ["akrikor-su-kalkanı", "akrikor-su-kalkani"],
+    ["cuprinol-ultra-vernikli-ahşap-bakım", "cuprinol-ultra-vernikli-ahsap-bakim"],
+    ["fit-extra-tavan-boyası", "fit-extra-tavan-boyasi"],
+    ["fit-silikonlu-i\u0307pek-mat", "fit-silikonlu-ipek-mat"],
+    ["fit-örtücü-i\u0307ç-cephe-astarı", "fit-ortucu-ic-cephe-astari"],
+    ["geçiş-astarı", "gecis-astari"],
+    ["hammerite-düz-metal-boyası", "hammerite-duz-metal-boyasi"],
+    ["hammerite-çekiçlenmiş-metal-boyası", "hammerite-cekiclenmis-metal-boyasi"],
+    ["i\u0307zolasyon-astarı", "izolasyon-astari"],
+    ["luksima-silikonlu-özel-mat", "luksima-silikonlu-ozel-mat"],
+    ["macun-dış-cephe", "macun-dis-cephe"],
+    ["macun-i\u0307ç-cephe", "macun-ic-cephe"],
+    ["pastel-yarı-mat", "pastel-yari-mat"],
+    ["saten-alçı-astarı", "saten-alci-astari"],
+    ["silikonlu-i\u0307pek-mat", "silikonlu-ipek-mat"],
+    ["silikonlu-özel-mat", "silikonlu-ozel-mat"],
+    ["si\u0307l-pak-plus", "sil-pak-plus"],
+    ["si\u0307l-pak", "sil-pak"],
+    ["tavan-boyası", "tavan-boyasi"]
+  ];
+
+  for (const [legacy, ascii] of unicodeCases) {
+    const expected = `https://pervanyapi.com/urun/${ascii}`;
+    // NFC encoded + .html + trailing slash + NFD encoded + ?item=
+    assert.equal(getCanonicalRedirect(`https://pervanyapi.com/urun/${encodeURIComponent(legacy)}`), expected);
+    assert.equal(getCanonicalRedirect(`https://pervanyapi.com/urun/${encodeURIComponent(legacy)}.html`), expected);
+    assert.equal(getCanonicalRedirect(`https://pervanyapi.com/urun/${encodeURIComponent(legacy)}/`), expected);
+    assert.equal(getCanonicalRedirect(`https://pervanyapi.com/urun/${encodeURIComponent(legacy.normalize("NFD"))}.html`), expected);
+    assert.equal(getCanonicalRedirect(`http://www.pervanyapi.com/marshall-boya.html?item=${encodeURIComponent(legacy)}&utm_source=gsc`), `${expected}?utm_source=gsc`);
+    assert.equal(getCanonicalRedirect(expected), null);
+  }
+
+  // Uppercase Turkish/ASCII robustness & malformed percent-encoding safety (never throw)
+  assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/SIL-PAK-PLUS.html"), "https://pervanyapi.com/urun/sil-pak-plus");
+  assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/%C4%B0zolasyon-astar%C4%B1.html"), "https://pervanyapi.com/urun/izolasyon-astari");
+  assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/%E0%A4%A"), null);
 });
