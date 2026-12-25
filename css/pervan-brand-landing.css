@@ -2022,11 +2022,12 @@ body.rf-brand-page .bl-sheet-backdrop {
   }
 }
 
-/* Band 3 Mode B, C, D & E: RenXMatik, Bianca Stella, Kalekim & Cimentas Live Visualizers */
+/* Band 3 Mode B, C, D, E & F: RenXMatik, Bianca Stella, Kalekim, Cimentas & Weber Live Visualizers */
 .dk-mosaic-dark[data-dk-physics="renxmatik"],
 .dk-mosaic-dark[data-dk-physics="stella"],
 .dk-mosaic-dark[data-dk-physics="kalekim"],
-.dk-mosaic-dark[data-dk-physics="cimentas"] {
+.dk-mosaic-dark[data-dk-physics="cimentas"],
+.dk-mosaic-dark[data-dk-physics="weber"] {
   --rx-wall: #405E66;
   --rx-ink: #1C2127;
   --rx-ink-muted: #525D69;
@@ -2060,10 +2061,17 @@ body.rf-brand-page .bl-sheet-backdrop {
   --rx-ink-muted: #4B5058;
 }
 
+.dk-mosaic-dark[data-dk-physics="weber"] {
+  --rx-wall: #C79E00;
+  --rx-ink: #1A1917;
+  --rx-ink-muted: #52504A;
+}
+
 .dk-mosaic-dark[data-dk-physics="renxmatik"]::after,
 .dk-mosaic-dark[data-dk-physics="stella"]::after,
 .dk-mosaic-dark[data-dk-physics="kalekim"]::after,
-.dk-mosaic-dark[data-dk-physics="cimentas"]::after {
+.dk-mosaic-dark[data-dk-physics="cimentas"]::after,
+.dk-mosaic-dark[data-dk-physics="weber"]::after {
   display: none;
 }
 
@@ -5887,4 +5895,15 @@ body.rf-guide-page .bl-index-link.active::after {
 .cm-vol-bar .kk-area-btn.is-active {
   background: #1C1E22;
   border-color: #1C1E22;
+}
+
+/* Band 3 Mode F: Saint-Gobain Weber Layer & m² System Studio */
+.wb-spec-strip {
+  border-left-color: #C79E00;
+}
+
+.wb-area-bar .kk-area-btn.is-active {
+  background: #1A1917;
+  border-color: #1A1917;
+  color: #FEE000;
 }

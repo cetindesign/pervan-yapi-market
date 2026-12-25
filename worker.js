@@ -20,11 +20,13 @@ const LEGACY_SLUG_ALIASES = {
 };
 
 const CANONICAL_LANDING_PATHS = new Set([
+  "/yetkili-bayilikler",
   "/isonem-yalitim",
   "/filli-boya-renxmatik",
   "/bianca-stella-boya",
   "/kalekim-yapi-kimyasallari",
-  "/cimentas-cimento"
+  "/cimentas-cimento",
+  "/weber-yapi-kimyasallari"
 ]);
 
 const LEGACY_PAGE_REDIRECTS = {

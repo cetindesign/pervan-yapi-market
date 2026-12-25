@@ -12,13 +12,15 @@ const CANONICAL_STORES = {
     id: `${SITE_ORIGIN}/#store-balcova`,
     type: "HardwareStore",
     name: "Pervan Balçova Yapı Market & Müteahhitlik",
-    telephone: "+905323844497"
+    telephone: "+905323844497",
+    streetAddress: "Eğitim Mah. Dalya 1 Sk. No:5/A"
   },
   urla: {
     id: `${SITE_ORIGIN}/#depo-urla`,
     type: "HardwareStore",
     name: "Pervan Urla Yapı Market & Müteahhitlik",
-    telephone: "+905323318763"
+    telephone: "+905323318763",
+    streetAddress: "Kalabak Mah. 3004 Sk. No:2"
   }
 };
 
@@ -33,7 +35,8 @@ const DATA_FILES = [
   "data/filli-boya-products.json",
   "data/bianca-stella-products.json",
   "data/kalekim-products.json",
-  "data/cimentas-products.json"
+  "data/cimentas-products.json",
+  "data/weber-products.json"
 ];
 
 function getSpecLabel(catalog, key, fallbackLabel) {
@@ -430,6 +433,9 @@ function assertSeoStandards(allPages) {
       }
       if (node.telephone !== exp.telephone) {
         errors.push(`[seo:entity:${label}] ${exp.id} telephone drift: expected "${exp.telephone}", got "${node.telephone}"`);
+      }
+      if (node.address && node.address.streetAddress !== exp.streetAddress) {
+        errors.push(`[seo:entity:${label}] ${exp.id} streetAddress drift: expected "${exp.streetAddress}", got "${node.address.streetAddress}"`);
       }
     }
     for (const child of Object.values(node)) {
@@ -1627,6 +1633,15 @@ function renderBrandLandingHtml(catalog, productMap) {
       "assets/dk-cimentas-sys-sahil.webp"
     );
   }
+  if (sc.mosaic.physics === "weber") {
+    requiredAssets.push(
+      "assets/dk-weber-sys-porselen.jpg",
+      "assets/dk-weber-sys-havuz.jpg",
+      "assets/dk-weber-sys-teras.jpg",
+      "assets/dk-weber-sys-temel.jpg",
+      "assets/dk-weber-sys-zemin.jpg"
+    );
+  }
   if (sc.mosaic.colorDataFile) {
     requiredAssets.push(sc.mosaic.colorDataFile.replace(/^\/+/, ""));
   }
@@ -1984,7 +1999,9 @@ ${sheetPanelsHtml}
         ? ` id="kalekim-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-kk-default="antrasit" data-kk-guide="${escapeHtml(catalog.guidePage || "/uygulama/kalekim")}"`
         : (mosaicPhysics === "cimentas"
           ? ` id="cimentas-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-cm-guide="${escapeHtml(catalog.guidePage || "/uygulama/cimentas")}"`
-          : "")));
+          : (mosaicPhysics === "weber"
+            ? ` id="weber-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-wb-guide="${escapeHtml(catalog.guidePage || "/uygulama/weber")}"`
+            : ""))));
   const mosaicImgRel = sc.mosaic.darkImage ? sc.mosaic.darkImage.replace(/^\/+/, "") : "";
   const mosaicImgW = sc.mosaic.darkImageWidth || 896;
   const mosaicImgH = sc.mosaic.darkImageHeight || 1200;
@@ -2473,6 +2490,170 @@ ${cmTabsHtml}
     </div>
    </div>
    <script type="application/json" id="cmStudioData">${cmDataJson}</script>`;
+  } else if (mosaicPhysics === "weber") {
+    const wbScenarios = [
+      {
+        id: "porselen",
+        tabLabel: "Büyük Porselen",
+        badge: "WEBERKOL FLEX KONFOR / C2TE S1",
+        product: "Weberkol Flex Konfor + Weberjoint Flex",
+        shortProduct: "Flex Konfor + Weberjoint Flex",
+        note: "60x120 ve 120x120 cm porselen, granit ve alttan ısıtmalı salon zeminleri için tozsuz S1 sistemi",
+        primaryName: "Weberkol Flex Konfor",
+        primaryRate: 5.0,
+        primaryUnitKg: 25,
+        primaryUnitLabel: "torba (25 kg)",
+        secondaryName: "Weberjoint Flex",
+        secondaryRate: 0.5,
+        secondaryUnitLabel: "kg",
+        specLine: "EN 12004 C2TE S1 (tozsuz) / 4 - 6 kg/m² / EN 13888 CG2WA derz",
+        scene: "assets/dk-weber-sys-porselen.jpg",
+        sceneAlt: "Büyük ebat honlu porselen zemin karoları ve hassas derz uygulaması",
+        guideHash: "buyuk-ebat-porselen"
+      },
+      {
+        id: "havuz",
+        tabLabel: "Havuz & Islak",
+        badge: "WEBERDRY SS-10 / CMO2P 30 KG SET",
+        product: "Weberdry SS-10 + Weberkol Flex Pool",
+        shortProduct: "SS-10 + Flex Pool",
+        note: "Yüzme havuzu, su deposu ve teras seramik altı için içme suyu belgeli 30 kg set tam elastik yalıtım",
+        primaryName: "Weberdry SS-10",
+        primaryRate: 3.5,
+        primaryUnitKg: 30,
+        primaryUnitLabel: "set (30 kg)",
+        secondaryName: "Weberkol Flex Pool",
+        secondaryRate: 5.0,
+        secondaryUnitLabel: "kg",
+        specLine: "EN 14891 CMO2P (20+10 kg set) / 3,0 - 3,8 kg/m² / + Flex Pool",
+        scene: "assets/dk-weber-sys-havuz.jpg",
+        sceneAlt: "Weberdry SS-10 ve weberkol flex pool uygulanmış yüzme havuzu",
+        guideHash: "havuz-su-deposu"
+      },
+      {
+        id: "teras",
+        tabLabel: "Açık Teras",
+        badge: "WEBERDRY PUR SEAL / UV POLİÜRETAN",
+        product: "Weber.prim EP 2K + Weberdry PUR Seal",
+        shortProduct: "EP 2K + PUR Seal",
+        note: "Üzeri açık kalacak teras ve çatılarda güneş, yağmur ve yaya trafiğine dayanıklı eksiz likit membran",
+        primaryName: "Weberdry PUR Seal",
+        primaryRate: 1.8,
+        primaryUnitKg: 25,
+        primaryUnitLabel: "kova (25 kg)",
+        secondaryName: "Weber.prim EP 2K",
+        secondaryRate: 0.3,
+        secondaryUnitLabel: "kg",
+        specLine: "1K UV dayanımlı poliüretan / 2 kat 1,5 - 2,0 kg/m² / + Pah Bandı",
+        scene: "assets/dk-weber-sys-teras.jpg",
+        sceneAlt: "Ege sahilinde UV dayanımlı poliüretan membran kaplı açık teras",
+        guideHash: "acik-teras-yalitimi"
+      },
+      {
+        id: "temel",
+        tabLabel: "Temel & Perde",
+        badge: "WEBERDRY 706 PLUS / 32 KG SET",
+        product: "Weberep MA 200 + Weberdry 706 Plus",
+        shortProduct: "MA 200 + 706 Plus",
+        note: "Toprak altı temel ve bodrum perdelerinde R3 köşe pahı ve 2K kalın bitüm-kauçuk basınçlı su koruması",
+        primaryName: "Weberdry 706 Plus",
+        primaryRate: 4.5,
+        primaryUnitKg: 32,
+        primaryUnitLabel: "set (32 kg)",
+        secondaryName: "Weberep MA 200",
+        secondaryRate: 2.0,
+        secondaryUnitLabel: "kg",
+        specLine: "EN 15814 2K bitüm-kauçuk (24+8 kg set) / 4,0 - 5,5 kg/m² / R3 pah",
+        scene: "assets/dk-weber-sys-temel.jpg",
+        sceneAlt: "Temel ve istinat perdesinde kalın bitüm-kauçuk su yalıtımı uygulaması",
+        guideHash: "temel-perde-bitum"
+      },
+      {
+        id: "zemin",
+        tabLabel: "Zemin Şapı",
+        badge: "WEBERFLOOR FLEX / CT-C30-F7",
+        product: "Weberprim TG 5 + Weberfloor Flex",
+        shortProduct: "TG 5 + Weberfloor Flex",
+        note: "Yerden ısıtma boru üzeri ve 3 - 30 mm kot farkları için fiber takviyeli kendiliğinden yayılan şap",
+        primaryName: "Weberfloor Flex",
+        primaryRate: 8.5,
+        primaryUnitKg: 25,
+        primaryUnitLabel: "torba (25 kg)",
+        secondaryName: "Weberprim TG 5",
+        secondaryRate: 0.12,
+        secondaryUnitLabel: "kg",
+        specLine: "EN 13813 CT-C30-F7 (5 mm baz: 8,5 kg/m²) / 1,7 kg/m²/mm / + TG 5",
+        scene: "assets/dk-weber-sys-zemin.jpg",
+        sceneAlt: "Pürüzsüz kendiliğinden yayılan mineral tesviye şapı uygulanmış zemin",
+        guideHash: "beton-tamir-tesviye"
+      }
+    ];
+    const initWb = wbScenarios[0];
+    const initArea = 50;
+    const initUnits = Math.ceil((initArea * initWb.primaryRate) / initWb.primaryUnitKg);
+    const initSecKg = Math.ceil(initArea * initWb.secondaryRate);
+    const initWaMsg = `Merhaba, ${initArea} m² ${initWb.tabLabel} uygulaması için ${initWb.primaryName} (tahmini ${initUnits} ${initWb.primaryUnitLabel}) ve ${initWb.secondaryName} (tahmini ${initSecKg} ${initWb.secondaryUnitLabel}) Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`;
+    const initWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(initWaMsg)}`;
+    const initGuideHref = `${catalog.guidePage || "/uygulama/weber"}#${initWb.guideHash}`;
+    const wbScenesHtml = wbScenarios
+      .map((s, idx) => `    <img src="${escapeHtml(s.scene)}?v=1" alt="${idx === 0 ? escapeHtml(s.sceneAlt) : ""}" class="cm-scene${idx === 0 ? " is-visible" : ""}" data-wb-scene="${escapeHtml(s.id)}" width="1200" height="900" loading="lazy" decoding="async"${idx === 0 ? "" : ' aria-hidden="true"'} />`)
+      .join("\n");
+    const wbTabsHtml = wbScenarios
+      .map((s, idx) => `        <button type="button" class="rx-tab-btn${idx === 0 ? " is-active" : ""}" role="tab" aria-selected="${idx === 0 ? "true" : "false"}" data-wb-scen="${escapeHtml(s.id)}">${escapeHtml(s.tabLabel)}</button>`)
+      .join("\n");
+    const wbDataJson = JSON.stringify({ scenarios: wbScenarios }).replace(/<\/script>/gi, "<\\/script>");
+    mosaicDarkBodyHtml = `   <div class="rx-room cm-room" data-wb-room>
+${wbScenesHtml}
+    <div class="rx-room-bar">
+     <span class="rx-room-badge" data-wb-badge>${escapeHtml(initWb.badge)}</span>
+    </div>
+   </div>
+
+   <div class="rx-deck cm-deck">
+    <div class="rx-info-row">
+     <div class="rx-info-main">
+      <h2 class="rx-active-name" data-wb-name>${escapeHtml(initWb.product)}</h2>
+      <p class="rx-active-mood" data-wb-note>${escapeHtml(initWb.note)}</p>
+     </div>
+     <span class="rx-lrv-pill" data-wb-unit-pill title="Tahmini ana ürün ambalaj adedi">${initUnits} ${escapeHtml(initWb.primaryUnitLabel.toUpperCase())}</span>
+    </div>
+
+    <div class="rx-controls">
+     <div class="rx-tabs-bar">
+      <div class="rx-tabs" role="tablist" aria-label="Saint-Gobain Weber uygulama senaryosu">
+${wbTabsHtml}
+      </div>
+     </div>
+
+     <div class="cm-spec-strip wb-spec-strip" data-wb-spec>
+      <span class="cm-spec-tag">Sistem TDS:</span>
+      <span class="cm-spec-val">${escapeHtml(initWb.specLine)}</span>
+     </div>
+
+     <div class="kk-area-bar wb-area-bar">
+      <div class="kk-area-presets" role="group" aria-label="Tahmini uygulama alanı">
+       <span class="kk-area-label">Alan</span>
+       <button type="button" class="kk-area-btn" data-wb-area="20" aria-pressed="false">20 m²</button>
+       <button type="button" class="kk-area-btn is-active" data-wb-area="50" aria-pressed="true">50 m²</button>
+       <button type="button" class="kk-area-btn" data-wb-area="100" aria-pressed="false">100 m²</button>
+      </div>
+      <div class="kk-area-summary" data-wb-summary>
+       <span><strong>${initUnits}</strong> ${escapeHtml(initWb.primaryUnitLabel)} ${escapeHtml(initWb.primaryName)}</span>
+       <span class="kk-summary-sep" aria-hidden="true">/</span>
+       <span><strong>${initSecKg} ${escapeHtml(initWb.secondaryUnitLabel)}</strong> ${escapeHtml(initWb.secondaryName)}</span>
+      </div>
+     </div>
+    </div>
+
+    <div class="rx-foot">
+     <div class="rx-action-row">
+      <a href="${escapeHtml(initGuideHref)}" class="rx-pin-btn kk-guide-btn" data-wb-guide-link>m² Reçetesini Aç &rarr;</a>
+      <a href="${escapeHtml(initWaHref)}" class="rx-wa-btn" data-wb-wa target="_blank" rel="noopener">${waIcon}<span data-wb-wa-label>${escapeHtml(initWb.shortProduct)} (${initUnits} ${escapeHtml(initWb.primaryUnitLabel.split(" ")[0])}) stok sor &rarr;</span></a>
+     </div>
+     <p class="rx-foot-meta">Sarfiyat değerleri resmi Saint-Gobain Weber TDS ortalamalarıdır. 30 Weber ürününün tamamı Balçova ve Urla depolarımızda stokludur.</p>
+    </div>
+   </div>
+   <script type="application/json" id="wbStudioData">${wbDataJson}</script>`;
   } else {
     mosaicDarkBodyHtml = `   <h2 class="dk-mosaic-dark-title">${escapeHtml(sc.mosaic.darkTitle)}</h2>
    <div class="dk-mosaic-dark-media">
@@ -2520,7 +2701,7 @@ ${heroImgMobileRel
   ? `<link rel="preload" as="image" href="${escapeHtml(heroImgMobileRel)}" media="(max-width: 767px)" fetchpriority="high" />\n<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" media="(min-width: 768px)" fetchpriority="high" />`
   : `<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" fetchpriority="high" />`}
 ${heroLogoRel ? `<link rel="preload" as="image" href="${escapeHtml(heroLogoRel)}" fetchpriority="high" />\n` : ""}<link rel="stylesheet" href="css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.43.0" />
+<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.44.0" />
 
 <script type="application/ld+json">
 ${buildLandingJsonLd(catalog, featuredProducts)}
@@ -2739,7 +2920,7 @@ ${sheetDrawerHtml}
 ${renderFooter(catalog)}
 
 <script src="js/pervan.js?v=37.3.0" defer></script>
-<script src="js/pervan-brand-landing.js?v=20.9.0" defer></script>
+<script src="js/pervan-brand-landing.js?v=20.10.0" defer></script>
 </body>
 </html>
 `;
@@ -2840,7 +3021,7 @@ function renderBrandCatalogHtml(catalog) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.43.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.44.0" />
 
 <script type="application/ld+json">
 ${buildCatalogJsonLd(catalog)}
@@ -2928,7 +3109,7 @@ ${allCardsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.9.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.10.0" defer></script>
 </body>
 </html>
 `;
@@ -3265,7 +3446,7 @@ ${groupsHtml}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.43.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.44.0" />
 
 <script type="application/ld+json">
 ${buildGuideJsonLd(catalog, guideFaqs)}
@@ -3344,7 +3525,7 @@ ${guideFaqsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.9.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.10.0" defer></script>
 </body>
 </html>
 `;

@@ -48,7 +48,7 @@ test("9. Static assets should NEVER be redirected", () => {
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/js/catalogs/isonem-yalitim.js"), null);
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/robots.txt"), null);
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/sitemap.xml"), null);
-  assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/weberkol-seramik.html"), null);
+  assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/fawori-kozmik-ipek.html"), null);
 });
 
 test("10. Active PDP .html URL should 301 redirect to clean /urun/<slug>", () => {
@@ -72,7 +72,7 @@ test("13. Legacy ?item= query for active PDP should 301 redirect to /urun/<slug>
 });
 
 test("14. Legacy ?item= query for non-PDP product should keep original brand behavior", () => {
-  const res = getCanonicalRedirect("https://pervanyapi.com/weber-yapi-kimyasallari?item=weberkol-seramik");
+  const res = getCanonicalRedirect("https://pervanyapi.com/fawori-boya?item=fawori-kozmik-ipek");
   assert.equal(res, null);
 });
 
@@ -294,14 +294,17 @@ test("30. Expanded Filli Boya catalog (including dotted slugs) canonicalizes cle
   }
 });
 
-test("31. All 5 brand landing URLs strip trailing slash in a single 301 hop", () => {
+test("31. Brand landing URLs and /yetkili-bayilikler/ strip trailing slash in a single 301 hop", () => {
   const cases = [
+    ["https://pervanyapi.com/yetkili-bayilikler/", "https://pervanyapi.com/yetkili-bayilikler"],
     ["https://pervanyapi.com/isonem-yalitim/", "https://pervanyapi.com/isonem-yalitim"],
     ["https://pervanyapi.com/filli-boya-renxmatik/", "https://pervanyapi.com/filli-boya-renxmatik"],
     ["https://pervanyapi.com/bianca-stella-boya/", "https://pervanyapi.com/bianca-stella-boya"],
     ["https://pervanyapi.com/kalekim-yapi-kimyasallari/", "https://pervanyapi.com/kalekim-yapi-kimyasallari"],
     ["https://pervanyapi.com/cimentas-cimento/", "https://pervanyapi.com/cimentas-cimento"],
-    ["http://www.pervanyapi.com/filli-boya-renxmatik/?utm_source=gsc", "https://pervanyapi.com/filli-boya-renxmatik?utm_source=gsc"]
+    ["https://pervanyapi.com/weber-yapi-kimyasallari/", "https://pervanyapi.com/weber-yapi-kimyasallari"],
+    ["http://www.pervanyapi.com/filli-boya-renxmatik/?utm_source=gsc", "https://pervanyapi.com/filli-boya-renxmatik?utm_source=gsc"],
+    ["http://www.pervanyapi.com/yetkili-bayilikler/?utm_source=gsc", "https://pervanyapi.com/yetkili-bayilikler?utm_source=gsc"]
   ];
   for (const [input, expected] of cases) {
     assert.equal(getCanonicalRedirect(input), expected);
@@ -320,6 +323,23 @@ test("32. Legacy root HTML/slug aliases redirect in a single 301 hop", () => {
     ["https://pervanyapi.com/capatect-dalmacyali-mantolama", "https://pervanyapi.com/filli-boya-renxmatik"],
     ["http://www.pervanyapi.com/bianca-stella.html?utm_source=gsc", "https://pervanyapi.com/bianca-stella-boya?utm_source=gsc"],
     ["http://www.pervanyapi.com/boya-renxmatik.html?item=momento-silan", "https://pervanyapi.com/urun/momento-silan"]
+  ];
+  for (const [input, expected] of cases) {
+    assert.equal(getCanonicalRedirect(input), expected);
+    assert.equal(getCanonicalRedirect(expected.split("?")[0]), null);
+  }
+});
+
+test("33. Saint-Gobain Weber active PDP, catalog, guide, and legacy ?item= redirect cleanly", () => {
+  const cases = [
+    ["https://pervanyapi.com/urun/weberkol-flex-konfor.html", "https://pervanyapi.com/urun/weberkol-flex-konfor"],
+    ["https://pervanyapi.com/urun/weberdry-ss-10/", "https://pervanyapi.com/urun/weberdry-ss-10"],
+    ["https://pervanyapi.com/katalog/weber.html", "https://pervanyapi.com/katalog/weber"],
+    ["https://pervanyapi.com/katalog/weber/", "https://pervanyapi.com/katalog/weber"],
+    ["https://pervanyapi.com/uygulama/weber.html", "https://pervanyapi.com/uygulama/weber"],
+    ["https://pervanyapi.com/uygulama/weber/", "https://pervanyapi.com/uygulama/weber"],
+    ["http://www.pervanyapi.com/weber-yapi-kimyasallari.html?item=weberdry-ss-10&utm_source=gsc", "https://pervanyapi.com/urun/weberdry-ss-10?utm_source=gsc"],
+    ["https://pervanyapi.com/weber-yapi-kimyasallari?item=weberep-ma-200", "https://pervanyapi.com/urun/weberep-ma-200"]
   ];
   for (const [input, expected] of cases) {
     assert.equal(getCanonicalRedirect(input), expected);

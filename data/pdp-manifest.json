@@ -1,18 +1,20 @@
 {
-  "generatedCount": 343,
+  "generatedCount": 373,
   "catalogs": [
     "/katalog/isonem",
     "/katalog/filli-boya",
     "/katalog/bianca-stella",
     "/katalog/kalekim",
-    "/katalog/cimentas"
+    "/katalog/cimentas",
+    "/katalog/weber"
   ],
   "guides": [
     "/uygulama/isonem",
     "/uygulama/filli-boya",
     "/uygulama/bianca-stella",
     "/uygulama/kalekim",
-    "/uygulama/cimentas"
+    "/uygulama/cimentas",
+    "/uygulama/weber"
   ],
   "slugs": {
     "isonem-sb": {
@@ -2758,6 +2760,246 @@
       "guidePage": "/uygulama/cimentas",
       "canonical": "/urun/idealcem-harc",
       "title": "Çimentaş İDEALCEM Özel Performans Çimentosu (50 & 25 kg) | İzmir"
+    },
+    "weberkol-flex-konfor": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberkol-flex-konfor",
+      "title": "Weberkol Flex Konfor (C2TE S1, 25 kg) | İzmir Pervan"
+    },
+    "weberkol-flex-ekstra": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberkol-flex-ekstra",
+      "title": "Weberkol Flex Ekstra (C2TE S2, 25 kg) | İzmir Pervan"
+    },
+    "weberkol-flex-pool": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberkol-flex-pool",
+      "title": "Weberkol Flex Pool Havuz Yapıştırıcısı | İzmir Pervan"
+    },
+    "weberkol-standart": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberkol-standart",
+      "title": "Weberkol Standart Seramik Yapıştırıcı (25 kg) | İzmir Pervan"
+    },
+    "weberkol-serakol-konfor": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberkol-serakol-konfor",
+      "title": "Weberkol Serakol Konfor Tozsuz (25 kg) | İzmir Pervan"
+    },
+    "weberkol-rapid": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberkol-rapid",
+      "title": "Weberkol Flex Rapid Hızlı Priz (25 kg) | İzmir Pervan"
+    },
+    "weberkol-fermafix": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberkol-fermafix",
+      "title": "Weberkol Fermafix (C1TE, 25 kg Torba) | İzmir Pervan"
+    },
+    "weberkol-epox": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberkol-epox",
+      "title": "Weber EP 800 Epoksi Yapıştırıcı (5 kg) | İzmir Pervan"
+    },
+    "weberjoint-flex": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberjoint-flex",
+      "title": "Weberjoint Flex Esnek Derz (CG2WA, 20 kg) | İzmir Pervan"
+    },
+    "weberjoint-sil": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberjoint-sil",
+      "title": "Weberjoint SİL Silikonlu Derz (CG2WA) | İzmir Pervan"
+    },
+    "weberjoint-dzr-max": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberjoint-dzr-max",
+      "title": "Weberjoint DZR Max Derz Dolgu (CG2WA) | İzmir Pervan"
+    },
+    "weber-ep-easy": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weber-ep-easy",
+      "title": "Weber EP Easy Epoksi Derz (RG/R2T) | İzmir Pervan"
+    },
+    "weber-pu-2a": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weber-pu-2a",
+      "title": "Weber PU 2A Poliüretan Mastik (600 ml) | İzmir Pervan"
+    },
+    "weberdry-ss-10": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberdry-ss-10",
+      "title": "Weberdry SS-10 Su Yalıtımı (30 kg Set) | İzmir Pervan"
+    },
+    "weberdry-ss-7-easy": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberdry-ss-7-easy",
+      "title": "Weberdry SS-7 Easy Su Yalıtımı (26 kg) | İzmir Pervan"
+    },
+    "weberdry-706-plus": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberdry-706-plus",
+      "title": "Weberdry 706 Plus Bitüm Yalıtım (32 kg) | İzmir Pervan"
+    },
+    "weberdry-ds": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberdry-ds",
+      "title": "Weberdry DS Kristalize Su Yalıtımı (25 kg) | İzmir Pervan"
+    },
+    "weberdry-rapid-stop": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberdry-rapid-stop",
+      "title": "Weberdry Rapid Stop Su Tıkacı (5 kg) | İzmir Pervan"
+    },
+    "weberdry-pur-seal": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberdry-pur-seal",
+      "title": "Weberdry PUR Seal Teras Membranı | İzmir Pervan"
+    },
+    "weberdry-pah-bandi": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberdry-pah-bandi",
+      "title": "Weberdry Pah Bandı (Köşebant 100) | İzmir Pervan"
+    },
+    "weberep-ma-200": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberep-ma-200",
+      "title": "Weberep MA 200 Yapısal Tamir Harcı (R3) | İzmir Pervan"
+    },
+    "weberep-m352": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberep-m352",
+      "title": "Weberep M352 Tamir Harcı (R3, 25 kg) | İzmir Pervan"
+    },
+    "weberep-hks": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberep-hks",
+      "title": "Weberep HKS Sülfat Dayanımlı R4 Harç | İzmir Pervan"
+    },
+    "webergrout-dry": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/webergrout-dry",
+      "title": "Weberep Grout Akışkan R4 Harç (25 kg) | İzmir Pervan"
+    },
+    "weberprim-tg-5": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberprim-tg-5",
+      "title": "Weberprim TG 5 Aderans Astarı (1 / 5 kg) | İzmir Pervan"
+    },
+    "weberprim-epox": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberprim-epox",
+      "title": "Weber.prim EP 2K Epoksi Astar | İzmir Pervan Yapı"
+    },
+    "weberfloor-level": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberfloor-level",
+      "title": "Weberfloor Level Tesviye Şapı (25 kg) | İzmir Pervan"
+    },
+    "weberfloor-flex": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberfloor-flex",
+      "title": "Weberfloor Flex Fiberli Şap (25 kg) | İzmir Pervan"
+    },
+    "weberfloor-industri": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberfloor-industri",
+      "title": "Weberfloor Industri Zemin Şapı (C40) | İzmir Pervan"
+    },
+    "weberfloor-protect": {
+      "brand": "Saint-Gobain Weber",
+      "brandPage": "/weber-yapi-kimyasallari",
+      "catalogPage": "/katalog/weber",
+      "guidePage": "/uygulama/weber",
+      "canonical": "/urun/weberfloor-protect",
+      "title": "Weberfloor Protect 2K Zemin Cilası | İzmir Pervan Yapı"
     }
   }
 }

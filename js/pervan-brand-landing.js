@@ -3353,10 +3353,140 @@
     syncOutputs();
   }
 
+  /* =====================================================================
+     BAND 3 MODE F: SAINT-GOBAIN WEBER LAYER & M2 SYSTEM STUDIO
+     ===================================================================== */
+  function initWeberStudio() {
+    var stage = document.querySelector('.dk-mosaic-dark[data-dk-physics="weber"]');
+    if (!stage) return;
+
+    var dataEl = document.getElementById("wbStudioData");
+    if (!dataEl) return;
+    var payload = null;
+    try { payload = JSON.parse(dataEl.textContent || "{}"); } catch (e) { return; }
+    var scenarios = Array.isArray(payload.scenarios) ? payload.scenarios : [];
+    if (!scenarios.length) return;
+
+    var waPhone = stage.getAttribute("data-wa-phone") || "905323844497";
+    var guideBase = stage.getAttribute("data-wb-guide") || "/uygulama/weber";
+
+    var badgeEl = stage.querySelector("[data-wb-badge]");
+    var nameEl = stage.querySelector("[data-wb-name]");
+    var noteEl = stage.querySelector("[data-wb-note]");
+    var unitPillEl = stage.querySelector("[data-wb-unit-pill]");
+    var specEl = stage.querySelector("[data-wb-spec]");
+    var summaryEl = stage.querySelector("[data-wb-summary]");
+    var guideLinkEl = stage.querySelector("[data-wb-guide-link]");
+    var waBtn = stage.querySelector("[data-wb-wa]");
+    var waLabelEl = stage.querySelector("[data-wb-wa-label]");
+
+    var sceneImgs = stage.querySelectorAll("[data-wb-scene]");
+    var scenBtns = stage.querySelectorAll("[data-wb-scen]");
+    var areaBtns = stage.querySelectorAll("[data-wb-area]");
+
+    var activeScen = scenarios[0];
+    var activeArea = 50;
+
+    function syncOutputs() {
+      var units = Math.ceil((activeArea * activeScen.primaryRate) / activeScen.primaryUnitKg);
+      var secQty = Math.ceil(activeArea * activeScen.secondaryRate);
+      var unitWord = String(activeScen.primaryUnitLabel || "torba").split(" ")[0];
+
+      sceneImgs.forEach(function (img) {
+        var on = img.getAttribute("data-wb-scene") === activeScen.id;
+        img.classList.toggle("is-visible", on);
+        if (on) {
+          img.removeAttribute("aria-hidden");
+          img.setAttribute("alt", activeScen.sceneAlt || "");
+        } else {
+          img.setAttribute("aria-hidden", "true");
+          img.setAttribute("alt", "");
+        }
+      });
+
+      if (badgeEl) badgeEl.textContent = activeScen.badge;
+      if (nameEl) nameEl.textContent = activeScen.product;
+      if (noteEl) noteEl.textContent = activeScen.note;
+      if (unitPillEl) unitPillEl.textContent = units + " " + activeScen.primaryUnitLabel.toUpperCase();
+
+      if (specEl) {
+        specEl.innerHTML =
+          '<span class="cm-spec-tag">Sistem TDS:</span>' +
+          '<span class="cm-spec-val">' + activeScen.specLine + "</span>";
+      }
+
+      if (summaryEl) {
+        summaryEl.innerHTML =
+          "<span><strong>" + units + "</strong> " + activeScen.primaryUnitLabel + " " + activeScen.primaryName + "</span>" +
+          '<span class="kk-summary-sep" aria-hidden="true">/</span>' +
+          "<span><strong>" + secQty + " " + activeScen.secondaryUnitLabel + "</strong> " + activeScen.secondaryName + "</span>";
+      }
+
+      if (guideLinkEl) {
+        guideLinkEl.setAttribute("href", guideBase + "#" + activeScen.guideHash);
+      }
+
+      if (waBtn) {
+        var msg = "Merhaba, " + activeArea + " m² " + activeScen.tabLabel + " uygulaması için " +
+          activeScen.primaryName + " (tahmini " + units + " " + activeScen.primaryUnitLabel + ") ve " +
+          activeScen.secondaryName + " (tahmini " + secQty + " " + activeScen.secondaryUnitLabel + ") " +
+          "Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.";
+        waBtn.setAttribute("href", "https://wa.me/" + waPhone + "?text=" + encodeURIComponent(msg));
+        if (waLabelEl) {
+          waLabelEl.textContent = activeScen.shortProduct + " (" + units + " " + unitWord + ") stok sor \u2192";
+        }
+      }
+    }
+
+    scenBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-wb-scen");
+        var hit = scenarios.find(function (s) { return s.id === id; });
+        if (!hit) return;
+        activeScen = hit;
+        scenBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-selected", on ? "true" : "false");
+        });
+        syncOutputs();
+      });
+    });
+
+    areaBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var a = parseInt(btn.getAttribute("data-wb-area"), 10);
+        if (!a) return;
+        activeArea = a;
+        areaBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        syncOutputs();
+      });
+    });
+
+    if ("IntersectionObserver" in window) {
+      var wbObs = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            document.body.classList.toggle("rx-in-view", entry.isIntersecting);
+          });
+        },
+        { threshold: 0.12 }
+      );
+      wbObs.observe(stage);
+    }
+
+    syncOutputs();
+  }
+
   initApplicationGuide();
   initHydrophobicStages();
   initRenxmatikStage();
   initStellaStudio();
   initKalekimStudio();
   initCimentasStudio();
+  initWeberStudio();
 })();
