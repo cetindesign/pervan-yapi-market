@@ -48,7 +48,7 @@ test("9. Static assets should NEVER be redirected", () => {
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/js/catalogs/isonem-yalitim.js"), null);
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/robots.txt"), null);
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/sitemap.xml"), null);
-  assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/fawori-kozmik-ipek.html"), null);
+  assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/formul-kollektor-dolabi-ankastre.html"), null);
 });
 
 test("10. Active PDP .html URL should 301 redirect to clean /urun/<slug>", () => {
@@ -72,7 +72,7 @@ test("13. Legacy ?item= query for active PDP should 301 redirect to /urun/<slug>
 });
 
 test("14. Legacy ?item= query for non-PDP product should keep original brand behavior", () => {
-  const res = getCanonicalRedirect("https://pervanyapi.com/fawori-boya?item=fawori-kozmik-ipek");
+  const res = getCanonicalRedirect("https://pervanyapi.com/formul-plastik-pprc?item=formul-kollektor-dolabi-ankastre");
   assert.equal(res, null);
 });
 
@@ -304,6 +304,7 @@ test("31. Brand landing URLs and /yetkili-bayilikler/ strip trailing slash in a 
     ["https://pervanyapi.com/cimentas-cimento/", "https://pervanyapi.com/cimentas-cimento"],
     ["https://pervanyapi.com/weber-yapi-kimyasallari/", "https://pervanyapi.com/weber-yapi-kimyasallari"],
     ["https://pervanyapi.com/marshall-boya/", "https://pervanyapi.com/marshall-boya"],
+    ["https://pervanyapi.com/fawori-boya/", "https://pervanyapi.com/fawori-boya"],
     ["http://www.pervanyapi.com/filli-boya-renxmatik/?utm_source=gsc", "https://pervanyapi.com/filli-boya-renxmatik?utm_source=gsc"],
     ["http://www.pervanyapi.com/yetkili-bayilikler/?utm_source=gsc", "https://pervanyapi.com/yetkili-bayilikler?utm_source=gsc"]
   ];
@@ -406,4 +407,39 @@ test("35. All 22 legacy Marshall Unicode, NFD, U+0307, and ?item= slugs redirect
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/SIL-PAK-PLUS.html"), "https://pervanyapi.com/urun/sil-pak-plus");
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/%C4%B0zolasyon-astar%C4%B1.html"), "https://pervanyapi.com/urun/izolasyon-astari");
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/%E0%A4%A"), null);
+});
+
+test("36. Fawori Boya active PDPs, 3 legacy uppercase slugs, double-hyphen alias, and brand-scoped konsantre-astar redirect cleanly in 1 hop", () => {
+  const cases = [
+    ["https://pervanyapi.com/urun/fawori-kozmik-ipek.html", "https://pervanyapi.com/urun/fawori-kozmik-ipek"],
+    ["https://pervanyapi.com/urun/fawori-optimix-eps-isi-yalitim-levhasi-karbonlu/", "https://pervanyapi.com/urun/fawori-optimix-eps-isi-yalitim-levhasi-karbonlu"],
+    ["https://pervanyapi.com/katalog/fawori.html", "https://pervanyapi.com/katalog/fawori"],
+    ["https://pervanyapi.com/katalog/fawori/", "https://pervanyapi.com/katalog/fawori"],
+    ["https://pervanyapi.com/uygulama/fawori.html", "https://pervanyapi.com/uygulama/fawori"],
+    ["https://pervanyapi.com/uygulama/fawori/", "https://pervanyapi.com/uygulama/fawori"],
+    ["http://www.pervanyapi.com/fawori-boya.html?item=fawori-kozmik-ipek&utm_source=gsc", "https://pervanyapi.com/urun/fawori-kozmik-ipek?utm_source=gsc"],
+    // 3 uppercase legacy Fawori stubs (all variants: bare, .html, /, ?item=)
+    ["https://pervanyapi.com/urun/Fawori-seramik-ustu-astar", "https://pervanyapi.com/urun/fawori-seramik-ustu-astar"],
+    ["https://pervanyapi.com/urun/Fawori-seramik-ustu-astar.html", "https://pervanyapi.com/urun/fawori-seramik-ustu-astar"],
+    ["https://pervanyapi.com/urun/Fawori-seramik-ustu-astar/", "https://pervanyapi.com/urun/fawori-seramik-ustu-astar"],
+    ["https://pervanyapi.com/fawori-boya?item=Fawori-seramik-ustu-astar", "https://pervanyapi.com/urun/fawori-seramik-ustu-astar"],
+    ["https://pervanyapi.com/urun/fawori-optimix-PVC-denizlik-uzatma-profili", "https://pervanyapi.com/urun/fawori-optimix-pvc-denizlik-uzatma-profili"],
+    ["https://pervanyapi.com/urun/fawori-optimix-PVC-denizlik-uzatma-profili.html", "https://pervanyapi.com/urun/fawori-optimix-pvc-denizlik-uzatma-profili"],
+    ["https://pervanyapi.com/urun/fawori-optimix-PVC-fileli-kose-profili.html", "https://pervanyapi.com/urun/fawori-optimix-pvc-fileli-kose-profili"],
+    ["https://pervanyapi.com/urun/fawori-optimix-PVC-fileli-kose-profili/", "https://pervanyapi.com/urun/fawori-optimix-pvc-fileli-kose-profili"],
+    // Double-hyphen legacy slug cleanup
+    ["https://pervanyapi.com/urun/fawori-premium-silikonlu--dis-cephe-boyasi", "https://pervanyapi.com/urun/fawori-premium-silikonlu-dis-cephe-boyasi"],
+    ["https://pervanyapi.com/urun/fawori-premium-silikonlu--dis-cephe-boyasi.html", "https://pervanyapi.com/urun/fawori-premium-silikonlu-dis-cephe-boyasi"],
+    ["https://pervanyapi.com/fawori-boya?item=fawori-premium-silikonlu--dis-cephe-boyasi", "https://pervanyapi.com/urun/fawori-premium-silikonlu-dis-cephe-boyasi"],
+    // Brand-scoped konsantre-astar disambiguation (Fawori vs Marshall!)
+    ["https://pervanyapi.com/fawori-boya?item=konsantre-astar", "https://pervanyapi.com/urun/fawori-konsantre-astar"],
+    ["http://www.pervanyapi.com/fawori-boya.html?item=konsantre-astar&utm_source=gsc", "https://pervanyapi.com/urun/fawori-konsantre-astar?utm_source=gsc"],
+    ["https://pervanyapi.com/marshall-boya?item=konsantre-astar", "https://pervanyapi.com/urun/konsantre-astar"]
+  ];
+  for (const [input, expected] of cases) {
+    assert.equal(getCanonicalRedirect(input), expected);
+    assert.equal(getCanonicalRedirect(expected.split("?")[0]), null);
+  }
+  assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/konsantre-astar"), null);
+  assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/fawori-konsantre-astar"), null);
 });

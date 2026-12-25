@@ -37,7 +37,8 @@ const DATA_FILES = [
   "data/kalekim-products.json",
   "data/cimentas-products.json",
   "data/weber-products.json",
-  "data/marshall-products.json"
+  "data/marshall-products.json",
+  "data/fawori-products.json"
 ];
 
 function getSpecLabel(catalog, key, fallbackLabel) {
@@ -1598,7 +1599,7 @@ function renderBrandLandingHtml(catalog, productMap) {
     balcovaImgRel,
     urlaImgRel
   ];
-  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.physics !== "stella" && sc.mosaic.physics !== "kalekim" && sc.mosaic.physics !== "cimentas" && sc.mosaic.physics !== "weber" && sc.mosaic.physics !== "marshall" && sc.mosaic.darkImage) {
+  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.physics !== "stella" && sc.mosaic.physics !== "kalekim" && sc.mosaic.physics !== "cimentas" && sc.mosaic.physics !== "weber" && sc.mosaic.physics !== "marshall" && sc.mosaic.physics !== "fawori" && sc.mosaic.darkImage) {
     requiredAssets.push(sc.mosaic.darkImage.replace(/^\/+/, ""));
   }
   if (sc.mosaic.physics === "renxmatik") {
@@ -1651,6 +1652,15 @@ function renderBrandLandingHtml(catalog, productMap) {
       "assets/dk-marshall-sys-su-kalkani.jpg",
       "assets/dk-marshall-sys-hammerite.jpg",
       "assets/dk-marshall-sys-ahsap.jpg"
+    );
+  }
+  if (sc.mosaic.physics === "fawori") {
+    requiredAssets.push(
+      "assets/dk-fawori-sys-ic-cephe.jpg",
+      "assets/dk-fawori-sys-dis-cephe.jpg",
+      "assets/dk-fawori-sys-optimix.jpg",
+      "assets/dk-fawori-sys-donusum.jpg",
+      "assets/dk-fawori-sys-marin.jpg"
     );
   }
   if (sc.mosaic.colorDataFile) {
@@ -2014,7 +2024,9 @@ ${sheetPanelsHtml}
             ? ` id="weber-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-wb-guide="${escapeHtml(catalog.guidePage || "/uygulama/weber")}"`
             : (mosaicPhysics === "marshall"
               ? ` id="marshall-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-mr-guide="${escapeHtml(catalog.guidePage || "/uygulama/marshall")}"`
-              : "")))));
+              : (mosaicPhysics === "fawori"
+                ? ` id="fawori-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-fw-guide="${escapeHtml(catalog.guidePage || "/uygulama/fawori")}"`
+                : ""))))));
   const mosaicImgRel = sc.mosaic.darkImage ? sc.mosaic.darkImage.replace(/^\/+/, "") : "";
   const mosaicImgW = sc.mosaic.darkImageWidth || 896;
   const mosaicImgH = sc.mosaic.darkImageHeight || 1200;
@@ -2831,6 +2843,170 @@ ${mrTabsHtml}
     </div>
    </div>
    <script type="application/json" id="mrStudioData">${mrDataJson}</script>`;
+  } else if (mosaicPhysics === "fawori") {
+    const fwScenarios = [
+      {
+        id: "kozmik",
+        tabLabel: "Kozmik İpek",
+        badge: "RENK MAKİNESİ / 2 KAT",
+        product: "Fawori Pro Astar + Kozmik İpek",
+        shortProduct: "Kozmik İpek",
+        note: "Fawori renk makinesinde karteladan anında hazırlanan, tam silinebilir ipeksi mat iç cephe sistemi",
+        primaryName: "Kozmik İpek",
+        primaryRate: 0.14,
+        primaryUnitQty: 15,
+        primaryUnitLabel: "kova (15 L)",
+        secondaryName: "Fawori Pro Astar",
+        secondaryRate: 0.11,
+        secondaryUnitLabel: "kg",
+        specLine: "2 kat ~0,14 L/m² (15 L kova ~105 m²) / + Pro Astar (7,8 - 11 m²/kg)",
+        scene: "assets/dk-fawori-sys-ic-cephe.jpg",
+        sceneAlt: "Sabah ışığında ipeksi mat sıcak fildişi boyalı çağdaş İzmir salonu",
+        guideHash: "kozmik-ipek-ic-cephe"
+      },
+      {
+        id: "fenomen",
+        tabLabel: "Fenomen Cephe",
+        badge: "%100 SAF AKRİLİK / SAHİL",
+        product: "Premium Dış Astar + Fenomen Saf Akrilik",
+        shortProduct: "Fenomen Saf Akrilik",
+        note: "Urla ve Çeşme sahil cephelerinde UV güneşine ve deniz nemine direnen elastomerik dış cephe boyası",
+        primaryName: "Fenomen Saf Akrilik",
+        primaryRate: 0.21,
+        primaryUnitQty: 15,
+        primaryUnitLabel: "kova (15 L)",
+        secondaryName: "Premium Dış Astar",
+        secondaryRate: 0.16,
+        secondaryUnitLabel: "kg",
+        specLine: "2 kat ~0,21 L/m² (15 L kova ~70 m²) / Renk makinesiyle özel dış tonlar",
+        scene: "assets/dk-fawori-sys-dis-cephe.jpg",
+        sceneAlt: "Urla kıyısında taş kaide üzerinde mat sıcak beyaz boyalı çağdaş Ege villası",
+        guideHash: "fenomen-sahil-dis-cephe"
+      },
+      {
+        id: "optimix",
+        tabLabel: "Optimix Mantolama",
+        badge: "KARBONLU EPS / λ 0,031",
+        product: "Optimix Karbonlu EPS + Harç & File Paketi",
+        shortProduct: "Optimix Mantolama",
+        note: "Karbonlu EPS levha, yapıştırma-sıva harcı, F160 file, dübel ve mineral kaplamadan oluşan 17 kalem sistem",
+        primaryName: "Optimix Sıva & Yapıştırma Harcı",
+        primaryRate: 8.5,
+        primaryUnitQty: 25,
+        primaryUnitLabel: "torba (25 kg)",
+        secondaryName: "Karbonlu EPS Levha",
+        secondaryRate: 2.05,
+        secondaryUnitLabel: "levha",
+        specLine: "4,25 kg yapıştırma + 4,25 kg sıva (toplam ~8,5 kg/m²) / 2 levha + 6 dübel/m²",
+        scene: "assets/dk-fawori-sys-optimix.jpg",
+        sceneAlt: "İzmir'de mineral kaplamalı ve keskin köşe profilli mantolamalı modern konut cephesi",
+        guideHash: "optimix-karbonlu-mantolama"
+      },
+      {
+        id: "seramik",
+        tabLabel: "Seramik Üstü",
+        badge: "KIRMADAN DÖNÜŞÜM",
+        product: "Fawori Seramik Üstü / Dönüşüm Astarı",
+        shortProduct: "Seramik Üstü Astar",
+        note: "Mutfak ve banyo fayanslarında kırım yapmadan yüksek aderans sağlayan dönüşüm ve kapı boyası paketi",
+        primaryName: "Seramik Üstü Astar",
+        primaryRate: 0.08,
+        primaryUnitQty: 3.5,
+        primaryUnitLabel: "kova (3,5 kg)",
+        secondaryName: "Panel Kapı / Son Kat",
+        secondaryRate: 0.13,
+        secondaryUnitLabel: "L",
+        specLine: "Tek kat ~0,08 kg/m² (3,5 kg ~40 m²) / 4 - 6 saat sonra son kata hazır",
+        scene: "assets/dk-fawori-sys-donusum.jpg",
+        sceneAlt: "Fayans kırılmadan mat sıcak taş beyazına dönüştürülmüş modern İzmir mutfağı",
+        guideHash: "seramik-ustu-donusum"
+      },
+      {
+        id: "marin",
+        tabLabel: "Marin & Metal",
+        badge: "ÜRETAN ALKİD / UV KORUMA",
+        product: "Wood Stain + Marin Yat Vernik / Antipas",
+        shortProduct: "Marin Yat Vernik",
+        note: "Kıyı pergole ve ahşap deckler için yüksek parlaklıklı marin vernik; demir korkuluklar için antipas + sentetik",
+        primaryName: "Marin Yat Vernik",
+        primaryRate: 0.16,
+        primaryUnitQty: 2.5,
+        primaryUnitLabel: "teneke (2,5 L)",
+        secondaryName: "Wood Stain Alt Kat",
+        secondaryRate: 0.18,
+        secondaryUnitLabel: "L",
+        specLine: "2 kat ~0,16 L/m² (2,5 L ~16 m²) / Sentetik Tiner ile %5 - %10 ilk kat",
+        scene: "assets/dk-fawori-sys-marin.jpg",
+        sceneAlt: "Çeşme kıyısında marin yat vernikli tik ahşap teras ve siyah metal korkuluk",
+        guideHash: "marin-ahsap-sentetik-metal"
+      }
+    ];
+    const initFw = fwScenarios[0];
+    const initArea = 60;
+    const initUnits = Math.ceil((initArea * initFw.primaryRate) / initFw.primaryUnitQty);
+    const initSecQty = Math.max(1, Math.ceil(initArea * initFw.secondaryRate));
+    const initWaMsg = `Merhaba, ${initArea} m² ${initFw.tabLabel} uygulaması için ${initFw.primaryName} (tahmini ${initUnits} ${initFw.primaryUnitLabel}) ve ${initFw.secondaryName} (tahmini ${initSecQty} ${initFw.secondaryUnitLabel}) Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`;
+    const initWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(initWaMsg)}`;
+    const initGuideHref = `${catalog.guidePage || "/uygulama/fawori"}#${initFw.guideHash}`;
+    const fwScenesHtml = fwScenarios
+      .map((s, idx) => `    <img src="${escapeHtml(s.scene)}?v=1" alt="${idx === 0 ? escapeHtml(s.sceneAlt) : ""}" class="cm-scene${idx === 0 ? " is-visible" : ""}" data-fw-scene="${escapeHtml(s.id)}" width="1200" height="900" loading="lazy" decoding="async"${idx === 0 ? "" : ' aria-hidden="true"'} />`)
+      .join("\n");
+    const fwTabsHtml = fwScenarios
+      .map((s, idx) => `        <button type="button" class="rx-tab-btn${idx === 0 ? " is-active" : ""}" role="tab" aria-selected="${idx === 0 ? "true" : "false"}" data-fw-scen="${escapeHtml(s.id)}">${escapeHtml(s.tabLabel)}</button>`)
+      .join("\n");
+    const fwDataJson = JSON.stringify({ scenarios: fwScenarios }).replace(/<\/script>/gi, "<\\/script>");
+    mosaicDarkBodyHtml = `   <div class="rx-room cm-room" data-fw-room>
+${fwScenesHtml}
+    <div class="rx-room-bar">
+     <span class="rx-room-badge" data-fw-badge>${escapeHtml(initFw.badge)}</span>
+    </div>
+   </div>
+
+   <div class="rx-deck cm-deck">
+    <div class="rx-info-row">
+     <div class="rx-info-main">
+      <h2 class="rx-active-name" data-fw-name>${escapeHtml(initFw.product)}</h2>
+      <p class="rx-active-mood" data-fw-note>${escapeHtml(initFw.note)}</p>
+     </div>
+     <span class="rx-lrv-pill" data-fw-unit-pill title="Tahmini ana ürün ambalaj adedi">${initUnits} ${escapeHtml(initFw.primaryUnitLabel.toUpperCase())}</span>
+    </div>
+
+    <div class="rx-controls">
+     <div class="rx-tabs-bar">
+      <div class="rx-tabs" role="tablist" aria-label="Fawori boya ve Optimix uygulama senaryosu">
+${fwTabsHtml}
+      </div>
+     </div>
+
+     <div class="cm-spec-strip wb-spec-strip" data-fw-spec>
+      <span class="cm-spec-tag">Sistem Verisi:</span>
+      <span class="cm-spec-val">${escapeHtml(initFw.specLine)}</span>
+     </div>
+
+     <div class="kk-area-bar wb-area-bar">
+      <div class="kk-area-presets" role="group" aria-label="Tahmini uygulama alanı">
+       <span class="kk-area-label">Alan</span>
+       <button type="button" class="kk-area-btn" data-fw-area="25" aria-pressed="false">25 m²</button>
+       <button type="button" class="kk-area-btn is-active" data-fw-area="60" aria-pressed="true">60 m²</button>
+       <button type="button" class="kk-area-btn" data-fw-area="120" aria-pressed="false">120 m²</button>
+      </div>
+      <div class="kk-area-summary" data-fw-summary>
+       <span><strong>${initUnits}</strong> ${escapeHtml(initFw.primaryUnitLabel)} ${escapeHtml(initFw.primaryName)}</span>
+       <span class="kk-summary-sep" aria-hidden="true">/</span>
+       <span><strong>${initSecQty} ${escapeHtml(initFw.secondaryUnitLabel)}</strong> ${escapeHtml(initFw.secondaryName)}</span>
+      </div>
+     </div>
+    </div>
+
+    <div class="rx-foot">
+     <div class="rx-action-row">
+      <a href="${escapeHtml(initGuideHref)}" class="rx-pin-btn kk-guide-btn" data-fw-guide-link>m² Reçetesini Aç &rarr;</a>
+      <a href="${escapeHtml(initWaHref)}" class="rx-wa-btn" data-fw-wa target="_blank" rel="noopener">${waIcon}<span data-fw-wa-label>${escapeHtml(initFw.shortProduct)} (${initUnits} ${escapeHtml(initFw.primaryUnitLabel.split(" ")[0])}) stok sor &rarr;</span></a>
+     </div>
+     <p class="rx-foot-meta">Sarfiyat değerleri Betek Fawori ve Optimix teknik ortalamalarıdır. 76 ürün ve Fawori renk makinesi Balçova ile Urla şubelerimizdedir.</p>
+    </div>
+   </div>
+   <script type="application/json" id="fwStudioData">${fwDataJson}</script>`;
   } else {
     mosaicDarkBodyHtml = `   <h2 class="dk-mosaic-dark-title">${escapeHtml(sc.mosaic.darkTitle)}</h2>
    <div class="dk-mosaic-dark-media">
@@ -2878,7 +3054,7 @@ ${heroImgMobileRel
   ? `<link rel="preload" as="image" href="${escapeHtml(heroImgMobileRel)}" media="(max-width: 767px)" fetchpriority="high" />\n<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" media="(min-width: 768px)" fetchpriority="high" />`
   : `<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" fetchpriority="high" />`}
 ${heroLogoRel ? `<link rel="preload" as="image" href="${escapeHtml(heroLogoRel)}" fetchpriority="high" />\n` : ""}<link rel="stylesheet" href="css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.45.0" />
+<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.46.0" />
 
 <script type="application/ld+json">
 ${buildLandingJsonLd(catalog, featuredProducts)}
@@ -3097,7 +3273,7 @@ ${sheetDrawerHtml}
 ${renderFooter(catalog)}
 
 <script src="js/pervan.js?v=37.3.0" defer></script>
-<script src="js/pervan-brand-landing.js?v=20.11.0" defer></script>
+<script src="js/pervan-brand-landing.js?v=20.12.0" defer></script>
 </body>
 </html>
 `;
@@ -3198,7 +3374,7 @@ function renderBrandCatalogHtml(catalog) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.45.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.46.0" />
 
 <script type="application/ld+json">
 ${buildCatalogJsonLd(catalog)}
@@ -3286,7 +3462,7 @@ ${allCardsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.11.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.12.0" defer></script>
 </body>
 </html>
 `;
@@ -3623,7 +3799,7 @@ ${groupsHtml}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.45.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.46.0" />
 
 <script type="application/ld+json">
 ${buildGuideJsonLd(catalog, guideFaqs)}
@@ -3702,7 +3878,7 @@ ${guideFaqsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.11.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.12.0" defer></script>
 </body>
 </html>
 `;

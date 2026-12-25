@@ -71,7 +71,7 @@
   </url>
   <url>
     <loc>https://pervanyapi.com/fawori-boya</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -248,6 +248,12 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://pervanyapi.com/katalog/fawori</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://pervanyapi.com/uygulama/isonem</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -285,6 +291,12 @@
   </url>
   <url>
     <loc>https://pervanyapi.com/uygulama/marshall</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/uygulama/fawori</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -495,6 +507,18 @@
   </url>
   <url>
     <loc>https://pervanyapi.com/urun/akrikor-su-kalkani-elyafli</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/akrilik-sprey-boya</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/akrilik-sprey-vernik</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -890,13 +914,31 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://pervanyapi.com/urun/dekoratif-mineral-kaplama-astari</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://pervanyapi.com/urun/dis-cephe-astar</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://pervanyapi.com/urun/dis-cephe-rulosu</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://pervanyapi.com/urun/dolgu-kopugu</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/ekstra-plastik-rulo</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -1113,6 +1155,228 @@
   </url>
   <url>
     <loc>https://pervanyapi.com/urun/exxen-mat</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-donusum-astari</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-konsantre-astar</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-kozmik-ipek</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-macun</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-marin-yat-vernik</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-optimix-035-beyaz-eps-isi-yalitim-levhasi</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-optimix-beton-dubeli-celik-civili</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-optimix-dekoratif-kaplama-cizgi-dokulu</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-optimix-dekoratif-kaplama-ince-tane-dokulu</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-optimix-dekoratif-kaplama-tane-dokulu</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-optimix-dubel-plastik-civili</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-optimix-eps-isi-yalitim-levhasi-beyaz</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-optimix-eps-isi-yalitim-levhasi-karbonlu</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-optimix-f160-donati-filesi</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-optimix-fileli-fuga-profili</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-optimix-isi-yalitim-siva-harci</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-optimix-isi-yalitim-yapistirma-harci</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-optimix-pvc-denizlik-uzatma-profili</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-optimix-pvc-fileli-kose-profili</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-optimix-tasyunu-dubel-pulu</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-optimix-tasyunu-dubeli-celik-civili</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-panel-kapi-boyasi</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-plastik</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-premium-dis-cephe-astari</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-premium-sentetik-boya</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-premium-silikonlu-dis-cephe-boyasi</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-pro-astar</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-sentetik-antipas</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-sentetik-astar</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-sentetik-tiner</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-seramik-ustu-astar</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-silikonlu-grenli-kaplama</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-silikonlu-mat</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-tavan-extra</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-ultra-soft-mat</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fawori-yol-cizgi-boyasi-tineri</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/fenomen-saf-akrilik-dis-cephe-boyasi</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -1616,6 +1880,12 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://pervanyapi.com/urun/floresan-sprey-boya</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://pervanyapi.com/urun/gecis-astari</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -1647,6 +1917,12 @@
   </url>
   <url>
     <loc>https://pervanyapi.com/urun/ipeksi-rulo</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/isiya-dayanikli-sprey-boya</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -1874,7 +2150,25 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://pervanyapi.com/urun/jant-boyasi</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://pervanyapi.com/urun/kapatan</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/kestirme-firca</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/klasik-firca</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -1887,6 +2181,24 @@
   </url>
   <url>
     <loc>https://pervanyapi.com/urun/kort-boyasi</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/koruma-ortusu</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/kozmik-ipek-rulo</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/krom-efekt-sprey-boya</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -1928,6 +2240,12 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://pervanyapi.com/urun/maskeleme-bandi</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://pervanyapi.com/urun/maximum</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -1935,6 +2253,24 @@
   </url>
   <url>
     <loc>https://pervanyapi.com/urun/maximum-mat</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/mercan-rulo</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/metal-teleskopik-sap</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/metalik-sprey-boya</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -1953,6 +2289,12 @@
   </url>
   <url>
     <loc>https://pervanyapi.com/urun/mini-mercan-rulo</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/mini-rulo</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -2072,6 +2414,18 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://pervanyapi.com/urun/nitril-eldiven</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/nitril-eldiven-sari</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://pervanyapi.com/urun/nucleus</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -2096,6 +2450,12 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://pervanyapi.com/urun/pas-sokucu</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://pervanyapi.com/urun/pastel-yari-mat</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -2114,7 +2474,31 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://pervanyapi.com/urun/pratik-branda</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://pervanyapi.com/urun/protect-silikonlu-flat</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/robot-firca</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/rulo-elegi</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/rulo-sunger-zimpara</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -2127,6 +2511,18 @@
   </url>
   <url>
     <loc>https://pervanyapi.com/urun/saten-rulo</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/seffaf-astar</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/sentetik-parke-cilasi</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -2181,6 +2577,12 @@
   </url>
   <url>
     <loc>https://pervanyapi.com/urun/silikonlu-ozel-mat</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/soguk-yol-cizgi-boyasi-sentetik</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -2439,6 +2841,66 @@
   </url>
   <url>
     <loc>https://pervanyapi.com/urun/tecnica-32-ds</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/tempo-akrilik-dis-cephe-boyasi</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/tempo-binder-konsantre-astar</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/tempo-brut-beton-astari</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/tempo-ozel-ipek-silikonlu</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/tempo-ozel-plastik</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/tempo-ozel-tavan</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/tempo-ozel-teksturlu-dis-cephe-kaplamasi</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/tempo-silikonlu-dis-cephe-astari</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/tempo-silikonlu-mat</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/tempo-universal-astar</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -2709,6 +3171,12 @@
   </url>
   <url>
     <loc>https://pervanyapi.com/urun/weberprim-tg-5</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://pervanyapi.com/urun/wood-stain-dekoratif-ahsap-vernigi</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>

@@ -1,5 +1,5 @@
 {
-  "generatedCount": 418,
+  "generatedCount": 494,
   "catalogs": [
     "/katalog/isonem",
     "/katalog/filli-boya",
@@ -7,7 +7,8 @@
     "/katalog/kalekim",
     "/katalog/cimentas",
     "/katalog/weber",
-    "/katalog/marshall"
+    "/katalog/marshall",
+    "/katalog/fawori"
   ],
   "guides": [
     "/uygulama/isonem",
@@ -16,7 +17,8 @@
     "/uygulama/kalekim",
     "/uygulama/cimentas",
     "/uygulama/weber",
-    "/uygulama/marshall"
+    "/uygulama/marshall",
+    "/uygulama/fawori"
   ],
   "slugs": {
     "isonem-sb": {
@@ -3362,6 +3364,614 @@
       "guidePage": "/uygulama/marshall",
       "canonical": "/urun/tiner-sentetik",
       "title": "Marshall Tiner Sentetik (500 ml - 15 L) | İzmir Pervan"
+    },
+    "fawori-kozmik-ipek": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-kozmik-ipek",
+      "title": "Fawori Kozmik İpek Silinebilir Boya (15 L) | İzmir"
+    },
+    "fawori-ultra-soft-mat": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-ultra-soft-mat",
+      "title": "Fawori Ultra Soft Mat İç Cephe Boyası | İzmir Pervan"
+    },
+    "fawori-silikonlu-mat": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-silikonlu-mat",
+      "title": "Fawori Silikonlu Mat İç Cephe Boyası (20 kg) | İzmir"
+    },
+    "fawori-plastik": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-plastik",
+      "title": "Fawori Plastik İç Cephe Boyası (20 kg) | İzmir Pervan"
+    },
+    "fawori-tavan-extra": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-tavan-extra",
+      "title": "Fawori Tavan Extra Boyası (17,5 kg) | İzmir Pervan"
+    },
+    "fawori-panel-kapi-boyasi": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-panel-kapi-boyasi",
+      "title": "Fawori Panel Kapı Boyası (0,75 / 2,5 L) | İzmir Pervan"
+    },
+    "tempo-ozel-ipek-silikonlu": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/tempo-ozel-ipek-silikonlu",
+      "title": "Tempo Özel İpek Silikonlu İç Cephe Boyası 20 kg | İzmir"
+    },
+    "tempo-silikonlu-mat": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/tempo-silikonlu-mat",
+      "title": "Tempo Silikonlu Mat İç Cephe Boyası (20 kg) | İzmir"
+    },
+    "tempo-ozel-plastik": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/tempo-ozel-plastik",
+      "title": "Tempo Özel Plastik İç Cephe Boyası (20 kg) | İzmir"
+    },
+    "tempo-ozel-tavan": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/tempo-ozel-tavan",
+      "title": "Tempo Özel Tavan Boyası (17,5 kg) | İzmir Pervan Yapı"
+    },
+    "fenomen-saf-akrilik-dis-cephe-boyasi": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fenomen-saf-akrilik-dis-cephe-boyasi",
+      "title": "Fawori Fenomen Saf Akrilik Dış Cephe Boyası 15 L | İzmir"
+    },
+    "fawori-premium-silikonlu-dis-cephe-boyasi": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-premium-silikonlu-dis-cephe-boyasi",
+      "title": "Fawori Premium Silikonlu Dış Cephe Boyası | İzmir Pervan"
+    },
+    "fawori-silikonlu-grenli-kaplama": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-silikonlu-grenli-kaplama",
+      "title": "Fawori Silikonlu Grenli Dış Cephe Kaplama 25 kg | İzmir"
+    },
+    "tempo-akrilik-dis-cephe-boyasi": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/tempo-akrilik-dis-cephe-boyasi",
+      "title": "Tempo Akrilik Dış Cephe Boyası (20 kg) | İzmir Pervan"
+    },
+    "tempo-ozel-teksturlu-dis-cephe-kaplamasi": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/tempo-ozel-teksturlu-dis-cephe-kaplamasi",
+      "title": "Tempo Özel Tekstürlü Dış Cephe Kaplaması 20 kg | İzmir"
+    },
+    "fawori-premium-dis-cephe-astari": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-premium-dis-cephe-astari",
+      "title": "Fawori Premium Dış Cephe Astarı (20 kg) | İzmir Pervan"
+    },
+    "tempo-silikonlu-dis-cephe-astari": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/tempo-silikonlu-dis-cephe-astari",
+      "title": "Tempo Silikonlu Dış Cephe Astarı (20 kg) | İzmir Pervan"
+    },
+    "tempo-brut-beton-astari": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/tempo-brut-beton-astari",
+      "title": "Tempo Brüt Beton Astarı (12 kg) | İzmir Pervan Yapı"
+    },
+    "fawori-pro-astar": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-pro-astar",
+      "title": "Fawori Pro Astar Pigmentli İç Astar (20 kg) | İzmir"
+    },
+    "fawori-donusum-astari": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-donusum-astari",
+      "title": "Fawori Dönüşüm Astarı Yağlı Boya Geçiş | İzmir Pervan"
+    },
+    "fawori-seramik-ustu-astar": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-seramik-ustu-astar",
+      "title": "Fawori Seramik Üstü Astar (3,5 kg) | İzmir Pervan Yapı"
+    },
+    "fawori-konsantre-astar": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-konsantre-astar",
+      "title": "Fawori Konsantre Astar 1:7 (2,5 / 15 L) | İzmir Pervan"
+    },
+    "seffaf-astar": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/seffaf-astar",
+      "title": "Fawori Şeffaf Astar Kullanıma Hazır (5 / 20 L) | İzmir"
+    },
+    "tempo-binder-konsantre-astar": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/tempo-binder-konsantre-astar",
+      "title": "Tempo Binder Konsantre Astar (2,5 / 15 L) | İzmir Pervan"
+    },
+    "tempo-universal-astar": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/tempo-universal-astar",
+      "title": "Tempo Universal Astar (2,5 / 7,5 / 15 L) | İzmir Pervan"
+    },
+    "fawori-macun": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-macun",
+      "title": "Fawori Macun Hazır Duvar Dolgu Macunu 1,1 kg | İzmir"
+    },
+    "fawori-optimix-eps-isi-yalitim-levhasi-karbonlu": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-optimix-eps-isi-yalitim-levhasi-karbonlu",
+      "title": "Fawori Optimix Karbonlu EPS Mantolama Levhası | İzmir"
+    },
+    "fawori-optimix-eps-isi-yalitim-levhasi-beyaz": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-optimix-eps-isi-yalitim-levhasi-beyaz",
+      "title": "Fawori Optimix Beyaz EPS Isı Yalıtım Levhası | İzmir"
+    },
+    "fawori-optimix-035-beyaz-eps-isi-yalitim-levhasi": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-optimix-035-beyaz-eps-isi-yalitim-levhasi",
+      "title": "Fawori Optimix 035 Beyaz EPS Levha (20 kg/m³) | İzmir"
+    },
+    "fawori-optimix-isi-yalitim-yapistirma-harci": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-optimix-isi-yalitim-yapistirma-harci",
+      "title": "Fawori Optimix Isı Yalıtım Yapıştırma Harcı 25 kg | İzmir"
+    },
+    "fawori-optimix-isi-yalitim-siva-harci": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-optimix-isi-yalitim-siva-harci",
+      "title": "Fawori Optimix Isı Yalıtım Sıva Harcı (25 kg) | İzmir"
+    },
+    "dekoratif-mineral-kaplama-astari": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/dekoratif-mineral-kaplama-astari",
+      "title": "Fawori Optimix Mineral Kaplama Astarı 25 kg | İzmir"
+    },
+    "fawori-optimix-dekoratif-kaplama-tane-dokulu": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-optimix-dekoratif-kaplama-tane-dokulu",
+      "title": "Fawori Optimix Tane Dokulu Mineral Kaplama 25 kg | İzmir"
+    },
+    "fawori-optimix-dekoratif-kaplama-ince-tane-dokulu": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-optimix-dekoratif-kaplama-ince-tane-dokulu",
+      "title": "Fawori Optimix İnce Tane Mineral Kaplama 25 kg | İzmir"
+    },
+    "fawori-optimix-dekoratif-kaplama-cizgi-dokulu": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-optimix-dekoratif-kaplama-cizgi-dokulu",
+      "title": "Fawori Optimix Çizgi Dokulu Mineral Kaplama 25 kg | İzmir"
+    },
+    "fawori-optimix-f160-donati-filesi": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-optimix-f160-donati-filesi",
+      "title": "Fawori Optimix F160 Mantolama Donatı Filesi 50 m² | İzmir"
+    },
+    "fawori-optimix-pvc-fileli-kose-profili": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-optimix-pvc-fileli-kose-profili",
+      "title": "Fawori Optimix PVC Fileli Köşe Profili (2,5 m) | İzmir"
+    },
+    "fawori-optimix-fileli-fuga-profili": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-optimix-fileli-fuga-profili",
+      "title": "Fawori Optimix Fileli Fuga Profili (3 m) | İzmir Pervan"
+    },
+    "fawori-optimix-pvc-denizlik-uzatma-profili": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-optimix-pvc-denizlik-uzatma-profili",
+      "title": "Fawori Optimix PVC Denizlik Uzatma Profili | İzmir Pervan"
+    },
+    "fawori-optimix-dubel-plastik-civili": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-optimix-dubel-plastik-civili",
+      "title": "Fawori Optimix Plastik Çivili Mantolama Dübeli | İzmir"
+    },
+    "fawori-optimix-beton-dubeli-celik-civili": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-optimix-beton-dubeli-celik-civili",
+      "title": "Fawori Optimix Çelik Çivili Beton Dübeli | İzmir Pervan"
+    },
+    "fawori-optimix-tasyunu-dubeli-celik-civili": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-optimix-tasyunu-dubeli-celik-civili",
+      "title": "Fawori Optimix Çelik Çivili Taşyünü Dübeli | İzmir Pervan"
+    },
+    "fawori-optimix-tasyunu-dubel-pulu": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-optimix-tasyunu-dubel-pulu",
+      "title": "Fawori Optimix Taşyünü Dübel Pulu (9 cm) | İzmir Pervan"
+    },
+    "fawori-premium-sentetik-boya": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-premium-sentetik-boya",
+      "title": "Fawori Premium Sentetik Boya (2,5 / 15 kg) | İzmir"
+    },
+    "fawori-sentetik-astar": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-sentetik-astar",
+      "title": "Fawori Sentetik Astar (0,75 / 2,5 / 15 kg) | İzmir"
+    },
+    "fawori-sentetik-antipas": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-sentetik-antipas",
+      "title": "Fawori Sentetik Antipas Metal Astarı (2,5 / 15 kg) | İzmir"
+    },
+    "fawori-marin-yat-vernik": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-marin-yat-vernik",
+      "title": "Fawori Marin Yat Vernik (0,75 / 2,5 / 12 L) | İzmir"
+    },
+    "wood-stain-dekoratif-ahsap-vernigi": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/wood-stain-dekoratif-ahsap-vernigi",
+      "title": "Fawori Wood Stain Dekoratif Ahşap Verniği | İzmir Pervan"
+    },
+    "sentetik-parke-cilasi": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/sentetik-parke-cilasi",
+      "title": "Fawori Sentetik Parke Cilası (2,5 / 12 L) | İzmir Pervan"
+    },
+    "soguk-yol-cizgi-boyasi-sentetik": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/soguk-yol-cizgi-boyasi-sentetik",
+      "title": "Fawori Soğuk Yol Çizgi Boyası (25 kg) | İzmir Pervan"
+    },
+    "fawori-sentetik-tiner": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-sentetik-tiner",
+      "title": "Fawori Sentetik Tiner (0,3 - 10 L) | İzmir Pervan Yapı"
+    },
+    "fawori-yol-cizgi-boyasi-tineri": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/fawori-yol-cizgi-boyasi-tineri",
+      "title": "Fawori Yol Çizgi Boyası Tineri (15 L) | İzmir Pervan"
+    },
+    "akrilik-sprey-boya": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/akrilik-sprey-boya",
+      "title": "Fawori Akrilik Sprey Boya (400 ml) | İzmir Pervan Yapı"
+    },
+    "akrilik-sprey-vernik": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/akrilik-sprey-vernik",
+      "title": "Fawori Akrilik Sprey Vernik (400 ml) | İzmir Pervan"
+    },
+    "isiya-dayanikli-sprey-boya": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/isiya-dayanikli-sprey-boya",
+      "title": "Fawori Isıya Dayanıklı Sprey Boya 600°C | İzmir Pervan"
+    },
+    "krom-efekt-sprey-boya": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/krom-efekt-sprey-boya",
+      "title": "Fawori Krom Efekt Sprey Boya (400 ml) | İzmir Pervan"
+    },
+    "metalik-sprey-boya": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/metalik-sprey-boya",
+      "title": "Fawori Metalik Sprey Boya (400 ml) | İzmir Pervan Yapı"
+    },
+    "floresan-sprey-boya": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/floresan-sprey-boya",
+      "title": "Fawori Floresan Neon Sprey Boya 400 ml | İzmir Pervan"
+    },
+    "jant-boyasi": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/jant-boyasi",
+      "title": "Fawori Jant Boyası Sprey (400 ml) | İzmir Pervan Yapı"
+    },
+    "pas-sokucu": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/pas-sokucu",
+      "title": "Fawori Pas Sökücü ve Yağlayıcı Sprey 400 ml | İzmir"
+    },
+    "kozmik-ipek-rulo": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/kozmik-ipek-rulo",
+      "title": "Fawori Kozmik İpek Mikroelyaf Boya Rulosu | İzmir Pervan"
+    },
+    "dis-cephe-rulosu": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/dis-cephe-rulosu",
+      "title": "Fawori Dış Cephe Polyamid Boya Rulosu | İzmir Pervan"
+    },
+    "ekstra-plastik-rulo": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/ekstra-plastik-rulo",
+      "title": "Fawori Ekstra Plastik Boya Rulosu (20 / 25 cm) | İzmir"
+    },
+    "mercan-rulo": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/mercan-rulo",
+      "title": "Fawori Mercan Desen Rulosu (20 / 25 cm) | İzmir Pervan"
+    },
+    "mini-rulo": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/mini-rulo",
+      "title": "Fawori Mini Parmak Boya Rulosu (10 cm) | İzmir Pervan"
+    },
+    "kestirme-firca": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/kestirme-firca",
+      "title": "Fawori Kestirme Boya Fırçası (No: 1 - 4) | İzmir Pervan"
+    },
+    "robot-firca": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/robot-firca",
+      "title": "Fawori Robot Fırça (Açılı Radyatör Fırçası) | İzmir"
+    },
+    "klasik-firca": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/klasik-firca",
+      "title": "Fawori Klasik Yağlı Boya ve Vernik Fırçası | İzmir"
+    },
+    "maskeleme-bandi": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/maskeleme-bandi",
+      "title": "Fawori Maskeleme Bandı (18 - 48 mm) | İzmir Pervan Yapı"
+    },
+    "koruma-ortusu": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/koruma-ortusu",
+      "title": "Fawori Koruma Örtüsü 4x2,5 m (10 m²) | İzmir Pervan"
+    },
+    "pratik-branda": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/pratik-branda",
+      "title": "Fawori Pratik Branda 4x5 m (20 m²) | İzmir Pervan Yapı"
+    },
+    "rulo-elegi": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/rulo-elegi",
+      "title": "Fawori Rulo Eleği Boya Süzme Izgarası | İzmir Pervan"
+    },
+    "metal-teleskopik-sap": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/metal-teleskopik-sap",
+      "title": "Fawori Metal Teleskopik Rulo Sapı (2 - 3 m) | İzmir"
+    },
+    "rulo-sunger-zimpara": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/rulo-sunger-zimpara",
+      "title": "Fawori Rulo Sünger Zımpara (P120 / P150 / P180) | İzmir"
+    },
+    "nitril-eldiven": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/nitril-eldiven",
+      "title": "Fawori FWR5 Kırmızı-Siyah Nitril Eldiven | İzmir Pervan"
+    },
+    "nitril-eldiven-sari": {
+      "brand": "Fawori",
+      "brandPage": "/fawori-boya",
+      "catalogPage": "/katalog/fawori",
+      "guidePage": "/uygulama/fawori",
+      "canonical": "/urun/nitril-eldiven-sari",
+      "title": "Fawori FWR5 Sarı Nitril Şantiye Eldiveni | İzmir Pervan"
     }
   }
 }

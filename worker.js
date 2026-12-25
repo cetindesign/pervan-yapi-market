@@ -34,7 +34,14 @@ const LEGACY_SLUG_ALIASES = {
   "pastel-yarı-mat": "pastel-yari-mat",
   "saten-alçı-astarı": "saten-alci-astari",
   "silikonlu-özel-mat": "silikonlu-ozel-mat",
-  "tavan-boyası": "tavan-boyasi"
+  "tavan-boyası": "tavan-boyasi",
+  "fawori-premium-silikonlu--dis-cephe-boyasi": "fawori-premium-silikonlu-dis-cephe-boyasi"
+};
+
+const BRAND_SCOPED_ITEM_ALIASES = {
+  "/fawori-boya": {
+    "konsantre-astar": "fawori-konsantre-astar"
+  }
 };
 
 const CANONICAL_LANDING_PATHS = new Set([
@@ -45,7 +52,8 @@ const CANONICAL_LANDING_PATHS = new Set([
   "/kalekim-yapi-kimyasallari",
   "/cimentas-cimento",
   "/weber-yapi-kimyasallari",
-  "/marshall-boya"
+  "/marshall-boya",
+  "/fawori-boya"
 ]);
 
 const LEGACY_PAGE_REDIRECTS = {
@@ -107,7 +115,10 @@ export function getCanonicalRedirect(url, headers) {
   const brandSubdirSlashMatch = pathname.match(/^\/(katalog|uygulama)\/([a-z0-9-]+)\/$/);
   const itemParamRaw = target.searchParams.get("item") || target.searchParams.get("product") || target.searchParams.get("id");
   const itemNorm = itemParamRaw ? normalizeLegacySlug(itemParamRaw) : null;
-  const itemAliasTarget = itemNorm && LEGACY_SLUG_ALIASES[itemNorm] ? LEGACY_SLUG_ALIASES[itemNorm] : null;
+  const baseLandingPath = pathname.replace(/(?:\.html|\/)$/, "");
+  const scopedItemMap = BRAND_SCOPED_ITEM_ALIASES[baseLandingPath];
+  const scopedItemTarget = itemNorm && scopedItemMap && scopedItemMap[itemNorm] ? scopedItemMap[itemNorm] : null;
+  const itemAliasTarget = scopedItemTarget || (itemNorm && LEGACY_SLUG_ALIASES[itemNorm] ? LEGACY_SLUG_ALIASES[itemNorm] : null);
   const itemCanonical = itemAliasTarget && !itemAliasTarget.startsWith("/") ? itemAliasTarget : itemNorm;
 
   if (pdpNormSlug && LEGACY_SLUG_ALIASES[pdpNormSlug]) {
