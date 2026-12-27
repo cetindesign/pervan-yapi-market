@@ -43,6 +43,87 @@ const DATA_FILES = [
   "data/formul-plastik-products.json"
 ];
 
+// Single source of truth for Yetkili Bayilikler nav & footer links across all generated and root HTML pages.
+// Automatically kept in Turkish (tr-TR) alphabetical order.
+const DEALERS = [
+  { href: "/bianca-stella-boya", label: "Bianca Stella" },
+  { href: "/cimentas-cimento", label: "Çimentaş Çimento" },
+  { href: "/fawori-boya", label: "Fawori Boya & Yalıtım" },
+  { href: "/filli-boya-renxmatik", label: "Filli Boya & RenXMatik" },
+  { href: "/formul-plastik-pprc", label: "Formül Plastik PPRC" },
+  { href: "/isonem-yalitim", label: "İsonem Su Yalıtımı" },
+  { href: "/kalekim-yapi-kimyasallari", label: "Kalekim Yapı Kimyasalları" },
+  { href: "/marshall-boya", label: "Marshall Boya" },
+  { href: "/weber-yapi-kimyasallari", label: "Saint-Gobain Weber" },
+  { href: "/tek-boya", label: "TEK Boya" }
+].sort((a, b) => a.label.localeCompare(b.label, "tr-TR"));
+
+function renderDealerNavItems(indent, activeAll = false) {
+  const allClass = activeAll ? "navbar-item is-active" : "navbar-item";
+  const lines = [
+    `${indent}<a href="/yetkili-bayilikler" class="${allClass}">Tüm Bayilikleri Gör &rarr;</a>`,
+    ...DEALERS.map((d) => `${indent}<a href="${escapeHtml(d.href)}" class="navbar-item">${escapeHtml(d.label)}</a>`)
+  ];
+  return lines.join("\n");
+}
+
+function renderDealerFooterItems(indent, asListItems = false) {
+  if (asListItems) {
+    return DEALERS.map((d) => `${indent}<li><a href="${escapeHtml(d.href)}">${escapeHtml(d.label)}</a></li>`).join("\n");
+  }
+  return DEALERS.map((d) => `${indent}<a href="${escapeHtml(d.href)}" class="navbar-item">${escapeHtml(d.label)}</a>`).join("\n");
+}
+
+function syncRootDealerMenus(rootDir) {
+  const rootFiles = fs.readdirSync(rootDir).filter((f) => f.endsWith(".html")).sort();
+  let updatedCount = 0;
+
+  for (const file of rootFiles) {
+    const abs = path.join(rootDir, file);
+    const original = fs.readFileSync(abs, "utf8");
+    const footIdx = original.indexOf("<footer");
+    if (footIdx < 0) {
+      throw new Error(`[dealers:sync] Missing <footer> in root page: ${file}`);
+    }
+
+    let headAndMain = original.slice(0, footIdx);
+    let footerPart = original.slice(footIdx);
+
+    // 1. Sync header Yetkili Bayilikler dropdown (preserve is-active on /yetkili-bayilikler hub)
+    const navRe = /(<div class="navbar-title">Yetkili Bayilikler<\/div>[\s\S]*?<div class="navbar-dropdown">)\n([\s\S]*?)(\n[ \t]*<\/div>)/;
+    const navMatch = headAndMain.match(navRe);
+    if (!navMatch) {
+      throw new Error(`[dealers:sync] Missing header "Yetkili Bayilikler" dropdown in root page: ${file}`);
+    }
+    const navIndentMatch = navMatch[2].match(/^([ \t]*)<a\b/m);
+    const navIndent = navIndentMatch ? navIndentMatch[1] : "        ";
+    const activeAll = /href="\/yetkili-bayilikler"[^>]*is-active/.test(navMatch[2]);
+    headAndMain = headAndMain.replace(navRe, `$1\n${renderDealerNavItems(navIndent, activeAll)}$3`);
+
+    // 2. Sync footer Yetkili Bayilikler list (Pattern A: <ul><li> on index/boya-bulucu; Pattern B: .navbar-dropdown on all others)
+    const footUlRe = /(<div class="footer-col-title">Yetkili Bayilikler<\/div>\s*<ul>)\n([\s\S]*?)(\n[ \t]*<\/ul>)/;
+    const footDropRe = /(<span class="navbar-title">Yetkili Bayilikler<\/span>\s*<div class="navbar-dropdown">)\n([\s\S]*?)(\n[ \t]*<\/div>)/;
+    if (footUlRe.test(footerPart)) {
+      const m = footerPart.match(footUlRe);
+      const liIndent = (m[2].match(/^([ \t]*)<li>/m) || [, "        "])[1];
+      footerPart = footerPart.replace(footUlRe, `$1\n${renderDealerFooterItems(liIndent, true)}$3`);
+    } else if (footDropRe.test(footerPart)) {
+      const m = footerPart.match(footDropRe);
+      const aIndent = (m[2].match(/^([ \t]*)<a\b/m) || [, "       "])[1];
+      footerPart = footerPart.replace(footDropRe, `$1\n${renderDealerFooterItems(aIndent, false)}$3`);
+    } else {
+      throw new Error(`[dealers:sync] Missing footer "Yetkili Bayilikler" list in root page: ${file}`);
+    }
+
+    const updated = headAndMain + footerPart;
+    if (updated !== original) {
+      fs.writeFileSync(abs, updated, "utf8");
+      updatedCount++;
+    }
+  }
+  return { totalRootFiles: rootFiles.length, updatedCount, rootFiles };
+}
+
 function getSpecLabel(catalog, key, fallbackLabel) {
   return (catalog && catalog.specsLabels && catalog.specsLabels[key]) || fallbackLabel;
 }
@@ -408,13 +489,16 @@ function decodeHtmlEntities(str) {
     .replace(/&quot;/g, "\"")
     .replace(/&#39;/g, "'")
     .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">");
+    .replace(/&gt;/g, ">")
+    .replace(/&rarr;/g, "→");
 }
 
-function assertSeoStandards(allPages) {
+function assertSeoStandards(allPages, options = {}) {
   const errors = [];
   const checkedImages = new Map();
   const checkedOgImages = new Map();
+  const seenTitles = new Map();
+  const seenDescs = new Map();
 
   const expectedById = new Map([
     [CANONICAL_STORES.balcova.id, CANONICAL_STORES.balcova],
@@ -448,7 +532,30 @@ function assertSeoStandards(allPages) {
   };
 
   for (const pg of allPages) {
-    const { label, html, brand, isRootEntityOnly, forbidM2Heading } = pg;
+    const { label, html, brand, isRootEntityOnly, isUniquenessOnly, forbidM2Heading } = pg;
+
+    // 0. Global <title> and <meta description> uniqueness across ALL site pages (generated + all 32 root HTMLs)
+    const tmAll = html.match(/<title>([\s\S]*?)<\/title>/i);
+    const titleAll = decodeHtmlEntities(tmAll ? tmAll[1].trim() : "");
+    if (titleAll) {
+      const tKey = titleAll.toLocaleLowerCase("tr-TR");
+      if (seenTitles.has(tKey)) {
+        errors.push(`[seo:dup-title:${label}] Duplicate <title> matches ${seenTitles.get(tKey)}: "${titleAll}"`);
+      } else {
+        seenTitles.set(tKey, label);
+      }
+    }
+    const dmAll = html.match(/<meta\s+name="description"\s+content="([^"]*)"/i);
+    const descAll = decodeHtmlEntities(dmAll ? dmAll[1].trim() : "");
+    if (descAll) {
+      const dKey = descAll.toLocaleLowerCase("tr-TR");
+      if (seenDescs.has(dKey)) {
+        errors.push(`[seo:dup-desc:${label}] Duplicate <meta description> matches ${seenDescs.get(dKey)}: "${descAll.slice(0, 80)}"`);
+      } else {
+        seenDescs.set(dKey, label);
+      }
+    }
+    if (isUniquenessOnly) continue;
 
     // 1. Canonical HardwareStore entity lock + legacy phone ban across all JSON-LD blocks
     const ldBlocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
@@ -605,6 +712,86 @@ function assertSeoStandards(allPages) {
       if (sz > MAX_ASSET_BYTES) {
         errors.push(`[seo:asset:${label}] ${rel} exceeds 250 KB budget (${(sz / 1024).toFixed(1)} KB)`);
       }
+    }
+  }
+
+  // 6. Cross-registry parity & 32-root-HTML dealer nav/footer lock
+  const migratedBrandPages = options.migratedBrandPages || [];
+  if (migratedBrandPages.length > 0) {
+    const dealerHrefs = new Set(DEALERS.map((d) => d.href));
+    const workerPath = path.join(ROOT_DIR, "worker.js");
+    const workerSrc = fs.existsSync(workerPath) ? fs.readFileSync(workerPath, "utf8") : "";
+    const workerSetMatch = workerSrc.match(/const\s+CANONICAL_LANDING_PATHS\s*=\s*new\s+Set\(\[([\s\S]*?)\]\)/);
+    const workerPaths = new Set(workerSetMatch ? [...workerSetMatch[1].matchAll(/"([^"]+)"/g)].map((m) => m[1]) : []);
+
+    const sitemapPath = path.join(ROOT_DIR, "sitemap.xml");
+    const sitemapXml = fs.existsSync(sitemapPath) ? fs.readFileSync(sitemapPath, "utf8") : "";
+    const sitemapLocs = new Set([...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim()));
+
+    const hubPath = path.join(ROOT_DIR, "yetkili-bayilikler.html");
+    const hubHtml = fs.existsSync(hubPath) ? fs.readFileSync(hubPath, "utf8") : "";
+    const hubItemUrls = new Set();
+    for (const m of hubHtml.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+      try {
+        const parsed = JSON.parse(m[1]);
+        const nodes = parsed["@graph"] ? parsed["@graph"] : [parsed];
+        for (const n of nodes) {
+          if (n && n["@type"] === "ItemList" && Array.isArray(n.itemListElement)) {
+            for (const el of n.itemListElement) {
+              if (el && el.item && el.item.url) hubItemUrls.add(el.item.url);
+            }
+          }
+        }
+      } catch (_) {}
+    }
+
+    const indexPath = path.join(ROOT_DIR, "index.html");
+    const indexHtml = fs.existsSync(indexPath) ? fs.readFileSync(indexPath, "utf8") : "";
+    const indexMain = (indexHtml.match(/<main\b[\s\S]*?<\/main>/i) || [""])[0];
+
+    for (const bp of migratedBrandPages) {
+      const absUrl = `${SITE_ORIGIN}${bp}`;
+      if (!dealerHrefs.has(bp)) {
+        errors.push(`[seo:registry] Migrated brand missing from DEALERS registry: ${bp}`);
+      }
+      if (!workerPaths.has(bp)) {
+        errors.push(`[seo:registry] Migrated brand missing from worker.js CANONICAL_LANDING_PATHS: ${bp}`);
+      }
+      if (!sitemapLocs.has(absUrl)) {
+        errors.push(`[seo:registry] Migrated brand missing from sitemap.xml: ${absUrl}`);
+      }
+      if (!hubItemUrls.has(absUrl)) {
+        errors.push(`[seo:registry] Migrated brand missing from yetkili-bayilikler.html ItemList JSON-LD: ${absUrl}`);
+      }
+      if (!new RegExp(`<a\\b[^>]*href="${bp.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}"`, "i").test(indexMain)) {
+        errors.push(`[seo:registry] Migrated brand missing from index.html <main>: ${bp}`);
+      }
+    }
+  }
+
+  // Verify every root HTML has exact alphabetical DEALERS links in both header nav and footer
+  const expectedFooterLinks = DEALERS.map((d) => `${d.href}|${d.label}`);
+  const expectedNavLinks = [`/yetkili-bayilikler|Tüm Bayilikleri Gör →`, ...expectedFooterLinks];
+  for (const rf of options.rootFiles || []) {
+    const abs = path.join(ROOT_DIR, rf);
+    const html = fs.readFileSync(abs, "utf8");
+    const footIdx = html.indexOf("<footer");
+    const headPart = footIdx > 0 ? html.slice(0, footIdx) : html;
+    const footPart = footIdx > 0 ? html.slice(footIdx) : "";
+    const navM = headPart.match(/<div class="navbar-title">Yetkili Bayilikler<\/div>[\s\S]*?<div class="navbar-dropdown">([\s\S]*?)<\/div>/);
+    const actualNav = navM
+      ? [...navM[1].matchAll(/<a[^>]+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)].map((m) => `${m[1]}|${decodeHtmlEntities(m[2].replace(/<[^>]+>/g, "").trim())}`)
+      : [];
+    if (JSON.stringify(actualNav) !== JSON.stringify(expectedNavLinks)) {
+      errors.push(`[seo:dealers:${rf}] Header "Yetkili Bayilikler" nav out of sync with DEALERS registry`);
+    }
+    const footM = footPart.match(/<div class="footer-col-title">Yetkili Bayilikler<\/div>\s*<ul>([\s\S]*?)<\/ul>/)
+      || footPart.match(/<span class="navbar-title">Yetkili Bayilikler<\/span>\s*<div class="navbar-dropdown">([\s\S]*?)<\/div>/);
+    const actualFoot = footM
+      ? [...footM[1].matchAll(/<a[^>]+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)].map((m) => `${m[1]}|${decodeHtmlEntities(m[2].replace(/<[^>]+>/g, "").trim())}`)
+      : [];
+    if (JSON.stringify(actualFoot) !== JSON.stringify(expectedFooterLinks)) {
+      errors.push(`[seo:dealers:${rf}] Footer "Yetkili Bayilikler" links out of sync with DEALERS registry`);
     }
   }
 
@@ -869,17 +1056,7 @@ function renderHeader(catalog) {
        <div class="navbar-title">Yetkili Bayilikler</div>
        <div class="arrow"></div>
        <div class="navbar-dropdown">
-        <a href="/yetkili-bayilikler" class="navbar-item">Tüm Bayilikleri Gör &rarr;</a>
-        <a href="/bianca-stella-boya" class="navbar-item">Bianca Stella</a>
-        <a href="/cimentas-cimento" class="navbar-item">Çimentaş Çimento</a>
-        <a href="/fawori-boya" class="navbar-item">Fawori Boya &amp; Yalıtım</a>
-        <a href="/filli-boya-renxmatik" class="navbar-item">Filli Boya &amp; RenXMatik</a>
-        <a href="/formul-plastik-pprc" class="navbar-item">Formül Plastik PPRC</a>
-        <a href="/isonem-yalitim" class="navbar-item">İsonem Su Yalıtımı</a>
-        <a href="/kalekim-yapi-kimyasallari" class="navbar-item">Kalekim Yapı Kimyasalları</a>
-        <a href="/marshall-boya" class="navbar-item">Marshall Boya</a>
-        <a href="/weber-yapi-kimyasallari" class="navbar-item">Saint-Gobain Weber</a>
-        <a href="/tek-boya" class="navbar-item">TEK Boya</a>
+${renderDealerNavItems("        ", false)}
        </div>
       </div>
 
@@ -960,16 +1137,7 @@ function renderFooter(catalog) {
      <div class="navbar-item menu-item">
       <span class="navbar-title">Yetkili Bayilikler</span>
       <div class="navbar-dropdown">
-       <a href="/filli-boya-renxmatik" class="navbar-item">Filli Boya &amp; RenXMatik</a>
-       <a href="/fawori-boya" class="navbar-item">Fawori Boya &amp; Yalıtım</a>
-       <a href="/tek-boya" class="navbar-item">TEK Boya Yetkili Bayi</a>
-       <a href="/marshall-boya" class="navbar-item">Marshall Boya</a>
-       <a href="/weber-yapi-kimyasallari" class="navbar-item">Saint-Gobain Weber</a>
-       <a href="/kalekim-yapi-kimyasallari" class="navbar-item">Kalekim Yapı Kimyasalları</a>
-       <a href="/cimentas-cimento" class="navbar-item">Çimentaş Çimento</a>
-       <a href="/bianca-stella-boya" class="navbar-item">Bianca Stella</a>
-       <a href="/isonem-yalitim" class="navbar-item">İsonem Su Yalıtımı</a>
-       <a href="/formul-plastik-pprc" class="navbar-item">Formül Plastik PPRC</a>
+${renderDealerFooterItems("       ", false)}
       </div>
      </div>
 
@@ -4517,19 +4685,6 @@ function build() {
     }
   }
 
-  // Also include root store & hub pages in canonical HardwareStore entity lock + SEO gates
-  for (const rootFile of ["index.html", "balcova-showroom.html", "urla-lojistik-depo.html", "yetkili-bayilikler.html"]) {
-    const abs = path.join(ROOT_DIR, rootFile);
-    if (fs.existsSync(abs)) {
-      allSeoCheckPages.push({
-        label: `root:${rootFile}`,
-        html: fs.readFileSync(abs, "utf8"),
-        isRootEntityOnly: true
-      });
-    }
-  }
-  assertSeoStandards(allSeoCheckPages);
-
   const manifestPath = path.join(ROOT_DIR, "data", "pdp-manifest.json");
   fs.writeFileSync(
     manifestPath,
@@ -4543,10 +4698,31 @@ function build() {
   const pdpSlugsJs = `// Auto-generated by scripts/build-pdp.js — do not edit manually.\nexport default new Set(${JSON.stringify(slugList, null, 2)});\n`;
   fs.writeFileSync(path.join(ROOT_DIR, "pdp-slugs.js"), pdpSlugsJs, "utf8");
 
-  // Sync 5 brand landing lastmod dates + catalog + guide + PDP product URLs into sitemap.xml
+  // Sync brand landing lastmod dates + catalog + guide + PDP product URLs into sitemap.xml
   syncSitemap([...migratedBrandPages], [...catalogPaths, ...guidePaths], slugList);
 
-  console.log(`Built ${totalLandings} brand showcase(s), ${totalCatalogs} full catalog(s), ${totalGuides} application guide(s), and ${totalGenerated} static PDP pages; updated data/pdp-manifest.json, pdp-slugs.js, and sitemap.xml.`);
+  // Sync single-source DEALERS nav & footer across all 32 root HTML pages
+  const rootSync = syncRootDealerMenus(ROOT_DIR);
+
+  // Include root store & hub pages in canonical HardwareStore entity lock + all remaining root HTMLs in global title/desc uniqueness check
+  const generatedLandingFiles = new Set([...migratedBrandPages].map((bp) => `${bp.replace(/^\/+/, "")}.html`));
+  const entityLockedRoots = new Set(["index.html", "balcova-showroom.html", "urla-lojistik-depo.html", "yetkili-bayilikler.html"]);
+  for (const rootFile of rootSync.rootFiles) {
+    if (generatedLandingFiles.has(rootFile)) continue;
+    const abs = path.join(ROOT_DIR, rootFile);
+    allSeoCheckPages.push({
+      label: `root:${rootFile}`,
+      html: fs.readFileSync(abs, "utf8"),
+      isRootEntityOnly: entityLockedRoots.has(rootFile),
+      isUniquenessOnly: !entityLockedRoots.has(rootFile)
+    });
+  }
+  assertSeoStandards(allSeoCheckPages, {
+    migratedBrandPages: [...migratedBrandPages],
+    rootFiles: rootSync.rootFiles
+  });
+
+  console.log(`Built ${totalLandings} brand showcase(s), ${totalCatalogs} full catalog(s), ${totalGuides} application guide(s), and ${totalGenerated} static PDP pages; synced ${rootSync.totalRootFiles} root HTML dealer menus (${rootSync.updatedCount} updated); updated data/pdp-manifest.json, pdp-slugs.js, and sitemap.xml.`);
 }
 
 function syncSitemap(landingPaths, catalogPaths, slugList) {
