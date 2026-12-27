@@ -39,7 +39,8 @@ const DATA_FILES = [
   "data/weber-products.json",
   "data/marshall-products.json",
   "data/fawori-products.json",
-  "data/tek-boya-products.json"
+  "data/tek-boya-products.json",
+  "data/formul-plastik-products.json"
 ];
 
 function getSpecLabel(catalog, key, fallbackLabel) {
@@ -1600,7 +1601,7 @@ function renderBrandLandingHtml(catalog, productMap) {
     balcovaImgRel,
     urlaImgRel
   ];
-  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.physics !== "stella" && sc.mosaic.physics !== "kalekim" && sc.mosaic.physics !== "cimentas" && sc.mosaic.physics !== "weber" && sc.mosaic.physics !== "marshall" && sc.mosaic.physics !== "fawori" && sc.mosaic.physics !== "tekboya" && sc.mosaic.darkImage) {
+  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.physics !== "stella" && sc.mosaic.physics !== "kalekim" && sc.mosaic.physics !== "cimentas" && sc.mosaic.physics !== "weber" && sc.mosaic.physics !== "marshall" && sc.mosaic.physics !== "fawori" && sc.mosaic.physics !== "tekboya" && sc.mosaic.physics !== "formul" && sc.mosaic.darkImage) {
     requiredAssets.push(sc.mosaic.darkImage.replace(/^\/+/, ""));
   }
   if (sc.mosaic.physics === "renxmatik") {
@@ -1671,6 +1672,15 @@ function renderBrandLandingHtml(catalog, productMap) {
       "assets/dk-tekboya-sys-dis-cephe.jpg",
       "assets/dk-tekboya-sys-izolan.jpg",
       "assets/dk-tekboya-sys-metal.jpg"
+    );
+  }
+  if (sc.mosaic.physics === "formul") {
+    requiredAssets.push(
+      "assets/dk-formul-sys-kompozit.jpg",
+      "assets/dk-formul-sys-pirinc.jpg",
+      "assets/dk-formul-sys-vanalar.jpg",
+      "assets/dk-formul-sys-pvc.jpg",
+      "assets/dk-formul-sys-yerden-isitma.jpg"
     );
   }
   if (sc.mosaic.colorDataFile) {
@@ -1832,14 +1842,16 @@ ${processMetricsHtml}
         : `<span class="dk-app-count">${stepCount} ürün</span>`;
       if (hasGuidePage) {
         const targetHref = `${catalog.guidePage}#${sys.id}`;
-        return `   <a href="${escapeHtml(targetHref)}" class="dk-app-card" data-open-sys="${escapeHtml(sys.id)}" aria-label="${escapeHtml(sys.tabLabel)} reçetesi ve m² sarfiyat hesabı">
+        const cardCtaLabel = landing.appCardCta || "Reçete ve m² Hesabı";
+        const cardAriaSuffix = landing.appCardCta ? landing.appCardCta.toLocaleLowerCase("tr-TR") : "reçetesi ve m² sarfiyat hesabı";
+        return `   <a href="${escapeHtml(targetHref)}" class="dk-app-card" data-open-sys="${escapeHtml(sys.id)}" aria-label="${escapeHtml(sys.tabLabel)} ${escapeHtml(cardAriaSuffix)}">
     <div class="dk-app-photo">
      <img src="${escapeHtml(sysImgRel)}" alt="${escapeHtml(sys.imageAlt)}" width="480" height="640" loading="lazy" decoding="async" />
     </div>
     <div class="dk-app-body">
      <span class="dk-app-title">${escapeHtml(sys.tabLabel)}</span>
      <span class="dk-app-meta">${metaInner}</span>
-     <span class="dk-app-cta"><span>Reçete ve m² Hesabı</span><span class="dk-app-cta-arrow" aria-hidden="true">&rarr;</span></span>
+     <span class="dk-app-cta"><span>${escapeHtml(cardCtaLabel)}</span><span class="dk-app-cta-arrow" aria-hidden="true">&rarr;</span></span>
     </div>
    </a>`;
       }
@@ -2038,7 +2050,9 @@ ${sheetPanelsHtml}
                 ? ` id="fawori-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-fw-guide="${escapeHtml(catalog.guidePage || "/uygulama/fawori")}"`
                 : (mosaicPhysics === "tekboya"
                   ? ` id="tek-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-tk-guide="${escapeHtml(catalog.guidePage || "/uygulama/tek-boya")}"`
-                  : "")))))));
+                  : (mosaicPhysics === "formul"
+                    ? ` id="formul-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-fm-guide="${escapeHtml(catalog.guidePage || "/uygulama/formul-plastik")}"`
+                    : ""))))))));
   const mosaicImgRel = sc.mosaic.darkImage ? sc.mosaic.darkImage.replace(/^\/+/, "") : "";
   const mosaicImgW = sc.mosaic.darkImageWidth || 896;
   const mosaicImgH = sc.mosaic.darkImageHeight || 1200;
@@ -3183,6 +3197,191 @@ ${tkTabsHtml}
     </div>
    </div>
    <script type="application/json" id="tkStudioData">${tkDataJson}</script>`;
+  } else if (mosaicPhysics === "formul") {
+    const fmScenarios = [
+      {
+        id: "kompozit",
+        tabLabel: "PPRC Kolon",
+        badge: "DIN 8077/8078 / TIRAŞSIZ PN25",
+        product: "Formül Cam Elyaf Kompozit PN25 & Ek Parçalar",
+        shortProduct: "Cam Elyaf PN25",
+        note: "Hidroforlu ana kolon ve sıcak su hatlarında %75 düşük termal genleşme, 260°C tıraşsız direkt füzyon kaynağı.",
+        measureLabel: "Hat",
+        measureUnit: "m",
+        presets: [40, 80, 160],
+        defaultMeasure: 80,
+        primaryName: "Cam Elyaf PN25 Boru",
+        primaryRate: 0.26,
+        primaryUnitQty: 1,
+        primaryUnitLabel: "boy (4 m)",
+        secondaryName: "90° Füzyon Dirsek",
+        secondaryRate: 0.3,
+        secondaryUnitLabel: "adet",
+        specLine: "4 m boy bağ paket / %75 düşük genleşme / Ø20 - Ø110 mm stok",
+        scene: "assets/dk-formul-sys-kompozit.jpg",
+        sceneAlt: "Mimari tesisat şaftında kelepçelenmiş cam elyaf PPRC borular ve köprü geçişi",
+        guideHash: "kompozit-kolon"
+      },
+      {
+        id: "metal-gecis",
+        tabLabel: "Pirinç Geçiş",
+        badge: "MS 58 PİRİNÇ / 150 MM ŞABLON",
+        product: "Formül 150 mm Batarya Şablonu & MS 58 Rakorlar",
+        shortProduct: "MS 58 Pirinç Seri",
+        note: "Anahtar torkunda dönmeyen çift kanallı CW617N pirinç enjeksiyon ve sıva öncesi ekseni kilitleyen galvaniz şablon.",
+        measureLabel: "Hat",
+        measureUnit: "m",
+        presets: [20, 40, 80],
+        defaultMeasure: 40,
+        primaryName: "150 mm Çiftli Şablon",
+        primaryRate: 0.06,
+        primaryUnitQty: 1,
+        primaryUnitLabel: "adet",
+        secondaryName: "MS 58 İç Dişli Dirsek",
+        secondaryRate: 0.2,
+        secondaryUnitLabel: "adet",
+        specLine: "DIN 2999 CNC diş / 150 mm sabit aks / Ø20×1/2\" - Ø63×2\"",
+        scene: "assets/dk-formul-sys-pirinc.jpg",
+        sceneAlt: "Duvar nişinde galvaniz 150 mm çiftli batarya şablonu ve MS 58 pirinç geçişler",
+        guideHash: "pirinc-batarya"
+      },
+      {
+        id: "vanalar",
+        tabLabel: "Vana & Filtre",
+        badge: "DIN EN 13828 / PTFE YATAK",
+        product: "Formül Küresel, Gizli Krom Ankastre & Y Filtre",
+        shortProduct: "PPRC Vana Grubu",
+        note: "Kireç tutmayan teflon yataklı tam geçişli küresel vana, teleskopik boyunlu krom ankastre vana ve AISI 304 pislik tutucu.",
+        measureLabel: "Hat",
+        measureUnit: "m",
+        presets: [30, 60, 120],
+        defaultMeasure: 60,
+        primaryName: "Tam Geçişli Küresel Vana",
+        primaryRate: 0.06,
+        primaryUnitQty: 1,
+        primaryUnitLabel: "adet",
+        secondaryName: "Gizli Krom Ankastre Vana",
+        secondaryRate: 0.05,
+        secondaryUnitLabel: "adet",
+        specLine: "PN25 tam geçiş / teleskopik krom rozet / Ø20 - Ø75 mm",
+        scene: "assets/dk-formul-sys-vanalar.jpg",
+        sceneAlt: "Traverten banyo duvarında krom ankastre vanalar ve tesisat şaftında PPRC küresel vanalar",
+        guideHash: "vana-akis"
+      },
+      {
+        id: "pvc-gider",
+        tabLabel: "PVC Atık Su",
+        badge: "TS EN 1329-1 / 3,2 MM TİP 2",
+        product: "Formül Tip 2 Ağır Seri Contalı PVC Kolon Sistemi",
+        shortProduct: "Tip 2 PVC (3,2 mm)",
+        note: "3,2 mm kalın etli ağır seri yapısıyla düşey şaftta akış sesini düşürür; dudaklı elastomer contasıyla koku geçirmez.",
+        measureLabel: "Hat",
+        measureUnit: "m",
+        presets: [25, 50, 100],
+        defaultMeasure: 50,
+        primaryName: "Tip 2 PVC Boru (3 m)",
+        primaryRate: 0.35,
+        primaryUnitQty: 1,
+        primaryUnitLabel: "boy (3 m)",
+        secondaryName: "45° Contalı Tek Çatal",
+        secondaryRate: 0.15,
+        secondaryUnitLabel: "adet",
+        specLine: "3,2 mm ağır seri / dudaklı conta / Ø50 - Ø200 mm tam seri",
+        scene: "assets/dk-formul-sys-pvc.jpg",
+        sceneAlt: "Tesisat şaftında 3,2 mm ağır seri contalı gri PVC atık su kolonu ve 45 derece çatal",
+        guideHash: "pvc-atik-su"
+      },
+      {
+        id: "yerden-isitma",
+        tabLabel: "Yerden Isıtma",
+        badge: "DIN 4726 / 5 KATMAN EVOH PE-RT",
+        product: "Formül EVOH PE-RT 16×2,0 & Debili Pirinç Kollektör",
+        shortProduct: "EVOH PE-RT Sistem",
+        note: "Oksijen difüzyonunu önleyen 5 katmanlı 16×2,0 mm PE-RT kangal, 30 dansite EPS mantarlı modül ve cam debimetreli pirinç kollektör.",
+        measureLabel: "Alan",
+        measureUnit: "m²",
+        presets: [60, 100, 180],
+        defaultMeasure: 100,
+        primaryName: "EVOH PE-RT Kangal",
+        primaryRate: 6.8,
+        primaryUnitQty: 240,
+        primaryUnitLabel: "kangal (240 m)",
+        secondaryName: "EPS 30 Mantarlı Modül",
+        secondaryRate: 0.125,
+        secondaryUnitLabel: "paket (8,64 m²)",
+        specLine: "15 cm aralık ~6,8 m/m² / 160-240-600 m kangal / 2-12 ağız kollektör",
+        scene: "assets/dk-formul-sys-yerden-isitma.jpg",
+        sceneAlt: "Mantar başlıklı EPS izolasyon plakası üzerine döşenmiş kırmızı EVOH PE-RT borular ve pirinç kollektör",
+        guideHash: "yerden-isitma-pert"
+      }
+    ];
+    const initFm = fmScenarios[0];
+    const initMeasure = initFm.defaultMeasure;
+    const initUnits = Math.max(1, Math.ceil((initMeasure * initFm.primaryRate) / initFm.primaryUnitQty));
+    const initSecQty = Math.max(1, Math.ceil(initMeasure * initFm.secondaryRate));
+    const initWaMsg = `Merhaba, ${initMeasure} ${initFm.measureUnit} ${initFm.tabLabel} hattı için ${initFm.primaryName} (tahmini ${initUnits} ${initFm.primaryUnitLabel}) ve ${initFm.secondaryName} (tahmini ${initSecQty} ${initFm.secondaryUnitLabel}) Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`;
+    const initWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(initWaMsg)}`;
+    const initGuideHref = `${catalog.guidePage || "/uygulama/formul-plastik"}#${initFm.guideHash}`;
+    const fmScenesHtml = fmScenarios
+      .map((s, idx) => `    <img src="${escapeHtml(s.scene)}?v=1" alt="${idx === 0 ? escapeHtml(s.sceneAlt) : ""}" class="cm-scene${idx === 0 ? " is-visible" : ""}" data-fm-scene="${escapeHtml(s.id)}" width="1200" height="900" loading="lazy" decoding="async"${idx === 0 ? "" : ' aria-hidden="true"'} />`)
+      .join("\n");
+    const fmTabsHtml = fmScenarios
+      .map((s, idx) => `        <button type="button" class="rx-tab-btn${idx === 0 ? " is-active" : ""}" role="tab" aria-selected="${idx === 0 ? "true" : "false"}" data-fm-scen="${escapeHtml(s.id)}">${escapeHtml(s.tabLabel)}</button>`)
+      .join("\n");
+    const fmPresetsHtml = initFm.presets
+      .map((val, idx) => `        <button type="button" class="kk-area-btn${val === initMeasure ? " is-active" : ""}" data-fm-preset-idx="${idx}" data-fm-measure="${val}" aria-pressed="${val === initMeasure ? "true" : "false"}">${val} ${escapeHtml(initFm.measureUnit)}</button>`)
+      .join("\n");
+    const fmDataJson = JSON.stringify({ scenarios: fmScenarios }).replace(/<\/script>/gi, "<\\/script>");
+    mosaicDarkBodyHtml = `   <div class="rx-room cm-room" data-fm-room>
+${fmScenesHtml}
+    <div class="rx-room-bar">
+     <span class="rx-room-badge" data-fm-badge>${escapeHtml(initFm.badge)}</span>
+    </div>
+   </div>
+
+   <div class="rx-deck cm-deck">
+    <div class="rx-info-row">
+     <div class="rx-info-main">
+      <h2 class="rx-active-name" data-fm-name>${escapeHtml(initFm.product)}</h2>
+      <p class="rx-active-mood" data-fm-note>${escapeHtml(initFm.note)}</p>
+     </div>
+     <span class="rx-lrv-pill" data-fm-unit-pill title="Tahmini ana ürün miktarı">${initUnits} ${escapeHtml(initFm.primaryUnitLabel.toUpperCase())}</span>
+    </div>
+
+    <div class="rx-controls">
+     <div class="rx-tabs-bar">
+      <div class="rx-tabs" role="tablist" aria-label="Formül Plastik tesisat senaryosu">
+${fmTabsHtml}
+      </div>
+     </div>
+
+     <div class="cm-spec-strip wb-spec-strip" data-fm-spec>
+      <span class="cm-spec-tag">Sistem Verisi:</span>
+      <span class="cm-spec-val">${escapeHtml(initFm.specLine)}</span>
+     </div>
+
+     <div class="kk-area-bar wb-area-bar">
+      <div class="kk-area-presets" role="group" aria-label="Tahmini hat metrajı veya alan">
+       <span class="kk-area-label" data-fm-measure-label>${escapeHtml(initFm.measureLabel)}</span>
+${fmPresetsHtml}
+      </div>
+      <div class="kk-area-summary" data-fm-summary>
+       <span><strong>${initUnits}</strong> ${escapeHtml(initFm.primaryUnitLabel)} ${escapeHtml(initFm.primaryName)}</span>
+       <span class="kk-summary-sep" aria-hidden="true">/</span>
+       <span><strong>${initSecQty} ${escapeHtml(initFm.secondaryUnitLabel)}</strong> ${escapeHtml(initFm.secondaryName)}</span>
+      </div>
+     </div>
+    </div>
+
+    <div class="rx-foot">
+     <div class="rx-action-row">
+      <a href="${escapeHtml(initGuideHref)}" class="rx-pin-btn kk-guide-btn" data-fm-guide-link>Hat Reçetesini Aç &rarr;</a>
+      <a href="${escapeHtml(initWaHref)}" class="rx-wa-btn" data-fm-wa target="_blank" rel="noopener">${waIcon}<span data-fm-wa-label>${escapeHtml(initFm.shortProduct)} (${initUnits} ${escapeHtml(initFm.primaryUnitLabel.split(" ")[0])}) stok sor &rarr;</span></a>
+     </div>
+     <p class="rx-foot-meta">Metraj değerleri saha ortalamasıdır; nihai parça listesi tesisat projesine göre belirlenir. 47 ürün Balçova ve Urla depolarımızda stokludur.</p>
+    </div>
+   </div>
+   <script type="application/json" id="fmStudioData">${fmDataJson}</script>`;
   } else {
     mosaicDarkBodyHtml = `   <h2 class="dk-mosaic-dark-title">${escapeHtml(sc.mosaic.darkTitle)}</h2>
    <div class="dk-mosaic-dark-media">
@@ -3230,7 +3429,7 @@ ${heroImgMobileRel
   ? `<link rel="preload" as="image" href="${escapeHtml(heroImgMobileRel)}" media="(max-width: 767px)" fetchpriority="high" />\n<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" media="(min-width: 768px)" fetchpriority="high" />`
   : `<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" fetchpriority="high" />`}
 ${heroLogoRel ? `<link rel="preload" as="image" href="${escapeHtml(heroLogoRel)}" fetchpriority="high" />\n` : ""}<link rel="stylesheet" href="css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.47.0" />
+<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.48.0" />
 
 <script type="application/ld+json">
 ${buildLandingJsonLd(catalog, featuredProducts)}
@@ -3449,7 +3648,7 @@ ${sheetDrawerHtml}
 ${renderFooter(catalog)}
 
 <script src="js/pervan.js?v=37.3.0" defer></script>
-<script src="js/pervan-brand-landing.js?v=20.13.0" defer></script>
+<script src="js/pervan-brand-landing.js?v=20.14.0" defer></script>
 </body>
 </html>
 `;
@@ -3550,7 +3749,7 @@ function renderBrandCatalogHtml(catalog) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.47.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.48.0" />
 
 <script type="application/ld+json">
 ${buildCatalogJsonLd(catalog)}
@@ -3638,7 +3837,7 @@ ${allCardsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.13.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.14.0" defer></script>
 </body>
 </html>
 `;
@@ -3813,13 +4012,15 @@ function renderBrandGuideHtml(catalog, productMap) {
     .map((sys, idx) => {
       const numPad = String(idx + 1).padStart(2, "0");
       const area = Math.max(1, Math.round(Number(sys.defaultArea) || 50));
+      const areaUnit = sys.areaUnit || "m²";
+      const isLinearUnit = areaUnit !== "m²";
       const presets = getAreaPresets(area);
       const { primarySteps, altSteps, isSequentialPackage } = classifySystemSteps(sys);
       const typeLabel = isSequentialPackage ? "UYGULAMA PAKETİ" : "YÜZEY ÇÖZÜMÜ";
       const sysImgRel = `../${sys.image.replace(/^\/+/, "")}`;
 
       const presetsHtml = presets
-        .map((val) => `         <button type="button" class="gd-preset-btn${val === area ? " active" : ""}" data-area-preset="${val}" aria-pressed="${val === area ? "true" : "false"}">${val} m²</button>`)
+        .map((val) => `         <button type="button" class="gd-preset-btn${val === area ? " active" : ""}" data-area-preset="${val}" aria-pressed="${val === area ? "true" : "false"}">${val} ${escapeHtml(areaUnit)}</button>`)
         .join("\n");
 
       const primaryRowsHtml = primarySteps.map((st) => renderStepRow(st, area, true)).join("\n");
@@ -3864,14 +4065,14 @@ ${altRowsHtml}
         })
         .filter(Boolean);
       const initWaMsg = [
-        `Merhaba, "${sys.tabLabel}" (${area} m²) uygulaması için Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`,
+        `Merhaba, "${sys.tabLabel}" (${area} ${areaUnit}) uygulaması için Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`,
         primarySummaryLines.length ? `\nTahmini sarfiyat:\n${primarySummaryLines.join("\n")}` : "",
         `\nRehber: ${canonicalUrl}#${sys.id}`
       ].filter(Boolean).join("\n");
       const initWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(initWaMsg)}`;
       const catDeptHref = sys.deptTarget ? `${catalogPage}#${sys.deptTarget}` : catalogPage;
 
-      return `  <section class="gd-section${idx === 0 ? " is-active" : ""}" id="${escapeHtml(sys.id)}" role="tabpanel" aria-labelledby="gd-tab-${escapeHtml(sys.id)}" data-guide-sys="${escapeHtml(sys.id)}" data-sys-label="${escapeHtml(sys.tabLabel)}" data-default-area="${area}" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}">
+      return `  <section class="gd-section${idx === 0 ? " is-active" : ""}" id="${escapeHtml(sys.id)}" role="tabpanel" aria-labelledby="gd-tab-${escapeHtml(sys.id)}" data-guide-sys="${escapeHtml(sys.id)}" data-sys-label="${escapeHtml(sys.tabLabel)}" data-default-area="${area}" data-area-unit="${escapeHtml(areaUnit)}" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}">
    <div class="gd-stage-hero">
     <img src="${escapeHtml(sysImgRel)}" alt="${escapeHtml(sys.imageAlt)}" class="gd-stage-hero-img" width="864" height="1152" ${idx === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" />
     <div class="gd-stage-hero-scrim" aria-hidden="true"></div>
@@ -3890,19 +4091,19 @@ ${altRowsHtml}
    <div class="gd-workbench">
     <div class="bl-wrap">
      <div class="gd-workbench-grid">
-      <div class="gd-calc-panel" role="region" aria-label="${escapeHtml(sys.tabLabel)} m² Sarfiyat Hesaplayıcı">
+      <div class="gd-calc-panel" role="region" aria-label="${escapeHtml(sys.tabLabel)} ${isLinearUnit ? "Hat Metraj Hesaplayıcı" : "m² Sarfiyat Hesaplayıcı"}">
        <div class="gd-calc-head">
-        <p class="gd-calc-eyebrow">Canlı m² Sarfiyat Hesabı</p>
-        <p class="gd-calc-sub">Uygulama alanını girin, ana katman miktarları anında güncellensin.</p>
+        <p class="gd-calc-eyebrow">${isLinearUnit ? "Canlı Hat Metraj Hesabı" : "Canlı m² Sarfiyat Hesabı"}</p>
+        <p class="gd-calc-sub">${isLinearUnit ? "Tahmini boru hattı uzunluğunu girin, ana parça adetleri anında güncellensin." : "Uygulama alanını girin, ana katman miktarları anında güncellensin."}</p>
        </div>
        <div class="gd-calc-controls">
         <div class="gd-stepper">
-         <button type="button" class="gd-step-btn" data-area-step="-1" aria-label="Alanı azalt">&minus;</button>
-         <input type="number" class="gd-area-input" value="${area}" min="1" max="5000" inputmode="numeric" aria-label="${escapeHtml(sys.tabLabel)} uygulama alanı metrekare" />
-         <span class="gd-area-unit" aria-hidden="true">m²</span>
-         <button type="button" class="gd-step-btn" data-area-step="1" aria-label="Alanı artır">+</button>
+         <button type="button" class="gd-step-btn" data-area-step="-1" aria-label="${isLinearUnit ? "Metrajı azalt" : "Alanı azalt"}">&minus;</button>
+         <input type="number" class="gd-area-input" value="${area}" min="1" max="5000" inputmode="numeric" aria-label="${escapeHtml(sys.tabLabel)} ${isLinearUnit ? "hat uzunluğu metre" : "uygulama alanı metrekare"}" />
+         <span class="gd-area-unit" aria-hidden="true">${escapeHtml(areaUnit)}</span>
+         <button type="button" class="gd-step-btn" data-area-step="1" aria-label="${isLinearUnit ? "Metrajı artır" : "Alanı artır"}">+</button>
         </div>
-        <div class="gd-presets" role="group" aria-label="Hazır alan seçenekleri">
+        <div class="gd-presets" role="group" aria-label="${isLinearUnit ? "Hazır metraj seçenekleri" : "Hazır alan seçenekleri"}">
 ${presetsHtml}
         </div>
        </div>
@@ -3910,7 +4111,7 @@ ${presetsHtml}
 ${primarySummaryRowsHtml}
        </div>
        <div class="gd-calc-actions">
-        <a href="${escapeHtml(initWaHref)}" class="gd-wa-btn" target="_blank" rel="noopener">${waIcon}<span class="gd-wa-label">${area} m² için WhatsApp Stok ve Fiyat Sor</span></a>
+        <a href="${escapeHtml(initWaHref)}" class="gd-wa-btn" target="_blank" rel="noopener">${waIcon}<span class="gd-wa-label">${area} ${escapeHtml(areaUnit)} için WhatsApp Stok ve Fiyat Sor</span></a>
         <a href="${escapeHtml(catDeptHref)}" class="gd-cat-link">Katalogda bu grubu gör &rarr;</a>
        </div>
       </div>
@@ -3975,7 +4176,7 @@ ${groupsHtml}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.47.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.48.0" />
 
 <script type="application/ld+json">
 ${buildGuideJsonLd(catalog, guideFaqs)}
@@ -4054,7 +4255,7 @@ ${guideFaqsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.13.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.14.0" defer></script>
 </body>
 </html>
 `;
@@ -4304,7 +4505,8 @@ function build() {
         throw new Error(`[graph:${catalog.brand}] Dangling JSON-LD ${ref.rel} @id from ${ref.from} -> ${ref.target}`);
       }
     }
-    const isNonM2Brand = Boolean(catalog.landing && catalog.landing.showcase && catalog.landing.showcase.mosaic && catalog.landing.showcase.mosaic.physics === "cimentas");
+    const brandPhysics = catalog.landing && catalog.landing.showcase && catalog.landing.showcase.mosaic && catalog.landing.showcase.mosaic.physics;
+    const isNonM2Brand = brandPhysics === "cimentas" || brandPhysics === "formul";
     for (const pg of brandPagesForGraph) {
       allSeoCheckPages.push({
         label: pg.label,

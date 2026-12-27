@@ -1,5 +1,5 @@
 {
-  "generatedCount": 555,
+  "generatedCount": 602,
   "catalogs": [
     "/katalog/isonem",
     "/katalog/filli-boya",
@@ -9,7 +9,8 @@
     "/katalog/weber",
     "/katalog/marshall",
     "/katalog/fawori",
-    "/katalog/tek-boya"
+    "/katalog/tek-boya",
+    "/katalog/formul-plastik"
   ],
   "guides": [
     "/uygulama/isonem",
@@ -20,7 +21,8 @@
     "/uygulama/weber",
     "/uygulama/marshall",
     "/uygulama/fawori",
-    "/uygulama/tek-boya"
+    "/uygulama/tek-boya",
+    "/uygulama/formul-plastik"
   ],
   "slugs": {
     "isonem-sb": {
@@ -4462,6 +4464,382 @@
       "guidePage": "/uygulama/tek-boya",
       "canonical": "/urun/604-altin-yaldiz-boya",
       "title": "TEK 604 Altın Yaldız Boya (0,75 L / 2,5 L) | İzmir"
+    },
+    "formul-pprc-cam-elyaf-pn20": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-cam-elyaf-pn20",
+      "title": "Formül Cam Elyaf Takviyeli Kompozit Boru | İzmir Pervan Yapı"
+    },
+    "formul-pprc-cam-elyaf-pn25": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-cam-elyaf-pn25",
+      "title": "Formül Cam Elyaf Takviyeli Kompozit Boru | İzmir Pervan Yapı"
+    },
+    "formul-pprc-standart-duz-pn20": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-standart-duz-pn20",
+      "title": "Formül Standart Düz PPRC Tesisat Borusu | İzmir Pervan Yapı"
+    },
+    "formul-pprc-standart-duz-pn16": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-standart-duz-pn16",
+      "title": "Formül Soğuk Su PPRC Tesisat Borusu | İzmir Pervan Yapı"
+    },
+    "formul-pprc-folyolu-deliksiz-pn25": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-folyolu-deliksiz-pn25",
+      "title": "Formül Alüminyum Folyolu Düz Tesisat Borusu | İzmir Pervan Yapı"
+    },
+    "formul-pprc-folyolu-delikli-pn25": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-folyolu-delikli-pn25",
+      "title": "Formül Alüminyum Folyolu Delikli Boru | İzmir Pervan Yapı"
+    },
+    "formul-pprc-dirsek-90": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-dirsek-90",
+      "title": "Formül PPRC 90° Füzyon Dirsek | İzmir Pervan Yapı"
+    },
+    "formul-pprc-dirsek-45": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-dirsek-45",
+      "title": "Formül PPRC 45° Füzyon Dirsek | İzmir Pervan Yapı"
+    },
+    "formul-pprc-esit-te": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-esit-te",
+      "title": "Formül PPRC Eşit Te | İzmir Pervan Yapı"
+    },
+    "formul-pprc-inegal-te": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-inegal-te",
+      "title": "Formül PPRC İnegal Te | İzmir Pervan Yapı"
+    },
+    "formul-pprc-manson": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-manson",
+      "title": "Formül PPRC Düz Manşon | İzmir Pervan Yapı"
+    },
+    "formul-pprc-reduksiyon": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-reduksiyon",
+      "title": "Formül PPRC Redüksiyon | İzmir Pervan Yapı"
+    },
+    "formul-pprc-kavis": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-kavis",
+      "title": "Formül PPRC Kavisli Boru / Geçme Parçası | İzmir Pervan Yapı"
+    },
+    "formul-pprc-kopru": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-kopru",
+      "title": "Formül PPRC Köprü Geçiş Parçası | İzmir Pervan Yapı"
+    },
+    "formul-pprc-kapama-basligi": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-kapama-basligi",
+      "title": "Formül PPRC Füzyon Kapama Başlığı | İzmir Pervan Yapı"
+    },
+    "formul-pprc-flans-adaptoru": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-flans-adaptoru",
+      "title": "Formül PPRC Flanş Adaptörü | İzmir Pervan Yapı"
+    },
+    "formul-metal-ic-disli-rakor": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-metal-ic-disli-rakor",
+      "title": "Formül PPRC İç Dişli Rakor | İzmir Pervan Yapı"
+    },
+    "formul-metal-dis-disli-rakor": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-metal-dis-disli-rakor",
+      "title": "Formül PPRC Dış Dişli Rakor | İzmir Pervan Yapı"
+    },
+    "formul-metal-ic-disli-dirsek": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-metal-ic-disli-dirsek",
+      "title": "Formül PPRC İç Dişli Dirsek | İzmir Pervan Yapı"
+    },
+    "formul-metal-dis-disli-dirsek": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-metal-dis-disli-dirsek",
+      "title": "Formül PPRC Dış Dişli Dirsek | İzmir Pervan Yapı"
+    },
+    "formul-metal-ic-disli-te": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-metal-ic-disli-te",
+      "title": "Formül PPRC İç Dişli Te | İzmir Pervan Yapı"
+    },
+    "formul-metal-dis-disli-te": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-metal-dis-disli-te",
+      "title": "Formül PPRC Dış Dişli Te | İzmir Pervan Yapı"
+    },
+    "formul-metal-oynar-basli-rakor-ic": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-metal-oynar-basli-rakor-ic",
+      "title": "Formül PPRC Oynar Başlıklı İç Dişli Rakor | İzmir Pervan Yapı"
+    },
+    "formul-metal-oynar-basli-rakor-dis": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-metal-oynar-basli-rakor-dis",
+      "title": "Formül PPRC Oynar Başlıklı Dış Dişli Rakor | İzmir Pervan Yapı"
+    },
+    "formul-metal-ciftli-batarya-baglantisi": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-metal-ciftli-batarya-baglantisi",
+      "title": "Formül PPRC Çiftli Batarya Bağlantı Şablonu | İzmir Pervan Yapı"
+    },
+    "formul-metal-tekli-batarya-baglantisi": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-metal-tekli-batarya-baglantisi",
+      "title": "Formül PPRC Tekli Taharet & Batarya Bağlantısı | İzmir Pervan"
+    },
+    "formul-pprc-kuresel-vana": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-kuresel-vana",
+      "title": "Formül PPRC Tam Geçişli Küresel Vana | İzmir Pervan Yapı"
+    },
+    "formul-pprc-krom-gizli-ankastre-vana": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-krom-gizli-ankastre-vana",
+      "title": "Formül PPRC Gizli Krom Ankastre Banyo Vanası | İzmir Pervan Yapı"
+    },
+    "formul-pprc-kelebek-sapli-kuresel-vana": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-kelebek-sapli-kuresel-vana",
+      "title": "Formül PPRC Kelebek Kollu Küresel Vana | İzmir Pervan Yapı"
+    },
+    "formul-pprc-radyator-vanasi-kose": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-radyator-vanasi-kose",
+      "title": "Formül PPRC Köşe Radyatör Vanası | İzmir Pervan Yapı"
+    },
+    "formul-pprc-radyator-vanasi-duz": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-radyator-vanasi-duz",
+      "title": "Formül PPRC Düz Radyatör Vanası | İzmir Pervan Yapı"
+    },
+    "formul-pprc-cekvalf": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-cekvalf",
+      "title": "Formül PPRC Yaylı Çekvalf | İzmir Pervan Yapı"
+    },
+    "formul-pprc-pislik-tutucu": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pprc-pislik-tutucu",
+      "title": "Formül PPRC Filtre & Pislik Tutucu | İzmir Pervan Yapı"
+    },
+    "formul-pvc-atik-su-borusu-tip2": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pvc-atik-su-borusu-tip2",
+      "title": "Formül Contalı PVC Atık Su Borusu | İzmir Pervan Yapı"
+    },
+    "formul-pvc-atik-su-borusu-tip1": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pvc-atik-su-borusu-tip1",
+      "title": "Formül Contalı PVC Atık Su Borusu | İzmir Pervan Yapı"
+    },
+    "formul-pvc-tek-catal-45": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pvc-tek-catal-45",
+      "title": "Formül PVC 45° Tek Çatal | İzmir Pervan Yapı"
+    },
+    "formul-pvc-cift-catal-45": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pvc-cift-catal-45",
+      "title": "Formül PVC 45° Çift Çatal | İzmir Pervan Yapı"
+    },
+    "formul-pvc-dirsek-87": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pvc-dirsek-87",
+      "title": "Formül PVC 87.5° Kapalı Dirsek | İzmir Pervan Yapı"
+    },
+    "formul-pvc-dirsek-45": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pvc-dirsek-45",
+      "title": "Formül PVC 45° Açık Dirsek | İzmir Pervan Yapı"
+    },
+    "formul-pvc-reduksiyon": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pvc-reduksiyon",
+      "title": "Formül PVC Atık Su Redüksiyonu | İzmir Pervan Yapı"
+    },
+    "formul-pvc-temizleme-parcasi": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pvc-temizleme-parcasi",
+      "title": "Formül PVC Vidalı Temizleme Parçası | İzmir Pervan Yapı"
+    },
+    "formul-pe-rt-oksijen-bariyerli-boru": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pe-rt-oksijen-bariyerli-boru",
+      "title": "Formül 5 Katmanlı EVOH Oksijen Bariyerli PE-RT Boru | İzmir"
+    },
+    "formul-pe-rt-oksijen-bariyersiz-boru": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pe-rt-oksijen-bariyersiz-boru",
+      "title": "Formül Standart PE-RT Yerden Isıtma Borusu | İzmir Pervan Yapı"
+    },
+    "formul-pirinc-debili-kollektor": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pirinc-debili-kollektor",
+      "title": "Formül Pirinç Gövdeli Debi Ayarlı Kollektör | İzmir Pervan Yapı"
+    },
+    "formul-kollektor-dolabi-ankastre": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-kollektor-dolabi-ankastre",
+      "title": "Formül Gömme Ankastre Kollektör Dolabı | İzmir Pervan Yapı"
+    },
+    "formul-yerden-isitma-straforu": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-yerden-isitma-straforu",
+      "title": "Formül Mantar Başlıklı Yerden Isıtma İzolasyon Modülü | İzmir"
+    },
+    "formul-pe-rt-baglanti-rakoru": {
+      "brand": "Formül Plastik",
+      "brandPage": "/formul-plastik-pprc",
+      "catalogPage": "/katalog/formul-plastik",
+      "guidePage": "/uygulama/formul-plastik",
+      "canonical": "/urun/formul-pe-rt-baglanti-rakoru",
+      "title": "Formül PE-RT Boru Bağlantı & Eurokonus Rakoru | İzmir Pervan Yapı"
     }
   }
 }

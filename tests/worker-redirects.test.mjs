@@ -48,7 +48,7 @@ test("9. Static assets should NEVER be redirected", () => {
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/js/catalogs/isonem-yalitim.js"), null);
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/robots.txt"), null);
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/sitemap.xml"), null);
-  assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/formul-kollektor-dolabi-ankastre.html"), null);
+  assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/agir-tip-iskelet-silikon-ve-mastik-tabancasi.html"), null);
 });
 
 test("10. Active PDP .html URL should 301 redirect to clean /urun/<slug>", () => {
@@ -72,7 +72,7 @@ test("13. Legacy ?item= query for active PDP should 301 redirect to /urun/<slug>
 });
 
 test("14. Legacy ?item= query for non-PDP product should keep original brand behavior", () => {
-  const res = getCanonicalRedirect("https://pervanyapi.com/formul-plastik-pprc?item=formul-kollektor-dolabi-ankastre");
+  const res = getCanonicalRedirect("https://pervanyapi.com/el-aletleri?item=agir-tip-iskelet-silikon-ve-mastik-tabancasi");
   assert.equal(res, null);
 });
 
@@ -306,6 +306,7 @@ test("31. Brand landing URLs and /yetkili-bayilikler/ strip trailing slash in a 
     ["https://pervanyapi.com/marshall-boya/", "https://pervanyapi.com/marshall-boya"],
     ["https://pervanyapi.com/fawori-boya/", "https://pervanyapi.com/fawori-boya"],
     ["https://pervanyapi.com/tek-boya/", "https://pervanyapi.com/tek-boya"],
+    ["https://pervanyapi.com/formul-plastik-pprc/", "https://pervanyapi.com/formul-plastik-pprc"],
     ["http://www.pervanyapi.com/filli-boya-renxmatik/?utm_source=gsc", "https://pervanyapi.com/filli-boya-renxmatik?utm_source=gsc"],
     ["http://www.pervanyapi.com/yetkili-bayilikler/?utm_source=gsc", "https://pervanyapi.com/yetkili-bayilikler?utm_source=gsc"]
   ];
@@ -456,6 +457,24 @@ test("37. TEK Boya active PDPs, catalog, guide, and legacy ?item= redirect clean
     ["https://pervanyapi.com/uygulama/tek-boya/", "https://pervanyapi.com/uygulama/tek-boya"],
     ["http://www.pervanyapi.com/tek-boya.html?item=403-ozel-yat-vernik&utm_source=gsc", "https://pervanyapi.com/urun/403-ozel-yat-vernik?utm_source=gsc"],
     ["https://pervanyapi.com/tek-boya?item=506-izolan-astar", "https://pervanyapi.com/urun/506-izolan-astar"]
+  ];
+  for (const [input, expected] of cases) {
+    assert.equal(getCanonicalRedirect(input), expected);
+    assert.equal(getCanonicalRedirect(expected.split("?")[0]), null);
+  }
+});
+
+test("38. Formul Plastik active PDPs, catalog, guide, and legacy ?item= redirect cleanly in 1 hop", () => {
+  const cases = [
+    ["https://pervanyapi.com/urun/formul-pprc-cam-elyaf-pn25.html", "https://pervanyapi.com/urun/formul-pprc-cam-elyaf-pn25"],
+    ["https://pervanyapi.com/urun/formul-kollektor-dolabi-ankastre/", "https://pervanyapi.com/urun/formul-kollektor-dolabi-ankastre"],
+    ["https://pervanyapi.com/urun/formul-pvc-atik-su-borusu-tip2.html", "https://pervanyapi.com/urun/formul-pvc-atik-su-borusu-tip2"],
+    ["https://pervanyapi.com/katalog/formul-plastik.html", "https://pervanyapi.com/katalog/formul-plastik"],
+    ["https://pervanyapi.com/katalog/formul-plastik/", "https://pervanyapi.com/katalog/formul-plastik"],
+    ["https://pervanyapi.com/uygulama/formul-plastik.html", "https://pervanyapi.com/uygulama/formul-plastik"],
+    ["https://pervanyapi.com/uygulama/formul-plastik/", "https://pervanyapi.com/uygulama/formul-plastik"],
+    ["http://www.pervanyapi.com/formul-plastik-pprc.html?item=formul-pprc-cam-elyaf-pn25&utm_source=gsc", "https://pervanyapi.com/urun/formul-pprc-cam-elyaf-pn25?utm_source=gsc"],
+    ["https://pervanyapi.com/formul-plastik-pprc?item=formul-kollektor-dolabi-ankastre", "https://pervanyapi.com/urun/formul-kollektor-dolabi-ankastre"]
   ];
   for (const [input, expected] of cases) {
     assert.equal(getCanonicalRedirect(input), expected);

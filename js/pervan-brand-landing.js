@@ -2074,6 +2074,7 @@
       var sysId = sec.getAttribute("data-guide-sys") || "";
       var sysLabel = sec.getAttribute("data-sys-label") || "";
       var defaultArea = parseFloat(sec.getAttribute("data-default-area")) || 50;
+      var areaUnit = sec.getAttribute("data-area-unit") || "m²";
       var waPhone = sec.getAttribute("data-wa-phone") || "905323844497";
       var areaInput = sec.querySelector(".gd-area-input");
       var minusBtn = sec.querySelector("[data-area-step='-1']");
@@ -2115,11 +2116,11 @@
         });
 
         if (waLabelEl) {
-          waLabelEl.textContent = area + " m² için WhatsApp Stok ve Fiyat Sor";
+          waLabelEl.textContent = area + " " + areaUnit + " için WhatsApp Stok ve Fiyat Sor";
         }
 
         if (waBtn) {
-          var msg = 'Merhaba, "' + sysLabel + '" (' + area + " m²) uygulaması için Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.";
+          var msg = 'Merhaba, "' + sysLabel + '" (' + area + " " + areaUnit + ") uygulaması için Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.";
           if (primaryLines.length) {
             msg += "\n\nTahmini sarfiyat:\n" + primaryLines.join("\n");
           }
@@ -3869,6 +3870,152 @@
     syncOutputs();
   }
 
+  /* =================================================================
+     BAND 3 MODE J: FORMÜL PLASTİK PIPE METRAJ & PLUMBING CALCULATOR
+     ================================================================= */
+  function initFormulStudio() {
+    var stage = document.querySelector('.dk-mosaic-dark[data-dk-physics="formul"]');
+    if (!stage) return;
+
+    var dataEl = document.getElementById("fmStudioData");
+    if (!dataEl) return;
+    var payload = null;
+    try { payload = JSON.parse(dataEl.textContent || "{}"); } catch (e) { return; }
+    var scenarios = Array.isArray(payload.scenarios) ? payload.scenarios : [];
+    if (!scenarios.length) return;
+
+    var waPhone = stage.getAttribute("data-wa-phone") || "905323844497";
+    var guideBase = stage.getAttribute("data-fm-guide") || "/uygulama/formul-plastik";
+
+    var badgeEl = stage.querySelector("[data-fm-badge]");
+    var nameEl = stage.querySelector("[data-fm-name]");
+    var noteEl = stage.querySelector("[data-fm-note]");
+    var unitPillEl = stage.querySelector("[data-fm-unit-pill]");
+    var specEl = stage.querySelector("[data-fm-spec]");
+    var measureLabelEl = stage.querySelector("[data-fm-measure-label]");
+    var summaryEl = stage.querySelector("[data-fm-summary]");
+    var guideLinkEl = stage.querySelector("[data-fm-guide-link]");
+    var waBtn = stage.querySelector("[data-fm-wa]");
+    var waLabelEl = stage.querySelector("[data-fm-wa-label]");
+
+    var sceneImgs = stage.querySelectorAll("[data-fm-scene]");
+    var scenBtns = stage.querySelectorAll("[data-fm-scen]");
+    var presetBtns = stage.querySelectorAll("[data-fm-preset-idx]");
+
+    var activeScen = scenarios[0];
+    var activePresetIdx = 1;
+
+    function syncPresetsUI() {
+      var presets = activeScen.presets || [40, 80, 160];
+      if (activePresetIdx < 0 || activePresetIdx >= presets.length) activePresetIdx = 1;
+      if (measureLabelEl) measureLabelEl.textContent = activeScen.measureLabel || "Hat";
+      presetBtns.forEach(function (btn, idx) {
+        var val = presets[idx] || presets[0];
+        var on = idx === activePresetIdx;
+        btn.textContent = val + " " + (activeScen.measureUnit || "m");
+        btn.setAttribute("data-fm-measure", String(val));
+        btn.classList.toggle("is-active", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+
+    function syncOutputs() {
+      var presets = activeScen.presets || [40, 80, 160];
+      var activeMeasure = presets[activePresetIdx] || activeScen.defaultMeasure || 80;
+      var units = Math.max(1, Math.ceil((activeMeasure * activeScen.primaryRate) / activeScen.primaryUnitQty));
+      var secQty = Math.max(1, Math.ceil(activeMeasure * activeScen.secondaryRate));
+      var unitWord = String(activeScen.primaryUnitLabel || "adet").split(" ")[0];
+      var mUnit = activeScen.measureUnit || "m";
+
+      sceneImgs.forEach(function (img) {
+        var on = img.getAttribute("data-fm-scene") === activeScen.id;
+        img.classList.toggle("is-visible", on);
+        if (on) {
+          img.removeAttribute("aria-hidden");
+          img.setAttribute("alt", activeScen.sceneAlt || "");
+        } else {
+          img.setAttribute("aria-hidden", "true");
+          img.setAttribute("alt", "");
+        }
+      });
+
+      if (badgeEl) badgeEl.textContent = activeScen.badge;
+      if (nameEl) nameEl.textContent = activeScen.product;
+      if (noteEl) noteEl.textContent = activeScen.note;
+      if (unitPillEl) unitPillEl.textContent = units + " " + activeScen.primaryUnitLabel.toUpperCase();
+
+      if (specEl) {
+        specEl.innerHTML =
+          '<span class="cm-spec-tag">Sistem Verisi:</span>' +
+          '<span class="cm-spec-val">' + activeScen.specLine + "</span>";
+      }
+
+      if (summaryEl) {
+        summaryEl.innerHTML =
+          "<span><strong>" + units + "</strong> " + activeScen.primaryUnitLabel + " " + activeScen.primaryName + "</span>" +
+          '<span class="kk-summary-sep" aria-hidden="true">/</span>' +
+          "<span><strong>" + secQty + " " + activeScen.secondaryUnitLabel + "</strong> " + activeScen.secondaryName + "</span>";
+      }
+
+      if (guideLinkEl) {
+        guideLinkEl.setAttribute("href", guideBase + "#" + activeScen.guideHash);
+      }
+
+      if (waBtn) {
+        var msg = "Merhaba, " + activeMeasure + " " + mUnit + " " + activeScen.tabLabel + " hattı için " +
+          activeScen.primaryName + " (tahmini " + units + " " + activeScen.primaryUnitLabel + ") ve " +
+          activeScen.secondaryName + " (tahmini " + secQty + " " + activeScen.secondaryUnitLabel + ") " +
+          "Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.";
+        waBtn.setAttribute("href", "https://wa.me/" + waPhone + "?text=" + encodeURIComponent(msg));
+      }
+      if (waLabelEl) {
+        waLabelEl.textContent = activeScen.shortProduct + " (" + units + " " + unitWord + ") stok sor \u2192";
+      }
+    }
+
+    scenBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-fm-scen");
+        var found = scenarios.find(function (s) { return s.id === id; });
+        if (!found) return;
+        activeScen = found;
+        activePresetIdx = 1;
+        scenBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-selected", on ? "true" : "false");
+        });
+        syncPresetsUI();
+        syncOutputs();
+      });
+    });
+
+    presetBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var idx = parseInt(btn.getAttribute("data-fm-preset-idx"), 10);
+        if (!isFinite(idx)) return;
+        activePresetIdx = idx;
+        syncPresetsUI();
+        syncOutputs();
+      });
+    });
+
+    if ("IntersectionObserver" in window) {
+      var fmObs = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            document.body.classList.toggle("rx-in-view", entry.isIntersecting);
+          });
+        },
+        { threshold: 0.12 }
+      );
+      fmObs.observe(stage);
+    }
+
+    syncPresetsUI();
+    syncOutputs();
+  }
+
   initApplicationGuide();
   initHydrophobicStages();
   initRenxmatikStage();
@@ -3879,4 +4026,5 @@
   initMarshallStudio();
   initFaworiStudio();
   initTekBoyaStudio();
+  initFormulStudio();
 })();
