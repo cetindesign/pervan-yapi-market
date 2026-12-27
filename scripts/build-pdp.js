@@ -38,7 +38,8 @@ const DATA_FILES = [
   "data/cimentas-products.json",
   "data/weber-products.json",
   "data/marshall-products.json",
-  "data/fawori-products.json"
+  "data/fawori-products.json",
+  "data/tek-boya-products.json"
 ];
 
 function getSpecLabel(catalog, key, fallbackLabel) {
@@ -1599,7 +1600,7 @@ function renderBrandLandingHtml(catalog, productMap) {
     balcovaImgRel,
     urlaImgRel
   ];
-  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.physics !== "stella" && sc.mosaic.physics !== "kalekim" && sc.mosaic.physics !== "cimentas" && sc.mosaic.physics !== "weber" && sc.mosaic.physics !== "marshall" && sc.mosaic.physics !== "fawori" && sc.mosaic.darkImage) {
+  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.physics !== "stella" && sc.mosaic.physics !== "kalekim" && sc.mosaic.physics !== "cimentas" && sc.mosaic.physics !== "weber" && sc.mosaic.physics !== "marshall" && sc.mosaic.physics !== "fawori" && sc.mosaic.physics !== "tekboya" && sc.mosaic.darkImage) {
     requiredAssets.push(sc.mosaic.darkImage.replace(/^\/+/, ""));
   }
   if (sc.mosaic.physics === "renxmatik") {
@@ -1661,6 +1662,15 @@ function renderBrandLandingHtml(catalog, productMap) {
       "assets/dk-fawori-sys-optimix.jpg",
       "assets/dk-fawori-sys-donusum.jpg",
       "assets/dk-fawori-sys-marin.jpg"
+    );
+  }
+  if (sc.mosaic.physics === "tekboya") {
+    requiredAssets.push(
+      "assets/dk-tekboya-sys-yat-vernik.jpg",
+      "assets/dk-tekboya-sys-mukavim.jpg",
+      "assets/dk-tekboya-sys-dis-cephe.jpg",
+      "assets/dk-tekboya-sys-izolan.jpg",
+      "assets/dk-tekboya-sys-metal.jpg"
     );
   }
   if (sc.mosaic.colorDataFile) {
@@ -2026,7 +2036,9 @@ ${sheetPanelsHtml}
               ? ` id="marshall-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-mr-guide="${escapeHtml(catalog.guidePage || "/uygulama/marshall")}"`
               : (mosaicPhysics === "fawori"
                 ? ` id="fawori-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-fw-guide="${escapeHtml(catalog.guidePage || "/uygulama/fawori")}"`
-                : ""))))));
+                : (mosaicPhysics === "tekboya"
+                  ? ` id="tek-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-tk-guide="${escapeHtml(catalog.guidePage || "/uygulama/tek-boya")}"`
+                  : "")))))));
   const mosaicImgRel = sc.mosaic.darkImage ? sc.mosaic.darkImage.replace(/^\/+/, "") : "";
   const mosaicImgW = sc.mosaic.darkImageWidth || 896;
   const mosaicImgH = sc.mosaic.darkImageHeight || 1200;
@@ -3007,6 +3019,170 @@ ${fwTabsHtml}
     </div>
    </div>
    <script type="application/json" id="fwStudioData">${fwDataJson}</script>`;
+  } else if (mosaicPhysics === "tekboya") {
+    const tkScenarios = [
+      {
+        id: "yat-vernik",
+        tabLabel: "403 Yat Vernik",
+        badge: "MARİN ÜRETAN ALKİD / 2-3 KAT",
+        product: "TEK 403 Özel Yat Vernik",
+        shortProduct: "403 Yat Vernik",
+        note: "Çeşme, Alaçatı ve Urla ahşap pergole, güverte ve teknelerde UV ve deniz suyuna dayanıklı parlak koruma.",
+        primaryName: "TEK 403 Özel Yat Vernik",
+        primaryRate: 0.21,
+        primaryUnitQty: 2.5,
+        primaryUnitLabel: "kutu (2,5 L)",
+        secondaryName: "402 Vernikli Ahşap Koruyucu",
+        secondaryRate: 0.14,
+        secondaryUnitLabel: "L",
+        specLine: "2 - 3 kat ~0,21 L/m² (2,5 L ~12 m²) / İlk kat %10 sentetik tinerli",
+        scene: "assets/dk-tekboya-sys-yat-vernik.jpg",
+        sceneAlt: "Çeşme kıyısında parlak marin yat vernikli tik ahşap pergola ve güverte",
+        guideHash: "yat-vernik-ahsap"
+      },
+      {
+        id: "mukavim",
+        tabLabel: "113 Mukavim",
+        badge: "KOKUSUZ SU BAZLI / 2 KAT",
+        product: "TEK 113 Mukavim Su Bazlı Yağlı Boya",
+        shortProduct: "113 Mukavim",
+        note: "Solvent kokusu olmadan yağlı boya parlaklığı ve tam silinebilirlik sunan saf akrilik iç cephe son katı.",
+        primaryName: "TEK 113 Mukavim",
+        primaryRate: 0.15,
+        primaryUnitQty: 15,
+        primaryUnitLabel: "kova (15 L)",
+        secondaryName: "509 Alçı Astarı",
+        secondaryRate: 0.09,
+        secondaryUnitLabel: "L",
+        specLine: "2 kat ~0,15 L/m² (15 L kova ~100 m²) / + 509 Alçı Astarı (10 - 12 m²/L)",
+        scene: "assets/dk-tekboya-sys-mukavim.jpg",
+        sceneAlt: "Gün ışığı alan ipeksi silinebilir beyaz duvarlı modern İzmir salonu",
+        guideHash: "mukavim-ic-cephe"
+      },
+      {
+        id: "dis-cephe",
+        tabLabel: "202 Flexible",
+        badge: "1,5 MM ÇATLAK KÖPRÜ / 2 KAT",
+        product: "TEK 202 Flexible Mat Dış Cephe",
+        shortProduct: "202 Flexible Mat",
+        note: "Ege sahilinde 1,5 mm kılcal sıva çatlaklarını köprüleyen, yüksek UV ve alkali dirençli saf akrilik dış boya.",
+        primaryName: "TEK 202 Flexible Mat",
+        primaryRate: 0.24,
+        primaryUnitQty: 15,
+        primaryUnitLabel: "kova (15 L)",
+        secondaryName: "502 Silikonlu Dış Astar",
+        secondaryRate: 0.17,
+        secondaryUnitLabel: "kg",
+        specLine: "2 kat ~0,24 L/m² (15 L kova ~62 m²) / + 502 Silikonlu Dış Astar",
+        scene: "assets/dk-tekboya-sys-dis-cephe.jpg",
+        sceneAlt: "Urla kıyısında pürüzsüz beyaz boyalı çağdaş Ege konut dış cephesi",
+        guideHash: "sahil-dis-cephe"
+      },
+      {
+        id: "izolan",
+        tabLabel: "508 Su Kes",
+        badge: "ELYAFLI SU YALITIMI / 2 KAT",
+        product: "TEK 508 Elyaflı Su Kes & 506 İzolan",
+        shortProduct: "508 Elyaflı Su Kes",
+        note: "Teras parapetleri, yağmur dereleri ve rutubetli yüzeylerde silikonlu mikro elyaf takviyeli elastik su yalıtımı.",
+        primaryName: "TEK 508 Elyaflı Su Kes",
+        primaryRate: 1.25,
+        primaryUnitQty: 20,
+        primaryUnitLabel: "kova (20 kg)",
+        secondaryName: "506 İzolan Astar",
+        secondaryRate: 0.11,
+        secondaryUnitLabel: "kg",
+        specLine: "2 çapraz kat ~1,25 kg/m² (20 kg ~16 m²) / Öncesinde 506 İzolan Astar",
+        scene: "assets/dk-tekboya-sys-izolan.jpg",
+        sceneAlt: "İzmir teras parapeti üzerinde nem ve su yalıtımlı temiz mineral duvar yüzeyi",
+        guideHash: "izolan-rutubet"
+      },
+      {
+        id: "metal-yol",
+        tabLabel: "302 Sentetik",
+        badge: "ANTİPAS + PARLAK METAL / 2 KAT",
+        product: "TEK 302 Süper Lüks Sentetik & 303 Antipas",
+        shortProduct: "302 Sentetik",
+        note: "Bahçe kapısı, ferforje korkuluk ve çelik pergolalarda pas önleyici 303 Antipas üzeri kurşunsuz parlak son kat.",
+        primaryName: "TEK 302 Süper Lüks Sentetik",
+        primaryRate: 0.16,
+        primaryUnitQty: 2.5,
+        primaryUnitLabel: "kutu (2,5 L)",
+        secondaryName: "303 Antipas",
+        secondaryRate: 0.16,
+        secondaryUnitLabel: "L",
+        specLine: "2 kat ~0,16 L/m² (2,5 L ~16 m²) / Çıplak demirde 2 kat 303 Antipas",
+        scene: "assets/dk-tekboya-sys-metal.jpg",
+        sceneAlt: "İzmir taş bahçe duvarında mat koyu grafit sentetik boyalı ferforje kapı",
+        guideHash: "sentetik-metal-yol"
+      }
+    ];
+    const initTk = tkScenarios[0];
+    const initArea = 60;
+    const initUnits = Math.ceil((initArea * initTk.primaryRate) / initTk.primaryUnitQty);
+    const initSecQty = Math.max(1, Math.ceil(initArea * initTk.secondaryRate));
+    const initWaMsg = `Merhaba, ${initArea} m² ${initTk.tabLabel} uygulaması için ${initTk.primaryName} (tahmini ${initUnits} ${initTk.primaryUnitLabel}) ve ${initTk.secondaryName} (tahmini ${initSecQty} ${initTk.secondaryUnitLabel}) Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`;
+    const initWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(initWaMsg)}`;
+    const initGuideHref = `${catalog.guidePage || "/uygulama/tek-boya"}#${initTk.guideHash}`;
+    const tkScenesHtml = tkScenarios
+      .map((s, idx) => `    <img src="${escapeHtml(s.scene)}?v=1" alt="${idx === 0 ? escapeHtml(s.sceneAlt) : ""}" class="cm-scene${idx === 0 ? " is-visible" : ""}" data-tk-scene="${escapeHtml(s.id)}" width="1200" height="900" loading="lazy" decoding="async"${idx === 0 ? "" : ' aria-hidden="true"'} />`)
+      .join("\n");
+    const tkTabsHtml = tkScenarios
+      .map((s, idx) => `        <button type="button" class="rx-tab-btn${idx === 0 ? " is-active" : ""}" role="tab" aria-selected="${idx === 0 ? "true" : "false"}" data-tk-scen="${escapeHtml(s.id)}">${escapeHtml(s.tabLabel)}</button>`)
+      .join("\n");
+    const tkDataJson = JSON.stringify({ scenarios: tkScenarios }).replace(/<\/script>/gi, "<\\/script>");
+    mosaicDarkBodyHtml = `   <div class="rx-room cm-room" data-tk-room>
+${tkScenesHtml}
+    <div class="rx-room-bar">
+     <span class="rx-room-badge" data-tk-badge>${escapeHtml(initTk.badge)}</span>
+    </div>
+   </div>
+
+   <div class="rx-deck cm-deck">
+    <div class="rx-info-row">
+     <div class="rx-info-main">
+      <h2 class="rx-active-name" data-tk-name>${escapeHtml(initTk.product)}</h2>
+      <p class="rx-active-mood" data-tk-note>${escapeHtml(initTk.note)}</p>
+     </div>
+     <span class="rx-lrv-pill" data-tk-unit-pill title="Tahmini ana ürün ambalaj adedi">${initUnits} ${escapeHtml(initTk.primaryUnitLabel.toUpperCase())}</span>
+    </div>
+
+    <div class="rx-controls">
+     <div class="rx-tabs-bar">
+      <div class="rx-tabs" role="tablist" aria-label="TEK Boya uygulama senaryosu">
+${tkTabsHtml}
+      </div>
+     </div>
+
+     <div class="cm-spec-strip wb-spec-strip" data-tk-spec>
+      <span class="cm-spec-tag">Sistem Verisi:</span>
+      <span class="cm-spec-val">${escapeHtml(initTk.specLine)}</span>
+     </div>
+
+     <div class="kk-area-bar wb-area-bar">
+      <div class="kk-area-presets" role="group" aria-label="Tahmini uygulama alanı">
+       <span class="kk-area-label">Alan</span>
+       <button type="button" class="kk-area-btn" data-tk-area="25" aria-pressed="false">25 m²</button>
+       <button type="button" class="kk-area-btn is-active" data-tk-area="60" aria-pressed="true">60 m²</button>
+       <button type="button" class="kk-area-btn" data-tk-area="120" aria-pressed="false">120 m²</button>
+      </div>
+      <div class="kk-area-summary" data-tk-summary>
+       <span><strong>${initUnits}</strong> ${escapeHtml(initTk.primaryUnitLabel)} ${escapeHtml(initTk.primaryName)}</span>
+       <span class="kk-summary-sep" aria-hidden="true">/</span>
+       <span><strong>${initSecQty} ${escapeHtml(initTk.secondaryUnitLabel)}</strong> ${escapeHtml(initTk.secondaryName)}</span>
+      </div>
+     </div>
+    </div>
+
+    <div class="rx-foot">
+     <div class="rx-action-row">
+      <a href="${escapeHtml(initGuideHref)}" class="rx-pin-btn kk-guide-btn" data-tk-guide-link>m² Reçetesini Aç &rarr;</a>
+      <a href="${escapeHtml(initWaHref)}" class="rx-wa-btn" data-tk-wa target="_blank" rel="noopener">${waIcon}<span data-tk-wa-label>${escapeHtml(initTk.shortProduct)} (${initUnits} ${escapeHtml(initTk.primaryUnitLabel.split(" ")[0])}) stok sor &rarr;</span></a>
+     </div>
+     <p class="rx-foot-meta">Sarfiyat değerleri TEK Boya teknik ortalamalarıdır. 61 ürünün tamamı Balçova ve Urla depolarımızda hazırdır.</p>
+    </div>
+   </div>
+   <script type="application/json" id="tkStudioData">${tkDataJson}</script>`;
   } else {
     mosaicDarkBodyHtml = `   <h2 class="dk-mosaic-dark-title">${escapeHtml(sc.mosaic.darkTitle)}</h2>
    <div class="dk-mosaic-dark-media">
@@ -3054,7 +3230,7 @@ ${heroImgMobileRel
   ? `<link rel="preload" as="image" href="${escapeHtml(heroImgMobileRel)}" media="(max-width: 767px)" fetchpriority="high" />\n<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" media="(min-width: 768px)" fetchpriority="high" />`
   : `<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" fetchpriority="high" />`}
 ${heroLogoRel ? `<link rel="preload" as="image" href="${escapeHtml(heroLogoRel)}" fetchpriority="high" />\n` : ""}<link rel="stylesheet" href="css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.46.0" />
+<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.47.0" />
 
 <script type="application/ld+json">
 ${buildLandingJsonLd(catalog, featuredProducts)}
@@ -3273,7 +3449,7 @@ ${sheetDrawerHtml}
 ${renderFooter(catalog)}
 
 <script src="js/pervan.js?v=37.3.0" defer></script>
-<script src="js/pervan-brand-landing.js?v=20.12.0" defer></script>
+<script src="js/pervan-brand-landing.js?v=20.13.0" defer></script>
 </body>
 </html>
 `;
@@ -3374,7 +3550,7 @@ function renderBrandCatalogHtml(catalog) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.46.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.47.0" />
 
 <script type="application/ld+json">
 ${buildCatalogJsonLd(catalog)}
@@ -3462,7 +3638,7 @@ ${allCardsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.12.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.13.0" defer></script>
 </body>
 </html>
 `;
@@ -3799,7 +3975,7 @@ ${groupsHtml}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.46.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.47.0" />
 
 <script type="application/ld+json">
 ${buildGuideJsonLd(catalog, guideFaqs)}
@@ -3878,7 +4054,7 @@ ${guideFaqsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.12.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.13.0" defer></script>
 </body>
 </html>
 `;

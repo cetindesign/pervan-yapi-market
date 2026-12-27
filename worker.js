@@ -53,7 +53,8 @@ const CANONICAL_LANDING_PATHS = new Set([
   "/cimentas-cimento",
   "/weber-yapi-kimyasallari",
   "/marshall-boya",
-  "/fawori-boya"
+  "/fawori-boya",
+  "/tek-boya"
 ]);
 
 const LEGACY_PAGE_REDIRECTS = {

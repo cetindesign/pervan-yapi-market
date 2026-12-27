@@ -1,5 +1,5 @@
 {
-  "generatedCount": 494,
+  "generatedCount": 555,
   "catalogs": [
     "/katalog/isonem",
     "/katalog/filli-boya",
@@ -8,7 +8,8 @@
     "/katalog/cimentas",
     "/katalog/weber",
     "/katalog/marshall",
-    "/katalog/fawori"
+    "/katalog/fawori",
+    "/katalog/tek-boya"
   ],
   "guides": [
     "/uygulama/isonem",
@@ -18,7 +19,8 @@
     "/uygulama/cimentas",
     "/uygulama/weber",
     "/uygulama/marshall",
-    "/uygulama/fawori"
+    "/uygulama/fawori",
+    "/uygulama/tek-boya"
   ],
   "slugs": {
     "isonem-sb": {
@@ -3972,6 +3974,494 @@
       "guidePage": "/uygulama/fawori",
       "canonical": "/urun/nitril-eldiven-sari",
       "title": "Fawori FWR5 Sarı Nitril Şantiye Eldiveni | İzmir Pervan"
+    },
+    "403-ozel-yat-vernik": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/403-ozel-yat-vernik",
+      "title": "TEK 403 Özel Yat Vernik (2,5 L / 12,5 L) | İzmir Pervan"
+    },
+    "404-ozel-cam-cila": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/404-ozel-cam-cila",
+      "title": "TEK 404 Özel Cam Cila Ahşap Verniği | İzmir Pervan"
+    },
+    "402-vernikli-ahsap-koruyucu": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/402-vernikli-ahsap-koruyucu",
+      "title": "TEK 402 Vernikli Ahşap Koruyucu (2,5 L) | İzmir Pervan"
+    },
+    "102-aqualife-su-bazli-ahsap-koruyucu": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/102-aqualife-su-bazli-ahsap-koruyucu",
+      "title": "TEK 102 Aqualife Su Bazlı Ahşap Koruyucu | İzmir Pervan"
+    },
+    "406-tik-yagi-teak-oil": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/406-tik-yagi-teak-oil",
+      "title": "TEK 406 Tik Yağı (Teak Oil) Ahşap Bakım Yağı | İzmir"
+    },
+    "401-su-bazli-panel-kapi-boyasi": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/401-su-bazli-panel-kapi-boyasi",
+      "title": "TEK 401 Su Bazlı Panel Kapı Boyası | İzmir Pervan"
+    },
+    "405-solvent-bazli-panel-kapi-boyasi": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/405-solvent-bazli-panel-kapi-boyasi",
+      "title": "TEK 405 Solvent Bazlı Panel Kapı Boyası | İzmir Pervan"
+    },
+    "113-mukavim-son-kat-su-bazli-yagli-boya": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/113-mukavim-son-kat-su-bazli-yagli-boya",
+      "title": "TEK 113 Mukavim Su Bazlı Yağlı Boya (15 L) | İzmir"
+    },
+    "101-akustik-su-bazli-parlak-ic-cephe-boyasi": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/101-akustik-su-bazli-parlak-ic-cephe-boyasi",
+      "title": "TEK 101 Akustik Su Bazlı Parlak Boya | İzmir Pervan"
+    },
+    "105-satensi-mat": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/105-satensi-mat",
+      "title": "TEK 105 Satensi İpek Mat İç Cephe Boyası | İzmir"
+    },
+    "106-silikonlu-ipek-mat-plastik": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/106-silikonlu-ipek-mat-plastik",
+      "title": "TEK 106 Silikonlu İpek Mat İç Cephe Boyası | İzmir"
+    },
+    "114-endam-silikonlu-ipek-mat": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/114-endam-silikonlu-ipek-mat",
+      "title": "TEK 114 Endam Silikonlu İpek Mat Boya | İzmir Pervan"
+    },
+    "103-endam-dekoratif-sedef-efektli-boya": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/103-endam-dekoratif-sedef-efektli-boya",
+      "title": "TEK 103 Endam Sedef Efektli Dekoratif Boya | İzmir"
+    },
+    "107-super-plastik": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/107-super-plastik",
+      "title": "TEK 107 Süper Plastik İç Cephe Boyası (15 L) | İzmir"
+    },
+    "108-universal-plastik": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/108-universal-plastik",
+      "title": "TEK 108 Üniversal Plastik İç Cephe Boyası | İzmir"
+    },
+    "109-tavan-plastik": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/109-tavan-plastik",
+      "title": "TEK 109 Özel Tavan Boyası (20 kg) | İzmir Pervan"
+    },
+    "110-zirve-silikonlu-plastik": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/110-zirve-silikonlu-plastik",
+      "title": "TEK 110 Zirve Silikonlu İç Cephe Boyası (20 kg) | İzmir"
+    },
+    "111-zirve-plastik": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/111-zirve-plastik",
+      "title": "TEK 111 Zirve Plastik İç Cephe Boyası (20 kg) | İzmir"
+    },
+    "112-zirve-plastik-tavan-boyasi": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/112-zirve-plastik-tavan-boyasi",
+      "title": "TEK 112 Zirve Tavan Boyası (20 kg) | İzmir Pervan"
+    },
+    "129-boyalux-plastik-ic-cephe-boyasi": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/129-boyalux-plastik-ic-cephe-boyasi",
+      "title": "TEK 129 Boyalüx Plastik İç Cephe Boyası | İzmir Pervan"
+    },
+    "201-blissful-silikonlu-canli-parlak-dis-cephe": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/201-blissful-silikonlu-canli-parlak-dis-cephe",
+      "title": "TEK 201 Blissful Silikonlu Dış Cephe Boyası | İzmir"
+    },
+    "202-flexible-mat-dis-cephe": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/202-flexible-mat-dis-cephe",
+      "title": "TEK 202 Flexible Mat Elastik Dış Cephe Boyası | İzmir"
+    },
+    "203-silikonlu-dis-cephe": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/203-silikonlu-dis-cephe",
+      "title": "TEK 203 Silikonlu Dış Cephe Boyası (15 L) | İzmir"
+    },
+    "204-akrilik-dis-cephe": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/204-akrilik-dis-cephe",
+      "title": "TEK 204 Akrilik Dış Cephe Boyası (15 L) | İzmir Pervan"
+    },
+    "205-silikonlu-grenli-dis-cephe": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/205-silikonlu-grenli-dis-cephe",
+      "title": "TEK 205 Silikonlu Grenli Kaplama (20 kg) | İzmir Pervan"
+    },
+    "206-akrilik-grenli-dis-cephe": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/206-akrilik-grenli-dis-cephe",
+      "title": "TEK 206 Akrilik Grenli Dış Cephe (20 kg) | İzmir Pervan"
+    },
+    "207-sun-shine-su-bazli-dis-cephe-vernik": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/207-sun-shine-su-bazli-dis-cephe-vernik",
+      "title": "TEK 207 Sun Shine Su Bazlı Dış Cephe Vernik | İzmir"
+    },
+    "208-su-bazli-tas-vernik": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/208-su-bazli-tas-vernik",
+      "title": "TEK 208 Su Bazlı Doğal Taş Verniği | İzmir Pervan"
+    },
+    "209-zirve-silikonlu-dis-cephe-boyasi": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/209-zirve-silikonlu-dis-cephe-boyasi",
+      "title": "TEK 209 Zirve Silikonlu Dış Cephe Boyası | İzmir Pervan"
+    },
+    "210-zirve-silikonlu-grenli-dis-cephe-boyasi": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/210-zirve-silikonlu-grenli-dis-cephe-boyasi",
+      "title": "TEK 210 Zirve Silikonlu Grenli Kaplama (20 kg) | İzmir"
+    },
+    "302-super-luks-sentetik-yagli-boya": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/302-super-luks-sentetik-yagli-boya",
+      "title": "TEK 302 Süper Lüks Sentetik Yağlı Boya | İzmir Pervan"
+    },
+    "301-yari-mat-saten-boya": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/301-yari-mat-saten-boya",
+      "title": "TEK 301 Yarı Mat Saten Yağlı Boya | İzmir Pervan"
+    },
+    "305-super-luks-sentetik-mat-boya": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/305-super-luks-sentetik-mat-boya",
+      "title": "TEK 305 Süper Lüks Sentetik Mat Boya | İzmir Pervan"
+    },
+    "303-antipas-boya": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/303-antipas-boya",
+      "title": "TEK 303 Sentetik Antipas Metal Astarı | İzmir Pervan"
+    },
+    "306-zirve-sentetik-boya": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/306-zirve-sentetik-boya",
+      "title": "TEK 306 Zirve Sentetik Yağlı Boya | İzmir Pervan"
+    },
+    "307-zirve-antipas-boya": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/307-zirve-antipas-boya",
+      "title": "TEK 307 Zirve Antipas Metal Astarı | İzmir Pervan"
+    },
+    "308-trio-max-power-son-kat": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/308-trio-max-power-son-kat",
+      "title": "TEK 308 Trio-Max Power 3'ü 1 Arada Metal Boyası | İzmir"
+    },
+    "506-izolan-astar": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/506-izolan-astar",
+      "title": "TEK 506 İzolan Astar İç ve Dış Cephe (15 kg) | İzmir"
+    },
+    "507-su-kes-astari": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/507-su-kes-astari",
+      "title": "TEK 507 Su Kes Elastik İzolasyon Astarı (20 kg) | İzmir"
+    },
+    "508-elyafli-su-kes-astari": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/508-elyafli-su-kes-astari",
+      "title": "TEK 508 Elyaflı Su Kes Su Yalıtımı (20 kg) | İzmir"
+    },
+    "501-anti-leke-astar": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/501-anti-leke-astar",
+      "title": "TEK 501 Anti-leke İs ve Leke Örtücü Astar | İzmir"
+    },
+    "505-degisim-astari": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/505-degisim-astari",
+      "title": "TEK 505 Değişim Astarı Geçiş Astarı (20 kg) | İzmir"
+    },
+    "509-alci-astari": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/509-alci-astari",
+      "title": "TEK 509 Alçı Astarı Saten Alçı İçin (15 L) | İzmir"
+    },
+    "512-ic-cephe-ortucu-astar": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/512-ic-cephe-ortucu-astar",
+      "title": "TEK 512 İç Cephe Örtücü Astar (20 kg) | İzmir Pervan"
+    },
+    "514-silikonlu-ic-cephe-ortucu-astar": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/514-silikonlu-ic-cephe-ortucu-astar",
+      "title": "TEK 514 Silikonlu İç Cephe Örtücü Astar (20 kg) | İzmir"
+    },
+    "513-saydam-yuzey-astari": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/513-saydam-yuzey-astari",
+      "title": "TEK 513 Saydam Yüzey Astarı Seramik Üstü | İzmir Pervan"
+    },
+    "502-silikonlu-dis-cephe-astari": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/502-silikonlu-dis-cephe-astari",
+      "title": "TEK 502 Silikonlu Dış Cephe Astarı (20 kg) | İzmir"
+    },
+    "503-akrilik-dis-cephe-astari": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/503-akrilik-dis-cephe-astari",
+      "title": "TEK 503 Akrilik Dış Cephe Astarı (20 kg) | İzmir Pervan"
+    },
+    "504-brut-beton-astari": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/504-brut-beton-astari",
+      "title": "TEK 504 Brüt Beton Astarı (20 kg) | İzmir Pervan"
+    },
+    "515-silikonlu-dis-cephe-kaplama-astar": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/515-silikonlu-dis-cephe-kaplama-astar",
+      "title": "TEK 515 Silikonlu Kaplama Astarı (20 kg) | İzmir Pervan"
+    },
+    "517-zirve-universal-ic-ve-dis-cephe-astari": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/517-zirve-universal-ic-ve-dis-cephe-astari",
+      "title": "TEK 517 Zirve Üniversal İç ve Dış Astar (20 kg) | İzmir"
+    },
+    "304-astar-boya": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/304-astar-boya",
+      "title": "TEK 304 Sentetik Astar Boya Ahşap İçin | İzmir Pervan"
+    },
+    "309-joker-astar": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/309-joker-astar",
+      "title": "TEK 309 Joker Astar Alüminyum PVC Metal | İzmir Pervan"
+    },
+    "703-yol-cizgi-boyasi": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/703-yol-cizgi-boyasi",
+      "title": "TEK 703 Yol Çizgi Boyası Otopark (15 L) | İzmir Pervan"
+    },
+    "akrilik-yol-cizgi-boyasi": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/akrilik-yol-cizgi-boyasi",
+      "title": "TEK 704 Akrilik Yol Çizgi Boyası (15 L) | İzmir Pervan"
+    },
+    "701-endustriyel-astar": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/701-endustriyel-astar",
+      "title": "TEK 701 Endüstriyel Rapid Metal Astarı (12 L) | İzmir"
+    },
+    "702-endustriyel-son-kat-boya": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/702-endustriyel-son-kat-boya",
+      "title": "TEK 702 Endüstriyel Son Kat Boya (17 L) | İzmir Pervan"
+    },
+    "601-aluminyum-yaldiz-boya": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/601-aluminyum-yaldiz-boya",
+      "title": "TEK 601 Alüminyum Yaldız Boya | İzmir Pervan"
+    },
+    "602-bakir-yaldiz-boya": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/602-bakir-yaldiz-boya",
+      "title": "TEK 602 Bakır Yaldız Boya (0,75 L / 2,5 L) | İzmir"
+    },
+    "603-bronz-yaldiz-boya": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/603-bronz-yaldiz-boya",
+      "title": "TEK 603 Bronz Yaldız Boya | İzmir Pervan Yapı"
+    },
+    "604-altin-yaldiz-boya": {
+      "brand": "TEK Boya",
+      "brandPage": "/tek-boya",
+      "catalogPage": "/katalog/tek-boya",
+      "guidePage": "/uygulama/tek-boya",
+      "canonical": "/urun/604-altin-yaldiz-boya",
+      "title": "TEK 604 Altın Yaldız Boya (0,75 L / 2,5 L) | İzmir"
     }
   }
 }

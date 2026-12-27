@@ -3740,6 +3740,135 @@
     syncOutputs();
   }
 
+  /* =================================================================
+     BAND 3 MODE I: TEK BOYA MARINE VARNISH & COATINGS CALCULATOR
+     ================================================================= */
+  function initTekBoyaStudio() {
+    var stage = document.querySelector('.dk-mosaic-dark[data-dk-physics="tekboya"]');
+    if (!stage) return;
+
+    var dataEl = document.getElementById("tkStudioData");
+    if (!dataEl) return;
+    var payload = null;
+    try { payload = JSON.parse(dataEl.textContent || "{}"); } catch (e) { return; }
+    var scenarios = Array.isArray(payload.scenarios) ? payload.scenarios : [];
+    if (!scenarios.length) return;
+
+    var waPhone = stage.getAttribute("data-wa-phone") || "905323844497";
+    var guideBase = stage.getAttribute("data-tk-guide") || "/uygulama/tek-boya";
+
+    var badgeEl = stage.querySelector("[data-tk-badge]");
+    var nameEl = stage.querySelector("[data-tk-name]");
+    var noteEl = stage.querySelector("[data-tk-note]");
+    var unitPillEl = stage.querySelector("[data-tk-unit-pill]");
+    var specEl = stage.querySelector("[data-tk-spec]");
+    var summaryEl = stage.querySelector("[data-tk-summary]");
+    var guideLinkEl = stage.querySelector("[data-tk-guide-link]");
+    var waBtn = stage.querySelector("[data-tk-wa]");
+    var waLabelEl = stage.querySelector("[data-tk-wa-label]");
+
+    var sceneImgs = stage.querySelectorAll("[data-tk-scene]");
+    var scenBtns = stage.querySelectorAll("[data-tk-scen]");
+    var areaBtns = stage.querySelectorAll("[data-tk-area]");
+
+    var activeScen = scenarios[0];
+    var activeArea = 60;
+
+    function syncOutputs() {
+      var units = Math.ceil((activeArea * activeScen.primaryRate) / activeScen.primaryUnitQty);
+      var secQty = Math.max(1, Math.ceil(activeArea * activeScen.secondaryRate));
+      var unitWord = String(activeScen.primaryUnitLabel || "kutu").split(" ")[0];
+
+      sceneImgs.forEach(function (img) {
+        var on = img.getAttribute("data-tk-scene") === activeScen.id;
+        img.classList.toggle("is-visible", on);
+        if (on) {
+          img.removeAttribute("aria-hidden");
+          img.setAttribute("alt", activeScen.sceneAlt || "");
+        } else {
+          img.setAttribute("aria-hidden", "true");
+          img.setAttribute("alt", "");
+        }
+      });
+
+      if (badgeEl) badgeEl.textContent = activeScen.badge;
+      if (nameEl) nameEl.textContent = activeScen.product;
+      if (noteEl) noteEl.textContent = activeScen.note;
+      if (unitPillEl) unitPillEl.textContent = units + " " + activeScen.primaryUnitLabel.toUpperCase();
+
+      if (specEl) {
+        specEl.innerHTML =
+          '<span class="cm-spec-tag">Sistem Verisi:</span>' +
+          '<span class="cm-spec-val">' + activeScen.specLine + "</span>";
+      }
+
+      if (summaryEl) {
+        summaryEl.innerHTML =
+          "<span><strong>" + units + "</strong> " + activeScen.primaryUnitLabel + " " + activeScen.primaryName + "</span>" +
+          '<span class="kk-summary-sep" aria-hidden="true">/</span>' +
+          "<span><strong>" + secQty + " " + activeScen.secondaryUnitLabel + "</strong> " + activeScen.secondaryName + "</span>";
+      }
+
+      if (guideLinkEl) {
+        guideLinkEl.setAttribute("href", guideBase + "#" + activeScen.guideHash);
+      }
+
+      if (waBtn) {
+        var msg = "Merhaba, " + activeArea + " m² " + activeScen.tabLabel + " uygulaması için " +
+          activeScen.primaryName + " (tahmini " + units + " " + activeScen.primaryUnitLabel + ") ve " +
+          activeScen.secondaryName + " (tahmini " + secQty + " " + activeScen.secondaryUnitLabel + ") " +
+          "Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.";
+        waBtn.setAttribute("href", "https://wa.me/" + waPhone + "?text=" + encodeURIComponent(msg));
+      }
+      if (waLabelEl) {
+        waLabelEl.textContent = activeScen.shortProduct + " (" + units + " " + unitWord + ") stok sor \u2192";
+      }
+    }
+
+    scenBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-tk-scen");
+        var found = scenarios.find(function (s) { return s.id === id; });
+        if (!found) return;
+        activeScen = found;
+        scenBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-selected", on ? "true" : "false");
+        });
+        syncOutputs();
+      });
+    });
+
+    areaBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var a = parseInt(btn.getAttribute("data-tk-area"), 10);
+        if (!a) return;
+        activeArea = a;
+        areaBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        syncOutputs();
+      });
+    });
+
+    if ("IntersectionObserver" in window) {
+      var tkObs = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            document.body.classList.toggle("rx-in-view", entry.isIntersecting);
+          });
+        },
+        { threshold: 0.12 }
+      );
+      tkObs.observe(stage);
+    }
+
+    syncOutputs();
+  }
+
   initApplicationGuide();
   initHydrophobicStages();
   initRenxmatikStage();
@@ -3749,4 +3878,5 @@
   initWeberStudio();
   initMarshallStudio();
   initFaworiStudio();
+  initTekBoyaStudio();
 })();

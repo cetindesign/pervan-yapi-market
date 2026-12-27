@@ -305,6 +305,7 @@ test("31. Brand landing URLs and /yetkili-bayilikler/ strip trailing slash in a 
     ["https://pervanyapi.com/weber-yapi-kimyasallari/", "https://pervanyapi.com/weber-yapi-kimyasallari"],
     ["https://pervanyapi.com/marshall-boya/", "https://pervanyapi.com/marshall-boya"],
     ["https://pervanyapi.com/fawori-boya/", "https://pervanyapi.com/fawori-boya"],
+    ["https://pervanyapi.com/tek-boya/", "https://pervanyapi.com/tek-boya"],
     ["http://www.pervanyapi.com/filli-boya-renxmatik/?utm_source=gsc", "https://pervanyapi.com/filli-boya-renxmatik?utm_source=gsc"],
     ["http://www.pervanyapi.com/yetkili-bayilikler/?utm_source=gsc", "https://pervanyapi.com/yetkili-bayilikler?utm_source=gsc"]
   ];
@@ -442,4 +443,22 @@ test("36. Fawori Boya active PDPs, 3 legacy uppercase slugs, double-hyphen alias
   }
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/konsantre-astar"), null);
   assert.equal(getCanonicalRedirect("https://pervanyapi.com/urun/fawori-konsantre-astar"), null);
+});
+
+test("37. TEK Boya active PDPs, catalog, guide, and legacy ?item= redirect cleanly in 1 hop", () => {
+  const cases = [
+    ["https://pervanyapi.com/urun/403-ozel-yat-vernik.html", "https://pervanyapi.com/urun/403-ozel-yat-vernik"],
+    ["https://pervanyapi.com/urun/113-mukavim-son-kat-su-bazli-yagli-boya/", "https://pervanyapi.com/urun/113-mukavim-son-kat-su-bazli-yagli-boya"],
+    ["https://pervanyapi.com/urun/akrilik-yol-cizgi-boyasi.html", "https://pervanyapi.com/urun/akrilik-yol-cizgi-boyasi"],
+    ["https://pervanyapi.com/katalog/tek-boya.html", "https://pervanyapi.com/katalog/tek-boya"],
+    ["https://pervanyapi.com/katalog/tek-boya/", "https://pervanyapi.com/katalog/tek-boya"],
+    ["https://pervanyapi.com/uygulama/tek-boya.html", "https://pervanyapi.com/uygulama/tek-boya"],
+    ["https://pervanyapi.com/uygulama/tek-boya/", "https://pervanyapi.com/uygulama/tek-boya"],
+    ["http://www.pervanyapi.com/tek-boya.html?item=403-ozel-yat-vernik&utm_source=gsc", "https://pervanyapi.com/urun/403-ozel-yat-vernik?utm_source=gsc"],
+    ["https://pervanyapi.com/tek-boya?item=506-izolan-astar", "https://pervanyapi.com/urun/506-izolan-astar"]
+  ];
+  for (const [input, expected] of cases) {
+    assert.equal(getCanonicalRedirect(input), expected);
+    assert.equal(getCanonicalRedirect(expected.split("?")[0]), null);
+  }
 });
