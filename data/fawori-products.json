@@ -38,7 +38,7 @@
     "logoWidth": 600,
     "logoHeight": 600,
     "catalogSearchPlaceholder": "Ürün, seri veya grup ara (örn: Kozmik İpek, Optimix, Fenomen, Tempo, sprey, rulo)",
-    "catalogIntro": "Betek üretimi 76 resmi Fawori Boya, Optimix Isı Yalıtım ve Tempo ürünü Balçova mağazamız ile Urla ana depomuzda stokludur. İç cephede Kozmik İpek, Ultra Soft Mat, Silikonlu Mat, Panel Kapı Boyası ve Tempo serileri Fawori renk makinemizde karteladan anında hazırlanır. Dış cephede %100 saf akrilik Fenomen ve Premium Silikonlu boyalar; mantolamada karbonlu ve beyaz EPS levhalardan F160 donatı filesine, dübel, profil, harç ve mineral kaplamalara kadar 17 kalem Optimix sistemi; ahşap, metal, sprey ve uygulama rulolarıyla birlikte İzmir ve Yarımada şantiyelerine aynı gün teslim edilir.",
+    "catalogIntro": "Betek üretimi 76 resmi Fawori Boya, Optimix Isı Yalıtım ve Tempo ürünü Balçova mağazamız ile Urla ana depomuzda stokludur. İç cephede Kozmik İpek, Ultra Soft Mat, Silikonlu Mat, Panel Kapı Boyası ve Tempo serileri Fawori renk makinemizde karteladan anında hazırlanır. Dış cephede %100 saf akrilik Fenomen, 17 kalem komple Optimix mantolama paketi, marin vernikler, spreyler ve rulo-fırça ekipmanları şantiyelere aynı gün teslim edilir.",
     "heroImage": "assets/dk-fawori-hero-v1.jpg",
     "heroImageMobile": "assets/dk-fawori-hero-mobile-v1.jpg",
     "heroImageAlt": "Altın saat gün ışığı alan sıcak sıvalı galeri duvarı, siyah çelik avlu kapıları, zeytin ağacı ve traverten zemin",
@@ -134,7 +134,7 @@
           "ctaLabel": "İç Cephe & Tempo",
           "href": "/katalog/fawori#faworiInterior",
           "image": "assets/dk-fawori-sys-ic-cephe.jpg",
-          "imageAlt": "Sabah ışığında ipeksi mat sıcak fildişi boyalı çağdaş İzmir salonu"
+          "imageAlt": "Sabah ışığında ipeksi mat sıcak fildişi boyalı modern İzmir salonu"
         },
         {
           "title": "Optimix Isı Yalıtım (Mantolama) Sistemi",
@@ -198,7 +198,7 @@
           "tabLabel": "Kozmik İpek",
           "tdsSpec": "13 - 20 m²/L / 2,5 - 15 L",
           "sceneImage": "assets/dk-fawori-sys-ic-cephe.jpg",
-          "sceneAlt": "Sabah ışığında ipeksi mat sıcak fildişi boyalı çağdaş İzmir salonu",
+          "sceneAlt": "Sabah ışığında ipeksi mat sıcak fildişi boyalı modern İzmir salonu",
           "sceneCaption": "Fawori renk makinesinde hazırlanan, tam silinebilir ve ipeksi mat dokulu iç cephe boyası."
         },
         {
@@ -244,7 +244,7 @@
           "tdsSpec": "12 - 15 m²/L / 0,75 - 12 L",
           "sceneImage": "assets/dk-fawori-sys-marin.jpg",
           "sceneAlt": "Çeşme kıyısında marin yat vernikli tik ahşap teras ve siyah metal korkuluk",
-          "sceneCaption": "Deniz nemi ve Ege güneşine dayanıklı, esnek üretan alkid yüksek parlaklıklı dış mekan yat verniği."
+          "sceneCaption": "Deniz nemi ve kıyı güneşine dayanıklı, esnek üretan alkid yüksek parlaklıklı dış mekan yat verniği."
         }
       ],
       "dealerEyebrow": "YETKİLİ BAYİ",
@@ -278,7 +278,7 @@
         "deptTarget": "faworiInterior",
         "defaultArea": 80,
         "image": "assets/dk-fawori-sys-ic-cephe.jpg",
-        "imageAlt": "Sabah ışığında ipeksi mat sıcak fildişi boyalı çağdaş İzmir salonu",
+        "imageAlt": "Sabah ışığında ipeksi mat sıcak fildişi boyalı modern İzmir salonu",
         "desc": "Alçı ve sıva emiciliğini dengeleyen Pro Astar, renk makinesinde hazırlanan iki kat Kozmik İpek ve damlatmayan Tavan Extra paketi.",
         "steps": [
           {
@@ -301,7 +301,7 @@
           },
           {
             "stepNum": "3",
-            "role": "Ultra Mat Tavan Boyası (2 Kat)",
+            "role": "Tam Mat Tavan Boyası (2 Kat)",
             "productId": "fawori-tavan-extra",
             "note": "Tavan yüzeyi için iki kat toplamında yaklaşık 0,22 - 0,30 kg/m²",
             "rateMin": 0.22,
@@ -625,10 +625,10 @@
       "name": "Fawori Kozmik İpek",
       "deptId": "faworiInterior",
       "badge": "İpeksi Mat Silikonlu",
-      "tag": "Silikon katkılı, kolay silinen ve renk makinesinde hazırlanan ipeksi mat iç cephe boyası",
+      "tag": "Fawori renk makinesinde hazırlanan, tam silinebilir ipeksi mat silikonlu iç cephe boyası",
       "seoTitle": "Fawori Kozmik İpek Silinebilir Boya (15 L) | İzmir",
-      "seoDescription": "Fawori Kozmik İpek silikonlu, tam silinebilir ipeksi mat iç cephe boyası (2,5 L, 7,5 L, 15 L). Balçova ve Urla Fawori renk makinesinde anında hazırlanır.",
-      "summary": "İpeksi mat dokusuyla ışığı yumuşak yansıtan, günlük ev lekelerini nemli bezle iz bırakmadan temizlemeye uygun silikon esaslı iç cephe duvar boyası.",
+      "seoDescription": "Fawori Kozmik İpek silikonlu tam silinebilir iç cephe boyası (2,5 - 15 L). 13-20 m²/L verim, renk makinesinde anında tonlama.",
+      "summary": "İpeksi mat dokusuyla ışığı yumuşak yansıtan silikon esaslı iç cephe duvar boyası, günlük mutfak ve koridor lekelerinin nemli bezle iz bırakmadan silinmesini sağlar. Ultra Soft Mat'a göre daha pürüzsüz bir ipek dokusu arayan ve sık temizlik yapılan yaşam alanlarında tercih edilir.",
       "sizes": [
         "2,5 L",
         "7,5 L",
@@ -648,12 +648,12 @@
         "color": "Beyaz ve Balçova/Urla Fawori renk makinesi kartelası",
         "curing": "Katlar arası 2 - 4 saat, tam kuruma 24 saat",
         "standard": "TS 5808 / Betek Fawori iç cephe silinebilirlik standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Pürüzsüz ipek doku için yeni alçılı yüzeylere önce Fawori Şeffaf Astar veya Pro Astar uygulanmalıdır.",
-        "%10 temiz su ile inceltilip Fawori Kozmik İpek Rulo ile iki kat sürülür.",
-        "Leke silme performansı tam film sertleşmesinin ardından en yüksek seviyeye ulaşır."
+        "Pürüzsüz ipek doku almak için yeni alçılı yüzeylere önce Fawori Şeffaf Astar veya Pro Astar sürün.",
+        "Kovayı %10 temiz suyla inceltip Fawori Kozmik İpek Rulo kullanarak iki kat geçin.",
+        "Tam silinme ve leke direnci film sertleşmesi tamamlandıktan sonra en yüksek düzeyine oturur."
       ],
       "relatedIds": [
         "fawori-ultra-soft-mat",
@@ -669,10 +669,10 @@
       "name": "Fawori Ultra Soft Mat",
       "deptId": "faworiInterior",
       "badge": "Soft Mat Silinebilir",
-      "tag": "Işığı dengeli dağıtan, parlama yapmayan tam silinebilir soft mat iç cephe boyası",
+      "tag": "Geniş gün ışığı alan duvarlarda parlama ve rulo izi göstermeyen silinebilir soft mat iç boya",
       "seoTitle": "Fawori Ultra Soft Mat İç Cephe Boyası | İzmir Pervan",
-      "seoDescription": "Fawori Ultra Soft Mat parlama yapmayan, tam silinebilir su bazlı iç cephe boyası (2,5 L, 7,5 L, 15 L). Balçova ve Urla'da renk makinesiyle stokta.",
-      "summary": "Geniş pencereli gün ışıklı mekanlarda rulo ek izini ve sıva dalgalanmasını gizleyen, kadifemsi soft mat bitişli tam silinebilir su bazlı iç cephe boyası.",
+      "seoDescription": "Fawori Ultra Soft Mat silinebilir iç cephe boyası (2,5 - 15 L). Gün ışığında parlama yapmayan kadifemsi mat doku, renk makinesinden.",
+      "summary": "Kadifemsi soft mat bitişiyle geniş pencerelerden gelen yan ışıkta parlama yapmaz, saten alçı dalgalarını ve rulo ek izlerini gizler. Kozmik İpek'in hafif parlaklığı yerine tamamen yumuşak mat yüzey isteyen salon ve yatak odalarında kullanılır.",
       "sizes": [
         "2,5 L",
         "7,5 L",
@@ -692,12 +692,12 @@
         "color": "Beyaz ve Fawori renk makinesi kartelası",
         "curing": "Katlar arası 2 - 4 saat, tam kuruma 24 saat",
         "standard": "TS 5808 / Betek Fawori iç cephe standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Temiz su ile %10 oranında inceltilerek mikroelyaf Kozmik İpek Rulo ile iki kat uygulanır.",
-        "Emici yeni sıva ve alçıda Fawori Pro Astar ile zemin tonu dengelenmelidir.",
-        "Katlar arasında en az 2 - 4 saat kuruma beklenir."
+        "Boyayı %10 temiz suyla açarak sık dokulu Kozmik İpek Rulo ile iki kat uygulayın.",
+        "Emici yeni sıva ve alçı duvarlarda zemin tonunu eşitlemek için önce Fawori Pro Astar çekin.",
+        "İki kat arasında 2 - 4 saat kuruma süresi bırakın."
       ],
       "relatedIds": [
         "fawori-kozmik-ipek",
@@ -713,10 +713,10 @@
       "name": "Fawori Silikonlu Mat",
       "deptId": "faworiInterior",
       "badge": "Silikonlu Mat",
-      "tag": "Nefes alan ve silinme direnci sunan dekoratif mat iç cephe duvar boyası",
+      "tag": "Silikon katkısıyla nefes alan ve kolay silinen 3,5 - 20 kg klasik mat iç cephe duvar boyası",
       "seoTitle": "Fawori Silikonlu Mat İç Cephe Boyası (20 kg) | İzmir",
-      "seoDescription": "Fawori Silikonlu Mat nefes alan, silinebilir mat iç cephe duvar boyası (3,5 kg, 10 kg, 20 kg). Balçova ve Urla mağazalarında stoktan teslim.",
-      "summary": "Silikon katkısıyla duvarın nefes almasını korurken kolay temizlenen mat doku sunan, konut ve tadilat projelerine uygun su bazlı iç cephe boyası.",
+      "seoDescription": "Fawori Silikonlu Mat iç cephe duvar boyası (3,5 kg, 10 kg, 20 kg). TS 5808 nefes alan, silinebilir mat duvar kaplaması.",
+      "summary": "Silikon katkılı mat yapısı duvarın buhar geçirgenliğini korurken günlük temas izlerinin nemli bezle temizlenmesine izin verir. Klasik mat plastik boyadan daha dayanıklı silinme arayan apartman ve yazlık yenilemelerinde dengeli bir çözümdür.",
       "sizes": [
         "3,5 kg",
         "10 kg",
@@ -736,12 +736,12 @@
         "color": "Beyaz ve Fawori renk makinesi kartelası",
         "curing": "Katlar arası 2 - 4 saat, tam kuruma 24 saat",
         "standard": "TS 5808 / Betek Fawori kalite standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%10 - %15 temiz su ile inceltilerek iki kat rulo ile uygulanır.",
-        "Eski sentetik boyalı duvarlarda önce Fawori Dönüşüm Astarı kullanılmalıdır.",
-        "Yeni alçılı yüzeylerde Fawori Şeffaf Astar veya Konsantre Astar ile tozuma bağlanır."
+        "Uygulama öncesi kovayı %10 - %15 temiz suyla açıp rulo ile iki kat sürün.",
+        "Altında eski sentetik yağlı boya varsa doğrudan sürmeyin; önce Fawori Dönüşüm Astarı atın.",
+        "Yeni alçılı duvarlardaki serbest tozu Fawori Şeffaf Astar veya Konsantre Astar ile bağlayın."
       ],
       "relatedIds": [
         "fawori-plastik",
@@ -757,10 +757,10 @@
       "name": "Fawori Plastik",
       "deptId": "faworiInterior",
       "badge": "Ekonomik Mat Plastik",
-      "tag": "Yüksek örtücülüklü, nefes alabilen emülsiyon esaslı mat iç cephe plastik boyası",
+      "tag": "Yüksek su buharı geçirgenliği ve kolay yayılım sunan TS 5808 mat emülsiyon plastik boya",
       "seoTitle": "Fawori Plastik İç Cephe Boyası (20 kg) | İzmir Pervan",
-      "seoDescription": "Fawori Plastik mat, yüksek örtücülüklü ve nefes alan iç cephe duvar boyası (3,5 kg, 10 kg, 20 kg). Balçova ve Urla depolarımızda stokta.",
-      "summary": "Yüksek buhar geçirgenliğiyle duvarların nefes almasını destekleyen, kolay sürülen ve yüksek kapatıcılık sağlayan klasik emülsiyon iç cephe plastik boyası.",
+      "seoDescription": "Fawori Plastik mat iç cephe duvar boyası (3,5 kg, 10 kg, 20 kg). Yüksek örtücülüklü, nefes alan klasik TS 5808 plastik boya.",
+      "summary": "Akrilik kopolimer emülsiyon bağlayıcısıyla duvarın nefes almasını kesmeden mat mineral doku ve yüksek örtücülük verir. Sık silinme ihtiyacı düşük yatak odası, çalışma odası ve eski plastik boyalı yüzeylerin ekonomik yenilemesinde seçilir.",
       "sizes": [
         "3,5 kg",
         "10 kg",
@@ -780,12 +780,12 @@
         "color": "Beyaz ve açık iç cephe tonları",
         "curing": "Katlar arası 2 - 4 saat, tam kuruma 24 saat",
         "standard": "TS 5808 / Betek Fawori kalite standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "İlk katta %15, ikinci katta %10 temiz su ile inceltilerek Fawori Ekstra Plastik Rulo ile uygulanır.",
-        "Tozuyan yüzeylerde uygulama öncesi Fawori Konsantre Astar veya Şeffaf Astar kullanılmalıdır.",
-        "Katlar arası en az 2 - 4 saat beklenmelidir."
+        "İlk katı %15, ikinci katı %10 temiz suyla inceltip Fawori Ekstra Plastik Rulo ile uygulayın.",
+        "Tozuyan mineral sıvalarda boya öncesi Fawori Konsantre Astar veya Şeffaf Astar çekin.",
+        "İkinci kata geçmeden önce duvarda en az 2 - 4 saat kuruma bekleyin."
       ],
       "relatedIds": [
         "fawori-silikonlu-mat",
@@ -800,11 +800,11 @@
       "id": "fawori-tavan-extra",
       "name": "Fawori Tavan Extra",
       "deptId": "faworiInterior",
-      "badge": "Ultra Mat Tavan",
-      "tag": "Rulo izi bırakmayan, yüksek beyazlıklı ve damlatmayan mat tavan boyası",
+      "badge": "Tam Mat Tavan",
+      "tag": "Yüksek beyazlıklı, kıvamlı yapısıyla damlatmayı azaltan ve rulo izi gizleyen tam mat tavan boyası",
       "seoTitle": "Fawori Tavan Extra Boyası (17,5 kg) | İzmir Pervan",
-      "seoDescription": "Fawori Tavan Extra yüksek beyazlıklı, damlatmayan ve nefes alan mat tavan boyası (3,5 kg, 10 kg, 17,5 kg). Balçova ve Urla depolarında stokta.",
-      "summary": "Işık yansımalarını örten tam mat beyaz dokusu ve kıvamlı yapısıyla tavan uygulamalarında sıçramayı azaltan yüksek kapatıcılıklı iç mekan tavan boyası.",
+      "seoDescription": "Fawori Tavan Extra tavan boyası (3,5 kg, 10 kg, 17,5 kg). Damlatmayan kıvamlı yapı, ekstra mat beyazlık; banyo ve salon tavanlarına.",
+      "summary": "Ekstra mat beyaz dokusu tavanlardaki yan ışık yansımasını ve rulo ek izlerini örter, kıvamlı gövdesi baş üstü uygulamada sıçramayı azaltır. Buhar geçirgen yapısı sayesinde banyo ve mutfak tavanlarında da kabarma yapmadan kullanılır.",
       "sizes": [
         "3,5 kg",
         "10 kg",
@@ -824,12 +824,12 @@
         "color": "Ekstra Mat Beyaz",
         "curing": "Katlar arası 2 - 3 saat, tam kuruma 24 saat",
         "standard": "TS 5808 / Betek Fawori tavan boyası standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%15 - %20 temiz su ile inceltilerek iki kat rulo ile uygulanır.",
-        "Eski kireç badana varsa kazınmalı, emici yeni alçıpan tavanlarda Şeffaf Astar kullanılmalıdır.",
-        "Teleskopik sap ve rulo eleği ile damlatmasız uygulanır."
+        "Kovayı %15 - %20 temiz suyla açarak tavan rulosuyla iki kat geçin.",
+        "Eski kireç badana varsa spatula ile kazıyın, yeni alçıpan tavanlarda önce Şeffaf Astar sürün.",
+        "Teleskopik sap ve rulo eleği kullanarak damlatmasız, kesintisiz tarama yapın."
       ],
       "relatedIds": [
         "tempo-ozel-tavan",
@@ -845,10 +845,10 @@
       "name": "Fawori Panel Kapı Boyası",
       "deptId": "faworiInterior",
       "badge": "Su Bazlı Kapı Boyası",
-      "tag": "Amerikan panel kapılar ve ahşap doğramalar için sararmayan su bazlı yarı mat boya",
+      "tag": "Amerikan panel kapı, pervaz ve dolap kapakları için kokusuz, sararmayan su bazlı yarı mat boya",
       "seoTitle": "Fawori Panel Kapı Boyası (0,75 / 2,5 L) | İzmir Pervan",
-      "seoDescription": "Fawori Panel Kapı Boyası Amerikan panel kapı ve iç ahşap doğramalar için sararmayan, kokusuz su bazlı yarı mat boya (0,75 L, 2,5 L). Balçova ve Urla'da.",
-      "summary": "Amerikan panel kapı, pervaz ve iç mekan ahşap doğramalarda zamanla sararma yapmadan el izi ve darbelere direnen su bazlı yarı mat akrilik kapı boyası.",
+      "seoDescription": "Fawori Panel Kapı Boyası (0,75 L, 2,5 L). Amerikan panel kapılar ve iç ahşap doğramalar için kokusuz, sararmayan su bazlı yarı mat.",
+      "summary": "Su bazlı akrilik formülü solvent kokusu bırakmaz ve beyaz iç oda kapılarında zamanla sararma yapmadan el izine direnir. Renk makinesinde karteladan hazırlanan tonlarıyla pervaz, süpürgelik ve dolap kapaklarını tek sistemde yeniler.",
       "sizes": [
         "0,75 L",
         "2,5 L"
@@ -867,12 +867,12 @@
         "color": "Beyaz ve Fawori renk makinesi kartelası",
         "curing": "Katlar arası 4 - 6 saat, tam sertleşme 24 saat",
         "standard": "Betek Fawori su bazlı kapı boyası standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Eski parlak yağlı boyalı kapılar ince zımparalanıp Fawori Dönüşüm Astarı çekildikten sonra uygulanmalıdır.",
-        "İnce katlar halinde Fawori Mini Rulo veya kaliteli kestirme fırçayla iki kat sürülür.",
-        "İlk 24 saat kapı kasasına sıkı kapatılmaması önerilir."
+        "Eski parlak yağlı boyalı kapıları ince zımparayla matlaştırıp Fawori Dönüşüm Astarı attıktan sonra sürün.",
+        "Pürüzsüz yüzey elde etmek için Fawori Mini Rulo veya kaliteli kestirme fırçayla iki ince kat geçin.",
+        "Boya filmi tam sertleşmeden yapışmaması için ilk 24 saat kapıyı kasasına tam kapatmayın."
       ],
       "relatedIds": [
         "fawori-donusum-astari",
@@ -888,10 +888,10 @@
       "name": "Tempo Özel İpek Silikonlu",
       "deptId": "faworiInterior",
       "badge": "Tempo İpek Mat",
-      "tag": "Silikon katkılı, silinebilir ipek mat dokulu ekonomik su bazlı iç cephe boyası",
+      "tag": "Bütçe kontrollü konut ve ofis yenilemeleri için Betek Tempo silikonlu ipek mat iç cephe boyası",
       "seoTitle": "Tempo Özel İpek Silikonlu İç Cephe Boyası 20 kg | İzmir",
-      "seoDescription": "Betek Tempo Özel İpek Silikonlu iç cephe boyası (3,5 kg, 10 kg, 20 kg). Silinebilir ekonomik ipek mat doku. Balçova ve Urla mağazalarında stokta.",
-      "summary": "Betek üretimi Tempo serisinin ipek mat bitişli, silikon katkısıyla silinebilir ve bütçe kontrollü projelere yönelik su bazlı iç cephe duvar boyası.",
+      "seoDescription": "Betek Tempo Özel İpek Silikonlu iç cephe boyası (3,5 kg, 10 kg, 20 kg). Silinebilir ipek mat doku, kiralık daire ve projelere.",
+      "summary": "Betek üretimi Tempo serisinde silikon katkılı silinebilir ipek mat bitişi bütçe odaklı projelere taşır. Fawori Kozmik İpek'e göre daha ekonomik kovayla kiralık daire, ofis ve apartman koridorlarında temiz duvar verir.",
       "sizes": [
         "3,5 kg",
         "10 kg",
@@ -911,12 +911,12 @@
         "color": "Beyaz ve Tempo/Fawori iç cephe renk seçenekleri",
         "curing": "Katlar arası 2 - 4 saat, tam kuruma 24 saat",
         "standard": "TS 5808 / Betek Tempo kalite standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%10 temiz su ile inceltilerek iki kat rulo ile uygulanır.",
-        "Yeni sıva ve alçıda uygulama öncesi Tempo Universal Astar veya Binder kullanılması önerilir.",
-        "Paletli şantiye taleplerinde Urla depomuzdan aynı gün araç çıkar."
+        "Rulo uygulamasına geçerken kovayı %10 temiz suyla açıp iki kat halinde sürün.",
+        "Yeni sıva ve saten alçıda emiciliği dengelemek için önce Tempo Universal Astar veya Binder atın.",
+        "Toplu paletli şantiye siparişlerinde Urla ana depomuzdan aynı gün araç çıkarıyoruz."
       ],
       "relatedIds": [
         "tempo-silikonlu-mat",
@@ -932,10 +932,10 @@
       "name": "Tempo Silikonlu Mat",
       "deptId": "faworiInterior",
       "badge": "Tempo Silikonlu",
-      "tag": "Fırça izi bırakmayan, nem dirençli ekonomik mat silikonlu iç cephe boyası",
+      "tag": "Rulo izi bırakmayan, nem dirençli 3,5 - 20 kg ekonomik Betek Tempo mat silikonlu duvar boyası",
       "seoTitle": "Tempo Silikonlu Mat İç Cephe Boyası (20 kg) | İzmir",
-      "seoDescription": "Betek Tempo Silikonlu Mat iç cephe duvar boyası (3,5 kg, 10 kg, 20 kg). Proje ve tadilatlar için ekonomik silikonlu mat boya. Balçova ve Urla'da.",
-      "summary": "Silikon katkılı mat yapısıyla rulo izi bırakmadan temiz görünüm veren, toplu daire ve tadilat şantiyelerinde tercih edilen Betek Tempo iç cephe boyası.",
+      "seoDescription": "Betek Tempo Silikonlu Mat iç cephe boyası (3,5 kg, 10 kg, 20 kg). TS 5808 silikon katkılı ekonomik mat duvar boyası.",
+      "summary": "Silikon katkılı mat filmi yan ışıkta parlamayı keser, sıva pürüzlerini gizler ve nemli odalarda kabarma yapmaz. Geniş metrajlı toplu konut teslimlerinde ve hızlı daire yenilemelerinde işçilik dostu yayılım sunar.",
       "sizes": [
         "3,5 kg",
         "10 kg",
@@ -955,12 +955,12 @@
         "color": "Beyaz ve açık iç cephe tonları",
         "curing": "Katlar arası 2 - 4 saat, tam kuruma 24 saat",
         "standard": "TS 5808 / Betek Tempo kalite standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%10 - %15 temiz su ile inceltilerek iki kat rulo veya fırça ile uygulanır.",
-        "Yüksek emicilikli duvarlarda Tempo Universal Astar boya tüketimini dengeler.",
-        "Katlar arası en az 2 - 4 saat kuruma beklenir."
+        "İki kat rulo veya fırça uygulaması için %10 - %15 temiz su ekleyip homojen karıştırın.",
+        "Aşırı emici yeni duvarlarda boya tüketimini kontrol altında tutmak için Tempo Universal Astar çekin.",
+        "Katlar arasında en az 2 - 4 saat kuruma süresi tanıyın."
       ],
       "relatedIds": [
         "tempo-ozel-ipek-silikonlu",
@@ -976,10 +976,10 @@
       "name": "Tempo Özel Plastik",
       "deptId": "faworiInterior",
       "badge": "Tempo Plastik",
-      "tag": "Mat bitişli, kolay uygulanan ekonomik su bazlı iç cephe plastik duvar boyası",
+      "tag": "Düşük kokulu, nefes alan ve kolay yayılan ekonomik Betek Tempo mat plastik iç duvar boyası",
       "seoTitle": "Tempo Özel Plastik İç Cephe Boyası (20 kg) | İzmir",
-      "seoDescription": "Betek Tempo Özel Plastik mat iç cephe duvar boyası (3,5 kg, 10 kg, 20 kg). Bütçe dostu mat plastik boya. Balçova ve Urla depolarında stokta.",
-      "summary": "Düşük koku, kolay yayılma ve nefes alan mat mineral doku sunan, kiralık konut ve büyük metrajlı ekonomik şantiye işlerine yönelik Betek Tempo plastik boyası.",
+      "seoDescription": "Betek Tempo Özel Plastik iç cephe duvar boyası (3,5 kg, 10 kg, 20 kg). Ekonomik şantiye ve depo yenilemeleri için nefes alan mat boya.",
+      "summary": "Düşük kokulu akrilik kopolimer emülsiyonu duvarın nefes almasını koruyarak ekonomik mat kaplama sağlar. Kiralık daire, depo ve büyük metrajlı şantiye beyazlatmalarında kova maliyetini aşağı çeker.",
       "sizes": [
         "3,5 kg",
         "10 kg",
@@ -999,12 +999,12 @@
         "color": "Beyaz ve temel açık renkler",
         "curing": "Katlar arası 2 - 4 saat, tam kuruma 24 saat",
         "standard": "TS 5808 / Betek Tempo kalite standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%15 temiz su ile inceltilerek iki kat uygulanır.",
-        "Tozuyan yüzeylerde Tempo Binder Konsantre Astar ile zemin sağlamlaştırılır.",
-        "Eski kireç badana yüzeyler boya öncesi tamamen kazınmalıdır."
+        "Kovayı %15 temiz suyla açarak iki kat halinde rulo ile sürün.",
+        "Tozuyan sıva ve kaba alçı yüzeyleri boya öncesi Tempo Binder Konsantre Astar ile güçlendirin.",
+        "Eski kireç badana kalıntılarını kazımadan doğrudan üstüne boya çekmeyin."
       ],
       "relatedIds": [
         "fawori-plastik",
@@ -1020,10 +1020,10 @@
       "name": "Tempo Özel Tavan",
       "deptId": "faworiInterior",
       "badge": "Tempo Mat Tavan",
-      "tag": "Ekstra örtücü, mat beyaz ve nefes alabilen ekonomik iç mekan tavan boyası",
+      "tag": "Geniş metrajlı daire ve şantiye tavanları için ekstra örtücü mat beyaz Betek Tempo tavan boyası",
       "seoTitle": "Tempo Özel Tavan Boyası (17,5 kg) | İzmir Pervan Yapı",
-      "seoDescription": "Betek Tempo Özel Tavan boyası ekstra örtücü mat beyaz ekonomik tavan boyası (3,5 kg, 10 kg, 17,5 kg). Balçova ve Urla depolarında stokta.",
-      "summary": "Geniş metrajlı daire ve şantiye tavanlarında parlama yapmayan mat beyazlık, kolay rulo sürümü ve nefes alabilirlik sunan Betek Tempo tavan boyası.",
+      "seoDescription": "Betek Tempo Özel Tavan boyası (3,5 kg, 10 kg, 17,5 kg). Mat beyaz, nefes alan ekonomik iç mekan ve alçıpan asma tavan boyası.",
+      "summary": "Parlama yapmayan mat beyaz dokusuyla alçıpan asma tavanlarda ve sıvalı tavanlarda rahat rulo sürümü verir. Tempo iç cephe duvar boyalarıyla birlikte komple daire ve şantiye yenilemelerinde ekonomik tavan paketi oluşturur.",
       "sizes": [
         "3,5 kg",
         "10 kg",
@@ -1043,12 +1043,12 @@
         "color": "Mat Beyaz",
         "curing": "Katlar arası 2 - 3 saat, tam kuruma 24 saat",
         "standard": "TS 5808 / Betek Tempo kalite standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%15 - %20 temiz su ile inceltilerek iki kat rulo ile uygulanır.",
-        "Emici ham alçıpan tavanlarda önce Tempo Binder veya Fawori Şeffaf Astar önerilir.",
-        "Katlar arası en az 2 - 3 saat kuruma beklenir."
+        "Tavan rulosuyla iki kat geçerken %15 - %20 temiz suyla inceltin.",
+        "Emici yeni alçıpan tavanlarda boya öncesi Tempo Binder veya Fawori Şeffaf Astar kullanın.",
+        "İkinci katı sürmeden önce 2 - 3 saat kuruma bekleyin."
       ],
       "relatedIds": [
         "fawori-tavan-extra",
@@ -1064,10 +1064,10 @@
       "name": "Fawori Fenomen Saf Akrilik Dış Cephe Boyası",
       "deptId": "faworiExterior",
       "badge": "%100 Saf Akrilik",
-      "tag": "Sahil iklimi, UV güneşi ve ağır hava şartlarına dirençli %100 saf akrilik dış cephe boyası",
+      "tag": "Yoğun güneş, deniz tuzu nemi ve sert iklim değişimlerine dirençli %100 saf akrilik dış boya",
       "seoTitle": "Fawori Fenomen Saf Akrilik Dış Cephe Boyası 15 L | İzmir",
-      "seoDescription": "Fawori Fenomen %100 Saf Akrilik dış cephe boyası (15 L). Urla ve Çeşme sahil ikliminde UV ve deniz tuzu direnci. Balçova ve Urla'da renk makinesiyle.",
-      "summary": "Ege sahil şeridindeki yoğun UV radyasyonuna, deniz tuzu nemine ve sert hava değişimlerine karşı rengini ve elastikiyetini koruyan %100 saf akrilik dış cephe boyası.",
+      "seoDescription": "Fawori Fenomen %100 Saf Akrilik dış cephe boyası (15 L). TS 7847 elastomerik cephe boyası; kıyı güneşi ve tuzlu neme karşı dayanıklı.",
+      "summary": "%100 saf akrilik elastomerik bağlayıcısı, yoğun güneş ışığı ve tuzlu kıyı nemi gören güney-batı cephelerde renk solmasını ve tebeşirlenmeyi sınırlar. Silikonlu dış boyalara kıyasla daha esnek yapısıyla Optimix mantolama ve villa cephelerinde uzun bakım aralığı verir.",
       "sizes": [
         "15 L"
       ],
@@ -1085,12 +1085,12 @@
         "color": "Beyaz ve Balçova/Urla Fawori renk makinesi dış cephe kartelası",
         "curing": "Katlar arası 4 - 6 saat, tam kuruma 24 saat",
         "standard": "TS 7847 / Betek Fawori saf akrilik dış cephe standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Uygulama öncesi cephe mutlaka Fawori Premium Dış Cephe Astarı ile astarlanmalıdır.",
-        "%10 temiz su ile inceltilerek Fawori Dış Cephe Rulosu ile iki kat uygulanır.",
-        "Kızgın güneş altında ve şiddetli rüzgarda uygulama yapılmamalı, gölge saatler seçilmelidir."
+        "Son kata geçmeden önce cepheyi mutlaka Fawori Premium Dış Cephe Astarı ile hazırlayın.",
+        "Uzun tüylü Fawori Dış Cephe Rulosu için %10 temiz su ekleyip iki kat sürün.",
+        "Kızgın öğle güneşinde ve sert rüzgar altında boyama yapmayın; gölge cepheyi takip edin."
       ],
       "relatedIds": [
         "fawori-premium-dis-cephe-astari",
@@ -1106,10 +1106,10 @@
       "name": "Fawori Premium Silikonlu Dış Cephe Boyası",
       "deptId": "faworiExterior",
       "badge": "Silikonlu Dış Cephe",
-      "tag": "Yüksek su iticilik ve buhar geçirgenliği sunan mat silikonlu dış cephe boyası",
+      "tag": "Yağmur suyunu iterken duvarın nefes almasını sağlayan renk makinesi uyumlu mat dış cephe boyası",
       "seoTitle": "Fawori Premium Silikonlu Dış Cephe Boyası | İzmir Pervan",
-      "seoDescription": "Fawori Premium Silikonlu Dış Cephe Boyası (2,5 L, 7,5 L, 15 L). Yağmur suyunu iten nefes alan mat dış cephe boyası. Balçova ve Urla'da renk makinesiyle.",
-      "summary": "Silikon katkısıyla yağmur suyunun cepheye işlemesini sınırlarken içerideki nemin dışarı atılmasına izin veren, solmaya dirençli mat dış cephe boyası.",
+      "seoDescription": "Fawori Premium Silikonlu Dış Cephe Boyası (2,5 L, 7,5 L, 15 L). Su itici ve buhar geçirgen TS 7847 cephe boyası, renk makinesinden.",
+      "summary": "Silikon katkısıyla yağmur suyunun dış duvara işlemesini keser, içerideki su buharının dışarı çıkmasına izin verir. Renk makinesinde hazırlanan geniş cephe tonlarıyla apartman, bahçe duvarı ve Optimix mineral sıva üstünde temiz görünüm sunar.",
       "sizes": [
         "2,5 L",
         "7,5 L",
@@ -1129,12 +1129,12 @@
         "color": "Beyaz ve Fawori renk makinesi dış cephe kartelası",
         "curing": "Katlar arası 4 - 6 saat, tam kuruma 24 saat",
         "standard": "TS 7847 / Betek Fawori dış cephe standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yeni sıva en az 28 gün prizini aldıktan sonra Fawori Premium Dış Cephe Astarı çekilip boyaya geçilir.",
-        "%10 temiz su ile inceltilerek iki kat dış cephe rulosuyla sürülür.",
-        "Yağmur beklentisi olan günlerde uygulama ertelenmelidir."
+        "Yeni çimento sıva en az 28 gün prizini aldıktan sonra Fawori Premium Dış Cephe Astarı çekip boyayın.",
+        "Dış cephe rulosuyla iki kat geçerken kovayı %10 temiz suyla inceltin.",
+        "Yağış ihtimali bulunan günlerde dış cephe uygulamasını erteleyin."
       ],
       "relatedIds": [
         "fawori-premium-dis-cephe-astari",
@@ -1150,10 +1150,10 @@
       "name": "Fawori Silikonlu Grenli Kaplama",
       "deptId": "faworiExterior",
       "badge": "Grenli Dış Kaplama",
-      "tag": "Mercan rulo ile desen verilen, cephe sıva kusurlarını örten silikonlu grenli kaplama",
+      "tag": "Mineral granülleri ve silikon katkısıyla kaba sıva hatalarını gizleyen 25 kg grenli dış kaplama",
       "seoTitle": "Fawori Silikonlu Grenli Dış Cephe Kaplama 25 kg | İzmir",
-      "seoDescription": "Fawori Silikonlu Grenli Kaplama (25 kg). Mercan rulo ile dokulu desen veren, sıva hatalarını örten elastik dış cephe kaplaması. Balçova ve Urla'da.",
-      "summary": "İçerdiği mineral granüller ve silikon katkısıyla kaba sıva bozukluklarını ve kılcal yüzey kusurlarını örten, rulo ile istenen dokuyu veren dış cephe kaplaması.",
+      "seoDescription": "Fawori Silikonlu Grenli Kaplama (25 kg). Mercan rulo ile desen verilen, kaba sıva ve yama kusurlarını örten su itici dış cephe kaplaması.",
+      "summary": "Granüllü dolgu yapısı kaba sıva dalgalarını, eski tamir yamalarını ve kılcal yüzey bozukluklarını tek uygulamada örter. Mercan ruloyla çekilen silikonlu doku yağmur suyunu iterek bahçe duvarı ve apartman cephelerini korur.",
       "sizes": [
         "25 kg"
       ],
@@ -1171,12 +1171,12 @@
         "color": "Beyaz ve Fawori renk makinesi dış cephe tonları",
         "curing": "Yüzey kuruma 6 - 12 saat, tam kuruma 24 - 48 saat",
         "standard": "TS 7847 / Betek Fawori dış cephe kaplama standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Uygulama öncesi Fawori Premium Dış Cephe Astarı ile zemin tonu eşitlenmelidir.",
-        "İnceltilmeden veya en fazla %5 su ile Fawori Mercan Rulo kullanarak tek yönde desen taraması yapılır.",
-        "Ek izi kalmaması için aynı cephe yüzü ara vermeden tamamlanmalıdır."
+        "Desen altından ton farkı görünmemesi için önce Fawori Premium Dış Cephe Astarı ile zemini eşitleyin.",
+        "İnceltmeden ya da en fazla %5 su ekleyerek Fawori Mercan Rulo ile tek yönde desen tarayın.",
+        "Cephe ortasında ek izi bırakmamak için aynı yüzü durmadan köşeden köşeye bitirin."
       ],
       "relatedIds": [
         "mercan-rulo",
@@ -1192,10 +1192,10 @@
       "name": "Tempo Akrilik Dış Cephe Boyası",
       "deptId": "faworiExterior",
       "badge": "Tempo Dış Cephe",
-      "tag": "UV ışınlarına ve iklim şartlarına dayanıklı ekonomik mat akrilik dış cephe boyası",
+      "tag": "Bahçe duvarı ve ekonomik apartman cepheleri için UV dirençli 20 kg mat akrilik dış boya",
       "seoTitle": "Tempo Akrilik Dış Cephe Boyası (20 kg) | İzmir Pervan",
-      "seoDescription": "Betek Tempo Akrilik Dış Cephe Boyası (20 kg). Bahçe duvarı, apartman ve ekonomik cephe projeleri için mat akrilik dış boya. Balçova ve Urla stokta.",
-      "summary": "Akrilik kopolimer bağlayıcısıyla dış hava şartlarına ve güneş ışığına direnen, bahçe duvarı ve ekonomik dış cephe yenilemelerine uygun Betek Tempo dış boyası.",
+      "seoDescription": "Betek Tempo Akrilik Dış Cephe Boyası (20 kg). TS 7847 mat akrilik formül; site çevre duvarları, depolar ve ekonomik dış cephelere.",
+      "summary": "Akrilik kopolimer bağlayıcısıyla güneş ışığına ve dış hava koşullarına direnen mat cephe boyasıdır. Bütçe öncelikli site ihata duvarları, depo binaları ve apartman dış cephelerinde ekonomik yenileme olanağı verir.",
       "sizes": [
         "20 kg"
       ],
@@ -1213,12 +1213,12 @@
         "color": "Beyaz ve temel dış cephe tonları",
         "curing": "Katlar arası 4 - 6 saat, tam kuruma 24 saat",
         "standard": "TS 7847 / Betek Tempo kalite standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Uygulama öncesi Tempo Silikonlu Dış Cephe Astarı ile tozuma ve emicilik dengelenmelidir.",
-        "%10 temiz su ile inceltilerek iki kat dış cephe rulosuyla uygulanır.",
-        "Katlar arası en az 4 - 6 saat beklenmelidir."
+        "Tozuma ve emicilik farkını kesmek için boya öncesi Tempo Silikonlu Dış Cephe Astarı sürün.",
+        "İki kat dış cephe uygulaması için kovayı %10 temiz suyla açın.",
+        "Katlar arasında en az 4 - 6 saat kuruma bekleyin."
       ],
       "relatedIds": [
         "tempo-silikonlu-dis-cephe-astari",
@@ -1234,10 +1234,10 @@
       "name": "Tempo Özel Tekstürlü Dış Cephe Kaplaması",
       "deptId": "faworiExterior",
       "badge": "Elyaf Katkılı Tekstür",
-      "tag": "Elyaf katkılı ve silikonlu formülüyle kılcal çatlakları kapatan dokulu dış kaplama",
+      "tag": "Mikro elyaf ve silikon katkısıyla kılcal sıva çatlaklarını örten 20 kg dokulu dış cephe kaplaması",
       "seoTitle": "Tempo Özel Tekstürlü Dış Cephe Kaplaması 20 kg | İzmir",
-      "seoDescription": "Betek Tempo Özel Tekstürlü elyaf katkılı silikonlu dış cephe kaplaması (20 kg). Kılcal çatlak ve sıva kusurlarını gizler. Balçova ve Urla'da stokta.",
-      "summary": "Bünyesindeki mikro elyaf ve silikon katkısıyla dış cephedeki kılcal sıva çatlaklarını ve yüzey bozukluklarını dokulu filmle kapatan Betek Tempo dış kaplaması.",
+      "seoDescription": "Betek Tempo Özel Tekstürlü Dış Cephe Kaplaması (20 kg). Elyaf ve silikon katkılı, mercan ruloyla çatlak ve sıva kusuru gizleyen kaplama.",
+      "summary": "Bünyesindeki mikro elyaf ve silikon katkısı kılcal sıva çatlaklarını ve yüzey bozukluklarını dokulu film altında gizler. Düz boyadan önce kapsamlı sıva tamiri yapmadan ekonomik tekstürlü cephe yenilemesi yapmak isteyen projelerde seçilir.",
       "sizes": [
         "20 kg"
       ],
@@ -1255,12 +1255,12 @@
         "color": "Beyaz ve açık dış cephe tonları",
         "curing": "Yüzey kuruma 6 - 12 saat, tam kuruma 24 - 48 saat",
         "standard": "TS 7847 / Betek Tempo dış cephe standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Uygulama öncesi Tempo Silikonlu Dış Cephe Astarı çekilmesi önerilir.",
-        "İnceltilmeden veya en fazla %5 su ile Fawori Mercan Rulo kullanarak uygulanır.",
-        "Kova içindeki elyafların eşit dağılması için uygulama öncesi düşük devirde karıştırılır."
+        "Uygulama öncesinde cepheyi Tempo Silikonlu Dış Cephe Astarı ile hazırlayın.",
+        "Kova içindeki elyafların eşit dağılması için düşük devirli karıştırıcıyla iyice harmanlayın.",
+        "İnceltmeden veya en fazla %5 su ekleyerek Fawori Mercan Rulo ile desen verin."
       ],
       "relatedIds": [
         "tempo-silikonlu-dis-cephe-astari",
@@ -1276,10 +1276,10 @@
       "name": "Fawori Premium Dış Cephe Astarı",
       "deptId": "faworiExterior",
       "badge": "Dış Cephe Astarı",
-      "tag": "Silikonlu ve saf akrilik dış boyalar öncesi tutunmayı artıran pigmentli dış cephe astarı",
+      "tag": "Fenomen ve Premium Silikonlu dış boyalar öncesinde tutunmayı artıran pigmentli dış cephe astarı",
       "seoTitle": "Fawori Premium Dış Cephe Astarı (20 kg) | İzmir Pervan",
-      "seoDescription": "Fawori Premium Dış Cephe Astarı silikonlu ve akrilik dış boyalar öncesi aderans sağlayan pigmentli astar (3,5 kg, 10 kg, 20 kg). Balçova ve Urla'da.",
-      "summary": "Dış cephe sıva ve eski boyalı yüzeylerde emiciliği dengeleyerek Fenomen ve Premium Silikonlu son kat boyaların tutunmasını artıran pigmentli dış cephe astarı.",
+      "seoDescription": "Fawori Premium Dış Cephe Astarı (3,5 kg, 10 kg, 20 kg). Yeni sıva ve renk değişimli dış cepheler için pigmentli akrilik tutunma astarı.",
+      "summary": "Yeni mineral sıva ve eski boyalı dış cephelerde yüzey emiciliğini eşitleyerek Fenomen ve Premium Silikonlu son katların aderansını artırır. Beyaz pigmentli örtücülüğü renk değişen cephelerde ve grenli kaplama altında alt tonu perdeler.",
       "sizes": [
         "3,5 kg",
         "10 kg",
@@ -1299,12 +1299,12 @@
         "color": "Beyaz",
         "curing": "Son kat boya öncesi 4 - 6 saat kuruma",
         "standard": "Betek Fawori dış cephe astar standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%10 temiz su ile inceltilerek tek kat dış cephe rulosuyla uygulanır.",
-        "Taze çimento sıvalarda uygulama için en az 28 gün kür süresi beklenmelidir.",
-        "4 - 6 saat kuruma ardından son kat dış cephe boyasına geçilir."
+        "Dış cephe rulosuyla tek kat çekmeden önce %10 temiz suyla inceltip karıştırın.",
+        "Yeni çimento sıvalarda alkali hasarını önlemek için en az 28 gün kür süresi bekleyin.",
+        "4 - 6 saat kuruma tamamlandıktan sonra son kat dış cephe boyasına geçin."
       ],
       "relatedIds": [
         "fenomen-saf-akrilik-dis-cephe-boyasi",
@@ -1320,10 +1320,10 @@
       "name": "Tempo Silikonlu Dış Cephe Astarı",
       "deptId": "faworiExterior",
       "badge": "Silikonlu Dış Astar",
-      "tag": "Dış cephe boyası ile sıva arasında su itici bağlayıcı köprü kuran silikonlu astar",
+      "tag": "Mineral sıva ve eski dış boyalar üzerinde su itici bağlayıcı köprü kuran 20 kg silikonlu dış astar",
       "seoTitle": "Tempo Silikonlu Dış Cephe Astarı (20 kg) | İzmir Pervan",
-      "seoDescription": "Betek Tempo Silikonlu Dış Cephe Astarı (20 kg). Nefes alan, emiciliği dengeleyen silikonlu dış cephe astarı. Balçova ve Urla depolarında stokta.",
-      "summary": "Emici mineral sıva ve eski boyalı dış duvarlarda su itici silikon katkısıyla zemin sağlamlığı sağlayan, son kat boya sarfiyatını düşüren Betek Tempo dış astarı.",
+      "seoDescription": "Betek Tempo Silikonlu Dış Cephe Astarı (20 kg). Nefes alan, emiciliği dengeleyen beyaz silikonlu dış astar; 140-155 m² kaplama.",
+      "summary": "Emici mineral sıva ve tozuyan eski dış duvarlarda silikon katkılı bağlayıcı tabaka kurarak son kat boya tüketimini düşürür. Tempo Akrilik Dış Cephe ve Özel Tekstürlü kaplama altında nefes alan sağlam bir temel oluşturur.",
       "sizes": [
         "20 kg"
       ],
@@ -1341,12 +1341,12 @@
         "color": "Beyaz",
         "curing": "Son kat boya öncesi 4 - 6 saat kuruma",
         "standard": "Betek Tempo dış cephe astar standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%10 temiz su ile inceltilerek tek kat rulo ile sürülür.",
-        "Yüzeydeki yosun, kabarmış boya ve gevşek sıva uygulama öncesi temizlenmelidir.",
-        "4 - 6 saat sonra son kat dış boya uygulanabilir."
+        "Dış cepheye geçmeden %10 temiz suyla inceltip tek kat sürün.",
+        "Cephedeki yosun, gevşek sıva ve kabarmış boyaları tel fırçayla başlamadan arındırın.",
+        "Astar kuruduktan 4 - 6 saat sonra Tempo dış cephe son katına geçin."
       ],
       "relatedIds": [
         "tempo-akrilik-dis-cephe-boyasi",
@@ -1362,10 +1362,10 @@
       "name": "Tempo Brüt Beton Astarı",
       "deptId": "faworiExterior",
       "badge": "Kuvarzlı Brüt Astar",
-      "tag": "Brüt beton kolon, perde ve tavanlarda alçı/sıva tutunmasını artıran dolgulu aderans astarı",
+      "tag": "Parlak kalıp betonunda sıva ve alçı dökülmesini önleyen kuvarz dolgulu 12 kg brüt beton astarı",
       "seoTitle": "Tempo Brüt Beton Astarı (12 kg) | İzmir Pervan Yapı",
-      "seoDescription": "Betek Tempo Brüt Beton Astarı (12 kg). Pürüzsüz brüt beton yüzeylerde alçı ve çimento sıva öncesi pürüzlü aderans köprüsü. Balçova ve Urla stokta.",
-      "summary": "Kalıptan çıkmış parlak ve kaygan brüt beton kolon, kiriş, perde ve tavanlarda alçı veya çimento sıvanın dökülmeden tutunmasını sağlayan dolgulu aderans astarı.",
+      "seoDescription": "Betek Tempo Brüt Beton Astarı (12 kg). Kolon, perde ve tavan betonlarında alçı ve çimento sıva için pembe kontrol tonlu aderans astarı.",
+      "summary": "Kalıptan çıkmış kaygan brüt beton kolon, kiriş, perde ve tavanlarda mineral dolgusuyla pürüzlü tutunma yüzeyi oluşturur. Pembe kontrol rengi sayesinde sahada astarlanmamış kör nokta bırakmadan sıva ve alçı dökülmesini önler.",
       "sizes": [
         "12 kg"
       ],
@@ -1383,12 +1383,12 @@
         "color": "Pembe / Kırmızımsı kontrol rengi",
         "curing": "Sıva veya alçı öncesi en az 24 saat kuruma",
         "standard": "Betek Tempo brüt beton aderans astarı standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kalıp yağı kalıntıları temizlendikten sonra %40 - %50 temiz su ile inceltilip düşük devirde sürekli karıştırılarak post rulo ile uygulanır.",
-        "Dolgunun dibe çökmemesi için uygulama boyunca aralıklarla karıştırılmalıdır.",
-        "Kuruma sonrası oluşan pürüzlü film üzerine alçı veya sıva güvenle çekilir."
+        "Kalıp yağı kalıntılarını temizleyin; astarı %40 - %50 temiz suyla inceltip düşük devirde karıştırarak post ruloyla sürün.",
+        "Kuvarz dolgusunun dibe çökmemesi için kova içeriğini çalışma boyunca aralıklarla yeniden karıştırın.",
+        "En az 24 saat tam kuruma dolduktan sonra alçı veya çimento sıva uygulamasına geçin."
       ],
       "relatedIds": [
         "fawori-optimix-isi-yalitim-yapistirma-harci",
@@ -1404,10 +1404,10 @@
       "name": "Fawori Pro Astar",
       "deptId": "faworiExterior",
       "badge": "İç Cephe Örtücü",
-      "tag": "Yeni alçı ve mineral yüzeylerde son kat boya örtücülüğünü artıran pigmentli iç astar",
+      "tag": "Yeni alçı ve renk değişimli iç duvarlarda boya tüketimini azaltan 3,5 - 20 kg pigmentli iç astar",
       "seoTitle": "Fawori Pro Astar Pigmentli İç Astar (20 kg) | İzmir",
-      "seoDescription": "Fawori Pro Astar yeni alçı ve mineral duvarlarda boya tüketimini azaltan beyaz pigmentli iç cephe astarı (3,5 kg, 10 kg, 20 kg). Balçova ve Urla'da.",
-      "summary": "Yeni sıvalı, alçılı veya koyu tondan renk değiştiren iç mekan duvarlarında emiciliği dengeleyip Kozmik İpek ve Ultra Soft Mat son katlarının örtücülüğünü artıran beyaz astar.",
+      "seoDescription": "Fawori Pro Astar (3,5 kg, 10 kg, 20 kg). Saten alçı, macun ve renk değişen duvarlar için beyaz pigmentli örtücü iç cephe astarı.",
+      "summary": "Yeni saten alçı, sıva tamiri yapılmış yamalı duvarlar ve koyu eski boyalarda yüzey emiciliğini tek katta dengeler. Şeffaf astardan farklı olarak beyaz pigmentiyle Kozmik İpek ve Ultra Soft Mat altında ton farkını kapatır.",
       "sizes": [
         "3,5 kg",
         "10 kg",
@@ -1427,12 +1427,12 @@
         "color": "Beyaz",
         "curing": "Son kat boya öncesi 4 - 6 saat kuruma",
         "standard": "Betek Fawori iç cephe astar standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%10 temiz su ile inceltilerek tek kat rulo ile uygulanır.",
-        "Zımparalanmış alçı duvarlardaki gevşek toz uygulama öncesi mutlaka silinmelidir.",
-        "Kuruma sonrası iki kat son kat boyaya geçilir."
+        "Zımparalanmış alçı duvarlardaki gevşek tozu başlamadan kuru fırça veya nemli bezle silin.",
+        "Rulo uygulamasına geçerken %10 temiz suyla açıp tek kat homojen sürün.",
+        "Yüzey 4 - 6 saatte kuruduktan sonra iki kat iç cephe boyasına geçin."
       ],
       "relatedIds": [
         "fawori-kozmik-ipek",
@@ -1448,10 +1448,10 @@
       "name": "Fawori Dönüşüm Astarı",
       "deptId": "faworiExterior",
       "badge": "Solvent -> Su Geçiş",
-      "tag": "Eski yağlı boyalı duvar ve kapılardan su bazlı boyaya geçiş için pigmentli dönüşüm astarı",
+      "tag": "Eski solvent yağlı boyalı duvar ve panel kapıları kazımadan su bazlıya çeviren pigmentli astar",
       "seoTitle": "Fawori Dönüşüm Astarı Yağlı Boya Geçiş | İzmir Pervan",
-      "seoDescription": "Fawori Dönüşüm Astarı solvent (yağlı) boyalı yüzeyden su bazlı boyaya ve koyu renkten açığa geçiş astarı (3,5 kg, 10 kg, 20 kg). Balçova ve Urla'da.",
-      "summary": "Eski sentetik (yağlı) boyalı duvarlarda ve panel kapılarda soyulmayı önleyen aderans köprüsü kuran, koyu renk değişimlerini kolaylaştıran pigmentli dönüşüm astarı.",
+      "seoDescription": "Fawori Dönüşüm Astarı (3,5 kg, 10 kg, 20 kg). Eski yağlı boyadan su bazlı boyaya ve koyu renkten açığa geçiş sağlayan yüksek aderans astarı.",
+      "summary": "Eski sentetik (yağlı) boyalı duvar ve kapılarla yeni su bazlı boyalar arasında soyulmayı kesen güçlü aderans köprüsü kurar. Koyu renklerden beyaza veya pastel tonlara dönüşte zımpara ve kat yükünü belirgin biçimde azaltır.",
       "sizes": [
         "3,5 kg",
         "10 kg",
@@ -1471,12 +1471,12 @@
         "color": "Beyaz",
         "curing": "Son kat boya öncesi 4 - 6 saat (sentetik yüzeyde 24 saat önerilir)",
         "standard": "Betek Fawori dönüşüm astarı standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Eski yağlı boyalı yüzey deterjanlı su ile silinip durulandıktan sonra %10 su ile inceltilerek tek kat uygulanır.",
-        "Parlak eski boyalarda hafif zımpara tutunmayı daha da güçlendirir.",
-        "Üzerine Kozmik İpek, Ultra Soft Mat veya Panel Kapı Boyası iki kat uygulanır."
+        "Eski yağlı boyadaki kir ve yemek yağını deterjanlı bezle silip duruladıktan sonra %10 suyla tek kat sürün.",
+        "Çok parlak eski yüzeylerde ince zımpara ile hafif matlaştırma yapmak tutunmayı daha da güçlendirir.",
+        "Sentetik yüzeylerde 24 saat tam kuruma bekleyip üzerine Kozmik İpek, Ultra Soft Mat veya Panel Kapı Boyası çekin."
       ],
       "relatedIds": [
         "fawori-panel-kapi-boyasi",
@@ -1492,10 +1492,10 @@
       "name": "Fawori Seramik Üstü Astar",
       "deptId": "faworiExterior",
       "badge": "Kırmadan Yenileme",
-      "tag": "Mevcut seramik ve fayans kırılmadan üzerine boya veya kaplama için yüksek aderans astarı",
+      "tag": "Mutfak ve banyo fayanslarını kırmadan boyamaya hazırlayan yüksek aderanslı 3,5 kg dönüşüm astarı",
       "seoTitle": "Fawori Seramik Üstü Astar (3,5 kg) | İzmir Pervan Yapı",
-      "seoDescription": "Fawori Seramik Üstü Astar (3,5 kg). Mutfak ve banyo fayansları kırılmadan boyama ve kaplama öncesi yüksek tutunmalı aderans astarı. Balçova ve Urla'da.",
-      "summary": "Parlak sırlı seramik, fayans ve cam mozaik yüzeylerde kırım yapmadan yeni boya veya dekoratif kaplama uygulanmasını sağlayan yüksek aderanslı özel dönüşüm astarı.",
+      "seoDescription": "Fawori Seramik Üstü Astar (3,5 kg). Mutfak tezgah arası ve banyo fayanslarında kırım yapmadan boya tutunması sağlayan özel astar.",
+      "summary": "Sırlı seramik, fayans ve cam mozaik gibi gözeneksiz parlak yüzeylerde yeni boyanın soyulmadan tutunmasını sağlar. Moloz ve kırım maliyeti çıkarmadan mutfak tezgah arası ve banyo duvarlarını hızlıca yenilemek için kullanılır.",
       "sizes": [
         "3,5 kg"
       ],
@@ -1513,12 +1513,12 @@
         "color": "Beyaz",
         "curing": "Son kat boya öncesi 4 - 6 saat (tam tutunma 24 saat)",
         "standard": "Betek Fawori seramik üstü astar standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Fayans yüzeyindeki yağ, sabun ve kireç kalıntıları yağ çözücüyle temizlenip iyice durulanıp kurutulmalıdır.",
-        "İnceltilmeden ince homojen tek kat halinde rulo ile uygulanır.",
-        "Kuruma sonrası üzerine uygun son kat boya (mutfak/banyoda suya dayanıklı son kat veya vernik destekli) sürülür."
+        "Fayans üzerindeki yağ, sabun artığı ve kireci yağ çözücüyle temizleyip iyice durulayın ve kurulayın.",
+        "Su eklemeden inceltmeden, parmak rulo ile ince ve kesintisiz tek kat sürün.",
+        "Astar 4 - 6 saatte kuruduktan sonra son kat boyaya geçin; ıslak hacimlerde su dirençli koruyucu katla destekleyin."
       ],
       "relatedIds": [
         "fawori-donusum-astari",
@@ -1534,10 +1534,10 @@
       "name": "Fawori Konsantre Astar",
       "deptId": "faworiExterior",
       "badge": "1:7 - 1:10 Konsantre",
-      "tag": "Su ile 1:7 ile 1:10 inceltilerek emici ve tozuyan duvarları bağlayan konsantre astar",
+      "tag": "1:7 ile 1:10 suyla seyreltilerek geniş metrajlı tozuyan sıvaları bağlayan şeffaf konsantre astar",
       "seoTitle": "Fawori Konsantre Astar 1:7 (2,5 / 15 L) | İzmir Pervan",
-      "seoDescription": "Fawori Konsantre Astar 1:7 - 1:10 su ile inceltilen alçı, gazbeton ve sıva bağlayıcı şeffaf astar (0,75 L, 2,5 L, 7,5 L, 15 L). Balçova ve Urla'da.",
-      "summary": "Yüksek yoğunluklu formülü su ile 1:7 ile 1:10 oranında seyreltilen; alçı, gazbeton ve tozuyan sıva yüzeylerinde emiciliği eşitleyerek boya tüketimini azaltan konsantre astar.",
+      "seoDescription": "Fawori Konsantre Astar (0,75 - 15 L). 1:7 - 1:10 seyreltmeyle alçı, gazbeton ve tozuyan sıvalarda ekonomik bağlayıcı şeffaf astar.",
+      "summary": "1:7 ile 1:10 seyreltme oranıyla alçı, gazbeton ve tozuyan mineral sıvaların gözeneklerine işleyerek gevşek zemini sağlamlaştırır. Kullanıma hazır Şeffaf Astar'a göre büyük metrajlı apartman şantiyelerinde çok daha düşük litre maliyeti sunar.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -1558,12 +1558,12 @@
         "color": "Şeffaf / Kuruyunca renksiz",
         "curing": "Son kat boya öncesi 4 - 6 saat kuruma",
         "standard": "Betek Fawori konsantre astar standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yüzey emiciliğine göre 1 hacim astar 7 ile 10 hacim temiz su ile iyice karıştırılıp tek kat sürülür.",
-        "İnceltilmeden veya aşırı yoğun uygulanmamalıdır; camsı parlak tabaka oluşursa son kat tutunması azalır.",
-        "Kuruma ardından tüm Fawori iç ve dış su bazlı boyaları uygulanabilir."
+        "Yüzey emiciliğine göre 1 hacim konsantreyi 7 ile 10 hacim temiz suyla iyice karıştırıp tek kat sürün.",
+        "Seyreltmeden veya yoğun sürmeyin; yüzeyde parlak cam tabakası oluşursa son kat boya tutunamaz.",
+        "4 - 6 saat bekledikten sonra tüm Fawori su bazlı iç ve dış boyalarını uygulayın."
       ],
       "relatedIds": [
         "seffaf-astar",
@@ -1579,10 +1579,10 @@
       "name": "Fawori Şeffaf Astar",
       "deptId": "faworiExterior",
       "badge": "Kullanıma Hazır Şeffaf",
-      "tag": "Alçılı ve tozuyan yüzeyleri inceltme gerektirmeden bağlayan kullanıma hazır şeffaf astar",
+      "tag": "Seyreltme hatasını ortadan kaldıran, saten alçı ve tozuyan duvarlara hazır 5 ve 20 L şeffaf astar",
       "seoTitle": "Fawori Şeffaf Astar Kullanıma Hazır (5 / 20 L) | İzmir",
-      "seoDescription": "Fawori Şeffaf Astar (5 L, 20 L). Alçılı ve tozuyan duvarlarda inceltme hatası olmadan uygulanan kullanıma hazır şeffaf astar. Balçova ve Urla stokta.",
-      "summary": "Su katma oranında hata riskini ortadan kaldıran kullanıma hazır yapısıyla saten alçı ve tozuyan duvarlara derinlemesine işleyen şeffaf iç cephe astarı.",
+      "seoDescription": "Fawori Şeffaf Astar (5 L, 20 L). İnceltme gerektirmeyen kullanıma hazır saten alçı, alçıpan ve tozuyan sıva bağlayıcı astar.",
+      "summary": "Kullanıma hazır kıvamıyla şantiyede su katma oranından doğan parlak film riskini ortadan kaldırır. Saten alçı ve alçıpan yüzeylerde serbest tozu bağlayarak konsantre seyreltmek istemeyen ekipler için hızlı hazırlık sağlar.",
       "sizes": [
         "5 L",
         "20 L"
@@ -1601,12 +1601,12 @@
         "color": "Şeffaf / Renksiz",
         "curing": "Son kat boya öncesi 4 - 6 saat kuruma",
         "standard": "Betek Fawori şeffaf astar standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kullanıma hazırdır, su eklenmeden tek kat rulo veya fırça ile uygulanır.",
-        "Yüzeyde göllenme ve parlak film oluşturmayacak kadar doyurucu sürülmelidir.",
-        "4 - 6 saat sonra son kat boyaya geçilir."
+        "Su eklemeden doğrudan bidondan alıp rulo veya fırçayla tek kat sürün.",
+        "Yüzeyde göllenme ve parlak film bırakmayacak kadar doyurucu ama ince çekin.",
+        "4 - 6 saat kuruma tamamlanınca son kat iç cephe boyasına başlayın."
       ],
       "relatedIds": [
         "fawori-konsantre-astar",
@@ -1622,10 +1622,10 @@
       "name": "Tempo Binder Konsantre Astar",
       "deptId": "faworiExterior",
       "badge": "Ekonomik Binder",
-      "tag": "Gözenekli ve tozuyan mineral yüzeylerde emiciliği dengeleyen ekonomik konsantre astar",
+      "tag": "1:5 - 1:7 seyreltilerek büyük metrajlı sıva ve alçı yüzeyleri bağlayan ekonomik Tempo binder",
       "seoTitle": "Tempo Binder Konsantre Astar (2,5 / 15 L) | İzmir Pervan",
-      "seoDescription": "Betek Tempo Binder Konsantre Astar (2,5 L, 15 L). Tozuyan alçı ve sıva yüzeylerde emiciliği dengeleyen ekonomik şeffaf astar. Balçova ve Urla'da.",
-      "summary": "Büyük metrajlı ekonomik projelerde gözenekli sıva ve tozuyan yüzeyleri su ile seyreltilerek boyaya hazırlayan şeffaf polimer esaslı Betek Tempo binder astarı.",
+      "seoDescription": "Betek Tempo Binder Konsantre Astar (2,5 L, 15 L). 1:5 - 1:7 su ile seyreltilen tozuyan sıva ve alçı bağlayıcı ekonomik şeffaf astar.",
+      "summary": "Büyük metrajlı şantiye ve toplu konutlarda gözenekli sıva ile tozuyan alçı yüzeyleri suyla seyreltilerek boyaya hazırlar. Tempo Plastik ve Silikonlu Mat öncesinde emiciliği eşitleyerek son kat kova tüketimini kontrol altına alır.",
       "sizes": [
         "2,5 L",
         "15 L"
@@ -1644,12 +1644,12 @@
         "color": "Şeffaf / Kuruyunca renksiz",
         "curing": "Son kat boya öncesi 4 - 6 saat kuruma",
         "standard": "Betek Tempo binder astar standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yüzeyin emiciliğine göre 1 birim binder 5 - 7 birim temiz su ile karıştırılarak tek kat uygulanır.",
-        "Yüzeyde parlak camsı katman bırakmayacak şekilde doyurucu sürülür.",
-        "Kuruma ardından Tempo iç veya dış cephe boyalarına geçilir."
+        "Zemin emiciliğine göre 1 birim binder'ı 5 - 7 birim temiz suyla karıştırıp tek kat uygulayın.",
+        "Yüzeyde camsı parlak film bırakacak fazla yüklemeden kaçının.",
+        "Kuruma için 4 - 6 saat bekleyin, ardından Tempo iç veya dış boyayı çekin."
       ],
       "relatedIds": [
         "fawori-konsantre-astar",
@@ -1665,10 +1665,10 @@
       "name": "Tempo Universal Astar",
       "deptId": "faworiExterior",
       "badge": "Tempo Pigmentli Astar",
-      "tag": "İç cephede son kat boyanın tutunmasını ve kapatıcılığını artıran örtücü beyaz astar",
+      "tag": "İç cephede tek kat beyaz örtücülükle Tempo ve Fawori boya metrajını artıran pigmentli astar",
       "seoTitle": "Tempo Universal Astar (2,5 / 7,5 / 15 L) | İzmir Pervan",
-      "seoDescription": "Betek Tempo Universal Astar (2,5 L, 7,5 L, 15 L). İç cephe boyaları altında homojen zemin ve yüksek örtücülük sağlayan beyaz astar. Balçova ve Urla'da.",
-      "summary": "İç mekan sıva, alçı ve renk değişimli duvarlarda tek katta beyaz zemin oluşturarak Tempo ve Fawori son kat boyalarının metrajını artıran pigmentli astar.",
+      "seoDescription": "Betek Tempo Universal Astar (2,5 L, 7,5 L, 15 L). Yeni alçı ve renk değişen iç duvarlar için 14-20 m²/L verimli beyaz pigmentli astar.",
+      "summary": "Yeni sıvalı, alçılı ve renk değiştiren iç duvarlarda beyaz pigmentli dolgun katman kurarak son kat boyanın kapatıcılığını hızlandırır. Şeffaf Tempo Binder'dan farklı olarak alttaki koyu renk geçişlerini tek katta perdeler.",
       "sizes": [
         "2,5 L",
         "7,5 L",
@@ -1688,12 +1688,12 @@
         "color": "Beyaz",
         "curing": "Son kat boya öncesi 4 - 6 saat kuruma",
         "standard": "Betek Tempo iç cephe astar standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%10 temiz su ile inceltilerek tek kat rulo ile uygulanır.",
-        "Kuruma sonrası iki kat son kat iç cephe boyasına geçilir.",
-        "Alçı tozu uygulama öncesi mutlaka alınmalıdır."
+        "Uygulama öncesi duvardaki zımpara ve alçı tozunu tamamen silin.",
+        "Tek kat rulo uygulamasına geçerken %10 temiz suyla açıp karıştırın.",
+        "Uygulamadan 4 - 6 saat sonra iki kat Tempo veya Fawori son kat boyasını sürün."
       ],
       "relatedIds": [
         "tempo-ozel-ipek-silikonlu",
@@ -1709,10 +1709,10 @@
       "name": "Fawori Macun",
       "deptId": "faworiExterior",
       "badge": "Hazır Dolgu Macunu",
-      "tag": "İç duvar ve tavan pürüzlerini gideren, kolay zımparalanan kullanıma hazır akrilik macun",
+      "tag": "İç duvar ve tavanlardaki çivi deliği ve sıva çatlaklarını dolduran kullanıma hazır 1,1 kg macun",
       "seoTitle": "Fawori Macun Hazır Duvar Dolgu Macunu 1,1 kg | İzmir",
-      "seoDescription": "Fawori Macun (1,1 kg). İç cephe duvar ve tavanlardaki çivi deliği, çatlak ve pürüzler için kullanıma hazır, kolay zımparalanan macun. Balçova ve Urla'da.",
-      "summary": "Boya öncesi duvar ve tavanlardaki çivi deliklerini, küçük sıva çatlaklarını ve yoklama pürüzlerini çatlamadan dolduran kullanıma hazır akrilik iç mekan macunu.",
+      "seoDescription": "Fawori Macun (1,1 kg). İç cephe çivi deliği, kılcal çatlak ve süpürgelik yoklamaları için kolay zımparalanan hazır akrilik macun.",
+      "summary": "Kullanıma hazır akrilik kıvamıyla boya öncesi çivi deliklerini, alçıpan derz kusurlarını ve pervaz kenarlarını çatlamadan doldurur. 2 - 4 saatte zımparalanabilir sertliğe ulaşarak Kozmik İpek ve Ultra Soft Mat altına pürüzsüz zemin verir.",
       "sizes": [
         "1,1 kg"
       ],
@@ -1730,12 +1730,12 @@
         "color": "Beyaz",
         "curing": "Zımpara öncesi 2 - 4 saat, tam kuruma 24 saat",
         "standard": "Betek Fawori yüzey hazırlık standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kullanıma hazırdır; çelik spatula ile tek katta en fazla 2 mm kalınlıkta uygulanır.",
-        "Kuruduktan sonra Fawori Rulo Sünger Zımpara ile düzeltilip tozu silinir.",
-        "Boya öncesi tamir bölgelerinin parlamaması için astar çekilmelidir."
+        "Su veya katkı katmadan çelik spatula ile tek pasoda en fazla 2 mm kalınlıkta çekin.",
+        "Kuruma sonrası Fawori Rulo Sünger Zımpara ile yüzeyi düzeltip zımpara tozunu alın.",
+        "Macunlu yamaların son kat boyayı farklı emip parlamaması için boya öncesi astar sürün."
       ],
       "relatedIds": [
         "rulo-sunger-zimpara",
@@ -1751,10 +1751,10 @@
       "name": "Fawori Optimix Karbonlu EPS Isı Yalıtım Levhası",
       "deptId": "faworiOptimix",
       "badge": "λ 0,031 Karbonlu EPS",
-      "tag": "Grafit katkısıyla yüksek ısı yalıtımı sağlayan TS EN 13163 karbonlu mantolama levhası",
+      "tag": "Grafit katkısıyla λ 0,031-0,032 W/mK ısıl iletkenlik veren TS EN 13163 karbonlu mantolama levhası",
       "seoTitle": "Fawori Optimix Karbonlu EPS Mantolama Levhası | İzmir",
-      "seoDescription": "Fawori Optimix Karbonlu EPS Isı Yalıtım Levhası (λ 0,031-0,032 W/mK, 50x100 cm, 3-10 cm kalınlık). Balçova ve Urla'da komple mantolama paket stokta.",
-      "summary": "Grafit katkılı koyu gri yapısıyla kızılötesi ısı geçişini yansıtarak standart beyaz EPS'ye kıyasla daha yüksek ısı yalıtım performansı sunan TS EN 13163 mantolama levhası.",
+      "seoDescription": "Fawori Optimix Karbonlu EPS Isı Yalıtım Levhası (λ 0,031-0,032 W/mK, 50x100 cm, 3-10 cm). Grafit katkılı TS EN 13163 mantolama levhası.",
+      "summary": "Grafit katkılı koyu gri gövdesi kızılötesi ısı geçişini yansıtarak standart beyaz EPS'ye göre aynı kalınlıkta daha yüksek ısı yalıtımı sağlar. Dar çıkma veya kalınlık sınırı olan apartman cephelerinde daha ince levhayla yüksek enerji tasarrufu verir.",
       "sizes": [
         "50x100 cm / 3 - 10 cm Kalınlık Paketleri"
       ],
@@ -1772,12 +1772,12 @@
         "color": "Karbon Gri",
         "curing": "Montaja hazır levha; doğrudan güneşte gölgelik fileyle uygulanmalıdır",
         "standard": "TS EN 13163 / λ = 0,031 - 0,032 W/mK",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Karbonlu levhalar koyu rengi nedeniyle şantiyede ve iskelede doğrudan güneş altında bırakılmamalı, iskele filesi ile gölgelenmelidir.",
-        "Fawori Optimix Isı Yalıtım Yapıştırma Harcı ile çerçeve-öbek yöntemiyle yapıştırılıp m² başına ortalama 6 dübel atılır.",
-        "Şaşırtmalı (tuğla örgüsü) dizilim ile derzlerin üst üste gelmesi önlenir."
+        "Koyu rengi güneşte hızla ısınacağından levhaları şantiyede gölgede stoklayın ve uygulama sırasında iskele filesiyle gölgeleyin.",
+        "Optimix Yapıştırma Harcı ile çerçeve-öbek yöntemiyle yapıştırın ve 24 saat sonra m² başına ortalama 6 dübel atın.",
+        "Derzlerin üst üste binip çatlak oluşturmaması için levhaları tuğla örgüsü biçiminde şaşırtmalı dizin."
       ],
       "relatedIds": [
         "fawori-optimix-isi-yalitim-yapistirma-harci",
@@ -1793,10 +1793,10 @@
       "name": "Fawori Optimix Beyaz EPS Isı Yalıtım Levhası",
       "deptId": "faworiOptimix",
       "badge": "λ 0,035 Beyaz EPS",
-      "tag": "Boyutsal kararlılığı ve buhar geçirgenliği dengeli TS EN 13163 beyaz EPS mantolama levhası",
+      "tag": "Kapalı gözenekli hafif yapısı ve boyutsal kararlılığıyla TS EN 13163 beyaz EPS mantolama levhası",
       "seoTitle": "Fawori Optimix Beyaz EPS Isı Yalıtım Levhası | İzmir",
-      "seoDescription": "Fawori Optimix Beyaz EPS Isı Yalıtım Levhası (TS EN 13163, 50x100 cm, 3-10 cm). Ekonomik dış cephe mantolama levhası Balçova ve Urla depolarında.",
-      "summary": "Kapalı gözenekli hafif yapısı, boyutsal kararlılığı ve kolay kesimiyle apartman ve ticari bina dış cephe mantolamasında kullanılan TS EN 13163 beyaz EPS levha.",
+      "seoDescription": "Fawori Optimix Beyaz EPS Isı Yalıtım Levhası (TS EN 13163, λ 0,035-0,038 W/mK, 50x100 cm, 3-10 cm). Ekonomik dış cephe levhası.",
+      "summary": "Kapalı gözenekli hafif yapısı, kolay kesimi ve boyutsal kararlılığıyla apartman ve ticari bina cephelerinde güvenilir ısı yalıtımı kurar. Güneş altında ısınma hassasiyeti karbonlu EPS'ye göre düşük olduğu için bütçe odaklı dış cephelerde rahat uygulanır.",
       "sizes": [
         "50x100 cm / 3 - 10 cm Kalınlık Paketleri"
       ],
@@ -1814,12 +1814,12 @@
         "color": "Beyaz",
         "curing": "Montaja hazır",
         "standard": "TS EN 13163 / λ = 0,035 - 0,038 W/mK",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Optimix Yapıştırma Harcı ile tüm levha kenarlarına çerçeve ve orta kısma öbekler halinde uygulanır.",
-        "Yapıştırıcı prizini aldıktan (en az 24 saat) sonra dübelleme ve fileli sıvaya geçilir.",
-        "Levha aralarında boşluk kalmamalı, varsa kesinlikle harç yerine yalıtım köpüğü/EPS şeridi ile doldurulmalıdır."
+        "Optimix Yapıştırma Harcı'nı levhanın dört kenarına çerçeve ve ortasına üç öbek halinde sürerek yapıştırın.",
+        "Yapıştırma harcı prizini almadan dübellemeye geçmeyin; en az 24 saat bekleyin.",
+        "Levha birleşimlerinde aralık kalırsa asla harç basmayın, yalıtım köpüğü veya EPS şeridiyle kapatın."
       ],
       "relatedIds": [
         "fawori-optimix-035-beyaz-eps-isi-yalitim-levhasi",
@@ -1835,10 +1835,10 @@
       "name": "Fawori Optimix 035 Beyaz EPS Isı Yalıtım Levhası",
       "deptId": "faworiOptimix",
       "badge": "20-22 kg/m³ 035 EPS",
-      "tag": "20-22 kg/m³ yoğunluklu ve 0,035 W/mK ısıl iletkenlikli yüksek yoğunluklu beyaz EPS",
+      "tag": "20-22 kg/m³ yüksek yoğunluğu ve λ 0,035 W/mK değeriyle şartnameli beyaz EPS yalıtım levhası",
       "seoTitle": "Fawori Optimix 035 Beyaz EPS Levha (20 kg/m³) | İzmir",
-      "seoDescription": "Fawori Optimix 035 Beyaz EPS Isı Yalıtım Levhası (20-22 kg/m³, λ 0,035 W/mK, TS EN 13163). Yüksek yoğunluklu mantolama levhası Balçova ve Urla'da.",
-      "summary": "20 - 22 kg/m³ yüksek yoğunluğuyla darbe mukavemetini artıran ve λ = 0,035 W/mK ısıl iletkenlik değerini karşılayan profesyonel beyaz EPS ısı yalıtım levhası.",
+      "seoDescription": "Fawori Optimix 035 Beyaz EPS Levha (20-22 kg/m³, λ 0,035 W/mK, TS EN 13163). Yüksek darbe mukavemetli mantolama levhası.",
+      "summary": "20 - 22 kg/m³ yüksek yoğunluğu sayesinde standart beyaz EPS'ye göre belirgin biçimde yüksek darbe dayanımı ve basma sertliği verir. Zemin kat cepheleri, otopark çevresi ve 035 sınıfı teknik şartname aranan projelerde tercih edilir.",
       "sizes": [
         "50x100 cm / 3 - 10 cm Kalınlık Paketleri"
       ],
@@ -1856,12 +1856,12 @@
         "color": "Beyaz",
         "curing": "Montaja hazır",
         "standard": "TS EN 13163 / λ = 0,035 W/mK / 20 - 22 kg/m³",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Optimix Yapıştırma Harcı ile yapıştırılıp 24 saat sonra mekanik dübelleme tamamlanır.",
-        "Pencere ve kapı köşelerinde çatlak önlemek için diyagonal F160 file takviyesi yapılmalıdır.",
-        "Proje metrajına göre Urla depomuzdan komple mantolama paleti sevk edilir."
+        "Optimix Yapıştırma Harcı ile yapıştırdıktan 24 saat sonra mekanik dübelleme aşamasına geçin.",
+        "Pencere ve kapı boşluklarının köşelerinde gerilme çatlağını kesmek için diyagonal F160 file şeritleri yerleştirin.",
+        "Proje metrajına göre levha, harç, dübel ve profilleri Urla depomuzdan tek araçta sevk ediyoruz."
       ],
       "relatedIds": [
         "fawori-optimix-eps-isi-yalitim-levhasi-beyaz",
@@ -1877,10 +1877,10 @@
       "name": "Fawori Optimix Isı Yalıtım Yapıştırma Harcı",
       "deptId": "faworiOptimix",
       "badge": "Mantolama Yapıştırıcı",
-      "tag": "EPS ve taşyünü levhaları cepheye güçlü tutturan kayma dirençli çimento esaslı harç",
+      "tag": "EPS ve taşyünü levhaları beton, tuğla ve sıva cephelere kayma yapmadan sabitleyen 25 kg harç",
       "seoTitle": "Fawori Optimix Isı Yalıtım Yapıştırma Harcı 25 kg | İzmir",
-      "seoDescription": "Fawori Optimix Isı Yalıtım Yapıştırma Harcı (25 kg torba). EPS için 4-4,5 kg/m², taşyünü için 5,5-6,5 kg/m². Balçova ve Urla depolarımızda stokta.",
-      "summary": "Polimer katkılı formülüyle karbonlu EPS, beyaz EPS ve taşyünü ısı yalıtım levhalarını sıva, beton ve tuğla cephelere kayma yapmadan sabitleyen mantolama yapıştırıcısı.",
+      "seoDescription": "Fawori Optimix Isı Yalıtım Yapıştırma Harcı (25 kg). TS 13566 / ETAG 004 uyumlu; EPS'de 4-4,5 kg/m², taşyününde 5,5-6,5 kg/m².",
+      "summary": "Polimer katkılı çimento esaslı yapısıyla karbonlu EPS, beyaz EPS ve taşyünü levhaları duvara kayma yapmadan güçlü biçimde sabitler. Düzgün terazili beton cephelerde tam taraklama, kaba sıvalı duvarlarda çerçeve-öbek tekniğiyle çalışmaya uygundur.",
       "sizes": [
         "25 kg Kraft Torba"
       ],
@@ -1898,12 +1898,12 @@
         "color": "Gri",
         "curing": "Dübelleme öncesi 24 - 48 saat kürlenme",
         "standard": "TS 13566 / ETAG 004 uyumlu Optimix sistem harcı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "25 kg torba temiz su ile düşük devirli mikserle karıştırılıp 5 - 10 dakika dinlendirilir.",
-        "Levha arka yüzeyinin en az %40'ını kaplayacak şekilde çerçeve ve 3 orta öbek uygulanır.",
-        "Yapıştırma sonrası en az 24 saat geçmeden dübelleme yapılmamalıdır."
+        "25 kg torbayı temiz suyla düşük devirli mikserle karıştırıp harcı 5 - 10 dakika dinlendirdikten sonra tekrar karıştırın.",
+        "Levha arka yüzeyinin en az %40'ını kaplayacak şekilde kenar çerçevesi ve 3 orta öbek sürün.",
+        "Harç prizini tamamlamadan, yani en az 24 saat geçmeden mekanik dübelleme yapmayın."
       ],
       "relatedIds": [
         "fawori-optimix-isi-yalitim-siva-harci",
@@ -1919,10 +1919,10 @@
       "name": "Fawori Optimix Isı Yalıtım Sıva Harcı",
       "deptId": "faworiOptimix",
       "badge": "Mantolama Sıvası",
-      "tag": "EPS ve taşyünü üzerine F160 donatı filesiyle uygulanan çatlamaya dirençli esnek sıva harcı",
+      "tag": "F160 donatı filesiyle iki kat uygulanarak ısıl genleşmeye direnen 25 kg esnek mantolama sıvası",
       "seoTitle": "Fawori Optimix Isı Yalıtım Sıva Harcı (25 kg) | İzmir",
-      "seoDescription": "Fawori Optimix Isı Yalıtım Sıva Harcı (25 kg torba). Donatı filesi ile 2 kat mantolama sıvası; EPS 4-4,5 kg/m², taşyünü 5,5-6,5 kg/m². Balçova ve Urla'da.",
-      "summary": "Polimer ve elyaf desteğiyle ısıl genleşme hareketlerini sönümleyen, F160 cam iplik donatı filesini gömerek çatlama dirençli cephe kabuğu oluşturan ısı yalıtım sıvası.",
+      "seoDescription": "Fawori Optimix Isı Yalıtım Sıva Harcı (25 kg). TS 13566 / ETAG 004 esnek fileli cephe sıvası; EPS 4-4,5 kg/m², taşyünü 5,5-6,5 kg/m².",
+      "summary": "Polimer ve elyaf desteğiyle cephedeki gece-gündüz sıcaklık farklarından doğan genleşme gerilmelerini sönümler. F160 cam elyaf fileyi içine gömerek mineral kaplama ve dış cephe boyası için çatlamaz taşıyıcı kabuk oluşturur.",
       "sizes": [
         "25 kg Kraft Torba"
       ],
@@ -1940,12 +1940,12 @@
         "color": "Gri",
         "curing": "Katlar arası 24 saat, astar öncesi 48 - 72 saat tam kür",
         "standard": "TS 13566 / ETAG 004 uyumlu Optimix sıva harcı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "İlk kat sıva çekilip ıslakken Optimix F160 Donatı Filesi 10 cm bini payıyla dış üçte birlik bölgeye gömülür.",
-        "İkinci kat sıva ile file tamamen kapatılarak toplam 4 mm ortalama sıva kalınlığı sağlanır.",
-        "Mineral kaplama veya astar öncesi sıvanın tam kuruması beklenmelidir."
+        "İlk kat sıva tazeyken Optimix F160 Donatı Filesi'ni 10 cm bini payıyla sıvanın dış üçte birlik bölgesine gömün.",
+        "24 saat sonra ikinci kat sıva ile fileyi tamamen kapatarak ortalama 4 mm toplam sıva kalınlığına ulaşın.",
+        "Mineral kaplama astarına geçmeden önce sıvanın 48 - 72 saat tam kürlenmesini bekleyin."
       ],
       "relatedIds": [
         "fawori-optimix-f160-donati-filesi",
@@ -1961,10 +1961,10 @@
       "name": "Fawori Optimix Dekoratif Mineral Kaplama Astarı",
       "deptId": "faworiOptimix",
       "badge": "Mineral Kaplama Astarı",
-      "tag": "Mineral kaplama öncesi emiciliği dengeleyen ve tutunmayı artıran pigmentli astar",
+      "tag": "Mantolama sıvasıyla mineral kaplama arasında emiciliği dengeleyen 25 kg pigmentli akrilik astar",
       "seoTitle": "Fawori Optimix Mineral Kaplama Astarı 25 kg | İzmir",
-      "seoDescription": "Fawori Optimix Dekoratif Mineral Kaplama Astarı (25 kg kova). Mantolama sıvası üzerine mineral kaplama öncesi aderans astarı. Balçova ve Urla stokta.",
-      "summary": "Isı yalıtım sıvası ile son kat Optimix Dekoratif Mineral Kaplama arasında renk geçişini önleyen, çalışma süresini uzatan ve tutunmayı güçlendiren pigmentli akrilik astar.",
+      "seoDescription": "Fawori Optimix Dekoratif Mineral Kaplama Astarı (25 kg kova). Mantolama sıvası üzerine mineral sıva öncesi 0,25-0,40 kg/m² aderans astarı.",
+      "summary": "Isı yalıtım sıvası ile son kat Optimix mineral kaplama arasında aderans kurar ve gri sıvanın beyaz mineral dokudan sızmasını engeller. Yüzey emiciliğini yavaşlattığı için sıcak havalarda ustanın desen verme süresini uzatır.",
       "sizes": [
         "25 kg PE Kova"
       ],
@@ -1982,12 +1982,12 @@
         "color": "Beyaz",
         "curing": "Mineral kaplama öncesi 24 saat kuruma",
         "standard": "Betek Fawori Optimix sistem astar standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Temiz ve kürlenmiş mantolama sıvasına tek kat rulo ile homojen uygulanır.",
-        "Yüzey emiciliğini yavaşlattığı için mineral kaplamanın desen verme süresini iyileştirir.",
-        "24 saat kuruma sonrası Optimix Mineral Kaplama çekilir."
+        "Kürlenmiş temiz mantolama sıvasına rulo ile tek kat homojen biçimde çekin.",
+        "Astar emiciliği dengelediği için mineral kaplamanın plastik malayla iz bırakmadan dönmesini kolaylaştırır.",
+        "24 saat tam kuruma sonrası Optimix Dekoratif Mineral Kaplama aşamasına geçin."
       ],
       "relatedIds": [
         "fawori-optimix-dekoratif-kaplama-tane-dokulu",
@@ -2003,10 +2003,10 @@
       "name": "Fawori Optimix Dekoratif Mineral Kaplama (Tane Dokulu)",
       "deptId": "faworiOptimix",
       "badge": "Tane Dokulu Mineral",
-      "tag": "Isı yalıtım sistemleri için homojen tane dokulu nefes alan son kat mineral cephe sıvası",
+      "tag": "Mantolama sıvası üzerinde homojen tane dokusu oluşturan TS EN 998-1 nefes alan mineral cephe sıvası",
       "seoTitle": "Fawori Optimix Tane Dokulu Mineral Kaplama 25 kg | İzmir",
-      "seoDescription": "Fawori Optimix Tane Dokulu Dekoratif Mineral Kaplama (25 kg torba). Mantolama son kat nefes alan mineral sıva; 2-2,5 kg/m². Balçova ve Urla'da stokta.",
-      "summary": "Optimix ısı yalıtım sıvası üzerinde plastik malayla homojen tane dokusu oluşturan, su itici ve yüksek buhar geçirgenliğine sahip çimento esaslı son kat mineral kaplama.",
+      "seoDescription": "Fawori Optimix Tane Dokulu Mineral Kaplama (25 kg). TS EN 998-1 su itici, buhar geçirgen mantolama son katı; 2,0-2,5 kg/m².",
+      "summary": "Polimer ve silikon katkılı çimento esaslı formülüyle mantolama sıvası üzerinde homojen tane dokulu nefes alan cephe yüzeyi verir. Çizgi dokulu modele göre daha düzenli ve sakin bir mineral doku isteyen konut projelerinde standart tercihtir.",
       "sizes": [
         "25 kg Kraft Torba"
       ],
@@ -2024,12 +2024,12 @@
         "color": "Beyaz (üzeri dış cephe boyası ile boyanır)",
         "curing": "Dış cephe boyası öncesi en az 48 - 72 saat tam kuruma",
         "standard": "TS EN 998-1 / Optimix dekoratif mineral kaplama",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Öncesinde Optimix Mineral Kaplama Astarı uygulanmış yüzeye çelik malayla çekilip plastik malayla dairesel hareketle tane dokusu verilir.",
-        "Ek izi kalmaması için bir cephe bölümü aynı anda kesintisiz bitirilmelidir.",
-        "Kuruma sonrası Fenomen Saf Akrilik veya Premium Silikonlu dış cephe boyasıyla boyanmalıdır."
+        "Optimix Mineral Kaplama Astarı kuruduktan sonra çelik malayla çekip plastik malayla dairesel hareketle tane dokusu verin.",
+        "Cephede ek izi bırakmamak için aynı duvar bölümünü kesintiye uğratmadan bitirin.",
+        "48 - 72 saat tam kuruma ardından iki kat Fenomen Saf Akrilik veya Premium Silikonlu boyayla kapatın."
       ],
       "relatedIds": [
         "dekoratif-mineral-kaplama-astari",
@@ -2045,16 +2045,16 @@
       "name": "Fawori Optimix Dekoratif Mineral Kaplama (İnce Tane)",
       "deptId": "faworiOptimix",
       "badge": "İnce Tane Mineral",
-      "tag": "Su itici, zarif ince tane dokulu çimento esaslı son kat mantolama mineral kaplaması",
+      "tag": "İnce agregalı pürüzsüz tane dokusu veren TS EN 998-1 su itici son kat mantolama mineral kaplaması",
       "seoTitle": "Fawori Optimix İnce Tane Mineral Kaplama 25 kg | İzmir",
-      "seoDescription": "Fawori Optimix İnce Tane Dokulu Dekoratif Mineral Kaplama (25 kg torba). Modern cephelerde ince tane dokulu mantolama son katı. Balçova ve Urla'da.",
-      "summary": "Modern villa ve rezidans cephelerinde daha ince ve pürüzsüz tane dokusu isteyen mimari projelere yönelik, su itici ve nefes alan çimento esaslı mineral sıva.",
+      "seoDescription": "Fawori Optimix İnce Tane Mineral Kaplama (25 kg). Villa ve rezidans cepheleri için ince agregalı TS EN 998-1 mineral sıva.",
+      "summary": "İnce agregalı dokusuyla standart tane kaplamaya göre daha sakin ve pürüzsüz bir cephe görünümü sunar. Su itici ve yüksek buhar geçirgenliğine sahip yapısı özellikle modern villa ve rezidans mantolamalarında öne çıkar.",
       "sizes": [
         "25 kg Kraft Torba"
       ],
       "usageAreas": [
         "Modern mimari villa ve rezidans dış cephe mantolamaları",
-        "İnce agregalı zarif cephe dokusu istenen dış duvarlar",
+        "İnce agregalı sakin cephe dokusu istenen dış duvarlar",
         "Optimix ısı yalıtım sıvası üzeri son kat kaplama",
         "Dış cephe boyası öncesi nefes alan mineral katman"
       ],
@@ -2066,12 +2066,12 @@
         "color": "Beyaz (üzeri dış cephe boyasıyla boyanır)",
         "curing": "Boya öncesi en az 48 - 72 saat kuruma",
         "standard": "TS EN 998-1 / Optimix mineral kaplama standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Optimix Mineral Kaplama Astarı kuruduktan sonra çelik mala ile uygulanıp plastik mala ile dairesel desen verilir.",
-        "Güneşli yaz günlerinde gölge cephe takibi yapılarak hızlı kuruma önlenmelidir.",
-        "Tam kuruma ardından iki kat dış cephe boyası ile sistem tamamlanır."
+        "Astarlanmış ısı yalıtım sıvası üzerine çelik malayla eşit kalınlıkta serip plastik malayla dairesel desen açın.",
+        "Sıcak yaz günlerinde hızlı kurumayı engellemek için doğrudan güneş almayan gölge cephede çalışın.",
+        "Tam kuruma sonrası iki kat dış cephe boyası sürerek sistemi hava şartlarına karşı tamamlayın."
       ],
       "relatedIds": [
         "fawori-optimix-dekoratif-kaplama-tane-dokulu",
@@ -2087,10 +2087,10 @@
       "name": "Fawori Optimix Dekoratif Mineral Kaplama (Çizgi Dokulu)",
       "deptId": "faworiOptimix",
       "badge": "Çizgi Dokulu Mineral",
-      "tag": "Dikey veya yatay dekoratif çizgi dokusu oluşturan nefes alan son kat mineral kaplama",
+      "tag": "Plastik mala yönüne göre dikey veya yatay ağaç kabuğu dokusu veren 25 kg mineral cephe sıvası",
       "seoTitle": "Fawori Optimix Çizgi Dokulu Mineral Kaplama 25 kg | İzmir",
-      "seoDescription": "Fawori Optimix Çizgi Dokulu Dekoratif Mineral Kaplama (25 kg torba). Mantolama cephelerinde çizgi (ağaç kabuğu) dokulu son kat. Balçova ve Urla'da.",
-      "summary": "Plastik mala yönüne göre dikey, yatay veya dairesel çizgi (ağaç kabuğu) dokusu oluşturan, nefes alan ve hava şartlarına dirençli son kat mantolama mineral sıvası.",
+      "seoDescription": "Fawori Optimix Çizgi Dokulu Mineral Kaplama (25 kg). TS EN 998-1 ağaç kabuğu desenli mantolama son kat sıvası; 2,0-2,5 kg/m².",
+      "summary": "Plastik mala hareketine göre dikey, yatay veya dairesel çizgi (ağaç kabuğu) deseni oluşturarak cepheye belirgin bir doku derinliği kazandırır. Tane dokulu kaplamaya kıyasla cephe yüzeyindeki hafif dalgaları daha güçlü gizler.",
       "sizes": [
         "25 kg Kraft Torba"
       ],
@@ -2108,12 +2108,12 @@
         "color": "Beyaz (üzeri dış cephe boyasıyla boyanır)",
         "curing": "Boya öncesi en az 48 - 72 saat kuruma",
         "standard": "TS EN 998-1 / Optimix mineral kaplama standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Optimix Mineral Kaplama Astarı üzerine çelik malayla eşit kalınlıkta çekilip plastik malayla tek yönde çizgi dokusu verilir.",
-        "Farklı yönde mala darbeleri cephede görsel kopukluk yaratır; tüm cephe aynı desen yönünde bitirilmelidir.",
-        "Kuruma sonrası dış cephe boyası ile iki kat korunmalıdır."
+        "Optimix Mineral Kaplama Astarı üstüne çelik malayla eşit çekip plastik malayla tek yönde çizgi dokusu verin.",
+        "Görsel bütünlüğü bozmamak için tüm cephe boyunca aynı mala yönünü koruyun.",
+        "48 - 72 saat kuruma tamamlanınca iki kat dış cephe boyasıyla yüzeyi kapatın."
       ],
       "relatedIds": [
         "fawori-optimix-dekoratif-kaplama-tane-dokulu",
@@ -2129,10 +2129,10 @@
       "name": "Fawori Optimix F160 Donatı Filesi",
       "deptId": "faworiOptimix",
       "badge": "160 g/m² Alkali Dirençli",
-      "tag": "Alkali ortamlara dirençli, çatlamayı önleyen 160 g/m² cam iplik mantolama filesi",
+      "tag": "Çimento sıvanın yüksek alkalisine dayanıklı 160 g/m² ETAG 004 cam elyaf mantolama donatı filesi",
       "seoTitle": "Fawori Optimix F160 Mantolama Donatı Filesi 50 m² | İzmir",
-      "seoDescription": "Fawori Optimix F160 Donatı Filesi (160 g/m², 1 m x 50 m = 50 m² rulo). Alkali dirençli mantolama sıva filesi. Balçova ve Urla depolarında stokta.",
-      "summary": "Çimento sıvanın yüksek alkali ortamına karşı özel kaplamalı, 160 g/m² gramajıyla mantolama sıvasındaki gerilme çatlaklarını önleyen cam elyaf donatı filesi.",
+      "seoDescription": "Fawori Optimix F160 Donatı Filesi (160 g/m², 50 m² rulo). ETAG 004 alkali dirençli mantolama sıva filesi; 1 ruloda 45 m² net cephe.",
+      "summary": "Alkali dayanımlı reçine kaplaması sayesinde taze çimento sıva içinde lif mukavemetini kaybetmeden çatlama gerilmelerini taşır. Düşük gramajlı standart filelerin aksine 160 g/m² ağırlığıyla ETAG 004 mantolama şartnamesini doğrudan karşılar.",
       "sizes": [
         "50 m² Rulo (1 m x 50 m)"
       ],
@@ -2150,12 +2150,12 @@
         "color": "Optimix Yeşil",
         "curing": "Montaja hazır",
         "standard": "ETAG 004 / 160 g/m² alkali dayanımlı donatı filesi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "File kesinlikle yalıtım levhasına direkt serilmez; taze ilk kat sıvanın dış üçte birlik kısmına gömülür.",
-        "File ek yerlerinde en az 10 cm üst üste bindirme (bini payı) bırakılmalıdır.",
-        "Pencere köşelerine ek 30x50 cm diyagonal takviye şeritleri konur."
+        "Fileyi doğrudan EPS levha üstüne sermeyin; taze ilk kat sıvanın dış üçte birlik derinliğine malayla gömün.",
+        "Rulo birleşim noktalarında en az 10 cm üst üste bini payı bırakın.",
+        "Pencere ve kapı köşelerine çatlak oluşumunu önlemek için ek 30x50 cm diyagonal file şeritleri ekleyin."
       ],
       "relatedIds": [
         "fawori-optimix-isi-yalitim-siva-harci",
@@ -2171,10 +2171,10 @@
       "name": "Fawori Optimix PVC Fileli Köşe Profili",
       "deptId": "faworiOptimix",
       "badge": "2,5 m Fileli Köşe",
-      "tag": "Bina köşeleri ve pencere kenarlarını darbeden koruyan 2,5 m fileli PVC köşe profili",
+      "tag": "Bina dış köşelerini ve pencere kenarlarını teraziye alıp darbeden koruyan 2,5 m fileli PVC profil",
       "seoTitle": "Fawori Optimix PVC Fileli Köşe Profili (2,5 m) | İzmir",
-      "seoDescription": "Fawori Optimix PVC Fileli Köşe Profili (2,5 m boy, 50 adet / 125 m paket). Bina ve pencere köşelerinde darbe koruması. Balçova ve Urla'da stokta.",
-      "summary": "Mantolama uygulamasında bina dış köşelerini ve pencere-kapı merkezlerini teraziye alan, darbelere karşı kırılmayı önleyen alkali dirençli fileli PVC köşe profili.",
+      "seoDescription": "Fawori Optimix PVC Fileli Köşe Profili (2,5 m boy, 50 adet / 125 m paket). Bina ve doğrama köşelerinde darbe ve çatlak koruması.",
+      "summary": "Sert PVC köşe gövdesi ve alkali dirençli cam elyaf file kanatlarıyla bina dış köşelerini, kolonları ve pencere kenarlarını milimetrik teraziye alır. Alüminyum profillerin aksine kıyı neminde paslanmaz ve darbede kalıcı ezilme yapmaz.",
       "sizes": [
         "2,5 m Boy (50 Adet / 125 m Paket)"
       ],
@@ -2192,11 +2192,11 @@
         "color": "Beyaz PVC + alkali dayanımlı file",
         "curing": "Montaja hazır",
         "standard": "ETAG 004 uyumlu Optimix PVC profil",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Köşeye Optimix Sıva Harcı çekilip profil terazide gömülür, yan file kanatları mala ile sıva içine yedirilir.",
-        "Ana cephe F160 donatı filesi profilin file kanadı üzerine bindirilerek köşe çatlağı önlenir."
+        "Köşeye Optimix Sıva Harcı sürün, profili terazide bastırıp yan file kanatlarını malayla sıva içine gömün.",
+        "Ana cephe F160 donatı filesini profilin file kanatları üzerine bindirerek köşe çatlağını kesin."
       ],
       "relatedIds": [
         "fawori-optimix-f160-donati-filesi",
@@ -2212,10 +2212,10 @@
       "name": "Fawori Optimix Fileli Fuga Profili",
       "deptId": "faworiOptimix",
       "badge": "3 m Fileli Fuga",
-      "tag": "Dış cephe mantolamasında düzgün dekoratif fuga hatları oluşturan fileli PVC profil",
+      "tag": "Mantolama levhalarında keskin mimari derz ve ek yeri gizleme sağlayan 3 m fileli PVC fuga profili",
       "seoTitle": "Fawori Optimix Fileli Fuga Profili (3 m) | İzmir Pervan",
-      "seoDescription": "Fawori Optimix Fileli Fuga Profili (3 m boy, 10 adet / 30 m paket). Mantolama cephelerinde çatlamayan dekoratif fuga oluğu. Balçova ve Urla'da stokta.",
-      "summary": "Isı yalıtım levhalarında açılan fuga kanallarına yerleşerek cephede keskin mimari derz çizgileri ve su tahliyesi sağlayan alkali dirençli fileli PVC fuga profili.",
+      "seoDescription": "Fawori Optimix Fileli Fuga Profili (3 m boy, 10 adet / 30 m paket). ETAG 004 uyumlu çatlamayan cephe fuga oluğu profili.",
+      "summary": "Isı yalıtım levhalarında açılan fuga kanallarına oturarak cephede keskin mimari derz hatları ve kontrollü su tahliyesi oluşturur. Geniş cephelerde iskele katları arasındaki sıva ve boya ek izlerini estetik biçimde bölerek gizler.",
       "sizes": [
         "3 m Boy (10 Adet / 30 m Paket)"
       ],
@@ -2233,11 +2233,11 @@
         "color": "Beyaz PVC + alkali dayanımlı file",
         "curing": "Montaja hazır",
         "standard": "ETAG 004 uyumlu Optimix cephe profili",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yalıtım levhasında profil ölçüsüne uygun kanal açılır, harç sürülüp profil gömülür.",
-        "Ana donatı filesi profilin yan file kanatlarıyla bindirilerek fuga kenarında çatlak oluşumu kesilir."
+        "Levha üzerinde profil ölçüsüne uygun fuga kanalı açın, harç sürüp profili düzgün hatta gömün.",
+        "Cephe donatı filesini profilin yan file kanatlarına bindirerek derz kenarında çatlak açılmasını önleyin."
       ],
       "relatedIds": [
         "fawori-optimix-pvc-fileli-kose-profili",
@@ -2253,10 +2253,10 @@
       "name": "Fawori Optimix PVC Denizlik Uzatma Profili",
       "deptId": "faworiOptimix",
       "badge": "5 cm / 8 cm Denizlik",
-      "tag": "Mantolama sonrası kısa kalan pencere denizliklerinde su damlalığını uzatan fileli profil",
+      "tag": "Mantolama sonrası içeride kalan mermer denizliklerin ucunu 5 veya 8 cm uzatan damlalıklı profil",
       "seoTitle": "Fawori Optimix PVC Denizlik Uzatma Profili | İzmir Pervan",
-      "seoDescription": "Fawori Optimix PVC Denizlik Uzatma Profili (5 cm: 25 adet/75 m, 8 cm: 20 adet/60 m). Mantolama pencere altlarında su akıntısını keser. Balçova ve Urla'da.",
-      "summary": "Mevcut binalara mantolama yapıldığında duvar kalınlığı artışı sebebiyle içeride kalan mermer denizliklerin ucunu uzatarak yağmur suyunun cepheye akmasını kesen profil.",
+      "seoDescription": "Fawori Optimix PVC Denizlik Uzatma Profili (5 cm ve 8 cm, 3 m boy). Kısa kalan mermer denizliklerde su damlalığı ve cephe koruması.",
+      "summary": "Mevcut apartman mantolamalarında duvar kalınlığı arttığı için içeride kalan mermer denizliklerin ucunu uzatarak yağmur suyunun cepheye akmasını durdurur. Kendinden file kanadı ve damlalık ucuyla pencere altında kir izi ve su sızıntısı oluşmasını keser.",
       "sizes": [
         "5 cm (25 Adet / 75 m)",
         "8 cm (20 Adet / 60 m)"
@@ -2275,11 +2275,11 @@
         "color": "Beyaz PVC",
         "curing": "Montaja hazır",
         "standard": "Optimix dış cephe pencere detay profili",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Mevcut mermer denizlik altına harç ve uygun elastik mastikle sızdırmaz biçimde sabitlenir.",
-        "Altındaki file kanadı mantolama sıvası içine gömülerek pencere altında su girişi engellenir."
+        "Mevcut mermer denizliğin altına harç ve dış mekan elastik mastikle sızdırmaz biçimde sabitleyin.",
+        "Altındaki file kanadını mantolama sıvasının içine gömerek pencere birleşiminden su girişini engelleyin."
       ],
       "relatedIds": [
         "fawori-optimix-pvc-fileli-kose-profili",
@@ -2295,10 +2295,10 @@
       "name": "Fawori Optimix Plastik Çivili Mantolama Dübeli",
       "deptId": "faworiOptimix",
       "badge": "Tuğla & Gazbeton",
-      "tag": "Tuğla ve gazbeton duvarlarda EPS levhaları güvenle sabitleyen plastik çivili dübel",
+      "tag": "Delikli tuğla, bims ve gazbeton duvarlarda ısı köprüsü kurmadan EPS sabitleyen plastik çivili dübel",
       "seoTitle": "Fawori Optimix Plastik Çivili Mantolama Dübeli | İzmir",
-      "seoDescription": "Fawori Optimix Plastik Çivili Dübel (9,5 - 15,5 cm boylar, kutu/adet). Tuğla ve gazbetonda EPS mantolama levhası montajı. Balçova ve Urla'da stokta.",
-      "summary": "Delikli tuğla, bims ve gazbeton duvarlarda ısı köprüsü oluşturmadan karbonlu veya beyaz EPS levhaları rüzgar vakum yüküne karşı sabitleyen plastik çivili mantolama dübeli.",
+      "seoDescription": "Fawori Optimix Plastik Çivili Dübel (9,5 - 15,5 cm boylar). ETAG 014 uyumlu; tuğla ve gazbeton duvarlarda EPS mantolama tespiti.",
+      "summary": "Yüksek dayanımlı polipropilen gövde ve plastik çivisiyle delikli tuğla, bims ve gazbeton duvarlarda ısı köprüsü oluşturmadan EPS levhaları rüzgar vakumuna karşı tutar. Sert betonarme kolonlarda çelik çivili beton dübeli kullanılırken tuğla yüzeylerde bu model seçilir.",
       "sizes": [
         "9,5 cm / 11,5 cm / 13,5 cm / 15,5 cm Boylar"
       ],
@@ -2316,11 +2316,11 @@
         "color": "Siyah",
         "curing": "Yapıştırıcıdan en az 24 saat sonra montaj",
         "standard": "ETAG 014 uyumlu Optimix plastik çivili dübel",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Dübel boyu = levha kalınlığı + yapıştırıcı/eski sıva payı + en az 4 - 5 cm duvara giriş olarak seçilir.",
-        "Delik çapına uygun matkap ucuyla delinip başlık levha yüzeyiyle hemzemin çakılır."
+        "Dübel boyunu levha kalınlığı + yapıştırıcı ve eski sıva payı + en az 4 - 5 cm duvara giriş hesabıyla belirleyin.",
+        "Uygun çapta delik açıp dübel başlığını levha yüzeyiyle tam hemzemin olacak derinliğe çakın."
       ],
       "relatedIds": [
         "fawori-optimix-beton-dubeli-celik-civili",
@@ -2336,10 +2336,10 @@
       "name": "Fawori Optimix Çelik Çivili Beton Dübeli",
       "deptId": "faworiOptimix",
       "badge": "Betonarme Çelik Çivi",
-      "tag": "Betonarme kolon ve perdelerde yüksek çekme dayanımı sunan çelik çivili mantolama dübeli",
+      "tag": "Sert betonarme kolon, perde ve tünel kalıplarda çivi bükülmeden tutunan çelik çivili beton dübeli",
       "seoTitle": "Fawori Optimix Çelik Çivili Beton Dübeli | İzmir Pervan",
-      "seoDescription": "Fawori Optimix Çelik Çivili Beton Dübeli (9,5 - 15,5 cm). Betonarme perde ve yüksek katlı cephelerde yüksek çekme gücü. Balçova ve Urla'da stokta.",
-      "summary": "Sert betonarme kolon, kiriş ve perde duvarlarda çivi kırılması olmadan yüksek çekme mukavemeti sağlayan, ısı köprüsü azaltıcı başlıklı çelik çivili beton dübeli.",
+      "seoDescription": "Fawori Optimix Çelik Çivili Beton Dübeli (9,5 - 15,5 cm). ETAG 014 betonarme kolon ve perde duvarlarda yüksek çekme dayanımı.",
+      "summary": "Galvanizli çelik çivisi ve ısı köprüsü azaltıcı yeşil başlığıyla sert betonarme perde ve kolonlarda çivi kırılmadan yüksek çekme mukavemeti verir. Plastik çivinin büküldüğü tünel kalıp cephelerde ve yüksek rüzgarlı bina köşelerinde zorunlu tercihtir.",
       "sizes": [
         "9,5 cm / 11,5 cm / 13,5 cm / 15,5 cm Boylar"
       ],
@@ -2357,11 +2357,11 @@
         "color": "Siyah gövde / Yeşil başlıklı çelik çivi",
         "curing": "Yapıştırıcıdan en az 24 saat sonra montaj",
         "standard": "ETAG 014 uyumlu betonarme dübeli",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Betonarme yüzeylerde plastik çivi bükülebileceği için mutlaka çelik çivili beton dübeli seçilmelidir.",
-        "Delik içindeki beton tozu boşaltıldıktan sonra çivi sonuna kadar çakılır."
+        "Sert betonarme kolon ve perdelerde plastik çivili dübel yerine mutlaka çelik çivili beton dübeli kullanın.",
+        "Matkapla delinen yuvanın içindeki beton tozunu üfleyip boşalttıktan sonra çiviyi sonuna kadar çakın."
       ],
       "relatedIds": [
         "fawori-optimix-dubel-plastik-civili",
@@ -2377,10 +2377,10 @@
       "name": "Fawori Optimix Çelik Çivili Taşyünü Dübeli",
       "deptId": "faworiOptimix",
       "badge": "Taşyünü Çelik Çivi",
-      "tag": "Taşyünü mantolama sistemlerinde ağır yük ve yangın güvenliği sunan çelik çivili dübel",
+      "tag": "Ağır taşyünü levhaları taşıyan ve A1 yangın şartnamesine uyan 11,5 - 15,5 cm çelik çivili dübel",
       "seoTitle": "Fawori Optimix Çelik Çivili Taşyünü Dübeli | İzmir Pervan",
-      "seoDescription": "Fawori Optimix Çelik Çivili Taşyünü Dübeli (11,5 - 15,5 cm). Taşyünü mantolamada yüksek taşıma kapasitesi ve yangın güvenliği. Balçova ve Urla'da.",
-      "summary": "Yüksek yoğunluklu taşyünü levhaların ağırlığını güvenle taşıyan ve yanmaz çelik çivisiyle yangın yönetmeliği gereksinimlerini karşılayan Optimix taşyünü dübeli.",
+      "seoDescription": "Fawori Optimix Çelik Çivili Taşyünü Dübeli (11,5 - 15,5 cm). ETAG 014 ağır mineral yün taşıma ve yangın güvenliği için çelik çivili.",
+      "summary": "Yüksek yoğunluklu taşyünü mantolama levhalarının ağır yükünü taşır, yanmaz çelik çivisiyle yüksek yapıların yangın yönetmeliği şartlarını karşılar. EPS dübellerinden farklı olarak lifli mineral yün dokusuna uygun yüksek taşıma gövdesiyle üretilir.",
       "sizes": [
         "11,5 cm / 13,5 cm / 15,5 cm Boylar"
       ],
@@ -2398,11 +2398,11 @@
         "color": "Mavi gövde / Çelik çivi",
         "curing": "Yapıştırıcıdan en az 24 saat sonra montaj",
         "standard": "ETAG 014 uyumlu taşyünü mantolama dübeli",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Taşyünü liflerinin ezilmesini önlemek için Optimix Taşyünü Dübel Pulu ile birlikte kullanılması önerilir.",
-        "Taşyünü cephelerde ısı dayanımı gereği plastik çivi yerine her zaman çelik çivili dübel seçilir."
+        "Yumuşak taşyünü liflerinin başlık altında ezilmesini önlemek için Optimix Taşyünü Dübel Pulu ile birlikte takın.",
+        "Taşyünü cephelerde yangın dayanımı gereği plastik çivi değil her zaman çelik çivili dübel uygulayın."
       ],
       "relatedIds": [
         "fawori-optimix-tasyunu-dubel-pulu",
@@ -2418,10 +2418,10 @@
       "name": "Fawori Optimix Taşyünü Dübel Pulu",
       "deptId": "faworiOptimix",
       "badge": "9 cm Geniş Pul",
-      "tag": "Taşyünü levha mantolamasında basma çapını 9 cm'ye çıkararak lif ezilmesini önleyen pul",
+      "tag": "Taşyünü dübelinin basma çapını 9 cm'ye çıkararak lif yırtılmasını ve ezilmeyi kesen takviye pulu",
       "seoTitle": "Fawori Optimix Taşyünü Dübel Pulu (9 cm) | İzmir Pervan",
-      "seoDescription": "Fawori Optimix Taşyünü Dübel Pulu (9 cm çap). Taşyünü levhalarda dübel basma alanını genişleterek lif ezilmesini önler. Balçova ve Urla'da stokta.",
-      "summary": "Taşyünü mantolama dübellerinin başlığına takılarak basma yüzeyini 9 cm çapa genişleten, yumuşak taşyünü liflerinin yırtılmasını ve ezilmesini önleyen takviye pulu.",
+      "seoDescription": "Fawori Optimix Taşyünü Dübel Pulu (9 cm çap). Taşyünü mantolama dübellerinde geniş basma alanı ve lif ezilmesini önleyen mavi pul.",
+      "summary": "Çelik çivili taşyünü dübelinin başlığına geçerek basma alanını 9 cm çapa genişletir ve rüzgar vakumu altında taşyünü liflerinin yırtılmasını engeller. Delikli pul geometrisi sıva harcının aradan geçerek dübel başlığını sıva kabuğuna sağlamlaştırmasını sağlar.",
       "sizes": [
         "9 cm Çap (Koli / Adetli Teslim)"
       ],
@@ -2439,11 +2439,11 @@
         "color": "Mavi",
         "curing": "Montaja hazır",
         "standard": "Optimix taşyünü mantolama aksesuar standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Çelik çivili taşyünü dübelinin kafasına oturtularak taşyünü levha yüzeyiyle hemzemin monte edilir.",
-        "Sıva harcı pulun delikli yapısından geçerek dübel başlığını sıva katmanına kilitler."
+        "Çelik çivili taşyünü dübel kafasına oturtup taşyünü levha yüzeyiyle hemzemin monte edin.",
+        "Sıva aşamasında harç pulun deliklerinden geçerek başlığı sıva tabakasına sağlam biçimde sabitler."
       ],
       "relatedIds": [
         "fawori-optimix-tasyunu-dubeli-celik-civili",
@@ -2459,10 +2459,10 @@
       "name": "Fawori Premium Sentetik Boya",
       "deptId": "faworiWoodMetal",
       "badge": "Gold Gloss Parlak",
-      "tag": "Ahşap kapı, pencere ve ferforjelerde yüksek parlaklık ve örtücülük sunan sentetik boya",
+      "tag": "Ferforje, demir kapı ve ahşap doğramalarda TS 39 parlaklık ve yüksek örtücülük veren alkid boya",
       "seoTitle": "Fawori Premium Sentetik Boya (2,5 / 15 kg) | İzmir",
-      "seoDescription": "Fawori Premium Sentetik Boya (0,75 kg, 2,5 kg, 15 kg). Ahşap doğrama, demir kapı ve ferforjeler için parlak alkid son kat boya. Balçova ve Urla'da.",
-      "summary": "İç ve dış mekan ahşap doğrama ile antipas uygulanmış metal yüzeylerde yüksek örtücülük, pürüzsüz yayılma ve kalıcı parlaklık sunan alkid esaslı sentetik yağlı boya.",
+      "seoDescription": "Fawori Premium Sentetik Boya (0,75 kg, 2,5 kg, 15 kg). TS 39 Gold Gloss parlak alkid boya; demir korkuluk ve ahşap doğramalara.",
+      "summary": "Alkid esaslı Gold Gloss parlak yapısı, antipas çekilmiş ferforje kapılar ve ahşap doğramalarda fırça izi bırakmadan pürüzsüz film kurar. Su bazlı kapı boyalarına kıyasla dış hava koşullarında ve demir aksamlarda yüksek yüzey sertliği verir.",
       "sizes": [
         "0,75 kg",
         "2,5 kg",
@@ -2482,12 +2482,12 @@
         "color": "Beyaz, Siyah, Antrasit ve Fawori sentetik renk seçenekleri",
         "curing": "Katlar arası 24 saat, dokunma 8 - 12 saat",
         "standard": "TS 39 / Betek Fawori Gold Gloss sentetik boya standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Fawori Sentetik Tiner ile %5 - %10 inceltilerek iki kat fırça veya kadife rulo ile uygulanır.",
-        "Ham metalde önce Fawori Sentetik Antipas, ham ahşapta Fawori Sentetik Astar uygulanmalıdır.",
-        "Uygulama sırasında ortam iyi havalandırılmalıdır."
+        "Fırça veya kadife ruloyla iki kat sürmeden önce %5 - %10 Fawori Sentetik Tinerle inceltin.",
+        "Çıplak demirde önce Fawori Sentetik Antipas, ham ahşapta ise Fawori Sentetik Astar uygulayın.",
+        "Solvent içerdiğinden boyama ve 24 saatlik kat arası kurumada ortamı iyi havalandırın."
       ],
       "relatedIds": [
         "fawori-sentetik-antipas",
@@ -2503,10 +2503,10 @@
       "name": "Fawori Sentetik Astar",
       "deptId": "faworiWoodMetal",
       "badge": "Mat Sentetik Astar",
-      "tag": "Sentetik boyalar öncesi ahşap ve metalde dolgun yapışma tabakası kuran alkid astar",
+      "tag": "Ahşap doğramalarda emiciliği dengeleyen, antipaslı metalde dolgun zemin kuran mat alkid astar",
       "seoTitle": "Fawori Sentetik Astar (0,75 / 2,5 / 15 kg) | İzmir",
-      "seoDescription": "Fawori Sentetik Astar (0,75 kg, 2,5 kg, 15 kg). Ahşap doğrama ve antipaslı metallerde sentetik son kat öncesi dolgu astarı. Balçova ve Urla stokta.",
-      "summary": "Ahşabın emiciliğini dengeleyen ve antipas uygulanmış metal yüzeylerde sentetik son kat boyanın tutunmasını artıran mat alkid esaslı sentetik astar.",
+      "seoDescription": "Fawori Sentetik Astar (0,75 kg, 2,5 kg, 15 kg). TS 39 mat alkid dolgu astarı; ahşap kapı ve antipaslı metallerde son kat hazırlığı.",
+      "summary": "Ham ahşabın boya emiciliğini dengeler, antipas uygulanmış demir yüzeylerde ise Premium Sentetik son katın parlaklığını ve tutunmasını artırır. Çıplak metale direkt pas önleyici olarak değil, ahşap dolgu ve metal ara kat astarı olarak kullanılır.",
       "sizes": [
         "0,75 kg",
         "2,5 kg",
@@ -2526,11 +2526,11 @@
         "color": "Mat Beyaz",
         "curing": "Son kat boya öncesi 24 saat (dokunma 6 - 8 saat)",
         "standard": "TS 39 / Betek Fawori sentetik astar standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Fawori Sentetik Tiner ile %5 - %10 inceltilerek fırça veya rulo ile tek kat uygulanır.",
-        "Kuruma sonrası ince zımpara yapılıp tozu alındıktan sonra Premium Sentetik Boya sürülür."
+        "Fawori Sentetik Tiner ile %5 - %10 açarak fırça veya rulo ile tek kat sürün.",
+        "24 saat kuruduktan sonra ince zımparayla pürüzleri yoklayıp tozunu silerek Premium Sentetik Boya geçin."
       ],
       "relatedIds": [
         "fawori-premium-sentetik-boya",
@@ -2546,10 +2546,10 @@
       "name": "Fawori Sentetik Antipas",
       "deptId": "faworiWoodMetal",
       "badge": "Korozyon Astarı",
-      "tag": "Demir, çelik ve ferforje yüzeylerde pas oluşumunu engelleyen sentetik antipas astar",
+      "tag": "Demir, çelik profil ve ferforjelerde TS 11651 korozyon koruması kuran Gri ve Kırmızı Oksit antipas",
       "seoTitle": "Fawori Sentetik Antipas Metal Astarı (2,5 / 15 kg) | İzmir",
-      "seoDescription": "Fawori Sentetik Antipas (0,75 kg, 2,5 kg, 15 kg). Demir, profil ve ferforje yüzeylerde korozyon önleyici sentetik antipas astar. Balçova ve Urla'da.",
-      "summary": "Yeni kaynaklanmış veya pası temizlenmiş demir-çelik profillerde korozyon bariyeri oluşturan ve sentetik son kat boyalara yüksek tutunma sağlayan alkid antipas.",
+      "seoDescription": "Fawori Sentetik Antipas (0,75 kg, 2,5 kg, 15 kg). TS 11651 pas önleyici alkid astar; çelik profil ve ferforje korozyon koruması.",
+      "summary": "Antikorozif pigmentleriyle yeni kaynaklanmış çelik profillerde ve pası alınmış ferforje kapılarda oksitlenmeyi keser. Gri ve Kırmızı Oksit renk alternatifleriyle üstüne gelecek açık veya koyu sentetik son katın kapatıcılığını kolaylaştırır.",
       "sizes": [
         "0,75 kg",
         "2,5 kg",
@@ -2557,7 +2557,7 @@
       ],
       "usageAreas": [
         "Demir bahçe kapıları, ferforje korkuluklar ve çelik profiller",
-        "Deniz nemine açık Ege sahilindeki metal doğramalar",
+        "Deniz nemine açık kıyı nemindeki dış mekan metal doğramalar",
         "Çelik çatı makasları, sundurmalar ve depo konstrüksiyonları",
         "Fawori Premium Sentetik Boya öncesi pas koruma katmanı"
       ],
@@ -2569,12 +2569,12 @@
         "color": "Gri, Kırmızı Oksit",
         "curing": "Son kat öncesi 24 saat (dokunma 6 - 8 saat)",
         "standard": "TS 11651 / Betek Fawori sentetik antipas standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Metal yüzeydeki yağ, kaynak cürufu ve gevşek pas tel fırça ile temizlenip Fawori Sentetik Tiner ile silinmelidir.",
-        "%5 - %10 Fawori Sentetik Tinerle inceltilerek 1 - 2 kat uygulanır.",
-        "Antipas açık havada korumasız bırakılmamalı, 24 saat sonra Premium Sentetik Boya ile kapatılmalıdır."
+        "Metaldeki kaynak cürufunu, yağı ve gevşek pası tel fırçayla alıp Fawori Sentetik Tinerle silin.",
+        "Kıvam ayarı için %5 - %10 Fawori Sentetik Tiner ekleyerek 1 - 2 kat uygulayın.",
+        "Antipası açık havada uzun süre korumasız bırakmayın; 24 saat sonra Premium Sentetik Boya ile kapatın."
       ],
       "relatedIds": [
         "fawori-premium-sentetik-boya",
@@ -2590,10 +2590,10 @@
       "name": "Fawori Marin Yat Vernik",
       "deptId": "faworiWoodMetal",
       "badge": "UV Parlak Marin Vernik",
-      "tag": "Deniz nemi, UV güneş ışığı ve yağmura dirençli yüksek parlaklıklı marin yat verniği",
+      "tag": "Deniz nemi, yağmur ve yoğun kıyı güneşinde çatlamayan üretan alkid yüksek parlak marin yat verniği",
       "seoTitle": "Fawori Marin Yat Vernik (0,75 / 2,5 / 12 L) | İzmir",
-      "seoDescription": "Fawori Marin Yat Vernik (0,75 L, 2,5 L, 12 L). Deniz suyu nemi ve Ege güneşine dayanıklı yüksek parlaklıklı dış mekan ahşap verniği. Balçova ve Urla'da.",
-      "summary": "Esnek üretan alkid reçine yapısıyla deniz nemine, yağmura ve UV güneş ışınlarına karşı dış mekan ahşaplarda çatlamadan kalıcı parlak koruma sağlayan marin yat verniği.",
+      "seoDescription": "Fawori Marin Yat Vernik (0,75 L, 2,5 L, 12 L). Deniz suyu nemi ve kıyı güneşine dayanıklı, esnek üretan alkid dış mekan yat verniği.",
+      "summary": "Esnek üretan alkid reçinesi, dış mekan ahşabın sıcak-soğuk mevsimsel çalışmasına çatlamadan uyum sağlar ve deniz nemine karşı su geçirmez parlak film kurar. Parke cilasına göre daha yüksek UV direnciyle pergola, panjur ve tekne ahşaplarında öne çıkar.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -2613,12 +2613,12 @@
         "color": "Şeffaf Parlak",
         "curing": "Katlar arası 12 - 24 saat, tam sertleşme 48 saat",
         "standard": "Betek Fawori marin yat vernik standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Ham ahşapta ilk kat %10 - %15 Fawori Sentetik Tiner ile inceltilerek emdirilir, 2. ve 3. katlar inceltilmeden sürülür.",
-        "Katlar arası 24 saat beklenip hafif zımpara yapıldığında cam parlaklığına yakın film elde edilir.",
-        "Renkli görünüm isteniyorsa ilk katta Fawori Wood Stain üzerine Marin Yat Vernik uygulanabilir."
+        "Ham ahşapta ilk katı %10 - %15 Fawori Sentetik Tinerle inceltip emdirin; ikinci ve üçüncü katları inceltmeden geçin.",
+        "Katlar arasında 24 saat bekleyip hafif ince zımpara yaparsanız dolgun ve pürüzsüz parlaklık alırsınız.",
+        "Renkli ahşap görünümü istiyorsanız ilk katta Fawori Wood Stain uygulayıp üstünü Marin Yat Vernik ile koruyun."
       ],
       "relatedIds": [
         "wood-stain-dekoratif-ahsap-vernigi",
@@ -2634,10 +2634,10 @@
       "name": "Fawori Wood Stain Dekoratif Ahşap Verniği",
       "deptId": "faworiWoodMetal",
       "badge": "Yarı Şeffaf Ahşap",
-      "tag": "Ahşabın doğal damarını gösteren, nefes alan ve hava şartlarına dirençli dekoratif vernik",
+      "tag": "Ahşabın damar desenini örtmeden yarı şeffaf renk ve nefes alan koruma veren dekoratif ahşap verniği",
       "seoTitle": "Fawori Wood Stain Dekoratif Ahşap Verniği | İzmir Pervan",
-      "seoDescription": "Fawori Wood Stain Dekoratif Ahşap Verniği (0,75 L, 2,5 L, 12 L). Ahşap pergola, panjur ve doğramalar için yarı şeffaf renkli koruyucu. Balçova ve Urla'da.",
-      "summary": "Ahşabın doğal dokusunu kapatmadan yarı şeffaf renk veren, derinlemesine nüfuz ederek dış hava şartlarına ve neme karşı nefes alan koruma sağlayan dekoratif ahşap verniği.",
+      "seoDescription": "Fawori Wood Stain Dekoratif Ahşap Verniği (0,75 L, 2,5 L, 12 L). Meşe, ceviz, tik ve maun tonlarında yarı şeffaf dış-iç ahşap koruyucu.",
+      "summary": "Ahşap dokusunun içine nüfuz ederek doğal damar desenini kapatmadan yarı şeffaf renk ve nefes alan dış hava koruması verir. Tek başına pergola, kamelya ve lambri boyamasında kullanılabildiği gibi yoğun deniz neminde Marin Yat Vernik altında renkli kat olarak da çalışır.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -2657,11 +2657,11 @@
         "color": "Meşe, Ceviz, Tik, Maun, Çam, Kestane vb. ahşap tonları",
         "curing": "Katlar arası 6 - 8 saat, tam kuruma 24 saat",
         "standard": "Betek Fawori Wood Stain ahşap koruma standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kullanıma hazırdır; ham ve zımparalanmış ahşaba fırça ile damar yönünde 2 - 3 ince kat sürülür.",
-        "Kat sayısı arttıkça renk tonu koyulaşır; tam parlak deniz koruması için üzerine Marin Yat Vernik atılabilir."
+        "Kullanıma hazırdır; zımparalanmış ham ahşaba fırçayla damar yönünde 6 - 8 saat arayla 2 - 3 ince kat sürün.",
+        "Uygulanan kat sayısı arttıkça ahşap tonu koyulaşır; tam parlak deniz koruması için üstüne Marin Yat Vernik çekin."
       ],
       "relatedIds": [
         "fawori-marin-yat-vernik",
@@ -2677,10 +2677,10 @@
       "name": "Fawori Sentetik Parke Cilası",
       "deptId": "faworiWoodMetal",
       "badge": "Üretan Alkid Parke",
-      "tag": "Yoğun yaya trafiği ve çizilmelere karşı masif ahşap parkeleri koruyan parlak cila",
+      "tag": "Masif ahşap parke ve merdivenlerde yaya trafiğine ve çizilmeye dirençli parlak üretan alkid cila",
       "seoTitle": "Fawori Sentetik Parke Cilası (2,5 / 12 L) | İzmir Pervan",
-      "seoDescription": "Fawori Sentetik Parke Cilası (0,75 L, 2,5 L, 12 L). Masif parke, rabıta ve ahşap merdivenler için çizilmeye dirençli üretan alkid cila. Balçova ve Urla'da.",
-      "summary": "Üretan alkid reçinesiyle yüksek aşınma, darbe ve ev kimyasallarına karşı direnç sunan, masif ahşap parke ve merdivenler için parlak koruyucu ahşap cilası.",
+      "seoDescription": "Fawori Sentetik Parke Cilası (0,75 L, 2,5 L, 12 L). Masif parke, rabıta ve ahşap merdivenler için aşınma dirençli üretan alkid cila.",
+      "summary": "Sert kuruyan üretan alkid reçinesiyle masif parke, rabıta ve merdiven basamaklarını topuk darbesi, çizilme ve ev temizleyicilerine karşı korur. Dış mekan yat verniğinden farklı olarak iç mekan zemin aşınmasına yönelik yüksek yüzey sertliği verir.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -2700,11 +2700,11 @@
         "color": "Şeffaf Parlak",
         "curing": "Katlar arası 12 - 24 saat, yaya trafiği 24 - 48 saat",
         "standard": "Betek Fawori Gold Gloss parke cila standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Sistre ve vakumlu toz temizliği sonrası ilk kat %10 Fawori Sentetik Tinerle inceltilerek uygulanır.",
-        "İkinci ve üçüncü katlar inceltilmeden sürülür; eşya yerleşimi için en az 48 saat tam sertleşme beklenmelidir."
+        "Sistre ve vakumlu toz temizliği bitince ilk katı %10 Fawori Sentetik Tinerle açarak sürün.",
+        "İkinci ve üçüncü katları inceltmeden uygulayın; eşyaları yerleştirmeden önce en az 48 saat tam sertleşme bekleyin."
       ],
       "relatedIds": [
         "fawori-marin-yat-vernik",
@@ -2720,10 +2720,10 @@
       "name": "Fawori Soğuk Yol Çizgi Boyası",
       "deptId": "faworiWoodMetal",
       "badge": "Hızlı Kuruyan Trafik",
-      "tag": "Asfalt, otopark ve şantiye yollarında aşınmaya dayanıklı yüksek görünürlüklü yol çizgi boyası",
+      "tag": "Asfalt ve beton otoparklarda 15-30 dakikada trafiğe açılan aşınma dirençli 25 kg yol çizgi boyası",
       "seoTitle": "Fawori Soğuk Yol Çizgi Boyası (25 kg) | İzmir Pervan",
-      "seoDescription": "Fawori Soğuk Yol Çizgi Boyası (25 kg). Otopark, site yolu ve asfalt zeminlerde 15-30 dakikada trafiğe açılan aşınma dirençli boya. Balçova ve Urla'da.",
-      "summary": "Lastik sürtünmesine, yağ ve akaryakıt temaslarına dayanıklı, 15 - 30 dakikada kuruyarak trafiğe açılan yüksek görünürlüklü mat soğuk yol ve otopark çizgi boyası.",
+      "seoDescription": "Fawori Soğuk Yol Çizgi Boyası (25 kg). Asfalt, beton otopark ve bordürlerde 15-30 dk kuruyan, 150 mikronda 400-600 mt trafik çizgisi.",
+      "summary": "Akrilik ve klor kauçuk modifiyeli formülü lastik aşınmasına, yakıt damlalarına ve yağmura dayanır, 15 - 30 dakikada araç trafiğine açılır. Faal site ve AVM otoparklarında uzun süreli yol kapatmadan yüksek görünürlüklü beyaz, sarı ve siyah şerit çekmeye imkan verir.",
       "sizes": [
         "25 kg"
       ],
@@ -2741,11 +2741,11 @@
         "color": "Beyaz, Sarı, Siyah",
         "curing": "Dokunma ve trafiğe açılış 15 - 30 dakika (20 °C)",
         "standard": "Karayolları ve saha trafik çizgi standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Sadece Fawori Yol Çizgi Boyası Tineri ile (%5 - %10) inceltilir; standart sentetik tiner kullanılmaz.",
-        "Asfalt ve beton zemin kuru, tozsuz ve yağsız olmalıdır; maskeleme bandıyla keskin şerit çekilir."
+        "Yalnızca Fawori Yol Çizgi Boyası Tineri ile (%5 - %10) inceltin; normal sentetik tiner kuruma ve tutunmayı bozar.",
+        "Asfalt ve beton zemini süpürüp yağdan arındırın; keskin şerit kenarı için maskeleme bandı çekerek boyayın."
       ],
       "relatedIds": [
         "fawori-yol-cizgi-boyasi-tineri",
@@ -2761,10 +2761,10 @@
       "name": "Fawori Sentetik Tiner",
       "deptId": "faworiWoodMetal",
       "badge": "Alkid İnceltici",
-      "tag": "Sentetik boya, antipas, astar ve vernik kıvam ayarı ile fırça temizliği için sentetik tiner",
+      "tag": "Alkid esaslı sentetik boya, astar, antipas ve vernik kıvam ayarı ile fırça temizliği için saf tiner",
       "seoTitle": "Fawori Sentetik Tiner (0,3 - 10 L) | İzmir Pervan Yapı",
-      "seoDescription": "Fawori Sentetik Tiner (0,3 L, 0,5 L, 1,5 L, 2,5 L, 10 L). Sentetik boya, antipas, marin vernik inceltme ve ekipman temizliği. Balçova ve Urla'da stokta.",
-      "summary": "Alkid esaslı sentetik boya, astar, antipas ve verniklerin yayılma ve kuruma dengesini koruyarak uygulama kıvamına getiren saf sentetik tiner.",
+      "seoDescription": "Fawori Sentetik Tiner (0,3 - 10 L). Alkid sentetik boya, antipas, marin yat vernik ve parke cilası inceltme ile fırça temizliği.",
+      "summary": "Alifatik hidrokarbon esaslı saf bileşimi sentetik boya, antipas ve verniklerin parlaklığını ve kuruma süresini bozmadan uygulama kıvamı verir. Uygulama sonrası fırça temizliğinde ve boyama öncesi çıplak metalden yağ almada da kullanılır.",
       "sizes": [
         "0,3 L",
         "0,5 L",
@@ -2786,11 +2786,11 @@
         "color": "Berrak / Renksiz",
         "curing": "Dengeli buharlaşma profili",
         "standard": "Betek Fawori sentetik inceltici standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yalnızca alkid esaslı sentetik ürünlerde kullanılır; su bazlı boyalara ve soğuk yol çizgi boyasına karıştırılmaz.",
-        "Yanıcıdır; açık alev, kıvılcım ve ısı kaynaklarından uzak, iyi havalandırılan alanda kullanılmalıdır."
+        "Yalnızca alkid esaslı sentetik boya, astar ve verniklerde kullanın; su bazlı boyalara ve soğuk yol çizgi boyasına karıştırmayın.",
+        "Yanıcı sıvıdır; açık alev, kıvılcım ve ısı kaynağından uzak, havalandırılan ortamda muhafaza edin."
       ],
       "relatedIds": [
         "fawori-premium-sentetik-boya",
@@ -2806,10 +2806,10 @@
       "name": "Fawori Yol Çizgi Boyası Tineri",
       "deptId": "faworiWoodMetal",
       "badge": "Yol Çizgi Tineri",
-      "tag": "Soğuk yol çizgi boyasının hızlı kurumasını ve tıkanmadan püskürtülmesini sağlayan özel tiner",
+      "tag": "Soğuk yol çizgi boyasının hızlı kuruma süresini koruyan ve püskürtme memelerini açan 15 L özel tiner",
       "seoTitle": "Fawori Yol Çizgi Boyası Tineri (15 L) | İzmir Pervan",
-      "seoDescription": "Fawori Yol Çizgi Boyası Tineri (15 L). Soğuk yol çizgi boyası inceltme ve püskürtme tabancası temizliği için özel solvent tiner. Balçova ve Urla'da.",
-      "summary": "Soğuk yol çizgi boyasının reçine yapısıyla tam uyumlu, hızlı buharlaşarak trafiğe açılış süresini koruyan ve püskürtme memelerini temizleyen özel tiner.",
+      "seoDescription": "Fawori Yol Çizgi Boyası Tineri (15 L). Soğuk yol çizgi boyası inceltme (%5-10) ve trafik boyama makinesi temizliği için hızlı uçucu solvent.",
+      "summary": "Hızlı buharlaşan özel solvent karışımı soğuk yol çizgi boyasının 15 - 30 dakikalık trafiğe açılma hızını bozmadan püskürtme ve rulo kıvamını ayarlar. Standart sentetik tinerin yol açtığı geç kuruma ve meme tıkanması riskini ortadan kaldırır.",
       "sizes": [
         "15 L"
       ],
@@ -2827,11 +2827,11 @@
         "color": "Berrak / Renksiz",
         "curing": "Hızlı uçucu solvent profili",
         "standard": "Betek Fawori yol çizgi sistem incelticisi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Soğuk yol çizgi boyasını inceltmek için standart sentetik tiner yerine mutlaka bu özel tiner kullanılmalıdır.",
-        "Yanıcıdır; kıvılcım ve ateşten uzak tutularak koruyucu eldivenle kullanılmalıdır."
+        "Fawori Soğuk Yol Çizgi Boyası'nı inceltmek ve makine hattını yıkamak için sentetik tiner yerine mutlaka bu ürünü kullanın.",
+        "Yüksek uçuculuk ve yanıcılık nedeniyle kıvılcımdan uzak, eldivenle ve açık havada çalışın."
       ],
       "relatedIds": [
         "soguk-yol-cizgi-boyasi-sentetik",
@@ -2847,10 +2847,10 @@
       "name": "Fawori Akrilik Sprey Boya",
       "deptId": "faworiWoodMetal",
       "badge": "400 ml Sprey Boya",
-      "tag": "Ahşap, metal, cam ve sert plastik yüzeylerde hızlı kuruyan parlak ve mat akrilik sprey",
+      "tag": "Ahşap, metal, cam ve sert plastiklerde 15-20 dakikada kuruyan RAL renkli 400 ml akrilik sprey boya",
       "seoTitle": "Fawori Akrilik Sprey Boya (400 ml) | İzmir Pervan Yapı",
-      "seoDescription": "Fawori Akrilik Sprey Boya (400 ml). Ahşap, metal ve plastik yüzeylerde hızlı kuruyan RAL renkli akrilik sprey boya. Balçova ve Urla mağazalarında stokta.",
-      "summary": "Geniş RAL renk yelpazesi, akma yapmayan nozul püskürtmesi ve 15 - 20 dakikada dokunma kurumasıyla tamirat ve hobi boyamalarına uygun 400 ml akrilik sprey boya.",
+      "seoDescription": "Fawori Akrilik Sprey Boya (400 ml). Parlak ve mat RAL tonlarında hızlı kuruyan metal, ahşap ve sert plastik rötuş spreyi.",
+      "summary": "Akma yapmayan püskürtme nozulu ve 15 - 20 dakikalık dokunma kurumasıyla metal korkuluk, bisiklet ve ev eşyası rötuşlarını fırça izi bırakmadan bitirir. Parlak ve mat RAL seçenekleriyle hem atölye tamiratında hem hobi projelerinde pratik çözüm sunar.",
       "sizes": [
         "400 ml Aerosol Tüp"
       ],
@@ -2868,11 +2868,11 @@
         "color": "RAL parlak ve mat renk seçenekleri",
         "curing": "Dokunma 15 - 20 dk, tam kuruma 24 saat",
         "standard": "Betek Fawori aerosol sprey standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Bilye sesi duyulduktan sonra 2 dakika iyice çalkalanıp 25 - 30 cm mesafeden ince çapraz pasolar halinde püskürtülür.",
-        "İş bitiminde tüp baş aşağı çevrilip temiz gaz gelene kadar kısa süre basılarak nozul temizlenir."
+        "Bilye sesi duyulduktan sonra tüpü 2 dakika çalkalayın ve 25 - 30 cm mesafeden ince çapraz pasolar atın.",
+        "İş bittiğinde tüpü baş aşağı çevirip temiz gaz çıkana kadar kısa püskürterek nozulun tıkanmasını önleyin."
       ],
       "relatedIds": [
         "akrilik-sprey-vernik",
@@ -2888,10 +2888,10 @@
       "name": "Fawori Akrilik Sprey Vernik",
       "deptId": "faworiWoodMetal",
       "badge": "400 ml Şeffaf Vernik",
-      "tag": "Boyalı ahşap, metal ve hobi yüzeylerini sararmadan koruyan hızlı kuruyan sprey vernik",
+      "tag": "Sprey boyalı metal, ham ahşap ve girintili objeleri sararmadan koruyan 400 ml parlak-mat sprey vernik",
       "seoTitle": "Fawori Akrilik Sprey Vernik (400 ml) | İzmir Pervan",
-      "seoDescription": "Fawori Akrilik Sprey Vernik (400 ml). Ahşap, metal ve dekoratif yüzeyler için sararmayan parlak-mat şeffaf sprey vernik. Balçova ve Urla'da stokta.",
-      "summary": "Akrilik sprey boya veya doğal ahşap üzerine fırça izi bırakmadan koruyucu şeffaf tabaka kuran, sararmaya ve çizilmeye dirençli 400 ml akrilik sprey vernik.",
+      "seoDescription": "Fawori Akrilik Sprey Vernik (400 ml). Parlak ve mat şeffaf seçenekleriyle ahşap, metal ve hobi yüzeylerinde sararmayan aerosol koruma.",
+      "summary": "Fırçanın ulaşmadığı girintili ahşap ve sprey boyalı metal yüzeyler üzerinde sararmayan, çizilmeye dirençli şeffaf koruma tabakası oluşturur. Parlak ve mat seçenekleriyle alttaki boyanın yansıma derecesini bozmadan dış etken direncini artırır.",
       "sizes": [
         "400 ml Aerosol Tüp"
       ],
@@ -2909,11 +2909,11 @@
         "color": "Şeffaf (Parlak / Mat seçenek)",
         "curing": "Dokunma 15 - 20 dk, tam kuruma 24 saat",
         "standard": "Betek Fawori aerosol vernik standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "2 dakika çalkalanarak 25 - 30 cm mesafeden akma yapmadan iki ince kat halinde uygulanır.",
-        "Katlar arasında 5 dakika beklenir; nozul temizliği için ters çevrilip kısa püskürtme yapılır."
+        "Tüpü 2 dakika kuvvetlice çalkalayıp 25 - 30 cm mesafeden akma yapmadan iki ince kat halinde püskürtün.",
+        "Katlar arasında 5 dakika bekleyin; bitirince tüpü ters çevirip valfi temizleyin."
       ],
       "relatedIds": [
         "akrilik-sprey-boya",
@@ -2929,10 +2929,10 @@
       "name": "Fawori Isıya Dayanıklı Sprey Boya",
       "deptId": "faworiWoodMetal",
       "badge": "600 °C Isı Direnci",
-      "tag": "Soba, mangal, şömine, egzoz ve kazan yüzeylerinde 600 °C ısıya dayanıklı sprey boya",
+      "tag": "Soba, şömine, barbekü ve egzoz dış yüzeylerinde 600 °C'ye kadar kabarmayan silikon esaslı sprey boya",
       "seoTitle": "Fawori Isıya Dayanıklı Sprey Boya 600°C | İzmir Pervan",
-      "seoDescription": "Fawori Isıya Dayanıklı Sprey Boya (400 ml, 600 °C direnç). Soba, şömine, barbekü ve egzoz boyama için silikon reçineli sprey. Balçova ve Urla'da.",
-      "summary": "Yüksek sıcaklığa maruz kalan soba, barbekü, şömine gövdesi ve egzoz yüzeylerinde kabarma ve kavlanma yapmadan 600 °C'ye kadar tutunan silikon reçineli sprey boya.",
+      "seoDescription": "Fawori Isıya Dayanıklı Sprey Boya (400 ml, 600 °C). Soba, mangal, şömine ve egzoz için siyah ve gri yüksek ısı silikon spreyi.",
+      "summary": "Silikon reçineli formülü döküm soba, baca borusu, barbekü ve egzoz yüzeylerinde 600 °C sıcaklığa kadar kavlanma ve soyulma yapmadan tutunur. Standart akrilik spreylerin aksine yüksek ısı altında yanmaz ve ilk kademeli ısıtmada termal kürlenmesini tamamlar.",
       "sizes": [
         "400 ml Aerosol Tüp"
       ],
@@ -2950,11 +2950,11 @@
         "color": "Siyah, Gri (yüksek ısı mat)",
         "curing": "Dokunma 15 - 20 dk; tam sertleşme ilk kademeli ısıtmada (~200 °C)",
         "standard": "600 °C yüksek sıcaklık dayanımlı silikon sprey",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yüzey soğuk, temiz ve yağsız olmalıdır; altına normal astar atılmadan doğrudan temiz metale uygulanır.",
-        "Film tam sertleşmesini ilk kademeli ısıtma sırasında kazanır; ilk yakmada ortam havalandırılmalıdır."
+        "Altına normal astar sürmeyin; soğuk, yağsız ve tel fırçalanmış çıplak metale doğrudan ince katlar atın.",
+        "Film tam sertliğini ilk yakmada (~200 °C kademeli ısıtmada) kazanır; bu aşamada ortamı iyice havalandırın."
       ],
       "relatedIds": [
         "akrilik-sprey-boya",
@@ -2970,10 +2970,10 @@
       "name": "Fawori Krom Efekt Sprey Boya",
       "deptId": "faworiWoodMetal",
       "badge": "Krom Metalik Efekt",
-      "tag": "Metal, ahşap ve dekoratif objelerde parlak krom efekti oluşturan hızlı kuruyan sprey",
+      "tag": "Aydınlatma, çerçeve ve dekoratif metal objelere ayna parlaklığında krom efekti veren 400 ml sprey",
       "seoTitle": "Fawori Krom Efekt Sprey Boya (400 ml) | İzmir Pervan",
-      "seoDescription": "Fawori Krom Efekt Sprey Boya (400 ml). Dekoratif metal, ahşap ve aksesuar yüzeylerde parlak krom efektli sprey boya. Balçova ve Urla mağazalarında.",
-      "summary": "İç mekan dekoratif objelerde, aydınlatma parçalarında ve metal aksesuarlarda yüksek yansımalı parlak krom görünümü veren 400 ml özel efekt sprey boya.",
+      "seoDescription": "Fawori Krom Efekt Sprey Boya (400 ml). İç mekan çerçeve, aydınlatma ve mobilya aksesuarları için yüksek parlaklıklı krom/altın efekt.",
+      "summary": "Yüksek yansımalı metalik pigmentleriyle iç mekan aydınlatma gövdeleri, ayna çerçeveleri ve mobilya kulplarına parlak krom görünümü kazandırır. Normal metalik spreyden daha ayna benzeri bir yansıma verir, az temas edilen kuru iç mekan objelerine yöneliktir.",
       "sizes": [
         "400 ml Aerosol Tüp"
       ],
@@ -2991,11 +2991,11 @@
         "color": "Parlak Krom / Altın Efekt",
         "curing": "Dokunma 15 - 20 dk, tam kuruma 24 saat",
         "standard": "Betek Fawori dekoratif sprey standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Pürüzsüz zemin üzerinde en yüksek ayna efektini verir; 25 - 30 cm mesafeden ince katlar halinde püskürtülür.",
-        "Krom efektin parlaklığı sürtünme ve vernikle matlaşabileceği için yoğun el teması olmayan dekoratif objelerde önerilir."
+        "Ayna parlaklığını yakalamak için pürüzsüz astarlı zemin hazırlayıp 25 - 30 cm mesafeden ince katlar geçin.",
+        "Krom efekt sürtünmeye ve solvent verniğe karşı matlaşabileceğinden sık tutulan dış kollar yerine dekoratif parçalarda kullanın."
       ],
       "relatedIds": [
         "metalik-sprey-boya",
@@ -3011,10 +3011,10 @@
       "name": "Fawori Metalik Sprey Boya",
       "deptId": "faworiWoodMetal",
       "badge": "Metalik 400 ml",
-      "tag": "Ahşap, metal ve aksesuarlarda simli metalik parlaklık sunan hızlı kuruyan sprey boya",
+      "tag": "Gümüş, altın ve bakır tonlarında homojen ışıltı veren hızlı kuruyan 400 ml akrilik metalik sprey",
       "seoTitle": "Fawori Metalik Sprey Boya (400 ml) | İzmir Pervan Yapı",
-      "seoDescription": "Fawori Metalik Sprey Boya (400 ml). Metal, ahşap ve dekoratif yüzeyler için hızlı kuruyan metalik efektli sprey boya. Balçova ve Urla'da stokta.",
-      "summary": "İnce metalik pigmentleriyle metal, ahşap ve sert plastik yüzeylerde homojen ışıltılı bitiş sunan, hızlı kuruyan 400 ml akrilik metalik sprey boya.",
+      "seoDescription": "Fawori Metalik Sprey Boya (400 ml). Gümüş, altın ve bakır tonlarında iç ve dış mekan metal, ahşap ve vitrin dekorasyonu için sprey.",
+      "summary": "İnce metalik pigment dağılımıyla ferforje detayları, bisiklet kadroları ve ahşap çerçevelere eşit ışıltılı kaplama verir. Krom efekt spreyden farklı olarak kuruma sonrası Akrilik Sprey Vernik ile kaplanıp dış mekan şartlarına karşı güçlendirilebilir.",
       "sizes": [
         "400 ml Aerosol Tüp"
       ],
@@ -3032,11 +3032,11 @@
         "color": "Gümüş, Altın, Bakır ve metalik tonlar",
         "curing": "Dokunma 15 - 20 dk, tam kuruma 24 saat",
         "standard": "Betek Fawori metalik sprey standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Metalik pigmentlerin eşit dağılması için uygulama öncesi 2 dakika ve aralıklarla tekrar çalkalanır.",
-        "Dış mekan dayanımını artırmak için tam kuruma sonrası Fawori Akrilik Sprey Vernik uygulanabilir."
+        "Metalik pigmentlerin dibe çökmemesi için başlamadan önce 2 dakika ve kat aralarında tekrar çalkalayın.",
+        "Dış mekanda çizilme ve hava direncini yükseltmek için 24 saat kuruma sonrası Fawori Akrilik Sprey Vernik atın."
       ],
       "relatedIds": [
         "akrilik-sprey-vernik",
@@ -3052,10 +3052,10 @@
       "name": "Fawori Floresan Sprey Boya",
       "deptId": "faworiWoodMetal",
       "badge": "Neon İşaretleme",
-      "tag": "Şantiye işaretleme, güvenlik ve hobi için yüksek görünürlüklü neon floresan sprey boya",
+      "tag": "Şantiye, kazı, otopark işaretlemesi ve güvenlik ikazları için 5 neon renkte 400 ml floresan sprey",
       "seoTitle": "Fawori Floresan Neon Sprey Boya 400 ml | İzmir Pervan",
-      "seoDescription": "Fawori Floresan Sprey Boya (400 ml). Şantiye işaretleme, güvenlik ikazı ve hobi projeleri için yüksek görünürlüklü neon sprey. Balçova ve Urla'da.",
-      "summary": "Düşük ışıkta ve şantiye sahalarında yüksek fark edilebilirlik sağlayan canlı neon floresan pigmentli, hızlı kuruyan 400 ml akrilik işaretleme sprey boyası.",
+      "seoDescription": "Fawori Floresan Sprey Boya (400 ml). Neon sarı, turuncu, yeşil, pembe ve kırmızı tonlarda şantiye kodlama ve güvenlik ikaz spreyi.",
+      "summary": "Canlı neon floresan pigmentleriyle loş depo koridorlarında, kazı hatlarında ve güvenlik bariyerlerinde uzaktan yüksek görünürlük sağlar. Metal, beton, ahşap ve sert plastik yüzeylere 15 - 20 dakikada dokunma kuruluğuyla hızlı işaretleme imkanı tanır.",
       "sizes": [
         "400 ml Aerosol Tüp"
       ],
@@ -3073,11 +3073,11 @@
         "color": "Neon Sarı, Turuncu, Yeşil, Pembe, Kırmızı",
         "curing": "Dokunma 15 - 20 dk, tam kuruma 24 saat",
         "standard": "Betek Fawori floresan sprey standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "En canlı floresan parlaklığı elde etmek için koyu zeminlerin altına önce ince bir kat beyaz akrilik sprey atılması önerilir.",
-        "25 - 30 cm mesafeden ince katlar halinde püskürtülür."
+        "Koyu zeminlerde neon canlılığını kaybetmemek için altına önce ince bir kat beyaz akrilik sprey atın.",
+        "Yüzeyden 25 - 30 cm mesafeden ince katlar halinde püskürterek akmayı engelleyin."
       ],
       "relatedIds": [
         "akrilik-sprey-boya",
@@ -3093,10 +3093,10 @@
       "name": "Fawori Jant Boyası Sprey",
       "deptId": "faworiWoodMetal",
       "badge": "400 ml Jant Spreyi",
-      "tag": "Araç jantlarında taş çarpmasına ve balata tozuna dirençli metalik gri jant spreyi",
+      "tag": "Çelik ve alaşım araç jantlarında fren tozuna, yol tuzuna ve çizilmeye dirençli 400 ml jant spreyi",
       "seoTitle": "Fawori Jant Boyası Sprey (400 ml) | İzmir Pervan Yapı",
-      "seoDescription": "Fawori Jant Boyası (400 ml sprey). Araç çelik ve alüminyum jantlarında taş çarpmasına ve fren tozuna dayanıklı metalik gri sprey. Balçova ve Urla'da.",
-      "summary": "Çelik ve alaşımlı araç jantlarında çizilme, balata tozu, tuz ve yıkama kimyasallarına karşı dayanıklı film oluşturan 400 ml akrilik jant sprey boyası.",
+      "seoDescription": "Fawori Jant Boyası Sprey (400 ml). Metalik alüminyum gri ve siyah renklerde, balata tozuna ve taş sıçramasına dirençli oto jant boyası.",
+      "summary": "Aşınmaya ve yıkama kimyasallarına dayanıklı metalik akrilik yapısıyla çizilmiş çelik ve alüminyum jantları yeniler. Standart metalik spreylerin aksine fren balata tozu ve yol tuzuna karşı daha sert dış yüzey direnci sunar.",
       "sizes": [
         "400 ml Aerosol Tüp"
       ],
@@ -3114,11 +3114,11 @@
         "color": "Metalik Alüminyum Gri / Siyah",
         "curing": "Dokunma 15 - 20 dk, tam sertleşme 24 saat",
         "standard": "Betek Fawori oto bakım sprey standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Jant üzerindeki balata tozu ve yağ tamamen temizlenip ince zımpara sonrası lastik kenarı Fawori Maskeleme Bandı ile korunur.",
-        "25 cm mesafeden 2 - 3 ince kat halinde püskürtülür; parlaklık ve taş direnci için Akrilik Sprey Vernikle sonlandırılabilir."
+        "Janttaki balata tozu ve yağı tamamen temizleyip ince zımpara yapın, lastik yanağını Fawori Maskeleme Bandı ile kapatın.",
+        "25 cm mesafeden 2 - 3 ince kat sıkın; ekstra taş darbesi direnci için kuruyunca Akrilik Sprey Vernik geçin."
       ],
       "relatedIds": [
         "akrilik-sprey-vernik",
@@ -3134,10 +3134,10 @@
       "name": "Fawori Pas Sökücü Sprey",
       "deptId": "faworiWoodMetal",
       "badge": "400 ml Bakım Spreyi",
-      "tag": "Paslanmış cıvata, menteşe ve mekanik aksamları çözen ve yağlayan teknik pas sökücü sprey",
+      "tag": "Paslanıp sıkışmış cıvata, somun ve kapı menteşelerini 2-5 dakikada çözen 400 ml teknik bakım spreyi",
       "seoTitle": "Fawori Pas Sökücü ve Yağlayıcı Sprey 400 ml | İzmir",
-      "seoDescription": "Fawori Pas Sökücü Sprey (400 ml). Kaynamış cıvata, menteşe ve kilitleri hızla çözen, nemi uzaklaştıran teknik bakım spreyi. Balçova ve Urla'da stokta.",
-      "summary": "Pas ve korozyon nedeniyle sıkışmış cıvata, somun, kapı menteşesi ve mekanik bağlantılara hızla nüfuz ederek çözen, nemi iten ve yağlayan teknik bakım spreyi.",
+      "seoDescription": "Fawori Pas Sökücü Sprey (400 ml). Kaynamış cıvata, kilit ve menteşelere hızla işleyen, nemi iten ve gıcırtıyı kesen teknik sprey.",
+      "summary": "Yüksek penetrasyonlu solvent ve koruyucu yağ bileşimi, korozyondan kaynamış cıvata ve menteşe dişlerine sızarak bağlantıyı kırmadan açar. Aynı zamanda metal eklemlerdeki nemi uzaklaştırıp sürtünme gıcırtısını kesen ince yağ filmi bırakır.",
       "sizes": [
         "400 ml Aerosol Tüp"
       ],
@@ -3155,11 +3155,11 @@
         "color": "Şeffaf / Kehribar yağ filmi",
         "curing": "Etki süresi 2 - 5 dakika",
         "standard": "Betek Fawori teknik bakım spreyi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Paslı bağlantıya doğrudan püskürtülüp 2 - 5 dakika nüfuz etmesi beklendikten sonra gevşetilir.",
-        "Boyama yapılacak metal yüzeyde kullanıldıysa boya öncesi yağ kalıntısı mutlaka Fawori Sentetik Tinerle silinmelidir."
+        "Paslı bağlantıya doğrudan püskürtüp hemen zorlamayın; 2 - 5 dakika nüfuz etmesini bekleyip gevşetin.",
+        "Söküm sonrası boyanacak demir parçalarda yağ kalıntısını mutlaka Fawori Sentetik Tinerle silerek temizleyin."
       ],
       "relatedIds": [
         "fawori-sentetik-antipas",
@@ -3175,10 +3175,10 @@
       "name": "Fawori Kozmik İpek Rulo",
       "deptId": "faworiTools",
       "badge": "Mikroelyaf Rulo",
-      "tag": "Kozmik İpek ve soft mat iç cephe boyalarında pürüzsüz doku veren mikroelyaf rulo",
+      "tag": "Kozmik İpek ve Ultra Soft Mat boyalarda tüy bırakmadan pürüzsüz film çeken 20-25 cm mikroelyaf rulo",
       "seoTitle": "Fawori Kozmik İpek Mikroelyaf Boya Rulosu | İzmir Pervan",
-      "seoDescription": "Fawori Kozmik İpek Rulo (20 cm / 25 cm). Saten, ipek mat ve soft mat su bazlı boyalarda tüy bırakmadan pürüzsüz doku verir. Balçova ve Urla'da stokta.",
-      "summary": "Kısa ve sık mikroelyaf dokuması sayesinde Kozmik İpek ile Ultra Soft Mat boyalarda portakal kabuğu dokusunu azaltıp kadifemsi düz yüzey veren profesyonel iç cephe rulosu.",
+      "seoDescription": "Fawori Kozmik İpek Rulo (20 cm, 25 cm). İpek mat ve soft mat su bazlı iç cephe boyalarında iz azaltan sık dokulu mikroelyaf rulo.",
+      "summary": "Kısa ve sık mikroelyaf dokuması sayesinde saten alçılı duvarlarda kalın portakal kabuğu dokusu yapmadan düzgün ipek yüzey verir. Uzun tüylü dış cephe veya klasik plastik ruloların aksine Kozmik İpek ve Ultra Soft Mat için özel üretilmiştir.",
       "sizes": [
         "20 cm",
         "25 cm"
@@ -3187,7 +3187,7 @@
         "Fawori Kozmik İpek ve Ultra Soft Mat uygulamaları",
         "Saten alçılı pürüzsüz iç mekan duvar ve tavanları",
         "Su bazlı silikonlu ve ipek mat boyalar",
-        "Rulo izinin sıfırlanması istenen salon boyamaları"
+        "Rulo izinin azaltılması istenen salon boyamaları"
       ],
       "specs": {
         "structure": "Tüy bırakmayan sık dokulu mikroelyaf iç cephe boya rulosu",
@@ -3196,12 +3196,12 @@
         "coverage": "İç cephe pürüzsüz duvarlarda homojen ince film",
         "color": "Beyaz mikroelyaf / Turuncu sap",
         "curing": "Kullanıma hazır; ilk kullanımda suyla ıslatılıp sıkılır",
-        "standard": "Betek Fawori profesyonel boya ekipmanı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "standard": "Betek Fawori iç cephe boya ekipmanı",
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "İlk kullanımdan önce temiz suyla hafifçe yıkanıp fazla suyu süzülür ve Fawori Rulo Eleği ile boya eşit yüklenir.",
-        "İş bitiminde su bazlı boya kurumadan bol suyla yıkanarak tekrar kullanıma saklanır."
+        "İlk kullanımdan önce temiz suyla hafifçe yıkayıp fazla suyu süzün ve Fawori Rulo Eleği üstünde eşit boya yükleyin.",
+        "Boya kurumadan iş bitiminde bol suyla yıkayıp dik kurutarak sonraki odalarda tekrar kullanın."
       ],
       "relatedIds": [
         "fawori-kozmik-ipek",
@@ -3217,10 +3217,10 @@
       "name": "Fawori Dış Cephe Rulosu",
       "deptId": "faworiTools",
       "badge": "%100 Polyamid Rulo",
-      "tag": "Pürüzlü ve ilk kez boyanacak dış cephelerde yüksek boya taşıma kapasiteli polyamid rulo",
+      "tag": "Mineral sıva ve kaba dış cephelerde gözenekleri tek pasoda dolduran %100 polyamid uzun tüylü rulo",
       "seoTitle": "Fawori Dış Cephe Polyamid Boya Rulosu | İzmir Pervan",
-      "seoDescription": "Fawori Dış Cephe Rulosu (20 cm / 25 cm). Pürüzlü sıva, mineral kaplama ve bahçe duvarlarında yüksek boya taşıyan %100 polyamid rulo. Balçova ve Urla'da.",
-      "summary": "Uzun tüylü %100 polyamid dokumasıyla mineral sıvalı ve pürüzlü dış cephe gözeneklerine boyayı derinlemesine işleyen, aşınmaya dayanıklı dış cephe boya rulosu.",
+      "seoDescription": "Fawori Dış Cephe Rulosu (20 cm, 25 cm). Pürüzlü sıva, brüt beton ve mineral kaplamalarda yüksek boya taşıyan %100 polyamid rulo.",
+      "summary": "Uzun tüylü %100 polyamid dokuması pürüzlü mineral sıva ve bahçe duvarı gözeneklerinin dibine boyayı tek geçişte taşır. Aşındırıcı kaba sıva yüzeylerinde standart iç cephe ruloları gibi hızlı kel kalmaz, yüksek metraj çıkarır.",
       "sizes": [
         "20 cm",
         "25 cm"
@@ -3239,11 +3239,11 @@
         "color": "Beyaz polyamid / Mavi sap",
         "curing": "Kullanıma hazır",
         "standard": "Betek Fawori dış cephe ekipman standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Dış cephede yüksek alanlara erişim için Fawori Metal Teleskopik Sap ile kilitlenerek kullanılır.",
-        "Uygulama sonrası su bazlı boyadan bol suyla arındırılır."
+        "Yüksek cephe ve bahçe duvarlarında erişimi kolaylaştırmak için Fawori Metal Teleskopik Sap ile sabitleyerek çalışın.",
+        "İş bitiminde su bazlı dış boya kurumadan bol temiz suyla yıkayıp arındırın."
       ],
       "relatedIds": [
         "fenomen-saf-akrilik-dis-cephe-boyasi",
@@ -3259,10 +3259,10 @@
       "name": "Fawori Ekstra Plastik Rulo",
       "deptId": "faworiTools",
       "badge": "İç Cephe Polyamid",
-      "tag": "Plastik, tavan ve silikonlu mat iç boyalarda sıçratmadan homojen dağılım veren rulo",
+      "tag": "Plastik, silikonlu mat ve tavan boyalarında düşük sıçramayla hızlı kapatma sağlayan polyamid rulo",
       "seoTitle": "Fawori Ekstra Plastik Boya Rulosu (20 / 25 cm) | İzmir",
-      "seoDescription": "Fawori Ekstra Plastik Rulo (20 cm / 25 cm). Plastik, mat silikonlu ve tavan boyalarında sıçratmayan ekonomik polyamid iç cephe rulosu. Balçova ve Urla'da.",
-      "summary": "Orta tüylü polyamid dokusuyla plastik, silikonlu mat ve tavan boyalarını sıçratmadan taşıyan, sıvalı ve hafif dokulu iç duvarlarda hızlı kapatma sağlayan iç cephe rulosu.",
+      "seoDescription": "Fawori Ekstra Plastik Rulo (20 cm, 25 cm). Orta tüylü polyamid dokusuyla plastik, mat silikonlu ve tavan boyalarında sıçratmayan rulo.",
+      "summary": "Orta tüylü polyamid dokusu klasik sıvalı ve hafif dokulu duvarlarda boyayı sıçratmadan dengeli biçimde dağıtır. Mikroelyaf saten rulodan daha fazla boya tuttuğu için plastik boya, astar ve tavan işlerinde tempoyu artırır.",
       "sizes": [
         "20 cm",
         "25 cm"
@@ -3281,11 +3281,11 @@
         "color": "Beyaz polyamid / Sarı sap",
         "curing": "Kullanıma hazır",
         "standard": "Betek Fawori iç cephe rulo standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Ruloyu kovaya tam daldırmadan Fawori Rulo Eleği üzerinde sıyırarak yüklemek sıçramayı ve iz oluşumunu keser.",
-        "Tavan boyamalarında Metal Teleskopik Sap ile konforlu kullanım sağlar."
+        "Ruloyu kovaya sonuna kadar batırmayın; Fawori Rulo Eleği üzerinde sıyırarak yüklemek tavan damlamasını keser.",
+        "Tavan boyamalarında Fawori Metal Teleskopik Sap takarak merdiven taşımadan rahat çalışın."
       ],
       "relatedIds": [
         "fawori-plastik",
@@ -3301,10 +3301,10 @@
       "name": "Fawori Mercan Rulo",
       "deptId": "faworiTools",
       "badge": "Grenli Desen Rulosu",
-      "tag": "Grenli ve tekstürlü dış cephe kaplamalarında homojen gözenekli desen veren mercan rulo",
+      "tag": "Silikonlu grenli ve tekstürlü dış cephe kaplamalarında eşit gözenekli desen çıkaran mercan rulo",
       "seoTitle": "Fawori Mercan Desen Rulosu (20 / 25 cm) | İzmir Pervan",
-      "seoDescription": "Fawori Mercan Rulo (20 cm / 25 cm). Silikonlu grenli ve tekstürlü dış cephe kaplamalarında eşit dokulu desen oluşturur. Balçova ve Urla'da stokta.",
-      "summary": "Gözenekli özel sünger yapısıyla Fawori Silikonlu Grenli Kaplama ve Tempo Özel Tekstürlü dış kaplamalarda tek tip dekoratif doku çıkaran desen rulosu.",
+      "seoDescription": "Fawori Mercan Rulo (20 cm, 25 cm). Grenli ve tekstürlü dış cephe kaplamalarında tek tip portakal kabuğu dokusu veren desen rulosu.",
+      "summary": "Yüksek yoğunluklu gözenekli poliüretan süngeri, Fawori Silikonlu Grenli ve Tempo Özel Tekstürlü kaplamalarda cephe boyunca tutarlı doku derinliği oluşturur. Düz polyamid ruloların veremediği belirgin portakal kabuğu desenini tek taramada çıkarır.",
       "sizes": [
         "20 cm",
         "25 cm"
@@ -3323,11 +3323,11 @@
         "color": "Sarı gözenekli sünger / Yeşil sap",
         "curing": "Kullanıma hazır",
         "standard": "Betek Fawori tekstür desen rulosu",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Desen bütünlüğü için tüm cephe boyunca aynı baskı ve tek tarama yönü (genellikle aşağıdan yukarıya) korunmalıdır.",
-        "Gözeneklerde malzeme donmadan mola aralarında suya batırılarak bekletilir."
+        "Tüm cephede aynı dokuyu yakalamak için baskı şiddetini değiştirmeden tek yönde (aşağıdan yukarıya) tarayın.",
+        "Mola aralarında gözeneklerdeki kaplamanın donmaması için ruloyu su kovasında bekletin."
       ],
       "relatedIds": [
         "fawori-silikonlu-grenli-kaplama",
@@ -3343,10 +3343,10 @@
       "name": "Fawori Mini Parmak Rulo",
       "deptId": "faworiTools",
       "badge": "10 cm Parmak Rulo",
-      "tag": "Kapı pervazı, radyatör arkası, köşe ve dar alan boyamaları için pratik mini parmak rulo",
+      "tag": "Panel kapı göbeği, pervaz, petek arkası ve mutfak tezgah arası için 10 cm mini parmak boya rulosu",
       "seoTitle": "Fawori Mini Parmak Boya Rulosu (10 cm) | İzmir Pervan",
-      "seoDescription": "Fawori Mini Parmak Rulo (10 cm). Panel kapı, pervaz, petek arkası ve dar köşe boyamaları için pratik parmak rulo. Balçova ve Urla mağazalarında stokta.",
-      "summary": "Büyük rulonun girmediği panel kapı göbekleri, radyatör arkaları, pencere kasaları ve rötuş işlerinde iz bırakmadan temiz sonuç veren 10 cm mini parmak rulo.",
+      "seoDescription": "Fawori Mini Parmak Rulo (10 cm). Panel kapı, pervaz, radyatör arkası, tezgah arası fayans ve dar köşeler için saplı parmak rulo.",
+      "summary": "10 cm kompakt silindiri ve uzun sapıyla büyük rulonun sığmadığı panel kapı göbeklerinde, pencere kasalarında ve dar nişlerde fırça izi bırakmadan pürüzsüz film çeker. Hem su bazlı kapı boyası ve seramik astarında hem de otopark şeridi rötuşlarında kullanılır.",
       "sizes": [
         "10 cm (Saplı / Yedek Rulo)"
       ],
@@ -3364,11 +3364,11 @@
         "color": "Beyaz kılıf / Kırmızı sap",
         "curing": "Kullanıma hazır",
         "standard": "Betek Fawori detay boya ekipmanı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Panel kapı boyarken köşeler önce kestirme fırçayla dönülüp düz yüzeyler mini ruloyla taranır.",
-        "Maskeleme bandı kenarlarında taşma yapmadan temiz geçiş sağlar."
+        "Panel kapı boyarken iç girintileri önce kestirme fırçayla dönün, ardından düz panelleri mini ruloyla tarayın.",
+        "Maskeleme bandı kenarlarında taşma yapmadan net geçiş verir; yedek kılıflarla tekrar kullanılabilir."
       ],
       "relatedIds": [
         "fawori-panel-kapi-boyasi",
@@ -3384,10 +3384,10 @@
       "name": "Fawori Kestirme Fırça",
       "deptId": "faworiTools",
       "badge": "Epoksi Kıl Tutuşlu",
-      "tag": "Tavan-duvar birleşimi ve köşelerde kıl dökmeyen epoksi yapıştırıcılı kestirme fırçası",
+      "tag": "Tavan-duvar birleşimi, köşe ve priz çevrelerinde kıl dökmeyen epoksi yapıştırıcılı kestirme fırçası",
       "seoTitle": "Fawori Kestirme Boya Fırçası (No: 1 - 4) | İzmir Pervan",
-      "seoDescription": "Fawori Kestirme Fırça (No: 1,5 - 4). Duvar köşeleri, tavan birleşimleri ve priz çevrelerinde kıl dökmeyen epoksi yapıştırıcılı fırça. Balçova ve Urla'da.",
-      "summary": "Epoksi kıl kilitlemesiyle boyama sırasında kıl bırakmayan, tavan-duvar birleşimlerinde, süpürgelik kenarlarında ve doğrama çerçevelerinde keskin hat çeken kestirme fırça.",
+      "seoDescription": "Fawori Kestirme Fırça (No: 1,5 - 4). Epoksi kıl tutuşlu, paslanmaz yüksüklü duvar köşesi, tavan ve süpürgelik kestirme fırçası.",
+      "summary": "Epoksi kıl tutuşu sayesinde boyama sırasında duvara kıl bırakmaz, rulonun yanaşamadığı tavan birleşimi ve pervaz kenarlarında keskin hat çeker. No: 1,5'tan No: 4'e genişlik seçenekleriyle ince doğrama kenarlarından geniş duvar köşelerine kadar uyar.",
       "sizes": [
         "No: 1,5 / No: 2 / No: 2,5 / No: 3 / No: 4"
       ],
@@ -3404,12 +3404,12 @@
         "coverage": "Rulonun ulaşmadığı tüm kenar ve köşelerde net çizgi",
         "color": "Sarı ergonomik sap / Paslanmaz yüksük",
         "curing": "Kullanıma hazır",
-        "standard": "Betek Fawori profesyonel boya fırçası",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "standard": "Betek Fawori boya fırçası standardı",
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "İlk kullanımdan önce kıllar elde hafifçe taraklanıp tozundan arındırılır.",
-        "Boya kıl ucunun yalnızca yarısına kadar daldırılırsa yüksük içi dolmaz ve temizliği kolaylaşır."
+        "İlk boyamadan önce kılları elinizle hafifçe tarayarak üretim tozundan arındırın.",
+        "Fırçayı boyaya yalnızca kıl boyunun yarısına kadar daldırın; yüksük içi dolmaz ve yıkaması kolay olur."
       ],
       "relatedIds": [
         "robot-firca",
@@ -3425,10 +3425,10 @@
       "name": "Fawori Robot Fırça",
       "deptId": "faworiTools",
       "badge": "Açılı Radyatör Fırça",
-      "tag": "Açılı başlığıyla kalorifer peteği arkası ve kör noktalara ulaşan uzun saplı robot fırça",
+      "tag": "Açılı başlığı ve uzun sapıyla petek arkası ve tesisat borusu gerisine ulaşan radyatör robot fırçası",
       "seoTitle": "Fawori Robot Fırça (Açılı Radyatör Fırçası) | İzmir",
-      "seoDescription": "Fawori Robot Fırça (No: 2 / No: 2,5 / No: 3). Uzun saplı ve açılı başlığıyla petek arkası, boru arkası ve yüksek köşe boyamaları. Balçova ve Urla'da.",
-      "summary": "Eğimli fırça başlığı ve uzun ergonomik sapıyla radyatör arkaları, tesisat borusu gerisi ve ulaşılması güç tavan köşelerini söküm yapmadan boyayan robot fırça.",
+      "seoDescription": "Fawori Robot Fırça (No: 2, 2,5, 3). Uzun saplı ve açılı başlığıyla kalorifer peteği arkası ve kör nokta boyamaları için erişim fırçası.",
+      "summary": "Eğimli paslanmaz yüksüğü ve uzun sapı sayesinde kalorifer peteklerini sökmeden petek arkası duvarları ve boru gerisini boyamanızı sağlar. Standart kestirme fırçanın el girmediği için ulaşamadığı dar kör noktalarda tam erişim sunar.",
       "sizes": [
         "No: 2 / No: 2,5 / No: 3"
       ],
@@ -3446,11 +3446,11 @@
         "color": "Kırmızı sap / Açılı paslanmaz yüksük",
         "curing": "Kullanıma hazır",
         "standard": "Betek Fawori özel erişim fırçası",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Su bazlı boya sonrası suyla, sentetik boya sonrası Fawori Sentetik Tinerle temizlenir.",
-        "Radyatör arkasında boyama yaparken alt zemini Fawori Koruma Örtüsüyle örtmek temizlik süresini kısaltır."
+        "Su bazlı boyadan sonra bol suyla, sentetik boyadan sonra Fawori Sentetik Tinerle yıkayarak saklayın.",
+        "Radyatör arkasını boyarken alt zemine Fawori Koruma Örtüsü sererek damlama temizliğini kısaltın."
       ],
       "relatedIds": [
         "kestirme-firca",
@@ -3466,10 +3466,10 @@
       "name": "Fawori Klasik Yağlı Boya Fırçası",
       "deptId": "faworiTools",
       "badge": "Solvent & Vernik Fırça",
-      "tag": "Sentetik boya, antipas ve ahşap verniklerde iz bırakmayan epoksi yapıştırıcılı fırça",
+      "tag": "Sentetik yağlı boya, antipas ve marin yat vernikte kılları şişmeden çalışan solvent uyumlu fırça",
       "seoTitle": "Fawori Klasik Yağlı Boya ve Vernik Fırçası | İzmir",
-      "seoDescription": "Fawori Klasik Fırça (No: 1 - 4). Sentetik yağlı boya, marin yat vernik, wood stain ve antipasta kıl dökmeyen epoksi yapıştırıcılı fırça. Balçova ve Urla'da.",
-      "summary": "Solvent bazlı sentetik boya, antipas ve marin yat verniği uygulamalarında kılları şişmeden ve dökülmeden pürüzsüz film çeken epoksi yapıştırıcılı yağlı boya fırçası.",
+      "seoDescription": "Fawori Klasik Yağlı Boya Fırçası (No: 1 - 4). Sentetik boya, antipas, wood stain ve marin yat vernik için epoksi yapıştırıcılı fırça.",
+      "summary": "Solvente dayanıklı epoksi yapıştırıcısı sayesinde sentetik tiner, antipas ve yat verniği içinde kılları şişmeden ve dökülmeden akıcı film çeker. Su bazlı kestirme fırçalardan farklı olarak yağlı boya ve vernikte uzun, izsiz geçiş için dengelenmiştir.",
       "sizes": [
         "No: 1 / No: 1,5 / No: 2 / No: 2,5 / No: 3 / No: 4"
       ],
@@ -3487,11 +3487,11 @@
         "color": "Sarı sap / Siyah yüksük",
         "curing": "Kullanıma hazır",
         "standard": "Betek Fawori solvent uyumlu boya fırçası",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Vernik uygulamalarında fırça izi bırakmamak için ahşap damar yönünde uzun ve tek seferlik geçişler yapılmalıdır.",
-        "Uygulama bitiminde kıllar sertleşmeden Fawori Sentetik Tiner içinde arındırılır."
+        "Ahşap verniği sürerken fırça izi bırakmamak için damar yönünde uzun ve kesintisiz çekişler yapın.",
+        "İş bitiminde kıllar sertleşmeden fırçayı Fawori Sentetik Tiner içinde yıkayıp temizleyin."
       ],
       "relatedIds": [
         "fawori-premium-sentetik-boya",
@@ -3507,10 +3507,10 @@
       "name": "Fawori Maskeleme Bandı",
       "deptId": "faworiTools",
       "badge": "İz Bırakmayan Bant",
-      "tag": "Boya ve iki renk geçişlerinde keskin çizgi veren, sökülürken iz bırakmayan kağıt bant",
+      "tag": "Süpürgelik, doğrama ve iki renk geçişlerinde boya sızdırmayan, iz bırakmadan sökülen krep kağıt bant",
       "seoTitle": "Fawori Maskeleme Bandı (18 - 48 mm) | İzmir Pervan Yapı",
-      "seoDescription": "Fawori Maskeleme Bandı (18 mm, 24 mm, 36 mm, 48 mm). Süpürgelik, doğrama ve iki renkli duvar geçişlerinde iz bırakmayan kağıt bant. Balçova ve Urla'da.",
-      "summary": "Pencere doğraması, süpürgelik, kapı pervazı ve iki renkli duvar geçişlerinde boyanın altına sızmasını önleyen, uygulama sonrası yapışkan izi bırakmadan sökülen kağıt bant.",
+      "seoDescription": "Fawori Maskeleme Bandı (18 - 48 mm, 35-40 m). Doğrama, süpürgelik, iki renk duvar ve otopark şeridi için iz bırakmayan kağıt bant.",
+      "summary": "Dengeli yapışkanlı krep kağıdı boyanın bant altına yürümesini önler, söküldüğünde doğrama ve süpürgelikte yapışkan kalıntısı bırakmaz. 18 mm'den 48 mm'ye dört en seçeneğiyle ince duvar çizgilerinden sprey ve koruma örtüsü sabitlemesine kadar kullanılır.",
       "sizes": [
         "18 mm / 24 mm / 36 mm / 48 mm x 35 - 40 m"
       ],
@@ -3528,11 +3528,11 @@
         "color": "Krem krep kağıt",
         "curing": "Uygulama sonrası boya tam sertleşmeden hafif açıyla sökülür",
         "standard": "Betek Fawori boya hazırlık ekipmanı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Bant yapıştırıldıktan sonra parmakla kenar boyunca bastırılarak boyanın alta yürümesi engellenir.",
-        "Güneş gören cam ve PVC doğramalarda uzun günler bekletilmeden boya dokunma kuruluğundayken 45 derece açıyla sökülmelidir."
+        "Bandı yapıştırdıktan sonra kenar hattı boyunca parmağınızla bastırarak boyanın alta sızmasını kesin.",
+        "Güneş gören PVC ve cam doğramalarda günlerce bekletmeyin; boya dokunma kuruluğundayken 45 derece açıyla sökün."
       ],
       "relatedIds": [
         "koruma-ortusu",
@@ -3548,10 +3548,10 @@
       "name": "Fawori Koruma Örtüsü (10 m²)",
       "deptId": "faworiTools",
       "badge": "4 x 2,5 m = 10 m²",
-      "tag": "Boya ve tadilat sırasında mobilya ve zeminleri toz ile boya damlasından koruyan örtü",
+      "tag": "Ev boyama ve alçı zımparasında mobilya ve parkeleri toz ile boyadan koruyan 4 x 2,5 m (10 m²) örtü",
       "seoTitle": "Fawori Koruma Örtüsü 4x2,5 m (10 m²) | İzmir Pervan",
-      "seoDescription": "Fawori Koruma Örtüsü (4 x 2,5 m = 10 m²). Boya, alçı ve tadilatta koltuk, dolap ve parke zeminleri toz ile boya sıçramasından korur. Balçova ve Urla'da.",
-      "summary": "Hafif ve pratik serilebilen 4 x 2,5 m (10 m²) polietilen yapısıyla oda boyama sırasında koltuk, dolap, televizyon ve parke zeminleri boya sıçramasından koruyan örtü.",
+      "seoDescription": "Fawori Koruma Örtüsü (4 x 2,5 m = 10 m²). Koltuk, dolap, televizyon ve parke zeminleri boya sıçraması ile tozdan koruyan polietilen örtü.",
+      "summary": "Hafif ve sıvı geçirmez 10 m² polietilen yapısı koltuk, masa ve dolapların üzerine tek hamlede kolayca serilir ve boya sıçramasını durdurur. Yoğun merdiven trafiği olan şantiye zeminlerinde kalın Pratik Branda tercih edilirken ev içi eşya örtümünde bu model pratik esneklik sunar.",
       "sizes": [
         "4 m x 2,5 m (10 m² Paket)"
       ],
@@ -3569,11 +3569,11 @@
         "color": "Şeffaf Polietilen",
         "curing": "Kullanıma hazır",
         "standard": "Betek Fawori tadilat koruma ekipmanı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kenarları süpürgelik boyunca Fawori Maskeleme Bandı ile sabitlendiğinde yürürken kayma yapmaz.",
-        "Ağır merdiven ve şantiye trafiği olan alanlarda daha kalın Fawori Pratik Branda tercih edilmelidir."
+        "Zemin kenarlarını süpürgelik boyunca Fawori Maskeleme Bandı ile sabitleyerek yürürken kaymayı önleyin.",
+        "Ağır iskele, merdiven ve harç kovası trafiği olan şantiyelerde bunun yerine kalın Fawori Pratik Branda serin."
       ],
       "relatedIds": [
         "pratik-branda",
@@ -3589,10 +3589,10 @@
       "name": "Fawori Pratik Branda (20 m²)",
       "deptId": "faworiTools",
       "badge": "4 x 5 m = 20 m²",
-      "tag": "Şantiye zeminlerini boya, harç ve yoğun ayak trafiğinden koruyan kalın polietilen branda",
+      "tag": "Merdiven, kova ve harç trafiğine dayanan kalın polietilen 4 x 5 m (20 m²) şantiye zemin brandası",
       "seoTitle": "Fawori Pratik Branda 4x5 m (20 m²) | İzmir Pervan Yapı",
-      "seoDescription": "Fawori Pratik Branda (4 x 5 m = 20 m²). Tadilat ve şantiyede parke, seramik ve geniş alanları boya ile harçtan koruyan kalın branda. Balçova ve Urla'da.",
-      "summary": "4 x 5 m (20 m²) geniş ebadı ve ince örtülere kıyasla yırtılmaya daha dayanıklı kalın polietilen yapısıyla merdiven, kova ve harç trafiğine dayanan şantiye koruma brandası.",
+      "seoDescription": "Fawori Pratik Branda (4 x 5 m = 20 m²). Yırtılmaya dirençli kalın polietilen yapısıyla salon, ofis ve şantiye zemin koruması.",
+      "summary": "4 x 5 m (20 m²) geniş ebadı ve kalın polietilen dokusuyla ince mobilya örtülerinin yırtıldığı merdiven, kova ve harç trafiğine dayanır. Geniş salon zeminlerini tek parça kapatmanın yanı sıra açık alanda palet üstü yağmur örtüsü olarak da kullanılır.",
       "sizes": [
         "4 m x 5 m (20 m² Paket)"
       ],
@@ -3610,11 +3610,11 @@
         "color": "Şeffaf / Kalın Polietilen",
         "curing": "Kullanıma hazır",
         "standard": "Betek Fawori ağır hizmet koruma brandası",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Süpürgelik kenarlarına maskeleme bandıyla sabitlenerek kesintisiz zemin koruması sağlar.",
-        "Kuruyan boya artıkları silkelendikten sonra şantiyede tekrar kullanılabilir."
+        "Süpürgelik kenarlarına maskeleme bandıyla sabitleyerek parke ve seramik üstünde kesintisiz koruma kurun.",
+        "Kuruyan boya artıkları silkelendiğinde branda bir sonraki tadilat işinde yeniden kullanılabilir."
       ],
       "relatedIds": [
         "koruma-ortusu",
@@ -3630,10 +3630,10 @@
       "name": "Fawori Rulo Eleği",
       "deptId": "faworiTools",
       "badge": "Boya Süzme Izgarası",
-      "tag": "Rulodaki fazla boyayı süzerek sıçramayı ve iz oluşumunu engelleyen plastik boya ızgarası",
+      "tag": "15 L ve 20 kg kovalara kancayla takılıp rulodaki fazla boyayı süzen dayanıklı plastik boya ızgarası",
       "seoTitle": "Fawori Rulo Eleği Boya Süzme Izgarası | İzmir Pervan",
-      "seoDescription": "Fawori Rulo Eleği. 15 L ve 20 kg boya kovalarına takılarak rulodaki fazla boyayı eşit dağıtan mukavemetli plastik ızgara. Balçova ve Urla'da stokta.",
-      "summary": "Boya kovasının kenarına kancayla takılarak rulonun her noktasına eşit miktarda boya yüklenmesini sağlayan, damlatmayı ve duvar akmasını önleyen dayanıklı plastik ızgara.",
+      "seoDescription": "Fawori Rulo Eleği (26 x 28 cm). 15 L ve 20 kg boya kovalarına takılarak 20-25 cm rulolarda eşit boya yüklemesi ve sıçramasız çalışma.",
+      "summary": "Kancalı enjeksiyon plastik ızgarası 15 L ve 20 kg kova kenarına takılır, 20 ve 25 cm rulolara eşit miktarda boya yükleyerek akma ve dalgalanmayı keser. Özellikle tavan boyamasında rulodaki fazla yükü alarak sıçramayı en belirgin azaltan yardımcı ekipmandır.",
       "sizes": [
         "Standart Kova Boyu (26 x 28 cm)"
       ],
@@ -3641,7 +3641,7 @@
         "15 L ve 20 kg iç-dış cephe boya kovaları",
         "Kozmik İpek, Ekstra Plastik ve Dış Cephe rulolarıyla boya yükleme",
         "Sıçramasız tavan boyası uygulamaları",
-        "Profesyonel ve ev tipi boya badana işleri"
+        "Şantiye ve ev tipi boya badana işleri"
       ],
       "specs": {
         "structure": "Kırılmaya dayanıklı kancalı enjeksiyon plastik boya süzme ızgarası",
@@ -3651,11 +3651,11 @@
         "color": "Fawori Turuncu",
         "curing": "Kullanıma hazır",
         "standard": "Betek Fawori uygulama ekipmanı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kova kenarına sabitlenip rulo boyaya batırıldıktan sonra ızgara üzerinde 2 - 3 kez yuvarlanarak fazla boya alınır.",
-        "Duvarda dalgalı rulo izi ve tavan damlamasını engellemenin en basit yoludur."
+        "Kova kenarına takıp ruloyu boyaya batırdıktan sonra ızgara üzerinde 2 - 3 tur yuvarlayarak fazla boyayı alın.",
+        "Su bazlı boya sonrası hemen suyla yıkadığınızda onlarca boyama işinde kırılmadan kullanılır."
       ],
       "relatedIds": [
         "kozmik-ipek-rulo",
@@ -3671,10 +3671,10 @@
       "name": "Fawori Metal Teleskopik Sap",
       "deptId": "faworiTools",
       "badge": "2 - 3 m Uzatma Sırığı",
-      "tag": "Tavan ve yüksek cephe boyamalarında 2-3 metreye kilitlenen hafif metal teleskopik sap",
+      "tag": "2 ve 3 metreye uzayıp sabitlenen hafif metal gövdeli merdivensiz tavan ve dış cephe rulo sırığı",
       "seoTitle": "Fawori Metal Teleskopik Rulo Sapı (2 - 3 m) | İzmir",
-      "seoDescription": "Fawori Metal Teleskopik Sap (2 m / 3 m). Merdivensiz tavan ve yüksek duvar boyaması için kilitli metal rulo uzatma sırığı. Balçova ve Urla'da stokta.",
-      "summary": "İstenen boyda sağlam biçimde kilitlenen teleskopik mekanizmasıyla merdiven inip çıkmadan tavan ve yüksek duvarları dengeli baskıyla boyamayı sağlayan metal rulo sapı.",
+      "seoDescription": "Fawori Metal Teleskopik Sap (2 m / 3 m). Tüm 20 ve 25 cm rulolarla uyumlu, bilezik sabitlemeli hafif metal boya uzatma sırığı.",
+      "summary": "İstenen uzunlukta bilezikten sağlam biçimde sabitlenen hafif metal gövdesi, merdiven inip çıkmadan yüksek tavanları ve bahçe duvarlarını dengeli baskıyla boyamayı sağlar. Tüm 20 cm ve 25 cm Fawori rulolarıyla doğrudan uyum kurarak iş hızını artırır.",
       "sizes": [
         "2 m / 3 m Teleskopik Boy"
       ],
@@ -3682,21 +3682,21 @@
         "Yüksek salon, antre ve merdiven boşluğu tavan boyamaları",
         "Dış cephe, bahçe duvarı ve yüksek kolon uygulamaları",
         "Tüm Fawori 20 cm ve 25 cm rulo saplarıyla uyumlu kullanım",
-        "Hızlı ve ergonomik profesyonel şantiye boyamaları"
+        "Hızlı ve ergonomik şantiye boyamaları"
       ],
       "specs": {
-        "structure": "Hafif metal gövdeli, kilitli mekanizmalı teleskopik boya uzatma sapı",
+        "structure": "Hafif metal gövdeli, sabitleme bilezikli teleskopik boya uzatma sapı",
         "packaging": "2 m ve 3 m açılır boy seçenekleri",
         "consumption": "Uzun ömürlü şantiye ekipmanı",
         "coverage": "Standart tavan yüksekliğinde merdivensiz kesintisiz erişim",
-        "color": "Turuncu / Siyah kilitli sap",
+        "color": "Turuncu / Siyah sabitlemeli sap",
         "curing": "Kullanıma hazır",
-        "standard": "Betek Fawori profesyonel rulo uzatma ekipmanı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "standard": "Betek Fawori rulo uzatma ekipmanı",
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Rulo sapına sıkıca oturtulup kilit bileziği çevrilerek boy sabitlenir.",
-        "Uygulama sonrası boya lekeleri silinerek kilit mekanizmasının akıcı kalması sağlanır."
+        "Rulo sapını uca sıkıca oturtup sabitleme bileziğini çevirerek çalışma boyunu ayarlayın.",
+        "Boya bittiğinde teleskopik boru üstündeki lekeleri silin; mekanizma takılmadan akıcı çalışmayı sürdürür."
       ],
       "relatedIds": [
         "fawori-tavan-extra",
@@ -3712,10 +3712,10 @@
       "name": "Fawori Rulo Sünger Zımpara",
       "deptId": "faworiTools",
       "badge": "Esnek Sünger Zımpara",
-      "tag": "Macunlu duvar, ahşap ve kavisli yüzeylerde tıkanmadan pürüzsüzleştiren sünger zımpara",
+      "tag": "Alçı macun, pervaz kavisi ve ahşap zımparasında tıkanmadan çalışan P120 - P220 esnek sünger zımpara",
       "seoTitle": "Fawori Rulo Sünger Zımpara (P120 / P150 / P180) | İzmir",
-      "seoDescription": "Fawori Rulo Sünger Zımpara (P120 - P220 kum). Saten alçı, macun, panel kapı ve ahşap zımparası için tıkanmayan esnek sünger zımpara. Balçova ve Urla'da.",
-      "summary": "Yumuşak sünger tabanı sayesinde ahşap pervaz kavislerine ve macunlu duvarlara eşit baskı dağıtan, yırtılmayan ve toz tutmayan esnek rulo sünger zımpara.",
+      "seoDescription": "Fawori Rulo Sünger Zımpara (115 mm, P120 - P220 kum). Saten alçı, macun, panel kapı ve vernik ara katları için esnek aşındırıcı.",
+      "summary": "Yumuşak sünger tabanı el basıncını kavisli kapı pervazlarına ve macunlu duvarlara eşit dağıtarak derin zımpara çiziği yerine düzgün yüzey bırakır. Klasik kağıt zımparaya göre yırtılmaya dirençlidir, silkelendiğinde tozu bırakır ve ıslak-kuru çalışmaya uyar.",
       "sizes": [
         "115 mm Genişlik / P120 - P150 - P180 - P220 Kum"
       ],
@@ -3733,11 +3733,11 @@
         "color": "P120 / P150 / P180 / P220 kum seçenekleri",
         "curing": "Kullanıma hazır",
         "standard": "Betek Fawori yüzey hazırlık aşındırıcısı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Alçı ve duvar macununda P150 - P180, vernik ara katlarında P220 ince kum tercih edilir.",
-        "Zımpara sonrası yüzeydeki toz mutlaka kuru fırça veya hafif nemli bezle temizlenip astarlanmalıdır."
+        "Saten alçı ve duvar macunu yoklamasında P150 - P180, parke ve vernik ara katlarında P220 ince kum seçin.",
+        "Zımparalama bitince yüzey tozunu kuru fırça veya hafif nemli bezle almadan astarlamaya geçmeyin."
       ],
       "relatedIds": [
         "fawori-macun",
@@ -3753,10 +3753,10 @@
       "name": "Fawori FWR5 Nitril Eldiven (Kırmızı / Siyah)",
       "deptId": "faworiTools",
       "badge": "Nitril İş Eldiveni",
-      "tag": "Boya, tiner ve şantiye işlerinde yüksek kavrama ve el koruması sunan kırmızı-siyah nitril eldiven",
+      "tag": "Boya, montaj ve şantiye işlerinde kaymaz tutuş veren EN 388 kırmızı örgü-siyah nitril iş eldiveni",
       "seoTitle": "Fawori FWR5 Kırmızı-Siyah Nitril Eldiven | İzmir Pervan",
-      "seoDescription": "Fawori FWR5 Kırmızı-Siyah Nitril İş Eldiveni. Boya, tiner, mantolama ve montaj işlerinde yüksek tutuşlu nitril kaplı eldiven. Balçova ve Urla'da stokta.",
-      "summary": "Nefes alan kırmızı örgü sırtı ve yağ-tiner sıçramasına dirençli siyah nitril avuç kaplamasıyla boya, montaj ve şantiye taşıma işlerinde yüksek kavrama sunan iş eldiveni.",
+      "seoDescription": "Fawori FWR5 Kırmızı-Siyah Nitril Eldiven (9/L, 10/XL). EN 388 belgeli, nefes alan sırtlı boya, fırça ve şantiye montaj eldiveni.",
+      "summary": "Nefes alan dikişsiz kırmızı örgü sırtı el terlemesini azaltır, siyah nitril avuç kaplaması fırça, rulo ve teleskopik sap tutuşunda kaymayı önler. Kalın sarı ağır hizmet modeline göre parmak hassasiyeti daha yüksek olduğundan boya kestirme ve montajda öne çıkar.",
       "sizes": [
         "9 (L) / 10 (XL) Beden"
       ],
@@ -3774,11 +3774,11 @@
         "color": "Kırmızı örgü / Siyah nitril kaplama",
         "curing": "Kullanıma hazır",
         "standard": "EN 388 mekanik risk koruma standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Uzun süreli yoğun tiner daldırması yerine boya, montaj ve genel şantiye el koruması için tasarlanmıştır.",
-        "Bilek lastiği toz ve harç taneciklerinin eldiven içine girmesini azaltır."
+        "Uzun süreli yoğun tiner daldırması yerine boya, montaj ve genel şantiye el koruması için uygundur.",
+        "Esnek bilek lastiği zımpara tozunun ve harç kırıntılarının eldiven içine kaçmasını azaltır."
       ],
       "relatedIds": [
         "nitril-eldiven-sari",
@@ -3794,10 +3794,10 @@
       "name": "Fawori FWR5 Nitril Eldiven (Sarı)",
       "deptId": "faworiTools",
       "badge": "Sarı Ağır Hizmet",
-      "tag": "Şantiye, mantolama ve kaba inşaat işlerinde aşınmaya dirençli sarı nitril kaplı eldiven",
+      "tag": "Tuğla, harç torbası, mantolama profili ve metal taşıma işleri için kalın sarı nitril ağır hizmet eldiveni",
       "seoTitle": "Fawori FWR5 Sarı Nitril Şantiye Eldiveni | İzmir Pervan",
-      "seoDescription": "Fawori FWR5 Sarı Nitril İş Eldiveni. Kaba inşaat, harç, mantolama ve taşıma işlerinde aşınmaya dayanıklı sarı nitril eldiven. Balçova ve Urla'da stokta.",
-      "summary": "Kalın sarı nitril kaplamasıyla tuğla, harç torbası, mantolama profili ve metal taşıma gibi aşındırıcı şantiye işlerinde el koruması sağlayan ağır hizmet iş eldiveni.",
+      "seoDescription": "Fawori FWR5 Sarı Nitril Eldiven (9/L, 10/XL). EN 388 ağır hizmet mekanik aşınma korumalı harç, mantolama ve kaba inşaat eldiveni.",
+      "summary": "Kalın sarı nitril bariyeri tuğla, 25 kg harç torbası, metal profil ve kaba inşaat yüklerinde avuç ve parmakları sürtünme aşınmasından korur. Kırmızı-siyah modele kıyasla daha kalın kaplamalıdır ve ağır mantolama şantiye taşımaları için seçilir.",
       "sizes": [
         "9 (L) / 10 (XL) Beden"
       ],
@@ -3815,11 +3815,11 @@
         "color": "Beyaz örgü / Sarı nitril kaplama",
         "curing": "Kullanıma hazır",
         "standard": "EN 388 mekanik aşınma koruma standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kuru ve hafif nemli şantiye malzemelerinde güvenli kavrama sağlar.",
-        "Hassas kestirme boya ve montaj işleri için daha ince kırmızı-siyah FWR5 modeli tercih edilebilir."
+        "Kuru ve hafif nemli şantiye malzemelerini, profilleri ve harç torbalarını taşırken güvenli kavrama verir.",
+        "İnce kestirme fırça ve hassas montaj işlerinde daha esnek kırmızı-siyah FWR5 modelini tercih edin."
       ],
       "relatedIds": [
         "nitril-eldiven",
