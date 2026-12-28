@@ -58,7 +58,7 @@
     ],
     "catalogCtaTitle": "İsonem'in tüm 36 ürününü katalogda inceleyin",
     "catalogCtaSub": "Su yalıtımı, zemin epoksisi, ısı ve ses boyaları, havuz kaplamaları ve teknik astarlar.",
-    "catalogIntro": "Bu katalog, Balçova ve Urla şubelerimizden aynı gün teslim alabildiğiniz 36 İsonem su yalıtımı ve teknik kaplama ürününü kapsar. Seramik üstü şeffaf teras yalıtımında ISONEM LIQUID GLASS ve MS POLYMER, elastik sürme membranlarda SB ile M 35, bodrum ve duvar rutubetinde MS 82, yüzme havuzlarında POOL ve POOL TRANSPARENT, endüstriyel zeminlerde FLOOR 2K ile SHINE FLOOR, ısı, ses ve yangın bariyerlerinde THERMAL PAINT, ANTI SOUND PAINT ve ANTI FIRE PAINT serileri yer alır. Yüzeye uygun astar seçimi (UNIVERSAL ASTAR veya EP PRIMER) ile son kat katmanını birlikte planlayabilirsiniz.",
+    "catalogIntro": "Bu katalog, Balçova ve Urla şubelerimizden aynı gün teslim alabileceğiniz 36 İsonem su yalıtımı ve teknik kaplama ürününü kapsar. Seramik üstü şeffaf teras yalıtımında ISONEM LIQUID GLASS ve MS POLYMER, elastik sürme membranlarda SB ile M 35, bodrum ve duvar rutubetinde MS 82 yer alır. Yüzme havuzlarında POOL ve POOL TRANSPARENT, endüstriyel zeminlerde FLOOR 2K ile SHINE FLOOR, ısı, ses ve yangın bariyerlerinde THERMAL PAINT, ANTI SOUND PAINT ve ANTI FIRE PAINT serilerini uygun astarla (UNIVERSAL ASTAR veya EP PRIMER) birlikte stokluyoruz.",
     "showcase": {
       "theme": {
         "mosaicDarkBg": "#004895",
@@ -398,7 +398,7 @@
             "stepNum": "1",
             "role": "Aktif Su Sızıntısı Kesme",
             "productId": "isonem-m-36",
-            "note": "Akan su deliklerini ve çatlakları saniyeler içinde tıkayan şok harç",
+            "note": "Akan su deliklerini ve çatlakları 40 - 50 saniyede tıkayan şok harç",
             "calcNote": "Sızıntı boşluğuna göre"
           },
           {
@@ -467,7 +467,7 @@
         "tabLabel": "Isı Yalıtımı",
         "shortSurface": "İç ve dış duvar terlemesi",
         "defaultArea": 80,
-        "title": "İç ve dış cephe ısı yalıtım boyası ile konforlu mekanlar",
+        "title": "İç ve dış cephe ısı yalıtım boyası ile terleme kontrolü",
         "desc": "Yazın güneş ısısını azaltan, kışın soğuk duvarlarda oluşan terleme ve ısı kaybını dengeleyen nefes alan yalıtım boyaları.",
         "surfaceNote": "Sıvalı iç ve dış cephe duvarları, fırça veya rulo ile uygulama",
         "image": "assets/dk-app-isi-v2.jpg",
@@ -582,8 +582,8 @@
       "pill_tag": "tag-emerald",
       "image": "assets/isonem-official/isonem-sb.png",
       "seoTitle": "ISONEM SB Teras ve Çatı Su Yalıtımı | İzmir Bayi Pervan",
-      "seoDescription": "ISONEM SB mineral dolgulu, üzerinde gezilebilir teras ve çatı su yalıtımı. 5, 10 ve 18 kg kovalar Balçova, Urla stoklarında; Çeşme'ye aynı gün sevkiyat.",
-      "summary": "Özel mineral dolgu ve akrilik polimerle güçlendirilmiş, üzerinde yaya trafiğine uygun, UV ve aşınma dirençli tek bileşenli sıvı su yalıtım kaplaması.",
+      "seoDescription": "ISONEM SB mineral dolgulu, üzerinde gezilebilir W3 teras ve çatı su yalıtımı (1 kg/m², 2 kat). 5, 10 ve 18 kg kovalar Balçova ve Urla stoklarında.",
+      "summary": "Mineral dolgu ve akrilik polimerle güçlendirilmiş, üzerinde yürünebilen tek bileşenli su yalıtım kaplamasıdır. W3 sınıfı su geçirimsizlik, UV ve aşınma direnciyle açık teras ve beton çatılarda şapsız kullanılır.",
       "usageAreas": [
         "Üzerinde gezilen beton teras ve çatı yalıtımları",
         "Balkon, ıslak hacim ve şap üstü su yalıtımları",
@@ -614,11 +614,11 @@
       "applicationNotes": [
         {
           "title": "Yüzey Hazırlığı ve Astar",
-          "body": "Uygulama yüzeyi kuru, temiz ve gevşek parçalardan arındırılmış olmalıdır. Çatlak ve bozukluklar ISONEM M 03 ile tamir edildikten sonra yüzey emiciliğini dengelemek için 1:7 sulandırılmış ISONEM Universal Astar uygulanır."
+          "body": "Yüzeyi kuru, temiz ve gevşek parçalardan arındırılmış hale getirin. Çatlak ve bozuklukları ISONEM M 03 ile tamir edip emiciliği dengelemek için 1:7 sulandırılmış ISONEM Universal Astar sürün."
         },
         {
           "title": "Uygulama ve İklim Tipi Seçimi",
-          "body": "Ürün kullanıma hazırdır; mikserle homojen karıştırılarak birbirine dik iki kat halinde toplam 1 kg/m² sarfiyatla sürülür. Hava sıcaklığına göre yazlık (18-40°C) veya kışlık (5-17°C) formül tercih edilmelidir."
+          "body": "Kullanıma hazırdır; mikserle karıştırıp birbirine dik iki kat halinde toplam 1 kg/m² sarfiyatla uygulayın. Hava sıcaklığına göre yazlık (18-40°C) veya kışlık (5-17°C) formülü seçin."
         }
       ],
       "relatedIds": [
@@ -640,8 +640,8 @@
       "pill_tag": "tag-amber",
       "image": "assets/isonem-official/isonem-ms-polia.png",
       "seoTitle": "ISONEM MS POLIA Likit Polimer Su Yalıtımı | İzmir Bayi Pervan",
-      "seoDescription": "ISONEM MS POLIA UV dayanımlı teras, çatı, shingle ve bitümlü yüzey su yalıtımı. 5, 10 ve 18 kg kovalar Balçova, Urla ve Çeşme'ye stoktan teslim.",
-      "summary": "Yüksek elastikiyete ve UV direncine sahip, eski bitümlü membranlar ve shingle çatılar dahil geniş yüzey uyumluluğu sunan tek bileşenli su bazlı likit polimer yalıtım kaplaması.",
+      "seoDescription": "ISONEM MS POLIA UV dayanımlı teras, çatı, shingle ve eski bitüm membran yenileme yalıtımı (0,8 - 1,0 kg/m²). 5, 10 ve 18 kg kovalar İzmir'de.",
+      "summary": "Tek bileşenli, su bazlı ve UV dirençli likit polimer yalıtım kaplamasıdır. Yüksek elastikiyetiyle eski bitümlü membranlar, shingle çatılar, beton teraslar ve sprey poliüretan üstünde ek yersiz çalışır.",
       "usageAreas": [
         "Teras ve çatı su yalıtımı ve onarımı",
         "Bina dış cephe su yalıtımı ve boyası",
@@ -673,11 +673,11 @@
       "applicationNotes": [
         {
           "title": "Eski Bitüm ve Shingle Yüzeylerde Hazırlık",
-          "body": "Mevcut bitümlü veya shingle çatılarda kabarmış kısımlar temizlenip kuru hale getirilir. Hareketli ve geniş açıklıklı teras zeminlerinde katlar arasına 45 g/m² yalıtım filesi gömülmesi önerilir."
+          "body": "Kabarmış eski bitüm veya shingle parçalarını temizleyip yüzeyi kurutun. Hareketli ve geniş teras zeminlerinde katlar arasına 45 g/m² yalıtım filesi gömün."
         },
         {
           "title": "Katlar Arası Bekleme ve Kürlenme",
-          "body": "Fırça, rulo veya püskürtücü ile iki kat uygulanır. Katlar arasında hava şartlarına bağlı olarak en az 4 saat beklenmeli, yüzey 24-48 saat tam kürlenmeye bırakılmalıdır."
+          "body": "Rulo, fırça veya uygun püskürtücü ile iki kat sürün; katlar arasında en az 4 saat bekleyip yüzeyi 24-48 saat tam kürlenmeye bırakın."
         }
       ],
       "relatedIds": [
@@ -699,8 +699,8 @@
       "pill_tag": "tag-cyan",
       "image": "assets/isonem-official/isonem-ms-polymer.png",
       "seoTitle": "ISONEM MS POLYMER Saf Polimer Su Yalıtımı | İzmir Bayi Pervan",
-      "seoDescription": "ISONEM MS POLYMER yüksek elastikiyetli, UV dirençli teras, çatı ve dış cephe su yalıtımı. 5, 10 ve 18 kg kovalar Balçova, Urla ve Çeşme sevkiyatıyla.",
-      "summary": "Yüksek elastikiyete sahip, parlak ve UV dirençli, su bazlı saf polimer esaslı tek bileşenli su yalıtım kaplaması.",
+      "seoDescription": "ISONEM MS POLYMER %300+ elastik, W3 sınıfı saf polimer teras, çatı ve cephe su yalıtımı (5, 10 ve 18 kg). Yazlık ve kışlık formüller stokta.",
+      "summary": "%300 üzeri elastikiyete sahip, parlak ve UV dirençli saf polimer su yalıtım kaplamasıdır. W3 sınıfı geçirimsizliğiyle teras, çatı, metal yüzeyler ve sprey poliüretan üstünde renkli veya şeffaf uygulanır.",
       "usageAreas": [
         "Teras, çatı ve balkon su yalıtımları",
         "Dış cepheler, ahşap ve metal çatılar",
@@ -732,11 +732,11 @@
       "applicationNotes": [
         {
           "title": "Kendi Astarı ve Metal Yüzey Hazırlığı",
-          "body": "Mineral yüzeylerde 1 birim ISONEM MS Polymer + 2 birim su (%200 sulandırma) ile sert fırçayla astar katı atılır. Metal ve sac çatılarda öncesinde 0,25-0,35 kg/m² ISONEM Anti Rust Primer kullanılmalıdır."
+          "body": "Mineral zeminlerde 1 birim MS Polymer + 2 birim su (%200 sulandırma) ile sert fırçayla astar katı çekin. Metal ve sac çatılarda öncesinde 0,25-0,35 kg/m² ISONEM Anti Rust Primer kullanın."
         },
         {
           "title": "Mevsime Uygun Formül Seçimi",
-          "body": "Uygulama dönemine göre yazlık (18-40°C) veya kışlık (5-17°C) versiyon seçilerek eksiz ve parlak film elde edilir."
+          "body": "Uygulama dönemine göre yazlık (18-40°C) veya kışlık (5-17°C) versiyonu seçerek eksiz ve parlak film elde edin."
         }
       ],
       "relatedIds": [
@@ -758,8 +758,8 @@
       "pill_tag": "tag-red",
       "image": "assets/isonem-official/isonem-m-36.png",
       "seoTitle": "ISONEM M 36 Şok Priz Su Tıkacı Harcı | İzmir Bayi Pervan",
-      "seoDescription": "ISONEM M 36 suyla temasta 40-50 saniyede sertleşen klorürsüz aktif su kesici şok harcı. 5, 10 ve 18 kg kovalar Balçova, Urla ve Çeşme'ye hızlı teslim.",
-      "summary": "Su ile temas ettiğinde 40-50 saniye içinde priz alarak basınçlı aktif su sızıntılarını ve deliklerden gelen akıntıları anında durduran, klorür içermeyen çimento esaslı şok tıkama harcı.",
+      "seoDescription": "ISONEM M 36 suyla temasta 40-50 saniyede sertleşen klorürsüz aktif su kesici şok tıkaç harcı (5, 10 ve 18 kg). Bodrum ve kuyu kaçakları için.",
+      "summary": "Su ile temas ettiğinde 40-50 saniyede priz alarak aktif ve basınçlı su sızıntılarını durduran şok tıkaç harcıdır. Klorür ve soda içermez; R1 (>= 10 MPa) dayanımıyla donatıya zarar vermeden delikleri tıkar.",
       "usageAreas": [
         "Bodrum, temel ve perde duvarlardaki basınçlı aktif su akıntıları",
         "Asansör kuyularında durdurulamayan su kaçakları",
@@ -790,11 +790,11 @@
       "applicationNotes": [
         {
           "title": "Aktif Sızıntıya Müdahale Yöntemi",
-          "body": "Çatlak veya delik en az 2-3 cm derinliğinde açılır. Eldivenle tek seferde uygulanabilecek küçük miktarda toz suyla yoğrulup ısınmaya başladığı anda sızıntı noktasına bastırılarak 40-50 saniye tutulur."
+          "body": "Çatlak veya deliği en az 2-3 cm derinlikte açın. Eldivenle tek seferde basabileceğiniz kadar tozu suyla yoğurup ısınmaya başladığı an sızıntı noktasına 40-50 saniye bastırın."
         },
         {
           "title": "Sonraki Yalıtım Katmanı",
-          "body": "Klorür ve soda içermediği için demir donatılara zarar vermez. Aktif su kesildikten sonra tüm perde yüzeyi ISONEM M 35 kristalize harç ile kaplanarak sistem tamamlanır."
+          "body": "Klorür içermediği için demir donatıyı aşındırmaz. Aktif su kesildikten sonra tüm perde yüzeyini ISONEM M 35 kristalize harç ile kaplayarak yalıtımı tamamlayın."
         }
       ],
       "relatedIds": [
@@ -816,8 +816,8 @@
       "pill_tag": "tag-emerald",
       "image": "assets/isonem-official/isonem-a4.png",
       "seoTitle": "ISONEM A4 Elastik Çatlak ve Dilatasyon Mastiği | İzmir Pervan",
-      "seoDescription": "ISONEM A4 UV dayanımlı, üzeri boyanabilir elastik derz ve çatlak dolgu mastiği. 5, 10 ve 18 kg kovalar Balçova, Urla ve Çeşme şantiyelerine stoktan.",
-      "summary": "Yüksek dolgu ve çatlak köprüleme kabiliyetine sahip, UV ve dış hava koşullarına dayanıklı, kürlendikten sonra üzeri boyanabilen tek bileşenli su bazlı elastik mastik.",
+      "seoDescription": "ISONEM A4 UV dayanımlı, üzeri boyanabilir su bazlı elastik çatlak ve dilatasyon mastiği (~30 g/mtül). 5, 10 ve 18 kg kovalar depolarımızda.",
+      "summary": "Tek bileşenli, UV dayanımlı ve kürlendikten sonra üzeri boyanabilen su bazlı elastik mastiktir. Dilatasyon derzleri, baca dipleri, süzgeç kenarları ve cephe çatlaklarında boşluksuz dolgu yapar.",
       "usageAreas": [
         "Su bazlı boya ve dış cephe kaplamaları öncesi çatlak doldurma",
         "Dilatasyon ve genleşme derzleri (PE dolgu fitili ile)",
@@ -849,11 +849,11 @@
       "applicationNotes": [
         {
           "title": "Derz ve Çatlak Hazırlığı",
-          "body": "Derz ve çatlak içindeki toz, yağ ve gevşek parçalar temizlenmeli, yüzey kuru olmalıdır. Geniş dilatasyon derzlerinde derinlik kontrolü için uygulama öncesi PE dolgu fitili yerleştirilmelidir."
+          "body": "Derz içindeki toz, yağ ve gevşek parçaları temizleyip yüzeyi kurutun. Geniş dilatasyon derzlerinde derinliği ayarlamak için önce PE dolgu fitili yerleştirin."
         },
         {
           "title": "Uygulama ve Boya Geçişi",
-          "body": "Spatula veya mala ile boşluk kalmayacak biçimde doldurulur. Kuruma tamamlandıktan sonra üzerine ISONEM BE 99 veya diğer su bazlı dış cephe boyaları güvenle uygulanabilir."
+          "body": "Spatula veya mala ile boşluk bırakmadan doldurun. Kuruma tamamlandığında üzerine ISONEM BE 99 veya su bazlı dış cephe boyası çekebilirsiniz."
         }
       ],
       "relatedIds": [
@@ -875,8 +875,8 @@
       "pill_tag": "tag-cyan",
       "image": "assets/isonem-official/isonem-ms-80.png",
       "seoTitle": "ISONEM MS 80 Şeffaf Dış Cephe Su İtici | İzmir Bayi Pervan",
-      "seoDescription": "ISONEM MS 80 taş, tuğla, traverten ve brüt beton cepheler için şeffaf su itici emprenye. 3,5 L ambalaj Balçova, Urla ve Çeşme taş evleri için stokta.",
-      "summary": "Düşey mineral cephelerde film tabakası oluşturmadan en az 10 mm derine işleyerek doğal dokuyu bozmadan su iticilik sağlayan siloksan bazlı şeffaf cephe emprenyesi.",
+      "seoDescription": "ISONEM MS 80 doğal taş, tuğla, traverten ve brüt beton cepheler için >= 10 mm işleyen şeffaf siloksan su itici emprenye (3,5 L teneke kutu).",
+      "summary": "Film tabakası bırakmadan düşey mineral cephelerin en az 10 mm içine işleyen siloksan bazlı şeffaf emprenyedir. Taş, tuğla, traverten ve brüt betonda doğal görünümü değiştirmeden yağmur suyunu iter.",
       "usageAreas": [
         "Doğal taş, yapay taş ve traverten kaplı dış cepheler",
         "Brüt beton, sıva, briket ve gaz beton (ytong) dış duvarlar",
@@ -906,11 +906,11 @@
       "applicationNotes": [
         {
           "title": "Yüzey Uygunluğu ve Sınırlar",
-          "body": "Yalnızca düşey ve emici mineral dış cephelerde kullanılır. Mermer, granit, cam, metal, plastik gibi emici olmayan yüzeyler ve yatay teras zeminleri için uygun değildir (yatay şeffaf yalıtım için ISONEM Liquid Glass veya BD seçilmelidir)."
+          "body": "Yalnızca düşey ve emici mineral dış cepheler içindir. Mermer, granit, cam, metal gibi emici olmayan yüzeyler ve yatay teraslarda kullanmayın; yatayda Liquid Glass veya BD seçin."
         },
         {
           "title": "Uygulama Tekniği",
-          "body": "Temiz ve kuru cepheye fırça, rulo veya düşük basınçlı püskürtme ile aşağıdan yukarıya doyurarak uygulanır. Yüksek alkali dayanımı sayesinde taze veya eski beton cephelerde güvenle kullanılır."
+          "body": "Temiz ve kuru cepheye fırça, rulo veya alçak basınçlı püskürtücü ile aşağıdan yukarıya doyurarak sürün. Yüksek alkali direnciyle taze veya eski betonda rahat çalışır."
         }
       ],
       "relatedIds": [
@@ -928,12 +928,12 @@
       "category": "cimentolu-harclar",
       "categoryLabel": "Kristalize & Çimento",
       "badge": "Negatif & Pozitif",
-      "tag": "Süper Kristalize Harç",
+      "tag": "Kristalize Su Yalıtım Harcı",
       "pill_tag": "tag-dark",
       "image": "assets/isonem-official/isonem-m-35.png",
       "seoTitle": "ISONEM M 35 Kristalize Su Yalıtım Harcı 20 kg | İzmir Pervan",
-      "seoDescription": "ISONEM M 35 içten (negatif) ve dıştan (pozitif) beton su yalıtımı sağlayan süper kristalize harç. 20 kg torba Balçova, Urla ve Çeşme'ye stoktan.",
-      "summary": "Betonun içindeki serbest kireçle reaksiyona girerek kılcal boşluklarda kalıcı kristaller oluşturan, hem içten (negatif) hem dıştan (pozitif) su basıncına dayanıklı tek bileşenli çimento esaslı su yalıtım harcı.",
+      "seoDescription": "ISONEM M 35 içten (negatif) ve dıştan (pozitif) su basıncına dayanıklı kristalize beton yalıtım harcı (20 kg torba, 2 - 3 kg/m² 3 kat).",
+      "summary": "Beton içindeki serbest kireçle reaksiyona girip kılcal gözenekleri çözünmeyen kristallerle kapatan çimento esaslı yalıtım harcıdır. Dıştan kazı yapılamayan bodrum, perde ve su depolarında negatif ve pozitif basıncı durdurur.",
       "usageAreas": [
         "Bodrum kat ve toprak altı temel perde duvarlarının içten veya dıştan yalıtımı",
         "İçme suyu, kullanma suyu ve atık su depoları",
@@ -951,7 +951,7 @@
         "Palet"
       ],
       "specs": {
-        "structure": "Tek bileşenli, çimento esaslı, aktif jel katkılı süper kristalize harç",
+        "structure": "Tek bileşenli, çimento esaslı, aktif jel katkılı kristalize harç",
         "packaging": "20 kg kraft torba",
         "consumption": "2 - 3 kg/m² (3 kat uygulama toplamı)",
         "coverage": "20 kg torba ile 6 - 10 m²",
@@ -963,11 +963,11 @@
       "applicationNotes": [
         {
           "title": "Aktif Su Kesme ve Yüzey Nemlendirme",
-          "body": "Basınçlı su gelen delikler önce ISONEM M 36 ile kapatılır, köşe pahları ve segregasyonlar ISONEM M 03 ile düzeltilir. Kristalizasyonun başlaması için beton yüzey uygulama öncesinde suya doyurulmalıdır."
+          "body": "Basınçlı su gelen delikleri önce ISONEM M 36 ile kapatın, köşe pahları ve segregasyonları ISONEM M 03 ile düzeltin. Kristalizasyonun çalışması için çıplak betonu suyla doyurun."
         },
         {
           "title": "Karışım ve 3 Kat Uygulama",
-          "body": "20 kg toz 7 litre temiz su ile düşük devirli mikserle karıştırılır. Sert fırça ile birbirine dik 3 kat halinde toplam 2-3 kg/m² sarfiyatla uygulanır."
+          "body": "20 kg tozu 7 litre temiz suyla düşük devirli mikserde karıştırın. Sert fırçayla birbirine dik 3 kat halinde toplam 2-3 kg/m² sarfiyatla uygulayın."
         }
       ],
       "relatedIds": [
@@ -989,8 +989,8 @@
       "pill_tag": "tag-amber",
       "image": "assets/isonem-official/isonem-ms-20.png",
       "seoTitle": "ISONEM MS 20 Nem ve Tuz Kusması Önleyici Sıva | İzmir Pervan",
-      "seoDescription": "ISONEM MS 20 bodrum, subasman ve rutubetli duvarlarda tuz kusmasını kesen hidrofobik kapiler sıva. 20 kg torba Balçova, Urla ve Çeşme teslimatıyla.",
-      "summary": "%34-40 mikro boşluklu yapısı sayesinde topraktan gelen tuzları bünyesinde hapsedip sıva ve boya kabarmasını önleyen, çimento esaslı hidrofobik anti-nem kapiler sıvası.",
+      "seoDescription": "ISONEM MS 20 bodrum, subasman ve rutubetli duvarlarda tuz kusmasını hapseden %34-40 mikro boşluklu hidrofobik kapiler sıva (20 kg torba).",
+      "summary": "%34-40 mikro boşluklu yapısıyla topraktan yürüyen tuzları içinde hapseden çimento esaslı hidrofobik kapiler sıvadır. Bodrum ve subasman duvarlarında tuz kusmasını ve boya kabarmasını keser.",
       "usageAreas": [
         "Bodrum ve zemin katların rutubetli iç ve dış duvarları",
         "Toprakla doğrudan temas eden subasman duvarları",
@@ -1019,11 +1019,11 @@
       "applicationNotes": [
         {
           "title": "Tuzlu ve Kabarmış Sıvanın Sökülmesi",
-          "body": "Eski bozulmuş sıva, nem sınırının en az 50-80 cm üstüne kadar kırılarak kâgir veya beton yüzeye ulaşılmalı ve derzler temizlenmelidir."
+          "body": "Eski bozulmuş sıvayı nem sınırının en az 50-80 cm üstüne kadar kırıp tuğla veya beton yüzeye inin ve derzleri temizleyin."
         },
         {
           "title": "Kalınlık ve Son Kat Boya Seçimi",
-          "body": "Tuz depolama performansının çalışması için ortalama 2,5 cm kalınlıkta uygulanır. Kuruma tamamlandıktan sonra yüzey buhar geçirgenliği yüksek, nefes alan bir boya ile kaplanmalıdır."
+          "body": "Tuz depolama etkisinin çalışması için ortalama 2,5 cm kalınlıkta çekin. Kuruma tamamlandıktan sonra yüzeyi buhar geçirgenliği yüksek, nefes alan bir boyayla boyayın."
         }
       ],
       "relatedIds": [
@@ -1045,8 +1045,8 @@
       "pill_tag": "tag-emerald",
       "image": "assets/isonem-official/isonem-md-28.png",
       "seoTitle": "ISONEM MD 28 2K Tam Elastik Su Yalıtımı 30 kg | İzmir Pervan",
-      "seoDescription": "ISONEM MD 28 teras, yüzme havuzu ve içme suyu depoları için 30 kg 2K tam elastik su yalıtım harcı. Balçova, Urla stoklarında; Çeşme'ye sevkiyat.",
-      "summary": "Toz ve sıvı hibrit polimerden oluşan, üzerinde yürünebilen, UV ve darbe dirençli, içme suyu depoları ile yüzme havuzlarına uygun 30 kg set çift bileşenli tam elastik su yalıtım malzemesi.",
+      "seoDescription": "ISONEM MD 28 30 kg set (20 kg toz + 10 kg sıvı) içme suyu depoları, yüzme havuzu ve balkonlar için W3 sınıfı 2K tam elastik su yalıtım harcı.",
+      "summary": "20 kg toz ve 10 kg hibrit polimer sıvıdan oluşan (30 kg set) çift bileşenli tam elastik su yalıtımıdır. Üzerinde yürünebilir, UV ve darbe dirençlidir; yüzme havuzu, balkon ve içme suyu depolarına uygundur.",
       "usageAreas": [
         "Balkon, teras ve yüzme havuzu pozitif su yalıtımları",
         "Banyo, duş, hamam ve mutfak ıslak hacimleri",
@@ -1076,11 +1076,11 @@
       "applicationNotes": [
         {
           "title": "Karışım Hazırlığı ve Uygulama Süresi",
-          "body": "10 kg B sıvı bileşeni temiz bir kaba alınır, üzerine 20 kg A toz bileşeni yavaşça eklenerek düşük devirli mikserle topaksız hale gelene kadar karıştırılır. Hazırlanan karışım 30-40 dakika içinde tüketilmelidir."
+          "body": "10 kg B sıvı bileşeni temiz kaba alıp 20 kg A tozunu yavaşça ekleyin, düşük devirli mikserle topaksız karıştırın. Karışımı 30-40 dakika içinde tüketin."
         },
         {
           "title": "Kat Kalınlığı ve Pah Detayları",
-          "body": "Köşe birleşimlerinde ISONEM M 03 ile pah yapılmalıdır. Tek katta yaş film kalınlığı 1 mm'yi geçmeden, katlar arasında 4 ila 24 saat beklenerek birbirine dik 3 kat uygulanır."
+          "body": "Köşe birleşimlerinde ISONEM M 03 ile pah yapın. Tek kat yaş film kalınlığı 1 mm'yi aşmadan, katlar arasında 4-24 saat bekleyerek birbirine dik 3 kat sürün."
         }
       ],
       "relatedIds": [
@@ -1102,8 +1102,8 @@
       "pill_tag": "tag-cyan",
       "image": "assets/isonem-official/isonem-bd.png",
       "seoTitle": "ISONEM BD Şeffaf Zemin ve Derz Yalıtımı 5 L | İzmir Pervan",
-      "seoDescription": "ISONEM BD seramik derzi, beton ve emici teras zeminleri için film oluşturmayan şeffaf su yalıtımı. 5 L bidon Balçova, Urla ve Çeşme'ye stoktan teslim.",
-      "summary": "Yüzeyde parlak film tabakası oluşturmadan şap, beton ve seramik derz aralarına derinlemesine işleyen, nefes alabilen, UV dayanımlı ve yanmaz su bazlı şeffaf zemin emprenyesi.",
+      "seoDescription": "ISONEM BD seramik derzi, beton ve emici teras zeminleri için film oluşturmayan şeffaf su bazlı zemin emprenyesi (5 L bidon, ~200 mL/m²).",
+      "summary": "Yüzeyde parlak film bırakmadan şap, beton ve seramik derz aralarına işleyen su bazlı şeffaf emprenyedir. Nefes alır, UV dayanımlıdır; kırım yapmadan emici zeminlerdeki derz sızıntısını keser.",
       "usageAreas": [
         "Seramik, fayans ve mermer kaplı teras ile balkonların derz araları",
         "Banyo, mutfak ve ıslak hacim derz ve emici zeminleri",
@@ -1132,11 +1132,11 @@
       "applicationNotes": [
         {
           "title": "Sırlı Seramik Üzerinde Uygulama Kuralı",
-          "body": "ISONEM BD emici yüzey ve derz dolguları için tasarlanmıştır. Sırlı seramik, cam, metal gibi emici olmayan yüzeylerde leke bırakmamak için fırça ile doğrudan derzlere sürülmeli, yaklaşık 1 saat içinde sırlı yüzeyde kalan fazlalık nemli bezle silinmelidir."
+          "body": "Emici yüzey ve derzler içindir. Sırlı seramik, cam ve metalde leke kalmaması için fırçayla doğrudan derzlere sürün; yaklaşık 1 saat içinde sırlı yüzeydeki fazlalığı nemli bezle silin."
         },
         {
           "title": "Alternatif Ürün Seçimi",
-          "body": "Sırlı seramik veya cam mozaik yüzeyin tamamını film tabakasıyla kaplamak gerekiyorsa ISONEM Liquid Glass veya ISONEM L Şeffaf Güç tercih edilmelidir."
+          "body": "Sırlı seramik veya cam mozaik yüzeyin tamamını koruyucu filmle kaplamak istiyorsanız ISONEM Liquid Glass veya ISONEM L Şeffaf Güç seçin."
         }
       ],
       "relatedIds": [
@@ -1158,8 +1158,8 @@
       "pill_tag": "tag-dark",
       "image": "assets/isonem-official/isonem-m-03.png",
       "seoTitle": "ISONEM M 03 Elyaflı Tamir ve Pah Harcı 20 kg | İzmir Pervan",
-      "seoDescription": "ISONEM M 03 su yalıtımı öncesi pah yapımı ve beton tamiratı için elyaf katkılı su geçirimsiz harç. 20 kg torba Balçova, Urla ve Çeşme sevkiyatıyla.",
-      "summary": "Polimer ve elyaf takviyeli, rötre çatlağı oluşturmayan, su yalıtımı öncesi köşe pahı yapımı ve beton-sıva tamiratları için geliştirilmiş çimento esaslı su geçirimsiz tamir harcı.",
+      "seoDescription": "ISONEM M 03 elyaf ve polimer takviyeli R1 su geçirimsiz köşe pahı ve beton tamir harcı (20 kg torba). Yalıtım öncesi yüzey hazırlığı için.",
+      "summary": "Polimer ve elyaf takviyeli, rötresiz R1 (>= 10 MPa) su geçirimsiz tamir harcıdır. Su yalıtımı öncesi perde-temel köşe pahı, tij deliği dolgusu ve beton-sıva kırık onarımlarında kullanılır.",
       "usageAreas": [
         "Su yalıtımı öncesi zemin düzeltme ve yüzey hazırlıkları",
         "Perde-temel birleşimleri ve köşe dönüşlerinde pah yapımı",
@@ -1188,11 +1188,11 @@
       "applicationNotes": [
         {
           "title": "Tamirat ve Pah Hazırlığı",
-          "body": "Gevşek beton parçaları, kalıp yağı ve toz tamamen temizlenir. Yüzey nemlendirildikten sonra aderansı yükseltmek için harç öncesi ISONEM D 10 Latex köprü astarı önerilir."
+          "body": "Gevşek beton parçaları, kalıp yağı ve tozu tamamen temizleyin. Yüzeyi nemlendirdikten sonra aderansı yükseltmek için harç öncesi ISONEM D 10 Latex köprü astarı sürün."
         },
         {
-          "title": "Yalıtım Sistemleriyle Entegrasyon",
-          "body": "Pah ve tij deliği dolguları prizini aldıktan sonra üzerine ISONEM M 35, MD 28, BE 89 veya SB sürme membran sistemleri kesintisiz biçimde uygulanır."
+          "title": "Yalıtım Katmanı Geçişi",
+          "body": "Pah ve tij deliği dolguları prizini aldıktan sonra üzerine ISONEM M 35, MD 28, BE 89 veya SB sürme membranlarını doğrudan uygulayabilirsiniz."
         }
       ],
       "relatedIds": [
@@ -1214,8 +1214,8 @@
       "pill_tag": "tag-dark",
       "image": "assets/isonem-official/isonem-d-10-latex.png",
       "seoTitle": "ISONEM D 10 LATEX Aderans ve Harç Katkısı | İzmir Bayi Pervan",
-      "seoDescription": "ISONEM D 10 LATEX şap, sıva, tamir harcı ve soğuk derz aderans artırıcı akrilik lateks katkısı. 5, 10 ve 20 L bidonlar Balçova, Urla ve Çeşme'ye.",
-      "summary": "Çimento esaslı sıva, şap ve tamir harçlarına elastikiyet ile su geçirimsizlik kazandıran, ayrıca eski ve yeni beton arasında güçlü aderans köprüsü oluşturan su bazlı akrilik lateks sıvısı.",
+      "seoDescription": "ISONEM D 10 LATEX şap, sıva, tamir harcı katkısı ve eski-yeni beton soğuk derz aderans köprüsü (~200 g/m²). 5, 10 ve 20 L bidonlar stokta.",
+      "summary": "Çimento esaslı sıva, şap ve tamir harçlarına elastikiyet ile su geçirimsizlik katan su bazlı akrilik lateks sıvısıdır. İnceltilmeden sürüldüğünde eski ve yeni beton arasında güçlü aderans köprüsü kurar.",
       "usageAreas": [
         "Çimento esaslı sıva, şap ve tamir harçlarında performans katkısı",
         "Eski beton ile yeni beton birleşimlerinde soğuk derz aderans köprüsü",
@@ -1247,11 +1247,11 @@
       "applicationNotes": [
         {
           "title": "Aderans Köprüsü Uygulamasında Yaş Üstü Yaş Kuralı",
-          "body": "Astar olarak kullanıldığında inceltilmeden fırça ile ~200 g/m² sürülür. Tamamen kurumaya bırakılmamalı; sıva, şap veya tamir harcı ürün hâlâ yaşken (30-40 dakika içinde) uygulanmalıdır."
+          "body": "Astar olarak kullanırken inceltmeden fırça ile ~200 g/m² sürün. Kurumasını beklemeyin; sıva, şap veya tamir harcını lateks hâlâ yaşken (30-40 dakika içinde) uygulayın."
         },
         {
           "title": "Harç ve Şap Katkısı Olarak Kullanım",
-          "body": "Karışım suyuna ilave edilerek harcın çekme dayanımını, su geçirimsizliğini ve yüzey tutunmasını yükseltir. ISONEM Jelbeton uygulamaları öncesinde aderans astarı olarak kullanılır."
+          "body": "Karışım suyuna katılarak harcın çekme dayanımını, su geçirimsizliğini ve yüzey tutunmasını artırır. ISONEM Jelbeton öncesinde aderans astarı olarak da kullanılır."
         }
       ],
       "relatedIds": [
@@ -1273,8 +1273,8 @@
       "pill_tag": "tag-dark",
       "image": "assets/isonem-official/isonem-be-89.png",
       "seoTitle": "ISONEM BE 89 Likit Kauçuk Bitüm Membran | İzmir Bayi Pervan",
-      "seoDescription": "ISONEM BE 89 %700 elastik, bitki köküne dayanıklı temel, perde ve bahçe teras sıvı bitüm membranı. 5, 10 ve 18 kg kovalar Balçova, Urla ve Çeşme'ye.",
-      "summary": "%700 elastikiyete sahip, bitki köklerinden ve yer altı sularından etkilenmeyen, tek bileşenli su bazlı kauçuk modifiyeli sıvı bitüm su yalıtım membranı.",
+      "seoDescription": "ISONEM BE 89 %700 elastik, bitki köküne dayanıklı tek bileşenli kauçuk modifiyeli sıvı bitüm membranı (1,0 - 1,5 kg/m²). Temel, perde ve bahçe terası.",
+      "summary": "%700 elastikiyete sahip, tek bileşenli su bazlı kauçuk modifiyeli sıvı bitüm membrandır. Bitki köklerinden ve yeraltı suyundan etkilenmez; temel perde, bahçe terası ve eski bitüm tamirlerinde kullanılır.",
       "usageAreas": [
         "Temel, perde duvar ve bodrum dış duvar yalıtımları",
         "Yeşil çatılar ve bahçe terasları (bitki köklerine dayanıklı)",
@@ -1306,11 +1306,11 @@
       "applicationNotes": [
         {
           "title": "File Takviyesi ve Perde Uygulaması",
-          "body": "Temel perde ve teraslarda 2-3 kat halinde toplam 1,0-1,5 kg/m² uygulanır. Yatay teraslarda ve köşe dönüşlerinde katlar arasına 45 g/m² donatı filesi gömülmesi çatlak güvenliğini artırır."
+          "body": "Temel perde ve teraslarda 2-3 kat halinde toplam 1,0-1,5 kg/m² sürün. Yatay teraslarda ve köşe dönüşlerinde katlar arasına 45 g/m² donatı filesi gömün."
         },
         {
           "title": "Koruma Katmanı ve Dolgu",
-          "body": "Toprak altı perdelerde 72 saatlik tam kuruma tamamlandıktan sonra drenaj levhası ile korunarak geri dolgu yapılmalıdır."
+          "body": "Toprak altı perdelerde 72 saatlik tam kuruma tamamlandıktan sonra yüzeyi drenaj levhasıyla koruyup geri dolguya geçin."
         }
       ],
       "relatedIds": [
@@ -1332,8 +1332,8 @@
       "pill_tag": "tag-emerald",
       "image": "assets/isonem-official/isonem-df-9.png",
       "seoTitle": "ISONEM DF 9 Banyo ve Islak Hacim Su Yalıtımı | İzmir Pervan",
-      "seoDescription": "ISONEM DF 9 banyo, duş, balkon ve seramik altı su yalıtımı için solventsiz elastik sürme membran. 5, 10 ve 18 kg kovalar Balçova, Urla ve Çeşme'ye.",
-      "summary": "Banyo, duş, mutfak ve balkonlarda seramik altına doğrudan uygulanabilen, solvent içermeyen, yüksek çatlak köprüleme özellikli tek bileşenli elastomerik akrilik su yalıtım membranı.",
+      "seoDescription": "ISONEM DF 9 banyo, duş ve balkonlarda seramik altı kullanıma hazır solventsiz elastomerik akrilik su yalıtım membranı (~1 kg/m², 5/10/18 kg).",
+      "summary": "Banyo, duş, mutfak ve balkonlarda seramik altına doğrudan sürülen solventsiz tek bileşenli elastomerik membrandır. Çatlak köprüleyen elastik film yapısıyla süzgeç ve boru kenarlarını sızdırmaz kapatır.",
       "usageAreas": [
         "Banyo, duş, WC ve mutfak ıslak hacim su yalıtımları",
         "Seramik ve fayans kaplama öncesi zemin ve duvar yalıtımı",
@@ -1364,11 +1364,11 @@
       "applicationNotes": [
         {
           "title": "Astarlama ve Köşe Detayları",
-          "body": "Kuru ve temiz şap/sıva yüzeye ISONEM Universal Astar uygulandıktan sonra duvar-zemin birleşimleri ve süzgeç çevrelerinde yalıtım filesi ile takviye edilerek sürülür."
+          "body": "Kuru ve temiz şap veya sıva yüzeye ISONEM Universal Astar çekin; duvar-zemin birleşimleri ile süzgeç çevresini yalıtım filesiyle takviye ederek sürün."
         },
         {
           "title": "Üzerine Seramik Yapıştırma",
-          "body": "İki kat halinde katlar arası yaklaşık 4 saat bekleyerek fırça veya rulo ile uygulanır. Kürlenme tamamlandıktan sonra doğrudan esnek seramik yapıştırıcısı ile fayans döşenebilir."
+          "body": "Katlar arası yaklaşık 4 saat bekleyerek fırça veya rulo ile 2 kat uygulayın. Kürlenme tamamlandığında doğrudan esnek seramik yapıştırıcısı ile fayans döşeyebilirsiniz."
         }
       ],
       "relatedIds": [
@@ -1390,8 +1390,8 @@
       "pill_tag": "tag-cyan",
       "image": "assets/isonem-official/isonem-l-seffaf-guc.png",
       "seoTitle": "ISONEM L Şeffaf Güç Su Yalıtımı 1 L | İzmir Bayi Pervan",
-      "seoDescription": "ISONEM L Şeffaf Güç seramik, mermer, banyo derzi ve pencere kenarı için şeffaf su yalıtımı. 1 L ambalaj Balçova, Urla stoklarında; Çeşme'ye teslim.",
-      "summary": "Uygulama sırasında süt beyaz görülüp kuruduğunda tamamen şeffaf ve parlak koruyucu tabakaya dönüşen, UV dirençli, tek bileşenli su bazlı saf akrilik su yalıtım malzemesi.",
+      "seoDescription": "ISONEM L Şeffaf Güç 1 L tek bileşenli saf akrilik şeffaf su yalıtımı (~0,2 kg/m², W3). Seramik, mermer, banyo derzi ve pencere kenarı için.",
+      "summary": "Sürülürken süt beyaz görünüp kuruyunca şeffaf ve parlak koruyucu filme dönüşen tek bileşenli saf akrilik yalıtımdır. W3 su geçirimsizliğiyle seramik, mermer, pencere kenarı ve kılcal çatlaklarda kullanılır.",
       "usageAreas": [
         "Seramik, mermer, cam mozaik ve fayans kaplı banyo, balkon ve teraslar",
         "Derz araları, kılcal çatlaklar ve pencere kenarları",
@@ -1420,11 +1420,11 @@
       "applicationNotes": [
         {
           "title": "İnce Kat Uygulama Kuralı",
-          "body": "Ürünün kuruduğunda tam şeffaflık kazanması için kalın göllenme bırakılmadan ince katlar halinde yüzeye iyi yedirilerek uygulanmalıdır. İkinci kat en az 4 saat sonra atılır."
+          "body": "Kuruduğunda tam şeffaflık kazanması için göllenme bırakmadan ince katlar halinde yüzeye yedirerek sürün. İkinci katı en az 4 saat sonra atın."
         },
         {
-          "title": "Metal ve Emici Yüzey Notu",
-          "body": "Uygulama sıcaklığı +5°C ile +35°C arasında olmalıdır. Metal veya sac yüzeylerde uygulama öncesinde ISONEM Anti Rust Primer kullanılması gerekir."
+          "title": "Metal ve Sıcaklık Kuralı",
+          "body": "Ortam sıcaklığı +5°C ile +35°C arasında olmalıdır. Metal veya sac yüzeylerde öncesinde ISONEM Anti Rust Primer kullanın."
         }
       ],
       "relatedIds": [
@@ -1446,8 +1446,8 @@
       "pill_tag": "tag-cyan",
       "image": "assets/isonem-official/isonem-liquid-glass.png",
       "seoTitle": "ISONEM Liquid Glass Sıvı Cam 2 kg & 4 kg | İzmir Bayi Pervan",
-      "seoDescription": "ISONEM Liquid Glass fayans, seramik ve teraslarda kırmadan şeffaf su yalıtımı sağlayan 2K sıvı cam. 2 ve 4 kg setler Balçova, Urla ve Çeşme'ye stoktan.",
-      "summary": "Fayans, seramik, mermer, granit, cam ve ahşap gibi parlak veya emici yüzeyleri sökmeden doğrudan kaplayan, UV dirençli, sararmayan çift bileşenli şeffaf sıvı cam yalıtım ve koruma sistemi.",
+      "seoDescription": "ISONEM Liquid Glass 2 kg ve 4 kg 2K şeffaf sıvı cam (75-100 g/m²). Fayans, seramik, mermer teras ve banyolarda kırmadan UV dayanımlı yalıtım.",
+      "summary": "Fayans, seramik, mermer, granit ve cam mozaiği sökmeden doğrudan kaplayan 7:1 çift bileşenli şeffaf sıvı camdır. UV ışınlarında sararmaz, W3 su geçirimsizliğiyle balkon, teras ve banyo sızıntılarını keser.",
       "usageAreas": [
         "Fayans, seramik, porselen, mermer ve granit kaplı balkon ve teraslar",
         "Banyo, mutfak ve ıslak hacimlerde mevcut seramik üzeri şeffaf yalıtım",
@@ -1478,11 +1478,11 @@
       "applicationNotes": [
         {
           "title": "Karışım Oranı ve Uygulama Süresi",
-          "body": "A ve B bileşenleri ağırlıkça 7:1 oranında set halinde gelir. Tamamen kuru ve yağsız yüzeye hazırlanan karışım 50-60 dakika içinde tüketilecek şekilde ince kat olarak uygulanmalıdır."
+          "body": "A ve B bileşenleri ağırlıkça 7:1 oranında set gelir. Tamamen kuru ve yağsız yüzeye hazırlanan karışımı 50-60 dakikalık kap ömrü içinde ince kat olarak uygulayın."
         },
         {
           "title": "Yüzey Türüne Göre Kat Sayısı",
-          "body": "Mermer, granit, seramik ve metal gibi emici olmayan parlak yüzeylerde tek kat (75-100 g/m²), beton ve ham ahşap gibi emici yüzeylerde iki kat (150-200 g/m²) önerilir. Tam su ve kimyasal direnç 7 günde oluşur."
+          "body": "Mermer, granit, seramik ve metal gibi emici olmayan parlak yüzeylerde tek kat (75-100 g/m²), beton ve ham ahşapta iki kat (150-200 g/m²) sürün. Tam kimyasal direnç 7 günde oluşur."
         }
       ],
       "relatedIds": [
@@ -1504,8 +1504,8 @@
       "pill_tag": "tag-emerald",
       "image": "assets/isonem-official/isonem-floor-2k.png",
       "seoTitle": "ISONEM Floor 2K Solventsiz Epoksi Zemin Boyası | İzmir Pervan",
-      "seoDescription": "ISONEM Floor 2K fabrika, depo, garaj ve iç mekanlar için %100 solventsiz 2K epoksi zemin boyası. 2,5 ve 5 kg setler Balçova, Urla ve Çeşme teslimatıyla.",
-      "summary": "Solventsiz %100 katı maddeli epoksi reçine esaslı, kimyasal ve mekanik aşınma direnci yüksek, ağır yaya ve araç trafiğine uygun çift bileşenli iç mekan zemin kaplaması.",
+      "seoDescription": "ISONEM Floor 2K %100 solventsiz 2K epoksi zemin boyası (2,5 kg ve 5 kg set, ~1 kg/m²). Fabrika, depo, otopark ve laboratuvar iç zeminleri için.",
+      "summary": "%100 katı maddeli, solventsiz çift bileşenli epoksi zemin kaplamasıdır. >= 2,0 N/mm² yapışma gücüyle fabrika, depo, kapalı otopark, gıda tesisi ve laboratuvarlarda ağır yaya ve araç trafiğine dayanır.",
       "usageAreas": [
         "Fabrika, üretim tesisi, depo ve imalathane zeminleri",
         "Gıda, ilaç üretim alanları, hastane, okul ve laboratuvarlar",
@@ -1536,11 +1536,11 @@
       "applicationNotes": [
         {
           "title": "Astarlama ve İç Mekan Kuralı",
-          "body": "Beton zeminler kuru ve tozdan arındırılmış olmalı, öncesinde ISONEM EP Primer (0,25-0,40 kg/m²) ile astarlanmalıdır. Floor 2K iç mekan ürünüdür; doğrudan güneş (UV) alan dış zeminlerde ISONEM Shine Floor tercih edilmelidir."
+          "body": "Kuru ve tozsuz beton zemini önce ISONEM EP Primer (0,25-0,40 kg/m²) ile astarlayın. Floor 2K iç mekan ürünüdür; doğrudan güneş (UV) alan dış zeminlerde ISONEM Shine Floor seçin."
         },
         {
-          "title": "Karışım ve Uygulama Süresi",
-          "body": "A ve B bileşenleri set oranında düşük devirli mikserle homojen karıştırılıp 30-40 dakikalık kap ömrü içinde epoksi rulo veya mala ile uygulanır."
+          "title": "Karışım ve Kap Ömrü",
+          "body": "Set oranındaki reçine ve sertleştiriciyi düşük devirli mikserle homojenleştirip 30-40 dakika içinde epoksi rulo veya malayla zemine yayın."
         }
       ],
       "relatedIds": [
@@ -1562,8 +1562,8 @@
       "pill_tag": "tag-purple",
       "image": "assets/isonem-official/isonem-shine-floor.png",
       "seoTitle": "ISONEM Shine Floor UV Dayanımlı 2K Zemin Boyası | İzmir Pervan",
-      "seoDescription": "ISONEM Shine Floor havuz kenarı, otopark ve teraslar için UV dayanımlı 2K poliüretan zemin boyası. 2,25 ve 4,5 kg setler Balçova, Urla ve Çeşme'ye.",
-      "summary": "Güneş ışınlarına, aşınmaya ve kimyasallara tam dayanıklı, hem iç hem dış mekanlarda sararma yapmadan eksiz zemin kaplaması ve su yalıtımı sağlayan iki bileşenli poliüretan reçine sistemi.",
+      "seoDescription": "ISONEM Shine Floor UV dayanımlı 2K poliüretan iç-dış zemin boyası (2,25 ve 4,5 kg set, 0,50-0,60 kg/m²). Havuz kenarı, teras ve otopark için.",
+      "summary": "Hem iç hem dış mekanlarda güneş altında sararmadan çalışan iki bileşenli poliüretan zemin kaplamasıdır. Havuz kenarı, teras, otopark rampası ve gıda tesislerinde eksiz, aşınmaya ve suya dirençli yüzey verir.",
       "usageAreas": [
         "Havuz kenarları, sahil şeridi, turistik tesis ve yürüyüş yolları",
         "Seramik, mermer, mozaik veya beton kaplı teras ve balkonlar",
@@ -1594,11 +1594,11 @@
       "applicationNotes": [
         {
           "title": "Yüzeye Göre Doğru Astar Seçimi",
-          "body": "Beton, seramik, mermer, granit ve fayans yüzeylerde 0,25-0,40 kg/m² ISONEM EP Primer; metal ve sac zeminlerde 0,25-0,35 kg/m² ISONEM Anti Rust Primer ile astarlama yapılmalıdır."
+          "body": "Beton, seramik, mermer, granit ve fayansta 0,25-0,40 kg/m² ISONEM EP Primer; metal ve sac zeminlerde 0,25-0,35 kg/m² ISONEM Anti Rust Primer kullanın."
         },
         {
-          "title": "Dış Mekan UV Avantajı",
-          "body": "Epoksi sistemlerden farklı olarak UV direnci sayesinde güneş altında sararma veya tebeşirlenme yapmaz; açık teras, havuz çevresi ve otopark rampalarında uzun ömürlüdür."
+          "title": "Dış Mekan UV Dayanımı",
+          "body": "Epoksi kaplamalardan farklı olarak güneş altında sararma veya tebeşirlenme yapmaz; açık teras, havuz çevresi ve otopark rampalarında renk stabilitesini korur."
         }
       ],
       "relatedIds": [
@@ -1620,8 +1620,8 @@
       "pill_tag": "tag-purple",
       "image": "assets/isonem-official/isonem-liquid-marble.png",
       "seoTitle": "ISONEM Liquid Marble 3D Sıvı Mermer Kaplama | İzmir Pervan",
-      "seoDescription": "ISONEM Liquid Marble tezgah, showroom ve konut içi zeminler için 2K dekoratif mermer efektli kaplama. 0,5-5 kg setler Balçova, Urla ve Çeşme'ye.",
-      "summary": "Yansıtmalı ve sedefli pigmentleriyle iç mekan zemin ve tezgahlarda derzsiz mermer efekti oluşturan, kendiliğinden yayılan (self-leveling), solventsiz iki bileşenli dekoratif epoksi kaplama.",
+      "seoDescription": "ISONEM Liquid Marble 0,5 - 5 kg solventsiz 2K self-leveling 3D sıvı mermer kaplama. İç mekan mutfak tezgahı, showroom ve ofis zeminleri için.",
+      "summary": "Sedefli ve yansıtmalı pigmentlerle iç mekan zemin ve tezgahlarda derzsiz mermer efekti çıkaran solventsiz 2K epoksi kaplamadır. Kendiliğinden yayılır, 0,6 - 1,0 kg/m² sarfiyatla eksiz yüzey verir.",
       "usageAreas": [
         "Sadece iç mekanlarda: ev mutfak ve banyo tezgahları",
         "Showroom, ofis, mağaza ve AVM ortak alan zeminleri",
@@ -1652,11 +1652,11 @@
       "applicationNotes": [
         {
           "title": "Astarlama ve İç Mekan Kısıtı",
-          "body": "Beton ve ahşap gibi emici zeminlerde uygulama öncesi 0,25-0,40 kg/m² ISONEM EP Primer uygulanmalıdır. Yalnızca iç mekan kullanımına uygundur."
+          "body": "Beton ve ahşap gibi emici zeminlerde uygulama öncesi 0,25-0,40 kg/m² ISONEM EP Primer sürün. Yalnızca iç mekan kullanımına uygundur."
         },
         {
           "title": "Desen ve Kürlenme",
-          "body": "A ve B bileşenleri 30-40 dakikalık kap ömrü içinde dökülerek taraklı mala veya efekt aparatlarıyla mermer damar görünümü verilir. Tam mekanik direnç 7 günde tamamlanır."
+          "body": "Karışımı 30-40 dakikalık kap ömrü içinde döküp taraklı mala veya efekt aparatlarıyla damar görünümü verin. Tam mekanik direnç 7 günde tamamlanır."
         }
       ],
       "relatedIds": [
@@ -1678,8 +1678,8 @@
       "pill_tag": "tag-dark",
       "image": "assets/isonem-official/isonem-ss-soil-hardener.png",
       "seoTitle": "ISONEM SS Soil Hardener Toprak Sertleştirici | İzmir Pervan",
-      "seoDescription": "ISONEM SS Soil Hardener şantiye yolları ve toprak sahalarda çamur ile tozu kesen ekolojik sertleştirici. 5, 10 ve 20 L Balçova, Urla ve Çeşme'ye.",
-      "summary": "Toprak ve agrega tanecikleri arasında suya dayanıklı nanopartiküler bağlar kurarak çamurlaşmayı ve ince toz (PM 10 / PM 2.5) kalkmasını önleyen, su bazlı konsantre ekolojik toprak sertleştirici.",
+      "seoDescription": "ISONEM SS Soil Hardener 5, 10 ve 20 L konsantre su bazlı toprak sertleştirici (1:4 - 1:10 seyreltme). Şantiye yolu, depo sahası ve PM 10 toz kontrolü.",
+      "summary": "Toprak ve agrega tanecikleri arasında suya dayanıklı bağlar kurarak çamurlaşmayı ve PM 10 / PM 2.5 toz kalkmasını kesen konsantre polimerdir. Şantiye yolları, depo sahaları ve maden güzergahlarında suyla seyreltilir.",
       "usageAreas": [
         "Kaplamasız toprak yollar, orman yolları ve arazi iyileştirme",
         "Şantiye yolları, ağır taşıt güzergahları ve şantiye park sahaları",
@@ -1711,11 +1711,11 @@
       "applicationNotes": [
         {
           "title": "Seyreltme Oranları ve Ön Nemlendirme",
-          "body": "Penetrasyonu artırmak için uygulama öncesinde toprak sadece su ile (~2,5 L/m²) nemlendirilir. Yalnızca toz kontrolünde 1:10, ağır vasıta yollarında 1:4 ile 1:6 oranında suyla seyreltilip arazöz veya püskürtücü ile tatbik edilir."
+          "body": "Penetrasyonu artırmak için toprağı önce yalnızca suyla (~2,5 L/m²) nemlendirin. Sadece toz kontrolünde 1:10, ağır vasıta yollarında 1:4 ile 1:6 oranında suyla seyreltip arazöz veya püskürtücüyle uygulayın."
         },
         {
           "title": "Zemin Cinsine Göre Sarfiyat",
-          "body": "Kil, kum ve mıcır oranı sarfiyatı doğrudan etkiler. Urla ve Yarımada şantiye yolları için alan metrekaresi ve zemin cinsine göre teknik destek sağlıyoruz."
+          "body": "Kil, kum ve mıcır oranı sarfiyatı doğrudan değiştirir. Şantiye yolları için alan metrekaresi ve zemin cinsine göre Balçova ve Urla şubelerimizden sarfiyat hesabı alabilirsiniz."
         }
       ],
       "relatedIds": [
@@ -1737,8 +1737,8 @@
       "pill_tag": "tag-amber",
       "image": "assets/isonem-official/isonem-street-paint.png",
       "seoTitle": "ISONEM Street Paint Asfalt, Beton ve Saha Boyası | İzmir Pervan",
-      "seoDescription": "ISONEM Street Paint otopark, yürüyüş yolu, asfalt, beton ve kortlar için UV dayanımlı zemin boyası. 5, 10 ve 18 kg kovalar Balçova, Urla ve Çeşme'ye.",
-      "summary": "Asfalt ve beton zeminlerde yaya ve hafif araç trafiğine, suya ve güneş ışınlarına karşı yüksek aşınma direnci sunan, su bazlı tek bileşenli esnek zemin ve spor sahası boyası.",
+      "seoDescription": "ISONEM Street Paint asfalt, beton, otopark, yürüyüş yolu ve spor kortları için UV dayanımlı esnek zemin boyası (~1 kg/m², 5/10/18 kg kova).",
+      "summary": "Asfalt ve beton zeminlerde yaya ile hafif araç trafiğine, suya ve güneşe dayanıklı tek bileşenli akrilik zemin boyasıdır. Otopark, yürüyüş yolu, tenis kortu ve basketbol sahalarında 2 katta ~1 kg/m² sarfiyatla uygulanır.",
       "usageAreas": [
         "Garajlar, otopark zeminleri ve hafif araç trafiğine açık park alanları",
         "Yürüme yolları, bahçe sert zeminleri, asfalt ve beton yollar",
@@ -1769,11 +1769,11 @@
       "applicationNotes": [
         {
           "title": "Zemin Onarımı ve Astar",
-          "body": "Zemin toz, yağ ve kirden arındırılır, çukurlar ISONEM M 03 ile tamir edilir. Uygulama öncesi 1:7 suyla seyreltilmiş ISONEM Universal Astar (100-200 g/m²) sürülüp 4-6 saat kuruması beklenir."
+          "body": "Zemini toz ve yağdan temizleyip çukurları ISONEM M 03 ile tamir edin. Ardından 1:7 suyla seyreltilmiş ISONEM Universal Astar (100-200 g/m²) sürüp 4-6 saat kurumaya bırakın."
         },
         {
           "title": "İki Kat Uygulama",
-          "body": "Kovasında mikserle 5 dakika homojen karıştırıldıktan sonra rulo, fırça veya püskürtücü ile katlar arası yaklaşık 4 saat beklenerek iki kat uygulanır."
+          "body": "Kovayı mikserle 5 dakika homojen karıştırın; rulo, fırça veya püskürtücüyle katlar arası yaklaşık 4 saat bekleyerek iki kat geçin."
         }
       ],
       "relatedIds": [
@@ -1795,8 +1795,8 @@
       "pill_tag": "tag-dark",
       "image": "assets/isonem-official/isonem-jelbeton.jpg",
       "seoTitle": "ISONEM Jelbeton Self-Leveling Zemin Kaplama 20 kg | İzmir Pervan",
-      "seoDescription": "ISONEM Jelbeton iç ve dış mekanlarda 1-10 mm kendiliğinden yayılan UV dayanımlı mikro beton kaplama. 20 kg torba Balçova, Urla ve Çeşme sevkiyatıyla.",
-      "summary": "İç ve dış mekanlardaki bozuk veya yenilenmek istenen zeminlere 1-10 mm kalınlıkta kendiliğinden yayılarak teraziye gelen, UV dayanımlı, polimer modifiyeli renkli mikro beton kaplama.",
+      "seoDescription": "ISONEM Jelbeton 20 kg torba 1-10 mm kendiliğinden yayılan UV dayanımlı renkli mikro beton zemin kaplaması (2 - 4 kg/m², 6 standart renk).",
+      "summary": "İç ve dış mekan zeminlerinde 1-10 mm kalınlıkta kendiliğinden yayılan UV dayanımlı renkli mikro beton kaplamadır. R1 sınıfı (>= 10 MPa) dayanımı ve 6 rengiyle eski beton, seramik veya şap zeminleri yeniler.",
       "usageAreas": [
         "Mağaza, showroom, AVM, kafe, restoran, otel ve ofis zeminleri",
         "Fabrika, depo, lojistik merkezi ve kapalı otopark zeminleri",
@@ -1824,12 +1824,12 @@
       },
       "applicationNotes": [
         {
-          "title": "Astarlama ve Son Kat Koruma Sistemi",
-          "body": "Uygulama öncesinde yüzey aderansını güçlendirmek için ISONEM D 10 Latex ile astarlama yapılır. Jelbeton kuruduktan sonra leke ve aşınma koruması için son kat cila olarak ISONEM Liquid Glass uygulanması önerilir."
+          "title": "Astarlama ve Son Kat Koruma",
+          "body": "Döküm öncesi yüzey tutunmasını artırmak için ISONEM D 10 Latex ile astarlama yapın. Jelbeton kuruduktan sonra leke ve aşınma koruması için son katta ISONEM Liquid Glass uygulayın."
         },
         {
           "title": "Kalınlık ve Trafiğe Açılma",
-          "body": "1 mm ile 10 mm aralığında tek katta uygulanabilir. +20°C ortamda 6-12 saat içinde yaya trafiğine açılır, tam kimyasal ve mekanik kürlenme 28 günde tamamlanır."
+          "body": "Tek katta 1 mm ile 10 mm aralığında dökülebilir. +20°C ortamda 6-12 saatte yaya trafiğine açılır, tam mekanik kürlenme 28 günde biter."
         }
       ],
       "relatedIds": [
@@ -1851,8 +1851,8 @@
       "pill_tag": "tag-emerald",
       "image": "assets/isonem-official/isonem-be-99.png",
       "seoTitle": "ISONEM BE 99 %300 Elastik Dış Cephe Boyası | İzmir Pervan",
-      "seoDescription": "ISONEM BE 99 kılcal çatlak köprüleyen, CO₂ bariyerli %300 elastik su geçirimsiz dış cephe boyası. 5, 10 ve 18 kg kovalar Balçova, Urla ve Çeşme'ye.",
-      "summary": "%300 kopma uzamasıyla dış cephelerdeki kılcal çatlakları köprüleyen, su geçirmez fakat nefes alabilen, betonarme donatıları karbonizasyona karşı koruyan elastomerik dış cephe boyası.",
+      "seoDescription": "ISONEM BE 99 %300 elastik, kılcal çatlak köprüleyen ve CO₂ bariyerli su geçirimsiz dış cephe boyası (0,8 - 1,0 kg/m², 5/10/18 kg kova).",
+      "summary": "%300 kopma uzamasıyla dış cephedeki kılcal çatlakları örten, su geçirmez fakat nefes alan elastomerik akrilik boyadır. CO₂ geçişini keserek betonarme donatıları karbonizasyona karşı korur.",
       "usageAreas": [
         "Sıvalı ve eski boyalı tüm bina dış cepheleri",
         "Mantolama (ısı yalıtımı) yapılmış binaların dış cephe son katı",
@@ -1883,11 +1883,11 @@
       "applicationNotes": [
         {
           "title": "Astarlama ve Çatlak Onarımı",
-          "body": "Geniş yapısal çatlaklar ISONEM A4 elastik mastik ile doldurulur. Yüzey tek kat ISONEM Universal Astar (100-300 g/m²) ile astarlanıp yaklaşık 4 saat kurumaya bırakılır."
+          "body": "Geniş yapısal çatlakları ISONEM A4 elastik mastik ile doldurun. Cepheyi tek kat ISONEM Universal Astar (100-300 g/m²) ile astarlayıp yaklaşık 4 saat bekleyin."
         },
         {
-          "title": "Uygulama ve İki Kat Geçişi",
-          "body": "Fırça, rulo veya püskürtücü ile katlar arası ~4 saat bekleyerek 2 kat uygulanır. Yüksek elastikiyeti ve CO₂ bariyeri sayesinde İzmir ve Yarımada'nın deniz tuzu ve güneş yüküne maruz cephelerinde uzun ömürlüdür."
+          "title": "İki Kat Uygulama ve Kıyı Dayanımı",
+          "body": "Rulo, fırça veya uygun tabancayla iki kat halinde sürün, iki kat arasında yaklaşık 4 saat bekleyin. %300 elastikiyet ve CO₂ bariyeri tuzlu nem ve güneş yükü alan kıyı cephelerinde uzun ömür verir."
         }
       ],
       "relatedIds": [
@@ -1909,8 +1909,8 @@
       "pill_tag": "tag-cyan",
       "image": "assets/isonem-official/isonem-anti-sound-paint.png",
       "seoTitle": "ISONEM Anti Sound Paint Akustik Ses Yalıtım Boyası | İzmir Pervan",
-      "seoDescription": "ISONEM Anti Sound Paint TS 140-4 testli 2 mm'de 4,85 dB ses azaltan geç tutuşur akustik boya. 5, 10 ve 18 L kovalar Balçova, Urla ve Çeşme'ye stoktan.",
-      "summary": "Elastomerik reçine esaslı, TS 140-4 testine göre 2 mm kalınlıkta ~4,85 dB'e kadar ses yutumu ve geç tutuşurluk sağlayan su bazlı akustik ses yalıtım boyası.",
+      "seoDescription": "ISONEM Anti Sound Paint TS 140-4 testli, 2 mm'de 4,85 dB ses azaltan geç tutuşur akustik ses yalıtım boyası (5, 10 ve 18 L kova).",
+      "summary": "Elastomerik reçine esaslı, geç tutuşur su bazlı akustik ses yalıtım boyasıdır. TS 140-4 (1000 Hz) testinde 1 mm kalınlıkta ~2,51 dB, 2 mm kalınlıkta ~4,85 dB ses azaltımı verir; ortak duvar ve ofis bölmelerinde uygulanır.",
       "usageAreas": [
         "Apartman ve konutlarda daireler arası duvar ses geçişlerini azaltma",
         "Hastane, otel, okul, kreş ve ofis bölmeleri",
@@ -1942,11 +1942,11 @@
       "applicationNotes": [
         {
           "title": "Akustik Kalınlık ve Sarfiyat İlişkisi",
-          "body": "Ses azaltım performansı doğrudan kuru film kalınlığına bağlıdır. Hedeflenen akustik seviyeye göre 1 mm (~1 L/m²) veya 2 mm (~2 L/m²) kalınlık elde edilecek şekilde çoklu kat uygulanır."
+          "body": "Ses yutumu doğrudan kuru film kalınlığına bağlıdır. Hedeflenen değere göre 1 mm (~1 L/m²) veya 2 mm (~2 L/m²) kalınlık elde edene kadar çoklu kat uygulayın."
         },
         {
           "title": "Yüzey Hazırlığı",
-          "body": "Uygulama öncesinde yüzey temiz ve kuru olmalı, emici duvarlarda ISONEM Universal Astar ile zemin dengelenmelidir."
+          "body": "Duvar temiz ve kuru olmalıdır; emici sıva veya alçıda önce ISONEM Universal Astar çekip emiciliği dengeleyin."
         }
       ],
       "relatedIds": [
@@ -1968,8 +1968,8 @@
       "pill_tag": "tag-dark",
       "image": "assets/isonem-official/isonem-anti-rust-primer.png",
       "seoTitle": "ISONEM Anti Rust Primer 2K Pas Önleyici Astar 5 kg | İzmir Pervan",
-      "seoDescription": "ISONEM Anti Rust Primer çelik, metal ve beton yüzeyler için 2K epoksi pas önleyici astar. 5 kg set Balçova ve Urla stoklarında; Çeşme'ye sevkiyat.",
-      "summary": "Çelik, metal ve beton yüzeyleri korozyona karşı koruyan, yangın boyası ve poliüretan kaplamalar öncesinde yüksek yapışma sağlayan çift bileşenli epoksi antikorozif astar.",
+      "seoDescription": "ISONEM Anti Rust Primer 5 kg set (4,5+0,5 kg) çelik, metal ve tanklar için Cfl-s1 2K epoksi antikorozif pas önleyici astar (0,25 - 0,30 kg/m²).",
+      "summary": "Çelik, metal ve beton yüzeyleri korozyona karşı koruyan 2K epoksi antikorozif astardır (4,5 kg A + 0,5 kg B). Yangın boyası, MS Polymer ve Shine Floor öncesinde >= 2,0 N/mm² yapışma köprüsü kurar.",
       "usageAreas": [
         "Korozyon ve pas koruması istenen tüm çelik ve metal yapılar",
         "Çelik yapılarda ISONEM Anti Fire Paint Plus yangın boyası öncesi astar",
@@ -1998,11 +1998,11 @@
       "applicationNotes": [
         {
           "title": "Metal Yüzey Temizliği",
-          "body": "Uygulama öncesinde metal yüzeydeki gevşek pas, yağ, gres ve kir mekanik temizlik veya uygun tinerle tamamen arındırılmalıdır."
+          "body": "Uygulama öncesinde metaldeki gevşek pas, yağ, gres ve kiri mekanik temizlik veya uygun tinerle tamamen arındırın."
         },
         {
           "title": "Karışım Ömrü ve Son Kat Geçişi",
-          "body": "4,5 kg A bileşeni ile 0,5 kg B sertleştirici homojen karıştırılır ve 2-3 saatlik kap ömrü içinde fırça, rulo veya airless tabanca ile tek kat 0,25-0,30 kg/m² uygulanır."
+          "body": "4,5 kg A ile 0,5 kg B sertleştiriciyi homojen karıştırın; 2-3 saatlik kap ömrü içinde fırça, rulo veya airless tabancayla tek kat 0,25-0,30 kg/m² uygulayın."
         }
       ],
       "relatedIds": [
@@ -2024,8 +2024,8 @@
       "pill_tag": "tag-dark",
       "image": "assets/isonem-official/isonem-ep-primer.png",
       "seoTitle": "ISONEM EP Primer 2K Solventsiz Epoksi Astar | İzmir Pervan",
-      "seoDescription": "ISONEM EP Primer epoksi, poliüretan ve havuz boyası öncesi beton ve seramik için solventsiz 2K astar. 2 ve 5 kg setler Balçova, Urla ve Çeşme'ye.",
-      "summary": "Betonun kapiler boşluklarına derinlemesine işleyerek mukavemeti artıran, epoksi, poliüretan ve havuz boyaları öncesinde güçlü aderans köprüsü kuran %100 solventsiz iki bileşenli epoksi astar.",
+      "seoDescription": "ISONEM EP Primer 2 kg ve 5 kg set %100 solventsiz nem toleranslı 2K epoksi astar (0,25 - 0,40 kg/m²). Epoksi, poliüretan ve havuz boyası öncesi.",
+      "summary": "%100 solventsiz, nem toleranslı çift bileşenli epoksi astardır. Betonun kapiler boşluklarına derin işleyip tozumayı keser; Floor 2K, Shine Floor, Liquid Marble ve Pool öncesinde >= 2,0 N/mm² aderans sağlar.",
       "usageAreas": [
         "ISONEM Floor 2K ve Liquid Marble epoksi kaplamaları öncesi zemin astarı",
         "ISONEM Shine Floor poliüretan zemin kaplaması öncesi astar",
@@ -2055,12 +2055,12 @@
       },
       "applicationNotes": [
         {
-          "title": "Yüzey Hazırlığı ve Uygulama",
-          "body": "Zemin toz, yağ ve gevşek şerbetten arındırılmalıdır. Düşük viskoziteli yapısı sayesinde beton gözeneklerine hızla nüfuz eder ve tozumanın önüne geçer."
+          "title": "Yüzey Hazırlığı ve Penetrasyon",
+          "body": "Zemini toz, yağ ve gevşek şerbetten arındırın. Düşük viskozitesi sayesinde beton gözeneklerine hızla işler ve zayıf yüzeyi güçlendirir."
         },
         {
           "title": "Kap Ömrü Uyarısı",
-          "body": "A ve B bileşenleri set oranında karıştırıldıktan sonra 30-40 dakika içinde zemine yayılmalıdır; kovada bekletilen epoksi karışımı hızlı ekzotermik reaksiyona girer."
+          "body": "İki bileşeni karıştırdıktan sonra 30-40 dakika içinde zemine yaymaya başlayın; kovada uzun bekleyen epoksi hızla ısınıp reaksiyona girer."
         }
       ],
       "relatedIds": [
@@ -2082,8 +2082,8 @@
       "pill_tag": "tag-red",
       "image": "assets/isonem-official/isonem-anti-fire-paint.png",
       "seoTitle": "ISONEM Anti Fire Paint Yangına Dayanıklı Boya | İzmir Pervan",
-      "seoDescription": "ISONEM Anti Fire Paint B s1 d0 sınıflı, beton, ahşap ve çelik için su bazlı yangın geciktirici boya. 5, 10 ve 18 kg kovalar Balçova, Urla ve Çeşme'ye.",
-      "summary": "TS EN 13501-1 B s1 d0 yangın sınıfı kriterlerini karşılayan, direkt alev temasında alev geciktirici bariyer oluşturan, su geçirimsiz ve nefes alabilen tek bileşenli su bazlı yangın boyası.",
+      "seoDescription": "ISONEM Anti Fire Paint TS EN 13501-1 B s1 d0 sınıflı su bazlı yangın geciktirici boya (~0,35 - 0,50 kg/m²). Beton, ahşap ve çelik yapılar için.",
+      "summary": "TS EN 13501-1 B s1 d0 yangın sınıfını karşılayan tek bileşenli su bazlı alev geciktirici boyadır. Direkt alev temasında koruyucu bariyer kurar; beton, alçıpan, ahşap ve astarlı çelik yüzeylerde uygulanır.",
       "usageAreas": [
         "Beton, sıvalı, alçıpan duvar bölmeleri, tavanlar ve bacalar",
         "Ahşap ve çelik yapılar, çatılar ve yangın merdivenleri",
@@ -2114,11 +2114,11 @@
       "applicationNotes": [
         {
           "title": "Yüzeye Göre Astar ve Ön İşlem",
-          "body": "Emici ahşaplarda tam alev almazlık isteniyorsa boya öncesi ISONEM Anti-Fire Solution uygulanabilir. Çelik ve metal yüzeylerde uygulama öncesi ISONEM Anti Rust Primer ile pas koruması yapılmalıdır."
+          "body": "Emici ahşaplarda tam alev almazlık gerekiyorsa boya öncesi ISONEM Anti-Fire Solution uygulayabilirsiniz. Çelik ve metalde önce ISONEM Anti Rust Primer ile pas koruması yapın."
         },
         {
           "title": "Yönetmelik ve Proje Desteği",
-          "body": "Kamusal ve endüstriyel projelerde istenen kuru film kalınlığı ve yangın raporu gereksinimlerine göre sarfiyat hesaplaması için Balçova veya Urla şubemizle iletişime geçebilirsiniz."
+          "body": "Kamusal ve endüstriyel projelerde istenen kuru film kalınlığı ve yangın raporu gereksinimleri için Balçova veya Urla şubemizden sarfiyat hesabı alabilirsiniz."
         }
       ],
       "relatedIds": [
@@ -2140,8 +2140,8 @@
       "pill_tag": "tag-red",
       "image": "assets/isonem-official/isonem-thermal-paint.png",
       "seoTitle": "ISONEM Thermal Paint Isı Yalıtım Boyası | İzmir Bayi Pervan",
-      "seoDescription": "ISONEM Thermal Paint TSE K 127 belgeli, λ=0,023 W/mK iç, dış cephe ve çatı ısı yalıtım boyası. 5, 10 ve 18 L kovalar Balçova, Urla ve Çeşme'ye stoktan.",
-      "summary": "Vakumlu seramik mikro kürecikler içeren, TSE K 127 standardına uygun (λ = 0,023 W/mK), %40'a kadar enerji tasarrufu sağlayan, nefes alan ve terleme/küflenmeyi önleyen iç-dış cephe ısı yalıtım boyası.",
+      "seoDescription": "ISONEM Thermal Paint TSE K 127 belgeli (λ=0,023 W/mK) vakumlu mikro kürecikli iç-dış cephe ve çatı ısı yalıtım boyası (5, 10 ve 18 L kova).",
+      "summary": "Vakumlu seramik mikro kürecikli, TSE K 127 belgeli (λ = 0,023 W/mK) iç-dış cephe ve çatı ısı yalıtım boyasıdır. Duvar yüzeyindeki ısı geçişini ve kışın oluşan soğuk duvar terlemesini azaltır; çatılarda güneş ısısını en az %80 yansıtır.",
       "usageAreas": [
         "İç cephe duvar ve tavanlarda ısı kaybı ve terleme önleme",
         "Dış cephelerde güneş ışınlarını yansıtarak yazın serinlik sağlama",
@@ -2172,11 +2172,11 @@
       "applicationNotes": [
         {
           "title": "İç Cephe ve Dış Cephe Kat Sayısı",
-          "body": "Uygulama öncesinde yüzey ISONEM Universal Astar ile astarlanır. İç cephede 1-2 kat, dış cephe ve çatılarda maksimum ısı yansıtımı için 2-3 kat halinde katlar arası yaklaşık 4 saat bekleyerek uygulanır."
+          "body": "Uygulama öncesi yüzeyi ISONEM Universal Astar ile astarlayın. İç cephede 1-2 kat, dış cephe ve çatılarda yüksek ısı yansıtımı için 2-3 kat halinde katlar arası yaklaşık 4 saat bekleyerek uygulayın."
         },
         {
           "title": "Terleme ve Küf Önleme Etkisi",
-          "body": "Düşük ısı iletkenlik katsayısı duvar yüzey sıcaklığını yükselterek sıcak iç hava ile soğuk duvar arasındaki yoğuşmayı azaltır; aktif rutubet sorunu olan duvarlarda öncesinde ISONEM MS 82 ile desteklenebilir."
+          "body": "Düşük ısı iletkenlik katsayısı duvar yüzey sıcaklığını yükselterek iç havadaki yoğuşmayı azaltır; aktif rutubetli duvarlarda öncesinde ISONEM MS 82 ile destekleyebilirsiniz."
         }
       ],
       "relatedIds": [
@@ -2198,8 +2198,8 @@
       "pill_tag": "tag-cyan",
       "image": "assets/isonem-official/isonem-ms-82.png",
       "seoTitle": "ISONEM MS 82 Anti-Nem Rutubet Boyası (1 & 5 kg) | İzmir Pervan",
-      "seoDescription": "ISONEM MS 82 nemli, rutubetli ve küflü duvarlarda astarsız uygulanan anti-nem boyası. 1 kg ve 5 kg kutular Balçova, Urla stoklarında; Çeşme'ye teslim.",
-      "summary": "Nemli ve rutubetli iç-dış duvarlarda astar gerektirmeden doğrudan uygulanabilen, küf, boya kabarması ve rutubet kusmasını durduran, nefes alabilen polimer modifiyeli sentetik yalıtım boyası.",
+      "seoDescription": "ISONEM MS 82 1 kg ve 5 kg astar istemeyen sentetik anti-nem rutubet boyası (500 - 600 g/m², W3). Nemli ve küflü duvarlarda boya kabarmasını keser.",
+      "summary": "Nemli ve rutubetli iç-dış duvarlara astar gerektirmeden doğrudan uygulanan polimer modifiyeli sentetik anti-nem boyasıdır. W3 sınıfı su geçirimsizliğiyle küf, tuz kusması ve boya kabarmasını durdurur.",
       "usageAreas": [
         "Boyalı veya boyasız nemli ve rutubetli iç ve dış duvarlar",
         "Bodrum kat duvarları ve güneş almayan kuzey cepheler",
@@ -2229,11 +2229,11 @@
       "applicationNotes": [
         {
           "title": "İnceltmeden Uygulama ve Rulo Seçimi",
-          "body": "Kabarmış eski boya ve küf temizlendikten sonra kutu 3 dakika iyice karıştırılır. Ürün kesinlikle inceltilmeden fırça veya sentetik epoksi rulo ile 24 saat arayla 2 kat sürülür."
+          "body": "Kabarmış eski boya ve küfü kazıyıp kutuyu 3 dakika iyice karıştırın. Ürünü kesinlikle inceltmeden fırça veya sentetik epoksi rulo ile 24 saat arayla 2 kat sürün."
         },
         {
           "title": "Havalandırma ve Son Kat Boya",
-          "body": "Organik çözücülü olduğu için uygulama sırasında ortam iyi havalandırılmalı, maske ve eldiven kullanılmalıdır. İkinci kattan 48 saat sonra istenen renkte nefes alan duvar boyası ile boyanabilir."
+          "body": "Organik çözücülü olduğu için uygulama sırasında ortamı iyi havalandırın, maske ve eldiven takın. İkinci kattan 48 saat sonra üzerine nefes alan duvar boyası sürebilirsiniz."
         }
       ],
       "relatedIds": [
@@ -2255,8 +2255,8 @@
       "pill_tag": "tag-dark",
       "image": "assets/isonem-official/isonem-universal-astar.png",
       "seoTitle": "ISONEM Universal Astar 1:7 Konsantre | İzmir Bayi Pervan",
-      "seoDescription": "ISONEM Universal Astar 1:7 suyla seyreltilen, boya ve su yalıtımı öncesi yüksek metrajlı konsantre astar. 1-15 kg ambalajlar Balçova, Urla ve Çeşme'ye.",
-      "summary": "Hacmen 7 katı su ile seyreltilerek son derece yüksek metraj sağlayan, su bazlı boya ve sürme su yalıtım uygulamaları öncesinde yüzeyi güçlendiren tek bileşenli konsantre akrilik astar.",
+      "seoDescription": "ISONEM Universal Astar 1:7 suyla seyreltilen konsantre akrilik astar (1 kg ile 40-80 m²). Boya ve sürme su yalıtımı öncesi 1, 5, 10 ve 15 kg.",
+      "summary": "Hacmen 7 katı suyla seyreltilen konsantre akrilik astardır; 1 kg ambalajla 40-80 m² yüzey astarlar. Ham sıva, beton, gazbeton ve eski boyalı duvarlarda emiciliği dengeler, son kat sarfiyatını düşürür.",
       "usageAreas": [
         "Beton, temel betonu, gaz beton, alçı ve sıva gibi ham duvarlar",
         "Eski kireç badanalı ve emülsiyon esaslı eski boyalı iç-dış yüzeyler",
@@ -2287,11 +2287,11 @@
       "applicationNotes": [
         {
           "title": "1:7 Seyreltme Oranı",
-          "body": "Ambalaj içinde homojen karıştırıldıktan sonra 1 birim ISONEM Universal Astar, 7 birim temiz su ile karıştırılıp tek kat olarak rulo veya fırçayla uygulanır."
+          "body": "Ambalajı iyice çalkalayıp 1 birim ISONEM Universal Astar ile 7 birim temiz suyu karıştırın; rulo veya fırçayla tek kat sürün."
         },
         {
           "title": "Son Kat Geçiş Süresi",
-          "body": "Dokunma kuruması yaklaşık 2 saattir. Astar kuruduktan 4-6 saat sonra ana boya veya su yalıtım uygulamasına geçilmelidir."
+          "body": "Dokunma kuruması yaklaşık 2 saattir. Astar kuruduktan 4-6 saat sonra boya veya su yalıtım uygulamasına geçin."
         }
       ],
       "relatedIds": [
@@ -2313,8 +2313,8 @@
       "pill_tag": "tag-cyan",
       "image": "assets/isonem-official/isonem-pool.png",
       "seoTitle": "ISONEM Pool 2K Poliüretan Havuz Boyası 4,5 kg | İzmir Pervan",
-      "seoDescription": "ISONEM Pool yüzme havuzu, süs havuzu ve su depoları için klor ve UV dayanımlı 2K poliüretan havuz boyası. 4,5 kg set Balçova, Urla ve Çeşme'ye stoktan.",
-      "summary": "Su basıncına, havuz kimyasallarına, klora ve güneş ışınlarına karşı yüksek dayanım gösteren, çatlama ve solma yapmayan iki bileşenli poliüretan reçine esaslı elastik havuz boyası.",
+      "seoDescription": "ISONEM Pool 4,5 kg set (4+0,5 kg) betonarme yüzme havuzu, süs havuzu ve su depoları için klor ile UV dayanımlı 2K poliüretan havuz boyası.",
+      "summary": "Su basıncına, havuz kimyasallarına, klora ve güneş ışınlarına dayanıklı 2K poliüretan elastik havuz boyasıdır. 4,5 kg set ile 2 katta en az 4,5 m² alan kaplar; çatlama ve solma yapmaz.",
       "usageAreas": [
         "Betonarme yüzme havuzları ve süs havuzları",
         "Su depoları, su tankları, arıtma ve denge depoları",
@@ -2343,11 +2343,11 @@
       "applicationNotes": [
         {
           "title": "Astarlama ve Zemin Hazırlığı",
-          "body": "Beton, sıva ve şap havuz yüzeyleri kuru ve sağlam olmalıdır. Boya öncesinde yüzeye ISONEM EP Primer (metal tanklarda ISONEM Anti Rust Primer) ile astar atılır."
+          "body": "Beton, sıva ve şap havuz yüzeyleri kuru ve sağlam olmalıdır. Boya öncesinde yüzeyi ISONEM EP Primer, metal tanklarda ise ISONEM Anti Rust Primer ile astarlayın."
         },
         {
           "title": "10 Günlük Kürlenme Kuralı",
-          "body": "İki kat uygulama tamamlandıktan sonra havuzun kimyasal ve su basıncına tam direnç kazanması için su doldurulmadan önce 10 gün kürlenmeye bırakılmalıdır."
+          "body": "İki kat uygulama bittikten sonra boyanın klor ve su basıncına tam direnç kazanması için havuza su basmadan önce 10 gün bekleyin."
         }
       ],
       "relatedIds": [
@@ -2369,8 +2369,8 @@
       "pill_tag": "tag-cyan",
       "image": "assets/isonem-official/isonem-pool-transparent.png",
       "seoTitle": "ISONEM Pool Transparent Şeffaf Havuz İzolasyonu | İzmir Pervan",
-      "seoDescription": "ISONEM Pool Transparent seramik ve cam mozaik havuzları kırmadan yalıtan 2K şeffaf havuz kaplaması. 4,5 kg set Balçova, Urla ve Çeşme havuzları için.",
-      "summary": "Seramik, karo veya cam mozaik kaplı yüzme havuzlarını sökmeye gerek kalmadan mevcut desenini koruyarak yalıtan, klor ve UV dirençli çift bileşenli şeffaf modifiye poliüretan kaplama.",
+      "seoDescription": "ISONEM Pool Transparent 4,5 kg set (100-200 g/m², 22,5-45 m²) seramik ve cam mozaik havuzları kırmadan yalıtan klor ve UV dayanımlı 2K şeffaf kaplama.",
+      "summary": "Seramik, karo ve cam mozaik kaplı yüzme havuzlarını kırmadan yalıtan 2K şeffaf modifiye poliüretan kaplamadır. Mevcut mozaik desenini bozmaz; klor, UV ve W3 su basıncı şartlarına dayanır.",
       "usageAreas": [
         "Su kaçıran seramik, karo, fayans ve cam mozaik kaplı yüzme havuzları",
         "Süs havuzları ve yansıtma havuzları",
@@ -2398,11 +2398,11 @@
       "applicationNotes": [
         {
           "title": "Zorunlu Astar: ISONEM Liquid Glass",
-          "body": "Sırlı seramik ve cam mozaik yüzeylerde güçlü yapışma için Pool Transparent öncesinde mutlaka tek kat (75-100 g/m²) ISONEM Liquid Glass astar olarak uygulanmalıdır."
+          "body": "Sırlı seramik ve cam mozaikte yapışma güvenliği için Pool Transparent öncesinde mutlaka tek kat (75-100 g/m²) ISONEM Liquid Glass astar sürün."
         },
         {
           "title": "Havuzun Suyla Doldurulması",
-          "body": "Eksik derzler tamir edilip sistem tamamen kuruduktan sonra havuzun su ile doldurulması için 10 gün beklenmelidir."
+          "body": "Eksik derzleri tamir edip katlar tamamen kuruduktan sonra havuzu suyla doldurmak için 10 gün kürlenme bekleyin."
         }
       ],
       "relatedIds": [
@@ -2424,11 +2424,11 @@
       "pill_tag": "tag-emerald",
       "image": "assets/isonem-official/isonem-grass-paint.png",
       "seoTitle": "ISONEM Grass Paint Organik Çim Boyası 1 kg | İzmir Pervan",
-      "seoDescription": "ISONEM Grass Paint sararmış çim, saha ve peyzaj alanları için ağır metal içermeyen organik çim boyası. 1 kg ambalaj Balçova, Urla ve Çeşme'ye stoktan.",
-      "summary": "Ağır metal ve VOC içermeyen, yağmurdan ve sulamadan etkilenmeden sararmış çim ve peyzaj alanlarına dört mevsim doğal yeşil görünüm kazandıran su bazlı organik çim boyası.",
+      "seoDescription": "ISONEM Grass Paint 1 kg ağır metal ve VOC içermeyen su bazlı organik çim boyası (100-150 g/m², 10-15 m²). Sararmış bahçe, saha ve kum boyama için.",
+      "summary": "Ağır metal ve VOC içermeyen su bazlı organik çim renklendiricisidir. Sararmış villa bahçesi, spor sahası ve peyzaj çimlerine 2-3 saatte yaprağa bağlanan, yağmur ve sulamayla akmayan doğal yeşil ton verir.",
       "usageAreas": [
         "Sararmış veya kurumuş villa bahçesi ve site çim alanları",
-        "Futbol sahaları ve profesyonel spor çimleri",
+        "Futbol sahaları ve spor çim zeminleri",
         "Kumlu alanlara doğal yeşil görünüm kazandırma",
         "Organizasyon, davet ve fuar alanlarında çim üzeri desen uygulamaları"
       ],
@@ -2454,11 +2454,11 @@
       "applicationNotes": [
         {
           "title": "Seyreltme ve Püskürtme Uygulaması",
-          "body": "Çimin sararma derecesine göre 1 kg boya yaklaşık 0,5 L su ile karıştırılarak sırt pompası veya püskürtücü ile kuru çime eşit biçimde uygulanır. 2-3 saat içinde yaprağa bağlanarak sulama ve yağmura dayanıklı hale gelir."
+          "body": "Çimin sararma durumuna göre 1 kg boyayı yaklaşık 0,5 L suyla karıştırıp sırt pompası veya püskürtücüyle kuru çime eşit püskürtün. 2-3 saatte yaprağa bağlanarak sulama ve yağmura dayanıklı hale gelir."
         },
         {
           "title": "Kum Boyama Kullanımı",
-          "body": "Dekoratif kum uygulamalarında 1 kg ürün 1:1 oranında suyla seyreltilerek püskürtme yöntemiyle yaklaşık 250 kg kumu renklendirebilir."
+          "body": "Dekoratif kum uygulamalarında 1 kg ürünü 1:1 suyla seyreltip püskürterek yaklaşık 250 kg kumu renklendirebilirsiniz."
         }
       ],
       "relatedIds": [
@@ -2480,8 +2480,8 @@
       "pill_tag": "tag-emerald",
       "image": "assets/isonem-official/isonem-soil-water-trap.png",
       "seoTitle": "ISONEM Soil Water Trap Toprak Su Tutucu Polimer | İzmir Pervan",
-      "seoDescription": "ISONEM Soil Water Trap 1 gramı 600 kat su tutan, zeytinlik, bağ ve peyzajda 4 yıl etkili toprak polimeri. 1 ve 5 kg Balçova, Urla ve Çeşme'ye teslim.",
-      "summary": "1 gramı kendi hacminin 600 katına kadar su tutarak bitki kök bölgesinde jel rezervuarı oluşturan, toprak altında yaklaşık 4 yıl aktif kalan potasyum tabanlı tarımsal su tutucu polimer.",
+      "seoDescription": "ISONEM Soil Water Trap 1 kg ve 5 kg potasyum tabanlı toprak su tutucu polimer (600 kat su tutma, ~4 yıl ömür). Zeytinlik, bağ ve peyzaj için.",
+      "summary": "1 gramı kendi hacminin 600 katına kadar su tutan potasyum tabanlı tarımsal toprak polimeridir. Bitki kök bölgesinde jel rezervuarı kurar; toprak altında ~4 yıl aktif kalarak sulama sıklığını ve kuraklık stresini düşürür.",
       "usageAreas": [
         "Bağcılık, zeytincilik, fidan dikimi ve mevcut meyve ağaçları",
         "Çim, villa bahçesi ve kurak alan peyzaj uygulamaları",
@@ -2500,7 +2500,7 @@
         "Palet"
       ],
       "specs": {
-        "structure": "Mineral ve potasyum tabanlı, tek bileşenli süper emici toprak polimeri",
+        "structure": "Mineral ve potasyum tabanlı, tek bileşenli yüksek su emici toprak polimeri",
         "packaging": "1 kg ve 5 kg PE/PP kova",
         "consumption": "Tarla 5 kg / 1.000 m²; Bağ/zeytin 35 g/mtül; Saksı 1,5 g / 5 L toprak",
         "coverage": "1 gram polimer kendi hacminin 600 katına kadar su tutar",
@@ -2512,11 +2512,11 @@
       "applicationNotes": [
         {
           "title": "Bitki Türüne Göre Dozajlama",
-          "body": "Kavun ve karpuzda 8-10 g/kök, çilekte 3 g/kök, bağ ve zeytinliklerde 35 g/mtül, kesme çiçekçilikte 60 g/mtül, yonca ve yem bitkilerinde 40 kg/1.000 m², mantar üretiminde 600 g/m³ dozajında kök derinliğine karıştırılır."
+          "body": "Kavun ve karpuzda 8-10 g/kök, çilekte 3 g/kök, bağ ve zeytinliklerde 35 g/mtül, kesme çiçekçilikte 60 g/mtül, yonca ve yem bitkilerinde 40 kg/1.000 m², mantar üretiminde 600 g/m³ dozajında kök derinliğine karıştırın."
         },
         {
           "title": "Kök Derinliği ve Etki Süresi",
-          "body": "Kök bölgesinde (7 cm - 1 m) suyu hapsederek sulama sıklığını düşürür, yaz sıcağında su stresini azaltır ve görev süresi sonunda doğada tamamen çözünür."
+          "body": "7 cm ile 1 m arasındaki kök bölgesinde suyu tutarak yaz sıcağında su stresini azaltır; görev süresi sonunda yılda %10-15 oranında doğada çözünür."
         }
       ],
       "relatedIds": [
@@ -2538,8 +2538,8 @@
       "pill_tag": "tag-red",
       "image": "assets/isonem-official/isonem-anti-fire-solution.png",
       "seoTitle": "ISONEM Anti-Fire Solution Alev Almaz Solüsyon | İzmir Pervan",
-      "seoDescription": "ISONEM Anti-Fire Solution ahşap, MDF, kumaş ve kartonu alev almaz yapan şeffaf su bazlı emprenye solüsyonu. 1 ve 5 L Balçova, Urla ve Çeşme sevkiyatıyla.",
-      "summary": "Ahşap, MDF, kumaş ve kağıt gibi emici malzemeleri moleküler düzeyde kapsülleyip oksijen temasını keserek tam alev almazlık sağlayan, şeffaf ve kokusuz su bazlı yanmazlık solüsyonu.",
+      "seoDescription": "ISONEM Anti-Fire Solution 1 L ve 5 L ahşap, MDF, kumaş ve karton için şeffaf, kokusuz su bazlı alev almazlık emprenye solüsyonu.",
+      "summary": "Ahşap, MDF, kumaş ve kağıt gibi emici malzemelerin içine işleyerek oksijen temasını kesen şeffaf, kokusuz su bazlı yanmazlık solüsyonudur. Doğal dokuyu bozmaz; tam kuruma sonrası üzeri boyanabilir.",
       "usageAreas": [
         "Kereste, ahşap kapı, lambiri ve yapısal ahşap elemanlar",
         "MDF ve sunta paneller (üretim hamuru veya daldırma emprenye)",
@@ -2569,11 +2569,11 @@
       "applicationNotes": [
         {
           "title": "Daldırma, Püskürtme ve Boya Öncesi Uygulama",
-          "body": "Yalnızca emici malzemelerde uygulanır. Ahşap ve kerestelerde havuzlama veya püskürtme, MDF/suntada en fazla 30 dakikalık daldırma, tekstilde ıslatıp sıkma yöntemi kullanılır. Boya veya cila yapılacaksa ham ahşap zımparalandıktan sonra solüsyon sürülüp tamamen kurutulur."
+          "body": "Yalnızca emici malzemelerde kullanılır. Kereste ve ahşapta havuzlama veya püskürtme, MDF ve suntada en fazla 30 dakika daldırma, tekstilde ıslatıp sıkma yapın. Boya veya cila öncesi ham ahşabı zımparalayıp solüsyonu tam kurutun."
         },
         {
           "title": "Son Kat Yangın Boyası ile Kombinasyon",
-          "body": "Kapalı ve emici olmayan yüzeylerde veya görünür son kat gereken projelerde ISONEM Anti Fire Paint ile birlikte sistem çözümleri kurulabilir."
+          "body": "Emici olmayan yüzeylerde veya görünür son kat gereken projelerde ISONEM Anti Fire Paint ile birlikte sistem kurabilirsiniz."
         }
       ],
       "relatedIds": [
@@ -2595,8 +2595,8 @@
       "pill_tag": "tag-red",
       "image": "assets/isonem-official/isonem-anti-molotof.png",
       "seoTitle": "ISONEM Anti Molotof Yangın Söndürücü 850 g | İzmir Pervan",
-      "seoDescription": "ISONEM Anti Molotof A, B, C sınıfı başlangıç yangınlarına 1-5 saniyede etki eden atılabilir söndürücü. 850 g ünite Balçova, Urla ve Çeşme'ye stoktan.",
-      "summary": "Başlangıç aşamasındaki A, B ve C sınıfı yangınlara uzaktan fırlatılarak 1-5 saniyede müdahale eden, CO₂ salınımı ve soğutma etkisiyle alevi boğan, 5 yıl bakım ve dolum gerektirmeyen 850 g su bazlı yangın söndürücü.",
+      "seoDescription": "ISONEM Anti Molotof 850 g A, B, C sınıfı başlangıç yangınlarına 1-5 saniyede etki eden atılabilir söndürücü (8-10 m³ etki, 5 yıl bakımsız).",
+      "summary": "Başlangıç aşamasındaki A, B ve C sınıfı yangınlara uzaktan fırlatılarak 1-5 saniyede müdahale eden 850 g su bazlı söndürücüdür. CO₂ salınımı ve soğutma etkisiyle 8-10 m³ alanda alevi boğar; 5 yıl bakım ve dolum istemez.",
       "usageAreas": [
         "Evler, apartmanlar, okullar, yurtlar ve kamu binaları",
         "Otomobil, minibüs, ticari taşıtlar, gemi ve tekneler",
@@ -2625,11 +2625,11 @@
       "applicationNotes": [
         {
           "title": "Kullanım Şekli ve Etki Mekanizması",
-          "body": "Mekanik pim veya basınçlı tüp işlemi gerektirmez; yangına yaklaşmadan doğrudan alev kaynağına fırlatılır. Ambalaj kırıldığında buharlaşan sıvı yoğun CO₂ açığa çıkararak oksijeni keser ve soğutma etkisiyle yeniden tutuşmayı engeller."
+          "body": "Mekanik pim veya basınçlı tüp işlemi gerekmez; alev kaynağına yaklaşmadan doğrudan içine fırlatın. Kırılan ambalajdan buharlaşan sıvı yoğun CO₂ açığa çıkarıp oksijeni keser ve soğutma etkisiyle yeniden tutuşmayı engeller."
         },
         {
-          "title": "Başlangıç Yangını Uyarısı",
-          "body": "Başlangıç aşamasındaki yangınlarda hızlı müdahale ve güvenli tahliye amacıyla tasarlanmıştır. Kullanım sonrası kalıntı temizliği gerektirmez ve görüşü kapatan yoğun duman üretmez."
+          "title": "Başlangıç Yangını Kapsamı",
+          "body": "Başlangıç yangınlarında hızlı müdahale ve güvenli tahliye içindir. Kullanım sonrası ağır kimyasal kalıntı temizliği gerektirmez ve görüşü kapatan yoğun duman üretmez."
         }
       ],
       "relatedIds": [

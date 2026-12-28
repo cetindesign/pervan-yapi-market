@@ -38,7 +38,7 @@
     "logoWidth": 1100,
     "logoHeight": 201,
     "catalogSearchPlaceholder": "Ürün, sınıf veya yüzey ara (örn: flex konfor, SS-10, 706 plus, MA 200, TG 5)",
-    "catalogIntro": "İzmir ve Yarımada şantiyeleri için Balçova ve Urla depolarımızda tuttuğumuz 30 Saint-Gobain Weber ürünü bu katalogda toplanır. Büyük ebat porselen ve havuz karolarında weberkol flex konfor, flex ekstra ve flex pool; ıslak hacim ve derzlerde weberjoint flex, weberjoint SİL ve weber EP easy; teras, havuz ve temel yalıtımında weberdry SS-10, SS-7 easy, 706 plus ve PUR seal; yapısal betonarme onarımda weberep MA 200, M352, HKS ve grout; zemin tesviyesinde weberprim ve weberfloor serileri tek torbadan komple palete kadar aynı gün teslim edilir.",
+    "catalogIntro": "Balçova ve Urla depolarımızda tuttuğumuz 30 Saint-Gobain Weber ürünü bu katalogda yer alır. Büyük ebat porselen ve havuz karolarında weberkol flex konfor, flex ekstra ve flex pool; derzlerde weberjoint flex, weberjoint SİL ve weber EP easy kullanılır. Teras, havuz ve temel yalıtımında weberdry SS-10, SS-7 easy, 706 plus ve PUR seal; betonarme tamirde weberep MA 200, M352, HKS ve grout; zemin tesviyesinde weberprim ve weberfloor serileri tek torbadan komple palete aynı gün teslim edilir.",
     "heroImage": "assets/dk-weber-hero-v1.jpg",
     "heroImageMobile": "assets/dk-weber-hero-mobile-v1.jpg",
     "heroImageAlt": "Urla kıyısında büyük ebat honlu traverten karolar, keskin mineral derz hatları ve bazalt kenarlı sonsuzluk havuzu terası",
@@ -438,7 +438,7 @@
             "stepNum": "2",
             "role": "2K Epoksi Yüzey Astarı",
             "productId": "weberprim-epox",
-            "note": "Emici veya zayıf teras şaplarında membran aderansını kilitleyen 2K su bazlı astar",
+            "note": "Emici veya zayıf teras şaplarında membranın yüzeye tutunmasını artıran 2K su bazlı astar",
             "rateMin": 0.25,
             "rateMax": 0.4,
             "unit": "kg"
@@ -447,7 +447,7 @@
             "stepNum": "3",
             "role": "UV Dayanımlı Likit Poliüretan Membran",
             "productId": "weberdry-pur-seal",
-            "note": "Ek yersiz, yaya trafiğine ve Ege güneşine dayanıklı elastik son kat (2 kat)",
+            "note": "Ek yersiz, yaya trafiğine ve güneş ışınlarına dayanıklı elastik son kat (2 kat)",
             "rateMin": 1.5,
             "rateMax": 2,
             "unit": "kg"
@@ -471,7 +471,7 @@
         "defaultArea": 80,
         "image": "assets/dk-weber-sys-temel.jpg",
         "imageAlt": "Villa temel ve istinat perdesinde kalın bitüm-kauçuk su yalıtımı uygulaması",
-        "desc": "Aktif su sızıntılarını saniyeler içinde tıkayan şok harç, R3 köşe pahı ve 32 kg çift bileşenli bitüm-kauçuk membran ile temel koruması.",
+        "desc": "Aktif su sızıntılarını 30 - 60 saniyede tıkayan şok harç, R3 köşe pahı ve 32 kg çift bileşenli bitüm-kauçuk membran ile temel koruması.",
         "steps": [
           {
             "stepNum": "1",
@@ -629,8 +629,8 @@
       "tag": "Büyük ebat porselen ve granit için tozsuz S1 esnek yapıştırıcı",
       "image": "assets/weber-cutouts/weberkol-flex-konfor.png",
       "seoTitle": "Weberkol Flex Konfor (C2TE S1, 25 kg) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberkol Flex Konfor tozsuz C2TE S1 esnek porselen ve granit yapıştırıcısı (25 kg). 4 - 6 kg/m² sarfiyat. Balçova ve Urla depoda stokta.",
-      "summary": "Tozsuz konfor teknolojisine sahip, polimer katkılı, kayma özelliği azaltılmış ve açık bekletme süresi uzatılmış TS EN 12004 C2TE S1 sınıfı esnek porselen yapıştırıcısı.",
+      "seoDescription": "Saint-Gobain Weberkol Flex Konfor tozsuz C2TE S1 esnek porselen ve granit yapıştırıcı (25 kg). 4 - 6 kg/m² sarfiyat; İzmir depolarımızda.",
+      "summary": "Tozsuz konfor teknolojili TS EN 12004 C2TE S1 esnek porselen ve granit yapıştırıcısıdır. Düşeyde kayma yapmaz, 30 dakika açık bekleme süresiyle 60x120 ve 120x120 karolarda güvenli tutunma verir.",
       "sizes": [
         "25 kg Kraft Torba",
         "Paletli Şantiye Teslim"
@@ -649,12 +649,12 @@
         "color": "Gri ve Beyaz",
         "curing": "Açık bekleme 30 dk, kap ömrü 4 saat, derz 24 saat",
         "standard": "TS EN 12004 C2TE S1 (esnek, tozsuz konfor teknolojisi)",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan perakende ve paletli aynı gün sevkiyat"
       },
       "applicationNotes": [
-        "25 kg torba yaklaşık 6 - 6,5 L temiz su ile düşük devirli mikserle karıştırılıp 5 - 10 dakika dinlendirilir.",
-        "60x60 cm üzeri porselen karolarda hem zemine hem karo arkasına taraklı mala ile çift taraflı tarama uygulanır.",
-        "Eski seramik üzerine döşeme yapılacaksa uygulama öncesi weberprim TG 5 aderans astarı çekilmelidir."
+        "25 kg torbayı yaklaşık 6 - 6,5 L temiz suyla düşük devirli mikserde karıştırıp 5 - 10 dakika dinlendirin.",
+        "60x60 cm üzeri porselen karolarda hem zemine hem karo arkasına taraklı mala ile çift taraflı tarama yapın.",
+        "Eski seramik üstü döşemede harçtan önce weberprim TG 5 aderans astarı çekin."
       ],
       "relatedIds": [
         "weberkol-flex-ekstra",
@@ -669,35 +669,35 @@
       "deptId": "weberTile",
       "categoryLabel": "Seramik ve Porselen Yapıştırıcılar",
       "badge": "EN 12004 C2TE S2",
-      "tag": "Mega plaka porselen ve dış cephe için ultra esnek S2 yapıştırıcı",
+      "tag": "Mega plaka porselen ve dış cephe için yüksek esnek S2 yapıştırıcı",
       "image": "assets/weber-cutouts/weberkol-flex-ekstra.png",
       "seoTitle": "Weberkol Flex Ekstra (C2TE S2, 25 kg) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberkol Flex Ekstra C2TE S2 yüksek elastik seramik ve mega porselen yapıştırıcısı (25 kg). Dış cephe ve teras. Balçova ve Urla stokta.",
-      "summary": "Yüksek polimer takviyesiyle aşırı sıcaklık farklarına ve yapısal titreşimlere dayanan, mega porselen ve dış cephe kaplamalarına uygun TS EN 12004 C2TE S2 esnek yapıştırıcı.",
+      "seoDescription": "Saint-Gobain Weberkol Flex Ekstra C2TE S2 yüksek elastik mega porselen yapıştırıcısı (25 kg). Dış cephe ve teras kaplamaları için İzmir stokta.",
+      "summary": "TS EN 12004 C2TE S2 sınıfı yüksek deformasyonlu esnek yapıştırıcıdır. Aşırı sıcaklık farkı ve titreşim gören dış cephe, açık teras ve 120x240 cm üzeri mega plakalarda gerilmeyi sönümler.",
       "sizes": [
         "25 kg Kraft Torba",
         "Paletli Şantiye Teslim"
       ],
       "usageAreas": [
         "120x240 cm üzeri mega ebat porselen ve ince seramik plakalar",
-        "Doğrudan Ege güneşi gören dış cephe ve açık teras kaplamaları",
+        "Doğrudan güneş gören dış cephe ve açık teras kaplamaları",
         "Yüksek termal şoka maruz kalan alttan ısıtmalı döşemeler",
         "Doğal taş, mermer ve traverten dış mekan uygulamaları"
       ],
       "specs": {
-        "structure": "Çimento esaslı, yüksek polimer modifiyeli süper elastik yapıştırma harcı",
+        "structure": "Çimento esaslı, yüksek polimer modifiyeli S2 elastik yapıştırma harcı",
         "packaging": "25 kg kraft torba",
         "consumption": "4 - 6 kg/m² (çift taraflı taramada 5 - 6 kg/m²)",
         "coverage": "1 torba (25 kg) ile yaklaşık 4 - 6 m²",
         "color": "Beyaz ve Gri",
         "curing": "Açık bekleme 30 dk, kap ömrü 4 saat, derz 24 saat",
         "standard": "TS EN 12004 C2TE S2 (yüksek deformasyonlu esnek sınıf)",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan perakende ve paletli aynı gün teslim"
       },
       "applicationNotes": [
-        "Açık renk mermer, traverten ve cam mozaik uygulamalarında renk geçişini önlemek için beyaz versiyon seçilmelidir.",
-        "Mega plaka ve dış cephe uygulamalarında boşluksuz yapışma için çift taraflı tarama zorunludur.",
-        "Dış mekan teraslarda yapıştırıcı öncesi weberdry SS-10 tam elastik su yalıtımı tamamlanmalıdır."
+        "Açık renk mermer, traverten ve cam mozaikte harç gölgesini önlemek için beyaz versiyonu seçin.",
+        "Mega plaka ve dış cephede boşluksuz temas için çift taraflı tarama şarttır.",
+        "Açık teraslarda yapıştırıcı öncesi weberdry SS-10 tam elastik su yalıtımını tamamlayın."
       ],
       "relatedIds": [
         "weberkol-flex-konfor",
@@ -715,8 +715,8 @@
       "tag": "Yüzme havuzu, cam mozaik ve ıslak hacim için yüksek elastik yapıştırıcı",
       "image": "assets/weber-cutouts/weberkol-flex-pool.png",
       "seoTitle": "Weberkol Flex Pool Havuz Yapıştırıcısı | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberkol Flex Pool yüzme havuzu, cam mozaik ve ıslak hacim elastik seramik yapıştırıcısı (25 kg). Balçova ve Urla depolarımızda stoklu.",
-      "summary": "Yüzme havuzları, termal havuzlar ve sürekli su teması altındaki ıslak hacimler için geliştirilmiş, suya ve havuz kimyasallarına dayanıklı yüksek performanslı elastik yapıştırıcı.",
+      "seoDescription": "Saint-Gobain Weberkol Flex Pool yüzme havuzu, cam mozaik ve ıslak hacim esnek beyaz yapıştırıcısı (25 kg). 4 - 6 kg/m² sarfiyatla stoktan.",
+      "summary": "Yüzme havuzu, termal havuz ve sürekli su altındaki ıslak hacimler için üretilmiş C2TE S1 beyaz elastik yapıştırıcıdır. Klor ve havuz kimyasallarına karşı tutunmasını korur.",
       "sizes": [
         "25 kg Kraft Torba",
         "Paletli Şantiye Teslim"
@@ -735,12 +735,12 @@
         "color": "Beyaz",
         "curing": "Açık bekleme 30 dk, derz dolguya geçiş 24 - 48 saat",
         "standard": "TS EN 12004 C2TE S1 havuz ve ıslak hacim performansı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan stoktan teslim; Yarımada şantiye sevkiyatı"
       },
       "applicationNotes": [
-        "Havuz içi su yalıtımı weberdry SS-10 ile tamamlanıp en az 3 gün kürlendikten sonra uygulanmalıdır.",
-        "Cam mozaik döşemelerinde 4x4 mm veya 6x6 mm ince dişli taraklı mala kullanılarak harç taşması önlenir.",
-        "Havuz derz dolgusunun ardından su dolumu için derz üretici kür süresi (genellikle 7 gün) beklenmelidir."
+        "Havuz içi weberdry SS-10 su yalıtımı tamamlandıktan sonra yapıştırmaya geçmeden en az 3 gün kür bekleyin.",
+        "Cam mozaik döşemede harç taşmasını önlemek için 4x4 mm veya 6x6 mm ince dişli taraklı mala kullanın.",
+        "Derz dolgu bittikten sonra havuza su basmadan önce derzin kür süresini (genellikle 7 gün) tamamlayın."
       ],
       "relatedIds": [
         "weberdry-ss-10",
@@ -758,8 +758,8 @@
       "tag": "İç mekan standart seramik ve fayans için kaymasız yapıştırıcı",
       "image": "assets/weber-cutouts/weberkol-standart.png",
       "seoTitle": "Weberkol Standart Seramik Yapıştırıcı (25 kg) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberkol Standart C1T iç mekan seramik ve fayans yapıştırıcısı (25 kg). Kayma özelliği azaltılmış ekonomik harç. Balçova ve Urla stokta.",
-      "summary": "İç mekan duvar ve zeminlerde standart ebatlı seramik ile fayans uygulamaları için geliştirilmiş, düşeyde kayma özelliği azaltılmış çimento esaslı seramik yapıştırma harcı.",
+      "seoDescription": "Saint-Gobain Weberkol Standart C1T iç mekan seramik ve fayans yapıştırıcısı (25 kg). Kayma dirençli, 3 - 5 kg/m² sarfiyatla depodan teslim.",
+      "summary": "İç mekan duvar ve zeminlerde standart su emmeli seramik ile fayans için TS EN 12004 C1T yapıştırma harcıdır. Düşeyde kayma direnciyle banyo ve mutfak duvarlarında kontrollü döşeme verir.",
       "sizes": [
         "25 kg Kraft Torba",
         "Paletli Şantiye Teslim"
@@ -778,12 +778,12 @@
         "color": "Gri",
         "curing": "Açık bekleme 20 dk, kap ömrü 3 saat, derz 24 saat",
         "standard": "TS EN 12004 C1T (düşeyde kayma direnci T)",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan perakende ve paletli aynı gün teslim"
       },
       "applicationNotes": [
-        "Yalnızca iç mekan standart su emmeli seramiklerde kullanılmalı, büyük ebat porselende flex serisine geçilmelidir.",
-        "Uygulama yüzeyi toz, yağ ve gevşek sıva kalıntılarından tamamen arındırılmalıdır.",
-        "Alçı sıva veya alçıpan yüzeylerde çimento reaksiyonunu engellemek için astar uygulaması şarttır."
+        "Yalnızca iç mekan standart su emmeli seramikte kullanın; düşük su emmeli porselende flex serisine geçin.",
+        "Döşeme öncesi yüzeyi toz, yağ ve gevşek sıva kalıntılarından tamamen temizleyin.",
+        "Alçı sıva veya alçıpan yüzeylerde çimento reaksiyonunu kesmek için mutlaka astar sürün."
       ],
       "relatedIds": [
         "weberkol-fermafix",
@@ -801,8 +801,8 @@
       "tag": "Islak hacim ve iç mekan seramikleri için tozsuz konfor yapıştırıcı",
       "image": "assets/weber-cutouts/weberkol-serakol-konfor.png",
       "seoTitle": "Weberkol Serakol Konfor Tozsuz (25 kg) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberkol Serakol Konfor tozsuz iç mekan ıslak hacim ve seramik yapıştırıcısı (25 kg). 4 - 6 kg/m² sarfiyat. Balçova ve Urla'da stokta.",
-      "summary": "Banyo ve mutfak gibi iç mekan ıslak hacimlerde standart ebatlı seramik ve fayans döşemesi için su geçirmezlik özelliği artırılmış, tozsuz konfor teknolojili yapıştırıcı.",
+      "seoDescription": "Saint-Gobain Weberkol Serakol Konfor tozsuz C1TE iç mekan ıslak hacim seramik yapıştırıcısı (25 kg). 4 - 6 kg/m² sarfiyat; stoktan teslim.",
+      "summary": "Banyo ve mutfak duvar seramiklerinde su geçirmezlik katkılı, tozsuz konfor teknolojili C1TE yapıştırıcıdır. Karıştırma sırasında ortam tozunu düşürür, daire içi tadilatlarda temiz çalışır.",
       "sizes": [
         "25 kg Kraft Torba",
         "Paletli Şantiye Teslim"
@@ -821,12 +821,12 @@
         "color": "Gri",
         "curing": "Açık bekleme 30 dk, kap ömrü 4 saat, derz 24 saat",
         "standard": "TS EN 12004 C1TE (tozsuz konfor teknolojisi)",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan stoktan aynı gün teslim"
       },
       "applicationNotes": [
-        "Tozsuz formülasyonu sayesinde kapalı daire içi yenileme işlerinde ortam havasını kirletmeden karıştırılır.",
-        "Duş kabini ve ıslak zeminlerde seramik altına weberdry SS-7 easy su yalıtımı uygulanması önerilir.",
-        "Büyük formatlı porselen ve dış mekan teraslarda weberkol flex konfor veya flex ekstra seçilmelidir."
+        "Tozsuz formülü sayesinde yaşanılan dairelerde ortam havasını kirletmeden karıştırılır.",
+        "Duş kabini ve ıslak zeminlerde seramik altına weberdry SS-7 easy su yalıtımı uygulayın.",
+        "Büyük ebat porselen ve dış mekan terasta weberkol flex konfor veya flex ekstra seçin."
       ],
       "relatedIds": [
         "weberkol-flex-konfor",
@@ -844,8 +844,8 @@
       "tag": "Aynı gün derz ve hızlı yaya trafiği için erken priz alan yapıştırıcı",
       "image": "assets/weber-cutouts/weberkol-rapid.png",
       "seoTitle": "Weberkol Flex Rapid Hızlı Priz (25 kg) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberkol Flex Rapid C2F hızlı sertleşen seramik ve granit yapıştırıcısı (25 kg). Mağaza, otel ve acil tadilatlar için Balçova ve Urla'da.",
-      "summary": "Zamanın kritik olduğu ticari mağaza, otel, hastane ve acil tadilat şantiyelerinde birkaç saat içinde derz dolguya ve yaya trafiğine izin veren hızlı priz alan TS EN 12004 C2F yapıştırıcı.",
+      "seoDescription": "Saint-Gobain Weberkol Flex Rapid C2F hızlı sertleşen yapıştırıcı (25 kg). 3 - 4 saatte derz ve yaya trafiği; mağaza ve acil tadilatlar için.",
+      "summary": "TS EN 12004 C2F sınıfı hızlı priz alan yapıştırıcıdır. Mağaza, otel, hastane ve acil tadilatlarda 3 - 4 saat içinde derz dolguya ve yaya trafiğine izin verir.",
       "sizes": [
         "25 kg Kraft Torba",
         "Paletli Şantiye Teslim"
@@ -857,19 +857,19 @@
         "Su lekelenmesine hassas doğal taş ve mermer kaplamalar"
       ],
       "specs": {
-        "structure": "Hızlı priz alan çimento esaslı yüksek performanslı yapıştırma harcı",
+        "structure": "Hızlı priz alan çimento esaslı C2F yapıştırma harcı",
         "packaging": "25 kg kraft torba",
         "consumption": "4 - 6 kg/m² (karo ebadına göre)",
         "coverage": "1 torba (25 kg) ile yaklaşık 4 - 6 m²",
         "color": "Gri ve Beyaz",
         "curing": "Kap ömrü 30 - 45 dk, yaya trafiği ve derz 3 - 4 saat",
-        "standard": "TS EN 12004 C2F (hızlı sertleşen yüksek performanslı sınıf)",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "standard": "TS EN 12004 C2F (hızlı sertleşen yüksek yapışma sınıfı)",
+        "logistics": "Balçova ve Urla depolarımızdan aynı gün şantiye sevkiyatı"
       },
       "applicationNotes": [
-        "Hızlı priz özelliği nedeniyle harç tek seferde 30 dakika içinde tüketilebilecek miktarda hazırlanmalıdır.",
-        "Sertleşmeye başlamış harca kesinlikle tekrar su eklenip karıştırılmamalıdır.",
-        "Uygulamadan yaklaşık 3 - 4 saat sonra weberjoint flex ile derz dolguya geçilebilir."
+        "Hızlı priz alır; harcı tek seferde 30 dakika içinde tüketebileceğiniz miktarda hazırlayın.",
+        "Kıvamı koyulaşmaya başlamış harca kesinlikle tekrar su katıp karıştırmayın.",
+        "Uygulamadan 3 - 4 saat sonra weberjoint flex ile derz dolguya geçebilirsiniz."
       ],
       "relatedIds": [
         "weberkol-flex-konfor",
@@ -887,8 +887,8 @@
       "tag": "Kayması azaltılmış, açık süresi uzatılmış C1TE çimento esaslı yapıştırıcı",
       "image": "assets/weber-cutouts/weberkol-fermafix.png",
       "seoTitle": "Weberkol Fermafix (C1TE, 25 kg Torba) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberkol Fermafix TS EN 12004 C1TE çimento esaslı seramik yapıştırıcısı (25 kg kraft torba). İç duvar ve zemin. Balçova ve Urla'da stokta.",
-      "summary": "İç mekan duvar ve zeminler ile korunaklı dış mekan zeminlerinde standart seramik ve fayans uygulamaları için geliştirilmiş TS EN 12004 C1TE sınıfı çimento esaslı yapıştırıcı.",
+      "seoDescription": "Saint-Gobain Weberkol Fermafix TS EN 12004 C1TE seramik yapıştırıcısı (25 kg kraft torba). 30 dk açık süre, kayma dirençli iç mekan harcı.",
+      "summary": "TS EN 12004 C1TE sınıfı çimento esaslı seramik yapıştırıcısıdır. Düşeyde kayma yapmaz ve 30 dakikalık uzatılmış açık süresiyle sıcak havalarda kabuklaşmadan rahat döşeme verir.",
       "sizes": [
         "25 kg Kraft Torba",
         "Paletli Şantiye Teslim"
@@ -907,12 +907,12 @@
         "color": "Gri",
         "curing": "Açık bekleme 30 dk, kap ömrü 3 - 4 saat, derz 24 saat",
         "standard": "TS EN 12004 C1TE (kayma direnci T, uzatılmış açık süre E)",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan tek torbadan komple palete teslim"
       },
       "applicationNotes": [
-        "Uzatılmış açık bekleme süresi sayesinde sıcak İzmir yaz aylarında taraklanan harç çabuk kabuklaşmaz.",
-        "Düşey duvar döşemelerinde üstten aşağı doğru çalışırken karo kaymasını engeller.",
-        "Düşük su emmeli porselen, teras ve havuz kaplamalarında weberkol flex konfor veya flex pool seçilmelidir."
+        "30 dakikalık açık bekleme süresi sıcak yaz günlerinde taraklanan harcın çabuk kabuklaşmasını önler.",
+        "Duvar döşemelerinde üstten aşağı çalışırken karo kaymasını engeller.",
+        "Düşük su emmeli porselen, teras ve havuzda weberkol flex konfor veya flex pool seçin."
       ],
       "relatedIds": [
         "weberkol-standart",
@@ -930,8 +930,8 @@
       "tag": "Kimyasal dayanımlı 2K epoksi seramik yapıştırıcı ve derz dolgusu",
       "image": "assets/weber-cutouts/weberkol-epox.png",
       "seoTitle": "Weber EP 800 Epoksi Yapıştırıcı (5 kg) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weber EP 800 5 kg iki bileşenli kimyasal dayanımlı epoksi seramik yapıştırıcısı ve derz dolgusu. Endüstriyel mutfak ve havuz için İzmir'de.",
-      "summary": "Asit, alkali, deterjan ve yüksek mekanik aşınmaya maruz kalan endüstriyel tesisler, ticari mutfaklar, laboratuvarlar ve havuzlar için iki bileşenli epoksi yapıştırıcı ve derz sistemi.",
+      "seoDescription": "Saint-Gobain Weber EP 800 5 kg 2K epoksi yapıştırıcı ve derz (R2T / RG). Endüstriyel mutfak, laboratuvar ve kimyasal zeminler için stoklu.",
+      "summary": "Asit, alkali, yağ ve ağır mekanik aşınma gören alanlar için iki bileşenli R2T/RG epoksi yapıştırıcı ve derzdir. Gıda tesisleri, ticari mutfaklar, laboratuvarlar ve havuzlarda kullanılır.",
       "sizes": [
         "5 kg Set (A + B Bileşen)"
       ],
@@ -949,12 +949,12 @@
         "color": "Beyaz ve seçili epoksi tonlar",
         "curing": "Kap ömrü 45 - 60 dk, yaya trafiği 24 saat, tam kimyasal kür 7 gün",
         "standard": "TS EN 12004 R2T / TS EN 13888 RG epoksi sınıfı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan 5 kg set olarak stoktan teslim"
       },
       "applicationNotes": [
-        "A ve B bileşenleri tartım oranını bozmadan homojen renk elde edilene kadar düşük devirli mikserle karıştırılır.",
-        "Uygulama sonrası yüzeydeki epoksi kalıntıları sertleşmeden nemli selüloz sünger ve ılık suyla temizlenmelidir.",
-        "Daha kolay silinen dekoratif havuz ve banyo epoksi derzleri için weber EP easy tercih edilebilir."
+        "A ve B bileşenlerini tartım oranını bozmadan homojen renk alana kadar düşük devirli mikserde karıştırın.",
+        "Seramik yüzeyindeki epoksi kalıntılarını sertleşmeden nemli selüloz sünger ve ılık suyla silin.",
+        "Daha kolay silinen havuz ve banyo epoksi derzi arıyorsanız weber EP easy tercih edebilirsiniz."
       ],
       "relatedIds": [
         "weber-ep-easy",
@@ -972,8 +972,8 @@
       "tag": "Yerden ısıtma, teras ve yoğun trafik için su itici elastik derz",
       "image": "assets/weber-cutouts/weberjoint-flex.png",
       "seoTitle": "Weberjoint Flex Esnek Derz (CG2WA, 20 kg) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberjoint Flex TS EN 13888 CG2WA su itici elastik renkli derz dolgu harcı (20 kg). Teras, havuz ve yerden ısıtma. Balçova ve Urla'da.",
-      "summary": "Polimer takviyeli, su itici ve yüksek aşınma dirençli, yerden ısıtmalı döşemeler, teraslar ve yoğun trafikli mekanlar için TS EN 13888 CG2WA sınıfı elastik derz dolgu harcı.",
+      "seoDescription": "Saint-Gobain Weberjoint Flex TS EN 13888 CG2WA su itici elastik derz dolgu (20 kg ve 5 kg). Yerden ısıtma, teras ve büyük ebat karolar için.",
+      "summary": "TS EN 13888 CG2WA sınıfı polimer takviyeli, su itici ve aşınma dirençli elastik derz dolgusudur. Yerden ısıtmalı zeminler, açık teraslar ve yoğun yaya trafiğinde çatlamadan çalışır.",
       "sizes": [
         "20 kg Kraft Torba",
         "5 kg Torba"
@@ -992,12 +992,12 @@
         "color": "Weber renk kartelası (Beyaz, Gri, Antrasit, Bej ve diğer tonlar)",
         "curing": "Kap ömrü 1 - 2 saat, yaya trafiği 24 saat",
         "standard": "TS EN 13888 CG2WA (su itici W, yüksek aşınma direnci A)",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan renk kartelası eşliğinde aynı gün teslim"
       },
       "applicationNotes": [
-        "Derz aralıkları yapıştırıcı kalıntılarından ve tozdan tamamen temizlendikten sonra uygulanmalıdır.",
-        "Renk tonunda dalgalanma olmaması için temizlik süngeri aşırı ıslak bırakılmadan sıkılarak kullanılmalıdır.",
-        "Uygulamadan 24 saat önce yapıştırıcının tam prizini almış olmasına dikkat edilmelidir."
+        "Derz aralarını yapıştırıcı kalıntısı ve tozdan tamamen temizledikten sonra uygulamaya geçin.",
+        "Renk tonunda dalgalanma olmaması için temizlik süngerini aşırı ıslak bırakmadan iyice sıkarak silin.",
+        "Derz uygulamasına geçmeden yapıştırıcının en az 24 saat prizini almış olduğundan emin olun."
       ],
       "relatedIds": [
         "weberjoint-sil",
@@ -1015,8 +1015,8 @@
       "tag": "Küf ve mantara dirençli, silikon katkılı pürüzsüz renkli derz",
       "image": "assets/weber-cutouts/weberjoint-sil.png",
       "seoTitle": "Weberjoint SİL Silikonlu Derz (CG2WA) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberjoint SİL silikon katkılı, küf ve mantara dirençli CG2WA renkli derz dolgu (20 kg, 5 kg, 2 kg). Banyo ve mutfak için Balçova ve Urla'da.",
-      "summary": "Özel silikon ve polimer katkıları sayesinde pürüzsüz, leke tutmayan, su itici ve küf-mantar oluşumuna dirençli TS EN 13888 CG2WA sınıfı renkli derz dolgu harcı.",
+      "seoDescription": "Saint-Gobain Weberjoint SİL silikon katkılı, küf ve mantara dirençli CG2WA derz dolgu (20, 5 ve 2 kg). Banyo ve mutfak derzleri için stokta.",
+      "summary": "Silikon ve polimer katkılı TS EN 13888 CG2WA renkli derz dolgu harcıdır. Su itici ve pürüzsüz yapısıyla banyo, duş ve mutfak tezgah arasında küf, siyahlaşma ve leke tutumunu azaltır.",
       "sizes": [
         "20 kg Torba",
         "5 kg Torba",
@@ -1036,12 +1036,12 @@
         "color": "Weber renk kartelası (Beyaz, Granit Gri, Bej, Antrasit vb.)",
         "curing": "Kap ömrü 1 saat, yüzey temizliği 15 - 30 dk, yaya trafiği 24 saat",
         "standard": "TS EN 13888 CG2WA (silikon katkılı, su itici, aşınma dirençli)",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla şubelerimizden 2, 5 ve 20 kg paketlerle aynı gün teslim"
       },
       "applicationNotes": [
-        "Kremsi yapısı kauçuk mala ile boşluksuz dolum sağlar; derz yüzeyinde matlaşma başladığında nemli süngerle silinir.",
-        "Duvar-zemin köşe birleşimlerinde rijit derz yerine elastik sızdırmazlık için silikon veya weber PU 2A kullanılmalıdır.",
-        "Aynı odada ton tutarlılığı için aynı parti numaralı paketlerin bir arada tüketilmesi önerilir."
+        "Kremsi kıvamı kauçuk mala ile boşluksuz dolar; derz yüzeyi matlaşmaya başladığında sıkılmış nemli süngerle silin.",
+        "Duvar-zemin köşe birleşimlerinde sert derz yerine elastik sızdırmazlık için silikon veya weber PU 2A kullanın.",
+        "Aynı odada ton farkı çıkmaması için aynı üretim parti numaralı paketleri birlikte tüketin."
       ],
       "relatedIds": [
         "weberjoint-flex",
@@ -1059,8 +1059,8 @@
       "tag": "Yüksek aşınma dayanımlı ve su itici ince derz dolgu harcı",
       "image": "assets/weber-cutouts/weberjoint-dzr-max.png",
       "seoTitle": "Weberjoint DZR Max Derz Dolgu (CG2WA) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberjoint DZR Max yüksek aşınma dayanımlı ve su itici CG2WA ince derz dolgu harcı (20 kg). Ticari zemin ve granit için Balçova ve Urla'da.",
-      "summary": "Yüksek aşınma dayanımı ve düşük su emme özelliğiyle özellikle ince derz aralıklarında pürüzsüz, dayanıklı ve leke tutmayan yüzey veren TS EN 13888 CG2WA derz dolgusu.",
+      "seoDescription": "Saint-Gobain Weberjoint DZR Max CG2WA yüksek aşınma dirençli su itici ince derz dolgu (20 kg ve 10 kg). Rektifiyeli porselen ve ticari zemin.",
+      "summary": "1 - 6 mm ince derz aralıkları için yüksek aşınma dirençli ve düşük su emmeli TS EN 13888 CG2WA derz dolgusudur. Rektifiyeli porselen, granit ve yoğun yaya trafikli mağaza zeminlerinde pürüzsüz yüzey verir.",
       "sizes": [
         "20 kg Kraft Torba",
         "10 kg Torba"
@@ -1079,12 +1079,12 @@
         "color": "Weber renk kartelası",
         "curing": "Kap ömrü 1 saat, yaya trafiği 24 saat",
         "standard": "TS EN 13888 CG2WA (yüksek aşınma direnci A, su itici W)",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan stoktan teslim; İzmir şantiye sevkiyatı"
       },
       "applicationNotes": [
-        "Rektifiyeli dar derzli porselen karolarda harç derz derinliğinin tamamını dolduracak şekilde diyagonal hareketlerle uygulanır.",
-        "Sıcak havalarda erken kuruma kaynaklı tozuma olmaması için uygulama direkt güneş altında yapılmamalıdır.",
-        "Geniş endüstriyel veya kimyasal direnç gereken derzlerde weber EP easy tercih edilmelidir."
+        "Rektifiyeli dar derzli porselende harcı derz derinliğinin tamamına dolduracak şekilde diyagonal hareketlerle çekin.",
+        "Sıcak havalarda erken kuruma ve tozuma olmaması için doğrudan güneş altında uygulamayın.",
+        "Kimyasal direnç gereken endüstriyel alanlarda weber EP easy seçin."
       ],
       "relatedIds": [
         "weberjoint-flex",
@@ -1102,8 +1102,8 @@
       "tag": "Kolay silinen, hijyenik ve kimyasal dayanımlı 2K epoksi derz",
       "image": "assets/weber-cutouts/weber-ep-easy.png",
       "seoTitle": "Weber EP Easy Epoksi Derz (RG/R2T) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weber EP Easy iki bileşenli kolay silinen RG/R2T epoksi derz dolgu ve yapıştırıcı (5 kg / 2,5 kg). Havuz ve mutfak için Balçova ve Urla'da.",
-      "summary": "Standart epoksilere göre suyla kolay temizlenen özel formülüyle yüzme havuzları, mutfaklar, banyolar ve hijyen gerektiren alanlar için TS EN 13888 RG ve TS EN 12004 R2T epoksi sistemi.",
+      "seoDescription": "Saint-Gobain Weber EP Easy suyla kolay silinen 2K RG/R2T epoksi derz ve yapıştırıcı (5 kg ve 2,5 kg). Havuz, mutfak ve hijyenik zeminler için.",
+      "summary": "Standart epoksilere göre suyla çok daha rahat temizlenen 2K RG/R2T epoksi derz ve yapıştırıcıdır. Yüzme havuzu, cam mozaik, ticari mutfak ve hijyen gerektiren banyolarda su ve leke emmez.",
       "sizes": [
         "5 kg Kova Set",
         "2,5 kg Kova Set"
@@ -1111,7 +1111,7 @@
       "usageAreas": [
         "Yüzme havuzları, termal havuzlar ve cam mozaik kaplamalar",
         "Restoran, kafe, gıda tesisi ve ticari mutfak zeminleri",
-        "Leke ve küf kesinlikle istenmeyen lüks banyo ve duş alanları",
+        "Leke ve küf istenmeyen banyo ve duş alanları",
         "Hem yapıştırıcı (R2T) hem kimyasal dirençli derz (RG) gereken detaylar"
       ],
       "specs": {
@@ -1122,12 +1122,12 @@
         "color": "Weber epoksi renk kartelası",
         "curing": "Kap ömrü 45 dk, yaya trafiği 24 saat, tam kimyasal direnç 7 gün",
         "standard": "TS EN 13888 RG / TS EN 12004-1 R2T",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan 2,5 kg ve 5 kg kova set teslimi"
       },
       "applicationNotes": [
-        "Sert epoksi malası ile derzlere sıkıştırılarak doldurulur, ardından beyaz keçe ped ve ılık su ile dairesel hareketlerle emülsifiye edilerek silinir.",
-        "Uygulama sıcaklığı +12 C ile +30 C arasında olmalıdır; soğukta karışım kıvamı koyulaşır.",
-        "Temizlik suyunun sık değiştirilmesi seramik üzerinde epoksi filmi kalmasını önler."
+        "Sert epoksi malasıyla derzlere sıkıştırarak doldurun; ardından beyaz keçe ped ve ılık suyla dairesel hareketlerle emülsifiye edip silin.",
+        "Uygulama sıcaklığını +12 C ile +30 C arasında tutun; soğukta karışım kıvamı koyulaşır.",
+        "Seramik üstünde epoksi filmi kalmaması için temizlik suyunu sık sık değiştirin."
       ],
       "relatedIds": [
         "weberkol-epox",
@@ -1145,8 +1145,8 @@
       "tag": "Tek bileşenli, UV dayanımlı, düşük modüllü derz ve dilatasyon mastiği",
       "image": "assets/weber-cutouts/weber-pu-2a.png",
       "seoTitle": "Weber PU 2A Poliüretan Mastik (600 ml) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weber PU 2A tek bileşenli, UV dayanımlı, elastik poliüretan derz ve dilatasyon mastiği (600 ml sosis / 280 ml). Balçova ve Urla'da stokta.",
-      "summary": "Cephe dilatasyonları, teras hareket derzleri, prekast beton birleşimleri ve doğrama kenarları için tek bileşenli, nemle kürlenen, UV dayanımlı düşük modüllü poliüretan sızdırmazlık mastiği.",
+      "seoDescription": "Saint-Gobain Weber PU 2A tek bileşenli UV dayanımlı düşük modüllü poliüretan mastik (600 ml sosis, 280 ml kartuş). Dilatasyon ve cephe derzi.",
+      "summary": "Hava nemiyle kürlenen, UV dayanımlı, düşük modüllü tek bileşenli poliüretan mastiktir. Cephe dilatasyonları, teras hareket derzleri, prekast birleşimleri ve doğrama kenarlarını sızdırmaz kapatır.",
       "sizes": [
         "600 ml Sosis Folyo",
         "280 ml Kartuş"
@@ -1165,12 +1165,12 @@
         "color": "Beyaz, Gri ve Siyah",
         "curing": "Kabuk bağlama 60 - 90 dk, tam kürlenme yaklaşık 3 mm / 24 saat",
         "standard": "Düşük modüllü elastik, UV ve hava koşullarına dayanıklı poliüretan",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla mağazalarımızda 600 ml sosis ve 280 ml kartuş stokta"
       },
       "applicationNotes": [
-        "Üç noktadan yapışmayı önlemek ve doğru derz derinliğini ayarlamak için uygulama öncesi polietilen derz dolgu fitili yerleştirilmelidir.",
-        "Derz kenarları maskeleme bandıyla korunmalı, uygulama sonrası sabunlu suyla mastik yüzeyi düzeltilip bant sökülmelidir.",
-        "Gözeneksiz veya nemli yüzeylerde temizlik ve kuruluk tam sağlandıktan sonra uygulanır."
+        "Üç noktadan yapışmayı önlemek ve doğru derz derinliği bırakmak için uygulama öncesi polietilen dolgu fitili yerleştirin.",
+        "Derz kenarlarını maskeleme bandıyla koruyun, mastik yüzeyini sabunlu suyla düzeltip bandı hemen sökün.",
+        "Gözeneksiz veya nemli yüzeylerde temizlik ve kuruluğu tam sağladıktan sonra çekin."
       ],
       "relatedIds": [
         "weberdry-pur-seal",
@@ -1188,8 +1188,8 @@
       "tag": "Teras, havuz ve su deposu için 2K tam elastik su yalıtım harcı",
       "image": "assets/weber-cutouts/weberdry-ss-10.png",
       "seoTitle": "Weberdry SS-10 Su Yalıtımı (30 kg Set) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberdry SS-10 30 kg set (20 kg toz + 10 kg sıvı) CMO2P tam elastik su yalıtım harcı. Havuz, teras ve içme suyu deposu. Balçova ve Urla'da.",
-      "summary": "Polimer emülsiyon modifiyeli, çift bileşenli, -20 C sıcaklıkta dahi çatlak köprüleyen ve içme suyu temasına uygun TS EN 14891 CMO2P sınıfı tam elastik su yalıtım sistemi.",
+      "seoDescription": "Saint-Gobain Weberdry SS-10 30 kg set (20 kg toz + 10 kg sıvı) CMO2P tam elastik su yalıtımı. Havuz, açık teras ve içme suyu deposu için.",
+      "summary": "TS EN 14891 CMO2P sınıfı, -20 C sıcaklıkta dahi çatlak köprüleyen çift bileşenli tam elastik su yalıtımıdır. İçme suyu temasına uygundur; açık teras, balkon ve yüzme havuzlarında 30 kg set olarak uygulanır.",
       "sizes": [
         "30 kg Set (20 kg Toz Torba + 10 kg Sıvı Bidon)",
         "Paletli Şantiye Teslim"
@@ -1208,12 +1208,12 @@
         "color": "Gri (karışım sonrası)",
         "curing": "Katlar arası 4 - 6 saat, seramik kaplamaya geçiş min. 3 gün",
         "standard": "TS EN 14891 CMO2P, içme suyu temasına uygunluk belgeli",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızda 30 kg set halinde perakende ve paletli stok"
       },
       "applicationNotes": [
-        "10 kg sıvı bileşen temiz kaba alınır, 20 kg toz bileşen yavaşça eklenerek düşük devirli mikserle topaksız karıştırılır; kesinlikle su eklenmez.",
-        "Duvar-zemin köşe birleşimlerine ilk kat ıslakken weberdry pah bandı (köşebant 100) gömülür.",
-        "Seramik kaplama öncesi yalıtımın tam kürlenmesi için hava sıcaklığına göre en az 3 gün (havuzda 7 gün su testi öncesi) beklenmelidir."
+        "10 kg sıvı bileşeni temiz kaba alın, 20 kg tozu yavaşça ekleyip düşük devirli mikserle topaksız karıştırın; su eklemeyin.",
+        "Duvar-zemin köşe birleşimlerine ilk kat ıslakken weberdry pah bandı (köşebant 100) gömün.",
+        "Seramik kaplamadan önce en az 3 gün, havuz su testinden önce 7 gün kürlenme bekleyin."
       ],
       "relatedIds": [
         "weberdry-pah-bandi",
@@ -1231,8 +1231,8 @@
       "tag": "Banyo, mutfak ve balkon için 2K yarı elastik su yalıtım harcı",
       "image": "assets/weber-cutouts/weberdry-ss-7-easy.png",
       "seoTitle": "Weberdry SS-7 Easy Su Yalıtımı (26 kg) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberdry SS-7 Easy 26 kg set (20 kg toz + 6 kg sıvı) CMP yarı elastik su yalıtım harcı. Banyo ve ıslak hacim için Balçova ve Urla'da stokta.",
-      "summary": "Konut içi ıslak hacimler, banyolar, mutfaklar ve korunaklı balkonlarda seramik altı su sızıntısını önlemek için kolay sürülen kıvamda TS EN 14891 CMP sınıfı çift bileşenli yalıtım harcı.",
+      "seoDescription": "Saint-Gobain Weberdry SS-7 Easy 26 kg set (20 kg toz + 6 kg sıvı) CMP yarı elastik su yalıtımı. Banyo, mutfak ve kapalı ıslak hacimler için.",
+      "summary": "Konut içi banyo, mutfak ve korunaklı balkonlarda seramik altı su sızıntısını kesen TS EN 14891 CMP yarı elastik yalıtım harcıdır. 20 kg toz ve 6 kg sıvı bileşeni kolay sürülen kıvam verir.",
       "sizes": [
         "26 kg Set (20 kg Toz Torba + 6 kg Sıvı Bidon)",
         "Paletli Şantiye Teslim"
@@ -1251,12 +1251,12 @@
         "color": "Gri",
         "curing": "Katlar arası 4 - 6 saat, seramik kaplamaya geçiş 24 - 48 saat",
         "standard": "TS EN 14891 CMP (yarı elastik, çatlak köprüleyen sınıf)",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan 26 kg set halinde aynı gün teslim"
       },
       "applicationNotes": [
-        "6 kg sıvı bileşen üzerine 20 kg toz bileşen eklenerek homojen kıvama gelene kadar karıştırılır; harici su ilave edilmez.",
-        "İlk kat fırça ile yüzeye yedirilerek, ikinci kat 4 - 6 saat sonra birinci kata dik yönde uygulanır.",
-        "Güneş ve donma döngüsüne açık büyük teraslar ve yüzme havuzları için tam elastik weberdry SS-10 seçilmelidir."
+        "6 kg sıvı bileşen üzerine 20 kg tozu ekleyerek homojen kıvama kadar karıştırın; harici su katmayın.",
+        "İlk katı fırça ile yüzeye yedirip 4 - 6 saat sonra ikinci katı birinci kata dik yönde sürün.",
+        "Güneş ve donma döngüsüne açık büyük teraslar ile yüzme havuzlarında tam elastik weberdry SS-10 kullanın."
       ],
       "relatedIds": [
         "weberdry-ss-10",
@@ -1274,8 +1274,8 @@
       "tag": "Temel ve bodrum perdeleri için kalın bitüm-kauçuk su yalıtımı",
       "image": "assets/weber-cutouts/weberdry-706-plus.png",
       "seoTitle": "Weberdry 706 Plus Bitüm Yalıtım (32 kg) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberdry 706 Plus 32 kg set (24 kg sıvı + 8 kg toz) çift bileşenli bitüm-kauçuk temel ve perde su yalıtımı. Balçova ve Urla depolarımızda.",
-      "summary": "Polimer modifiye bitüm-kauçuk esaslı, çift bileşenli, yüksek elastikiyetiyle toprak altı temeller, bodrum perdeleri ve istinat duvarlarını basınçlı suya karşı koruyan kalın membran.",
+      "seoDescription": "Saint-Gobain Weberdry 706 Plus 32 kg set (24 kg sıvı + 8 kg toz) 2K bitüm-kauçuk temel ve perde su yalıtımı. TS EN 15814 kalın membran.",
+      "summary": "TS EN 15814 uyumlu, polimer modifiye çift bileşenli bitüm-kauçuk kalın su yalıtım membranıdır. Toprak altı temel, bodrum perde ve istinat duvarlarını basınçlı yeraltı suyuna karşı kapatır.",
       "sizes": [
         "32 kg Set (24 kg Sıvı Bitüm + 8 kg Toz Bileşen)",
         "Paletli Şantiye Teslim"
@@ -1294,12 +1294,12 @@
         "color": "Siyah / Koyu Antrasit",
         "curing": "Yağmura dayanım 4 - 6 saat, geri dolgu koruma sonrası 2 - 3 gün",
         "standard": "TS EN 15814 polimer modifiye kalın bitümlü kaplama",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan 32 kg set ve palet bazlı şantiye sevkiyatı"
       },
       "applicationNotes": [
-        "Temel-perde soğuk derz birleşimleri uygulama öncesi weberep MA 200 ile 45 derece pahlanmalıdır.",
-        "Basınçlı su altında kalan perdelerde 2 kat arasına alkaliye dayanıklı cam elyaf donatı filesi gömülmelidir.",
-        "Kürlenen membran toprak geri dolgusu öncesinde mutlaka drenaj levhası veya XPS levha ile mekanik darbeye karşı korunmalıdır."
+        "Temel-perde soğuk derz birleşimlerini yalıtım öncesi weberep MA 200 ile 45 derece pahlayın.",
+        "Basınçlı su altındaki perdelerde iki kat arasına alkali dayanımlı cam elyaf donatı filesi gömün.",
+        "Membran kürlendikten sonra toprak geri dolgusu öncesi drenaj levhası veya XPS ile mekanik darbeden koruyun."
       ],
       "relatedIds": [
         "weberep-ma-200",
@@ -1317,8 +1317,8 @@
       "tag": "Negatif ve pozitif su basıncına dayanıklı kristalize yalıtım harcı",
       "image": "assets/weber-cutouts/weberdry-ds.png",
       "seoTitle": "Weberdry DS Kristalize Su Yalıtımı (25 kg) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberdry DS tek bileşenli kristalize su yalıtım harcı (25 kg torba). Bodrum, asansör kuyusu ve su deposu negatif basınç için İzmir'de.",
-      "summary": "Betonun kapiler gözeneklerine nüfuz edip suyla reaksiyona girerek çözünmeyen kristaller oluşturan, bodrum ve su depolarında negatif ve pozitif basınca dayanıklı tek bileşenli yalıtım harcı.",
+      "seoDescription": "Saint-Gobain Weberdry DS 25 kg tek bileşenli kristalize su yalıtım harcı. Bodrum perde, asansör kuyusu ve su deposu negatif su basıncı için.",
+      "summary": "Betonun kapiler gözeneklerine işleyip suyla reaksiyona girerek çözünmeyen kristaller oluşturan tek bileşenli yalıtım harcıdır. Dıştan kazı yapılamayan bodrum ve su depolarında negatif ve pozitif basınca dayanır.",
       "sizes": [
         "25 kg Kraft Torba",
         "Paletli Şantiye Teslim"
@@ -1337,12 +1337,12 @@
         "color": "Gri",
         "curing": "Katlar arası 4 - 6 saat, kür boyunca 3 gün nemlendirme önerilir",
         "standard": "Pozitif ve negatif hidrostatik basınca dayanıklı kristalize sistem",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan 25 kg kraft torba stoktan teslim"
       },
       "applicationNotes": [
-        "Kristalizasyonun beton içine işlemesi için eski boya, sıva ve kalıp yağı mekanik olarak kazınarak çıplak betona inilmelidir.",
-        "Uygulama öncesi beton yüzey su ile doyurulmalı ancak yüzeyde göllenmiş serbest su bırakılmamalıdır.",
-        "Aktif fışkıran su sızıntıları varsa uygulama öncesi weberdry rapid stop ile tıkanmalıdır."
+        "Kristalizasyonun betona işlemesi için eski boya, sıva ve kalıp yağını kazıyıp çıplak betona inin.",
+        "Sürmeden önce çıplak betonu suyla doyurun, yüzeyde göllenmiş serbest su bırakmayın.",
+        "Aktif fışkıran su kaçağı varsa önce weberdry rapid stop ile tıkayıp ardından kristalize kata geçin."
       ],
       "relatedIds": [
         "weberdry-rapid-stop",
@@ -1357,11 +1357,11 @@
       "deptId": "weberDry",
       "categoryLabel": "Weberdry Su Yalıtım Sistemleri",
       "badge": "Anında Priz / 5 kg",
-      "tag": "Aktif su sızıntılarını saniyeler içinde kesen klorürsüz su tıkacı",
+      "tag": "Aktif su sızıntılarını 30 - 60 saniyede kesen klorürsüz su tıkacı",
       "image": "assets/weber-cutouts/weberdry-rapid-stop.png",
       "seoTitle": "Weberdry Rapid Stop Su Tıkacı (5 kg) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberdry Rapid Stop 5 kg plastik kova klorürsüz şok su tıkama harcı. Bodrum ve asansör kuyusu aktif su kaçakları için Balçova ve Urla'da.",
-      "summary": "Temeller, bodrum katlar, asansör kuyuları ve su depolarında aktif olarak akan veya fışkıran su sızıntılarını saniyeler içinde durduran klorürsüz, çok hızlı priz alan şok tıkama harcı.",
+      "seoDescription": "Saint-Gobain Weberdry Rapid Stop 5 kg plastik kova klorürsüz şok su tıkama harcı. 30 - 60 sn priz süresiyle bodrum ve kuyu aktif kaçaklarını keser.",
+      "summary": "Temel, bodrum, asansör kuyusu ve su depolarındaki akan veya fışkıran su sızıntılarını 30 - 60 saniyede priz alarak durdurur. Klorürsüz ve büzülmesiz çimento esaslı şok tıkaç harcıdır.",
       "sizes": [
         "5 kg Plastik Kova"
       ],
@@ -1379,12 +1379,12 @@
         "color": "Gri",
         "curing": "Priz başlangıcı 30 - 60 saniye, tam tıkaç sertleşmesi 2 - 3 dakika",
         "standard": "Klorürsüz (donatıya zarar vermez), büzülmesiz hızlı tıkaç harcı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızda 5 kg plastik kova hazır stok"
       },
       "applicationNotes": [
-        "Sızıntı deliği en az 20 mm genişlik ve derinlikte ters kırlangıç ağzı şeklinde kırılarak hazırlanır.",
-        "Avuç içi kadar toz harç az suyla hamur kıvamına getirilip ısınmaya başladığı an eldivenle boşluğa sıkıca bastırılır.",
-        "Su akışı durduktan sonra yüzeyin tamamı weberdry DS veya weberdry 706 plus ile yalıtılmalıdır."
+        "Sızıntı deliğini en az 20 mm genişlik ve derinlikte ters kırlangıç ağzı şeklinde kırarak hazırlayın.",
+        "Avuç içi kadar harcı az suyla hamur yapıp ısınmaya başladığı an eldivenle boşluğa sıkıca bastırın.",
+        "Su akışı kesildikten sonra tüm yüzeyi weberdry DS veya weberdry 706 plus ile yalıtın."
       ],
       "relatedIds": [
         "weberdry-ds",
@@ -1402,8 +1402,8 @@
       "tag": "Açık teras ve çatılar için ek yersiz, UV dayanımlı likit membran",
       "image": "assets/weber-cutouts/weberdry-pur-seal.png",
       "seoTitle": "Weberdry PUR Seal Teras Membranı | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberdry PUR Seal tek bileşenli, UV dayanımlı, süper elastik poliüretan likit teras ve çatı su yalıtım membranı. Balçova ve Urla stoklarında.",
-      "summary": "Tek bileşenli, UV ışınlarına ve yaya trafiğine dayanıklı, yazın yumuşamadan ve kışın çatlamadan ek yersiz su yalıtımı sağlayan süper elastik poliüretan sıvı membran.",
+      "seoDescription": "Saint-Gobain Weberdry PUR Seal 1K UV dayanımlı saf poliüretan teras ve çatı likit membranı (25 kg ve 6 kg). Ek yersiz, yaya trafiğine uygun.",
+      "summary": "Tek bileşenli, UV ışınlarına ve hafif yaya trafiğine dayanıklı saf poliüretan sıvı membrandır. Yazın yumuşamadan ve kışın çatlamadan açık teras ve çatılarda ek yersiz su yalıtımı kurar.",
       "sizes": [
         "25 kg Metal Kova",
         "6 kg Metal Kova"
@@ -1422,12 +1422,12 @@
         "color": "Beyaz ve Gri",
         "curing": "Katlar arası 12 - 24 saat, yaya trafiği 24 - 48 saat",
         "standard": "ETAG 005 / UV dayanımlı, yüksek kopma uzamalı elastik membran",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızda 6 kg ve 25 kg metal kova stokta"
       },
       "applicationNotes": [
-        "Yüzey nemi %5'in altında olmalı; uygulama öncesi gözenekli şaplarda weber.prim EP 2K astar ile yüzey hazırlanmalıdır.",
-        "Parapet köşeleri, süzgeç dipleri ve çatlak hatları ilk katta donatı keçesi veya pah bandıyla takviye edilir.",
-        "Katlar arası 48 saati aşmadan ikinci kat rulo ile çapraz yönde uygulanmalıdır."
+        "Yüzey nemi %5'in altında olmalıdır; gözenekli şaplarda önce weber.prim EP 2K astar sürün.",
+        "Parapet köşeleri, süzgeç dipleri ve çatlak hatlarını ilk katta donatı keçesi veya pah bandıyla takviye edin.",
+        "Katlar arası 48 saati geçmeden ikinci katı rulo ile çapraz yönde uygulayın."
       ],
       "relatedIds": [
         "weberprim-epox",
@@ -1445,8 +1445,8 @@
       "tag": "Duvar-zemin ve parapet birleşimleri için elastik su yalıtım bandı",
       "image": "assets/weber-cutouts/weberdry-pah-bandi.png",
       "seoTitle": "Weberdry Pah Bandı (Köşebant 100) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weber köşebant 100 elastik pah ve köşe su yalıtım bandı (50 m / 10 m rulo). Banyo, teras ve havuz birleşimleri için Balçova ve Urla'da.",
-      "summary": "Banyo, teras, balkon ve yüzme havuzlarındaki yatay-düşey köşe birleşimleri ile soğuk derzlerde yapısal hareketleri köprüleyerek yalıtım sürekliliği sağlayan elastik köşe bandı.",
+      "seoDescription": "Saint-Gobain Weber Köşebant 100 elastik pah ve köşe su yalıtım bandı (50 m ve 10 m rulo, 120 mm en). Banyo, teras ve havuz birleşimleri için.",
+      "summary": "Banyo, teras, balkon ve yüzme havuzlarındaki duvar-zemin birleşimleri ile soğuk derzlerde yapısal hareketi köprüler. Orta bölgesi elastomer kaplı, kenarları alkali dayanımlı keçe şerittir.",
       "sizes": [
         "50 m Rulo",
         "10 m Rulo"
@@ -1465,12 +1465,12 @@
         "color": "Beyaz / Gri kenar şeritli",
         "curing": "İlk yalıtım katına gömülerek uygulanır",
         "standard": "Alkaliye ve su basıncına dayanıklı elastik yalıtım aksesuarı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızda 10 m ve 50 m rulo olarak stoklu"
       },
       "applicationNotes": [
-        "İlk kat weberdry SS-10 veya SS-7 easy köşe hattına sürüldükten hemen sonra bant hava boşluğu kalmadan mala ile bastırılır.",
-        "Bant ek yerleri en az 5 - 10 cm üst üste bindirilerek aynı yalıtım harcıyla yapıştırılır.",
-        "İkinci kat yalıtım sürülürken bandın yalnızca keçe kenarları ve tam birleşim hattı eksiksiz kapatılır."
+        "İlk kat weberdry SS-10 veya SS-7 easy köşe hattına sürüldüğü anda bandı hava boşluğu bırakmadan mala ile bastırın.",
+        "Bant ek yerlerini en az 5 - 10 cm üst üste bindirerek aynı yalıtım harcıyla yapıştırın.",
+        "İkinci kat yalıtımda bandın keçe kenarlarını ve tüm birleşim hattını tamamen örtün."
       ],
       "relatedIds": [
         "weberdry-ss-10",
@@ -1488,8 +1488,8 @@
       "tag": "Polimer ve elyaf takviyeli, su geçirimsiz R3 yapısal beton tamir harcı",
       "image": "assets/weber-cutouts/weberep-ma-200.png",
       "seoTitle": "Weberep MA 200 Yapısal Tamir Harcı (R3) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberep MA 200 TS EN 1504-3 R3 elyaf takviyeli su geçirimsiz yapısal tamir harcı (25 kg). Betonarme onarım ve pah için Balçova ve Urla'da.",
-      "summary": "Betonarme kolon, kiriş, perde ve döşemelerin yapısal onarımı ile su yalıtımı öncesi köşe pahı yapımı için geliştirilmiş elyaf takviyeli, su geçirimsiz TS EN 1504-3 R3 tamir harcı.",
+      "seoDescription": "Saint-Gobain Weberep MA 200 TS EN 1504-3 R3 elyaf takviyeli su geçirimsiz yapısal tamir harcı (25 kg). 5 - 40 mm betonarme onarım ve köşe pahı.",
+      "summary": "TS EN 1504-3 R3 sınıfı elyaf ve polimer takviyeli su geçirimsiz yapısal tamir harcıdır. Kolon, kiriş, perde onarımlarında ve su yalıtımı öncesi 45 derece köşe pahında 5 - 40 mm kalınlıkta uygulanır.",
       "sizes": [
         "25 kg Kraft Torba",
         "Paletli Şantiye Teslim"
@@ -1508,12 +1508,12 @@
         "color": "Gri",
         "curing": "Kap ömrü 45 - 60 dk, 28 günlük basınç dayanımı R3 sınıfı (>= 25 MPa)",
         "standard": "TS EN 1504-3 R3 (yapısal beton tamir harcı)",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan perakende ve paletli aynı gün sevkiyat"
       },
       "applicationNotes": [
-        "Gevşek ve karbonatlaşmış beton sağlam yüzeye kadar kırılmalı, açığa çıkan donatılar pasından arındırılıp korunmalıdır.",
-        "Uygulama öncesi beton yüzey su ile nemlendirilerek suya doygun kuru yüzey (SSD) haline getirilir.",
-        "40 mm üzeri derin tamirlerde tek katta sarkma olmaması için harç iki kat halinde uygulanır."
+        "Gevşek ve karbonatlaşmış betonu sağlam yüzeye kadar kırın; açığa çıkan donatıları pastan temizleyip koruyun.",
+        "Harç basmadan önce tamir bölgesini suyla nemlendirip suya doygun kuru yüzey (SSD) haline getirin.",
+        "40 mm üzeri derin boşluklarda sarkma olmaması için harcı iki kat halinde uygulayın."
       ],
       "relatedIds": [
         "weberep-m352",
@@ -1531,8 +1531,8 @@
       "tag": "Yüksek mukavemetli, elyaf takviyeli ince ve kalın yüzey tamir harcı",
       "image": "assets/weber-cutouts/weberep-m352.png",
       "seoTitle": "Weberep M352 Tamir Harcı (R3, 25 kg) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberep M352 TS EN 1504-3 R3 elyaf takviyeli ince ve kalın beton tamir harcı (25 kg torba). Brüt beton ve cephe tamiri. Balçova ve Urla'da.",
-      "summary": "Brüt beton yüzeylerdeki kalıp hatalarını, pürüzleri ve orta derinlikteki betonarme bozukluklarını pürüzsüz biçimde onaran elyaf takviyeli TS EN 1504-3 R3 tamir ve tesviye harcı.",
+      "seoDescription": "Saint-Gobain Weberep M352 TS EN 1504-3 R3 elyaf takviyeli ince ve kalın beton tamir harcı (25 kg). Brüt beton perde, tavan ve cephe düzeltme.",
+      "summary": "Brüt beton yüzeylerdeki kalıp izlerini, segregasyonları ve orta derinlikteki bozuklukları düzeltmek için TS EN 1504-3 R3 elyaf takviyeli tamir harcıdır. Boya, mantolama ve yalıtım öncesi pürüzsüz altlık verir.",
       "sizes": [
         "25 kg Kraft Torba",
         "Paletli Şantiye Teslim"
@@ -1551,12 +1551,12 @@
         "color": "Gri",
         "curing": "Kap ömrü 45 - 60 dk, boya/kaplama öncesi 48 - 72 saat",
         "standard": "TS EN 1504-3 R3 sınıfı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan 25 kg torba aynı gün teslim"
       },
       "applicationNotes": [
-        "Kalıp yağı ve toz temizlendikten sonra emici beton yüzeyler uygulama öncesi mutlaka nemlendirilmelidir.",
-        "Çelik mala ile çekilip harç suyunu çektikten sonra nemli sünger mala ile pürüzsüz bitiş elde edilir.",
-        "Sülfat ve deniz tuzu etkisindeki ağır korozyonlu kıyı yapılarında R4 sınıfı weberep HKS seçilmelidir."
+        "Kalıp yağı ve tozu temizleyin, emici beton yüzeyleri harç öncesi mutlaka nemlendirin.",
+        "Çelik mala ile çekip harç suyunu hafif çektikten sonra nemli sünger mala ile pürüzsüz bitiş alın.",
+        "Deniz tuzu ve sülfat hasarı gören ağır korozyonlu kıyı yapılarında R4 sınıfı weberep HKS seçin."
       ],
       "relatedIds": [
         "weberep-ma-200",
@@ -1574,8 +1574,8 @@
       "tag": "Sülfat ve klor dayanımlı, R4 sınıfı yüksek mukavemetli yapısal harç",
       "image": "assets/weber-cutouts/weberep-hks.png",
       "seoTitle": "Weberep HKS Sülfat Dayanımlı R4 Harç | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberep HKS TS EN 1504-3 R4 sülfat ve klor dayanımlı yapısal beton tamir harcı (25 kg). Kıyı villaları ve havuz perdesi için Balçova ve Urla'da.",
-      "summary": "Deniz tuzu, sülfat ve klor saldırısına maruz kalan kıyı betonarme yapıları, havuz perdeleri ve yüksek yük altındaki yapısal elemanlar için TS EN 1504-3 R4 sınıfı tamir harcı.",
+      "seoDescription": "Saint-Gobain Weberep HKS TS EN 1504-3 R4 sülfat ve klor dayanımlı yapısal tamir harcı (25 kg, >= 45 MPa). Kıyı yapıları ve havuz perdeleri için.",
+      "summary": "TS EN 1504-3 R4 sınıfı (>= 45 MPa), sülfat ve klor dirençli yapısal betonarme tamir harcıdır. Deniz tuzu etkisindeki kıyı betonları, havuz perdeleri ve yüksek yük altındaki elemanların onarımında kullanılır.",
       "sizes": [
         "25 kg Kraft Torba",
         "Paletli Şantiye Teslim"
@@ -1594,12 +1594,12 @@
         "color": "Gri",
         "curing": "Kap ömrü 45 dk, 28 günlük basınç dayanımı R4 sınıfı (>= 45 MPa)",
         "standard": "TS EN 1504-3 R4 (yüksek mukavemetli, sülfat ve klor dirençli)",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan stoktan teslim; Yarımada şantiye sevkiyatı"
       },
       "applicationNotes": [
-        "Paslanmış çelik donatılar tel fırça veya kumlama ile temizlenip antikorozif koruma uygulandıktan sonra harç basılır.",
-        "Sıcak ve rüzgarlı kıyı şantiyelerinde plastik rötre çatlağını önlemek için tamir yüzeyi 24 saat nemli kürlenmelidir.",
-        "Su tutucu yapılarda R4 tamir sonrası weberdry SS-10 veya weberdry DS ile yalıtım tamamlanır."
+        "Paslanmış çelik donatıları tel fırça veya kumlama ile temizleyip antikorozif koruma uyguladıktan sonra harcı basın.",
+        "Sıcak ve rüzgarlı kıyı şantiyelerinde plastik rötre çatlağını önlemek için tamir yüzeyini 24 saat nemli kürleyin.",
+        "Su tutucu yapılarda R4 tamir tamamlandıktan sonra weberdry SS-10 veya weberdry DS ile yalıtıma geçin."
       ],
       "relatedIds": [
         "weberep-ma-200",
@@ -1617,8 +1617,8 @@
       "tag": "Büzülme yapmayan, yüksek akıcılıklı çelik kolon ve makine grout harcı",
       "image": "assets/weber-cutouts/webergrout-dry.png",
       "seoTitle": "Weberep Grout Akışkan R4 Harç (25 kg) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberep Grout TS EN 1504-3 R4 büzülme yapmayan, yüksek akıcılıklı çelik kolon ve makine ankraj grout harcı (25 kg). Balçova ve Urla'da.",
-      "summary": "Çelik kolon taban plakaları, prefabrik eleman birleşimleri ve titreşimli ağır makine temelleri için kendiliğinden yerleşen, rötre yapmayan TS EN 1504-3 R4 akışkan grout harcı.",
+      "seoDescription": "Saint-Gobain Weberep Grout TS EN 1504-3 R4 büzülmesiz, akışkan çelik kolon ve makine temel grout harcı (25 kg, ~13 L hacim).",
+      "summary": "Rötre yapmayan, yüksek akıcılıklı TS EN 1504-3 R4 çimento esaslı grout harcıdır. Çelik kolon taban plakaları, prefabrik soket birleşimleri ve titreşimli ağır makine temellerinde boşluksuz yerleşir.",
       "sizes": [
         "25 kg Kraft Torba",
         "Paletli Şantiye Teslim"
@@ -1637,12 +1637,12 @@
         "color": "Gri",
         "curing": "Akıcılık süresi 30 dk, yüksek erken ve 28 günlük R4 dayanımı",
         "standard": "TS EN 1504-3 R4 (rötre yapmayan yüksek akıcılıklı grout)",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan 25 kg torba ve palet teslimi"
       },
       "applicationNotes": [
-        "Döküm yapılacak taban kalıbı sızdırmaz hazırlanmalı, hava sıkışmasını önlemek için harç tek taraftan sürekli dökülmelidir.",
-        "Belirtilen su oranı kesinlikle aşılmamalıdır; fazla su terlemeye ve dayanım düşüşüne yol açar.",
-        "Döküm sonrası açıkta kalan grout omuzları hızlı kurumaya karşı ıslak çuval veya kür ile korunmalıdır."
+        "Taban kalıbını sızdırmaz hazırlayın; hava sıkışmasını önlemek için harcı tek taraftan kesintisiz dökün.",
+        "Belirtilen su oranını aşmayın; fazla su terlemeye ve basınç dayanımı kaybına yol açar.",
+        "Döküm sonrası açıkta kalan grout omuzlarını hızlı kurumaya karşı ıslak çuval veya kür ile koruyun."
       ],
       "relatedIds": [
         "weberep-hks",
@@ -1660,8 +1660,8 @@
       "tag": "Seramik ve tesviye şapı öncesi yüzey aderans ve emicilik astarı",
       "image": "assets/weber-cutouts/weberprim-tg-5.png",
       "seoTitle": "Weberprim TG 5 Aderans Astarı (1 / 5 kg) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberprim TG 5 akrilik dispersiyon aderans astarı (1 kg ve 5 kg bidon). Seramik ve tesviye şapı öncesi 100 - 110 ml/m². Balçova ve Urla'da.",
-      "summary": "Emici şap, alçı sıva ve seramik kaplama öncesi yüzeylerin emiciliğini dengeleyen, toz tutmayı kesen ve yapıştırıcı ile tesviye şapı tutunmasını güçlendiren tek bileşenli akrilik astar.",
+      "seoDescription": "Saint-Gobain Weberprim TG 5 solventsiz akrilik dispersiyon aderans astarı (1 kg ve 5 kg). Tesviye şapı ve seramik öncesi 100 - 110 ml/m².",
+      "summary": "Emici şap, alçı sıva ve beton yüzeylerde su emişini dengeleyip tozu bağlayan tek bileşenli akrilik astardır. Weberfloor tesviye şapı ve seramik yapıştırıcı öncesi tutunmayı artırır.",
       "sizes": [
         "5 kg Bidon",
         "1 kg Bidon"
@@ -1680,12 +1680,12 @@
         "color": "Süt beyazı (kuruduğunda şeffaf film)",
         "curing": "Kuruma süresi 1 - 2 saat (ortam sıcaklığına göre)",
         "standard": "Solventsiz, kullanıma hazır akrilik dispersiyon astar",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla mağazalarımızda 1 kg ve 5 kg bidon hazır stok"
       },
       "applicationNotes": [
-        "Kullanmadan önce bidon iyice çalkalanmalı, rulo veya fırça ile göllenme yapmadan eşit yayılmalıdır.",
+        "Kullanmadan önce bidonu iyice çalkalayın; rulo veya fırçayla göllenme yapmadan eşit yayın.",
         "Tesviye şapı öncesi astarlama şapta hava kabarcığı oluşumunu ve hızlı su kaybını önler.",
-        "Üzerine yapıştırıcı veya şap uygulaması astar tamamen kuruyup şeffaflaştıktan sonra yapılır."
+        "Üst kata geçmeden önce astarın tamamen kuruyup şeffaflaşmasını (1 - 2 saat) bekleyin."
       ],
       "relatedIds": [
         "weberfloor-level",
@@ -1703,8 +1703,8 @@
       "tag": "Su bazlı, çift bileşenli epoksi zemin ve membran aderans astarı",
       "image": "assets/weber-cutouts/weberprim-epox.png",
       "seoTitle": "Weber.prim EP 2K Epoksi Astar | İzmir Pervan Yapı",
-      "seoDescription": "Saint-Gobain Weber.prim EP 2K su bazlı çift bileşenli şeffaf epoksi astar. Poliüretan membran, hafif beton ve zemin kaplaması öncesi Balçova ve Urla'da.",
-      "summary": "Emici betonlar, hafif betonlar, poliüretan su yalıtımı ve epoksi zemin sistemleri öncesinde yüzeyi sağlamlaştıran ve yüksek mekanik aderans kuran iki bileşenli su bazlı epoksi astar.",
+      "seoDescription": "Saint-Gobain Weber.prim EP 2K 10 kg su bazlı şeffaf epoksi astar. Poliüretan teras membranı, hafif beton ve endüstriyel zemin hazırlığı için.",
+      "summary": "Emici betonlar, hafif betonlar ve zayıf şaplarda yüzeyi sağlamlaştıran iki bileşenli su bazlı epoksi astardır. Weberdry PUR seal teras membranı ve epoksi zemin sistemleri öncesinde yüksek aderans köprüsü kurar.",
       "sizes": [
         "10 kg Set (A + B Bileşen)"
       ],
@@ -1722,12 +1722,12 @@
         "color": "Şeffaf / Hafif kehribar",
         "curing": "Kap ömrü 45 - 60 dk, üst kat uygulaması 4 - 24 saat",
         "standard": "Su bazlı 2K epoksi reçine astarı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan 10 kg set halinde teslim"
       },
       "applicationNotes": [
-        "A ve B bileşenleri düşük devirli mikserle homojenleştirildikten sonra rulo ile göllenme bırakmadan sürülür.",
-        "Çok emici veya zayıf yüzeylerde tam doygunluk için iki kat uygulama yapılması önerilir.",
-        "Üzerine çimento esaslı tesviye şapı gelecekse ikinci kat tazeyken kuvars kumu serpilerek mekanik pürüz oluşturulur."
+        "A ve B bileşenlerini düşük devirli mikserle homojen karıştırıp rulo ile göllenme bırakmadan sürün.",
+        "Çok emici veya zayıf yüzeylerde tam doygunluk için iki kat uygulama yapın.",
+        "Üzerine çimento esaslı tesviye şapı gelecekse ikinci kat tazeyken kuvars kumu serpip mekanik pürüz oluşturun."
       ],
       "relatedIds": [
         "weberdry-pur-seal",
@@ -1745,8 +1745,8 @@
       "tag": "Seramik, parke ve PVC öncesi 2 - 10 mm kendiliğinden yayılan şap",
       "image": "assets/weber-cutouts/weberfloor-level.png",
       "seoTitle": "Weberfloor Level Tesviye Şapı (25 kg) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberfloor Level 2 - 10 mm kendiliğinden yayılan tesviye şapı (CT-C25-F6, 25 kg). Parke, PVC ve porselen öncesi Balçova ve Urla'da stokta.",
-      "summary": "Lamine parke, LVT, PVC, halı ve büyük ebat porselen kaplamalar öncesinde 2 - 10 mm aralığındaki zemin kot farklarını mala izi bırakmadan teraziye alan kendiliğinden yayılan tesviye şapı.",
+      "seoDescription": "Saint-Gobain Weberfloor Level CT-C25-F6 2 - 10 mm kendiliğinden yayılan tesviye şapı (25 kg). Parke, LVT, PVC ve büyük ebat porselen öncesi.",
+      "summary": "TS EN 13813 CT-C25-F6 sınıfı kendiliğinden yayılan tesviye şapıdır. Lamine parke, LVT, PVC ve büyük ebat porselen öncesinde 2 - 10 mm kot farklarını mala izi bırakmadan teraziye alır.",
       "sizes": [
         "25 kg Kraft Torba",
         "Paletli Şantiye Teslim"
@@ -1765,12 +1765,12 @@
         "color": "Gri",
         "curing": "Akıcılık süresi 20 - 30 dk, yaya trafiği 4 - 6 saat, kaplama 24 - 48 saat",
         "standard": "TS EN 13813 CT-C25-F6",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan perakende ve paletli aynı gün teslim"
       },
       "applicationNotes": [
-        "Döküm öncesi zemin mutlaka weberprim TG 5 ile astarlanmalı; aksi halde şap hızlı su kaybederek kabarcık yapar.",
-        "Dökülen şap kirpi rulo ile taranarak içerideki hava kabarcıkları alınır ve yüzey birleşimleri kaynaştırılır.",
-        "Yerden ısıtmalı zeminlerde ve 10 mm üzeri kot farklarında fiber takviyeli weberfloor flex tercih edilmelidir."
+        "Döküm öncesi zemini mutlaka weberprim TG 5 ile astarlayın; aksi halde şap hızla su kaybedip kabarcık yapar.",
+        "Dökülen şapı kirpi rulo ile tarayarak hava kabarcıklarını alın ve döküm ek yerlerini kaynaştırın.",
+        "Yerden ısıtmalı zeminlerde ve 10 mm üzeri kot farklarında fiber takviyeli weberfloor flex kullanın."
       ],
       "relatedIds": [
         "weberprim-tg-5",
@@ -1788,8 +1788,8 @@
       "tag": "Yerden ısıtma ve kalın kot farkları için fiber katkılı 3 - 30 mm şap",
       "image": "assets/weber-cutouts/weberfloor-flex.png",
       "seoTitle": "Weberfloor Flex Fiberli Şap (25 kg) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberfloor Flex CT-C30-F7 fiber takviyeli yerden ısıtma ve kalın tesviye şapı (3 - 30 mm, 25 kg). İzmir Balçova ve Urla depolarımızda.",
-      "summary": "Sulu ve elektrikli yerden ısıtma sistemlerinde termal genleşmelere dayanıklı, fiber elyaf takviyeli ve 3 - 30 mm kalınlıkta uygulanabilen kendiliğinden yayılan esnek tesviye şapı.",
+      "seoDescription": "Saint-Gobain Weberfloor Flex CT-C30-F7 fiber takviyeli yerden ısıtma ve kalın tesviye şapı (3 - 30 mm, 25 kg). Esnek ve çatlak dirençli.",
+      "summary": "Fiber elyaf takviyeli TS EN 13813 CT-C30-F7 kendiliğinden yayılan tesviye şapıdır. Sulu veya elektrikli yerden ısıtma sistemlerinde ve 3 - 30 mm derin kot farklarında termal genleşmeye dayanır.",
       "sizes": [
         "25 kg Kraft Torba",
         "Paletli Şantiye Teslim"
@@ -1808,12 +1808,12 @@
         "color": "Gri",
         "curing": "Akıcılık süresi 25 dk, yaya trafiği 6 saat, kaplama kalınlığa göre 2 - 4 gün",
         "standard": "TS EN 13813 CT-C30-F7 (fiber takviyeli yüksek eğilme dayanımı)",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan 25 kg torba ve palet teslimi"
       },
       "applicationNotes": [
-        "Yerden ısıtma sistemi dökümden 48 saat önce kapatılmalı, şap tam kürlendikten sonra kademeli ısıtma protokolüyle açılmalıdır.",
-        "Duvar diplerine genleşme şeridi konularak şapın termal hareketi için boşluk bırakılır.",
-        "Uygulama öncesi emici yüzeyler weberprim TG 5 ile eksiksiz astarlanmalıdır."
+        "Yerden ısıtma sistemini dökümden 48 saat önce kapatın; şap kürlendikten sonra kademeli ısıtma protokolüyle açın.",
+        "Duvar diplerine genleşme şeridi koyarak şapın termal hareketi için boşluk bırakın.",
+        "Uygulama öncesi emici yüzeyleri weberprim TG 5 ile tamamen astarlayın."
       ],
       "relatedIds": [
         "weberfloor-level",
@@ -1831,8 +1831,8 @@
       "tag": "Fabrika, depo ve otoparklar için 40 MPa ağır hizmet zemin şapı",
       "image": "assets/weber-cutouts/weberfloor-industri.png",
       "seoTitle": "Weberfloor Industri Zemin Şapı (C40) | İzmir Pervan",
-      "seoDescription": "Saint-Gobain Weberfloor Industri TS EN 13813 CT-C40-F10 forklift ve ağır trafik dayanımlı endüstriyel zemin şapı (25 kg). İzmir Balçova ve Urla'da.",
-      "summary": "Fabrikalar, lojistik depolar, atölyeler ve kapalı otoparklar için yüksek basınç (C40) ve aşınma direnci sunan, pompa veya el ile dökülebilen endüstriyel kendiliğinden yayılan zemin şapı.",
+      "seoDescription": "Saint-Gobain Weberfloor Industri CT-C40-F10 40 MPa endüstriyel zemin şapı (25 kg). Forklift, depo, atölye ve kapalı otopark yenilemesi için.",
+      "summary": "TS EN 13813 CT-C40-F10 sınıfı, 40 MPa basınç ve yüksek aşınma dirençli endüstriyel zemin şapıdır. Fabrika, lojistik depo, atölye ve kapalı otoparklarda pompa veya el ile dökülür.",
       "sizes": [
         "25 kg Kraft Torba",
         "Paletli Şantiye Teslim"
@@ -1851,12 +1851,12 @@
         "color": "Endüstriyel Gri",
         "curing": "Akıcılık 20 dk, hafif yaya trafiği 4 - 6 saat, ağır trafik 48 saat",
         "standard": "TS EN 13813 CT-C40-F10 (40 MPa basınç, F10 eğilme dayanımı)",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan paletli şantiye teslimatı, İzmir ve Yarımada sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan paletli şantiye sevkiyatı"
       },
       "applicationNotes": [
-        "Mevcut beton zemin mekanik silim veya bilyalama ile yağ ve gevşek tabakadan arındırılmalı, ardından astarlanmalıdır.",
-        "Büyük alanlarda mevcut beton derzleri şap prizini aldıktan sonra aynı hizadan kesilip weber PU 2A ile doldurulmalıdır.",
-        "Tozuma ve yağ lekesine karşı son katta weberfloor protect uygulanması yüzey ömrünü uzatır."
+        "Mevcut beton zemini mekanik silim veya bilyalama ile yağ ve gevşek tabakadan arındırıp astarlayın.",
+        "Büyük alanlarda mevcut beton derzlerini şap prizini aldıktan sonra aynı hizadan kesip weber PU 2A ile doldurun.",
+        "Tozuma ve yağ lekesine karşı son katta weberfloor protect uygulamak zemin ömrünü uzatır."
       ],
       "relatedIds": [
         "weberfloor-protect",
@@ -1874,8 +1874,8 @@
       "tag": "Dekoratif ve endüstriyel çimento zeminler için 2K su bazlı PU koruyucu",
       "image": "assets/weber-cutouts/weberfloor-protect.png",
       "seoTitle": "Weberfloor Protect 2K Zemin Cilası | İzmir Pervan Yapı",
-      "seoDescription": "Saint-Gobain Weberfloor Protect çift bileşenli su bazlı poliüretan mat zemin koruyucu cila. Dekoratif ve endüstriyel çimento zeminler için İzmir'de.",
-      "summary": "Dekoratif çimento esaslı zemin kaplamaları ve endüstriyel tesviye şapları üzerine uygulanan, zeminin aşınma, yağ ve kir direncini artıran çift bileşenli su bazlı mat poliüretan koruyucu sistem.",
+      "seoDescription": "Saint-Gobain Weberfloor Protect 2K su bazlı mat poliüretan zemin koruyucu cila. Brüt ve dekoratif çimento zeminlerde yağ, leke ve aşınma koruması.",
+      "summary": "Dekoratif çimento zeminler ve endüstriyel tesviye şapları için 2K su bazlı mat poliüretan koruyucu ciladır. Doğal mineral dokuyu parlaklaştırmadan yağ, kahve lekesi ve aşınma direncini yükseltir.",
       "sizes": [
         "2K Set (A + B Bileşen)"
       ],
@@ -1893,12 +1893,12 @@
         "color": "Şeffaf Mat (doğal mineral doku)",
         "curing": "Katlar arası 4 - 6 saat, yaya trafiği 24 saat, tam kür 7 gün",
         "standard": "Su bazlı, sararmayan 2K poliüretan zemin koruyucu",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova ve Urla depolarımızdan 2K set olarak stoktan teslim"
       },
       "applicationNotes": [
-        "A ve B bileşenleri karıştırıldıktan sonra 5 dakika dinlendirilip kısa tüylü mikrofiber rulo ile iz bırakmadan uygulanır.",
-        "Uygulama yapılacak çimento zeminin nem oranı üretici sınırına inmeden kaplama yapılmamalıdır.",
-        "Yüzeyde parlak göllenme oluşmaması için ince ve homojen iki çapraz kat tercih edilir."
+        "A ve B bileşenlerini karıştırdıktan sonra 5 dakika dinlendirip kısa tüylü mikrofiber rulo ile iz bırakmadan sürün.",
+        "Çimento zeminin nem oranı üretici sınırına inmeden cila uygulamayın.",
+        "Parlak göllenme oluşmaması için ince ve eşit iki çapraz kat geçin."
       ],
       "relatedIds": [
         "weberfloor-level",
