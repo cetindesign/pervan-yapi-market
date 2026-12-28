@@ -1,5 +1,5 @@
 {
-  "generatedCount": 638,
+  "generatedCount": 674,
   "catalogs": [
     "/katalog/isonem",
     "/katalog/filli-boya",
@@ -11,7 +11,8 @@
     "/katalog/fawori",
     "/katalog/tek-boya",
     "/katalog/formul-plastik",
-    "/katalog/gf-hakan-plastik"
+    "/katalog/gf-hakan-plastik",
+    "/katalog/akcali-sprey"
   ],
   "guides": [
     "/uygulama/isonem",
@@ -24,7 +25,8 @@
     "/uygulama/fawori",
     "/uygulama/tek-boya",
     "/uygulama/formul-plastik",
-    "/uygulama/gf-hakan-plastik"
+    "/uygulama/gf-hakan-plastik",
+    "/uygulama/akcali-sprey"
   ],
   "slugs": {
     "isonem-sb": {
@@ -5130,6 +5132,294 @@
       "guidePage": "/uygulama/gf-hakan-plastik",
       "canonical": "/urun/gf-hakan-yerden-isitma-paneli",
       "title": "GF Hakan Mantarlı EPS Yerden Isıtma Paneli | İzmir Pervan"
+    },
+    "akcali-sprey-duz-parlak": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/akcali-sprey-duz-parlak",
+      "title": "Akçalı Parlak Düz Renk Sprey Boya 400 ml | İzmir Pervan"
+    },
+    "akcali-sprey-duz-mat": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/akcali-sprey-duz-mat",
+      "title": "Akçalı Mat Düz Renk Sprey Boya 400 ml | İzmir Pervan"
+    },
+    "akcali-sprey-metalik": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/akcali-sprey-metalik",
+      "title": "Akçalı Metalik Renkler Sprey Boya 400 ml | İzmir Pervan"
+    },
+    "akcali-sprey-altin-yaldiz-gumus": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/akcali-sprey-altin-yaldiz-gumus",
+      "title": "Akçalı Altın Yaldız ve Gümüş Sprey Boya | İzmir Pervan"
+    },
+    "akcali-sprey-floresan": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/akcali-sprey-floresan",
+      "title": "Akçalı Floresan Neon Sprey Boya 400 ml | İzmir Pervan"
+    },
+    "akcali-sprey-seffaf-vernik": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/akcali-sprey-seffaf-vernik",
+      "title": "Akçalı Şeffaf Sprey Vernik Parlak & Mat | İzmir Pervan"
+    },
+    "akcali-sprey-astar-antipas": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/akcali-sprey-astar-antipas",
+      "title": "Akçalı Antipas ve Yüzey Sprey Astar 400 ml | İzmir Pervan"
+    },
+    "akcali-sprey-soba-yuksek-hararet": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/akcali-sprey-soba-yuksek-hararet",
+      "title": "Akçalı Soba ve Yüksek Hararet Sprey Boyası | İzmir Pervan"
+    },
+    "akcali-sprey-oto-jant": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/akcali-sprey-oto-jant",
+      "title": "Akçalı Oto Jant Sprey Boyası 400 ml | İzmir Pervan Yapı"
+    },
+    "akcali-sprey-oto-tampon": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/akcali-sprey-oto-tampon",
+      "title": "Akçalı Oto Tampon Sprey Boyası 400 ml | İzmir Pervan"
+    },
+    "motip-akrilik-jant-boyasi": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/motip-akrilik-jant-boyasi",
+      "title": "MOTIP Üniversal Akrilik Jant Boyası 500 ml | İzmir Pervan"
+    },
+    "motip-transparan-stop-boyasi": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/motip-transparan-stop-boyasi",
+      "title": "MOTIP Transparan Stop ve Soyulabilir Boya | İzmir Pervan"
+    },
+    "vual-ral-beyaz-siyah": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/vual-ral-beyaz-siyah",
+      "title": "Vual RAL 9010 Beyaz & RAL 9005 Siyah Sprey | İzmir Pervan"
+    },
+    "vual-ral-antrasit-gri": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/vual-ral-antrasit-gri",
+      "title": "Vual RAL 7016 Antrasit & RAL 7035 Gri Sprey | İzmir Pervan"
+    },
+    "vual-ral-canli-renkler": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/vual-ral-canli-renkler",
+      "title": "Vual RAL 3020, 5017, 6005 & 1018 Sprey Boya | İzmir Pervan"
+    },
+    "vual-ral-astar-vernik": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/vual-ral-astar-vernik",
+      "title": "Vual RAL Uyumlu Sprey Astar ve Vernik | İzmir Pervan Yapı"
+    },
+    "carat-sprey-mat-10gu": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/carat-sprey-mat-10gu",
+      "title": "Carat Colours Mat Sprey Boya 10 GU 400 ml | İzmir Pervan"
+    },
+    "carat-sprey-yari-parlak-45gu": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/carat-sprey-yari-parlak-45gu",
+      "title": "Carat Yarı Parlak Sprey Boya 45 GU 400 ml | İzmir Pervan"
+    },
+    "carat-sprey-parlak-75gu": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/carat-sprey-parlak-75gu",
+      "title": "Carat Colours Parlak Sprey Boya 75+ GU | İzmir Pervan"
+    },
+    "carat-krom-altin-bakir-efekt": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/carat-krom-altin-bakir-efekt",
+      "title": "Carat Krom, Altın & Bakır Efekt Sprey | İzmir Pervan Yapı"
+    },
+    "carat-plastik-metal-astar": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/carat-plastik-metal-astar",
+      "title": "Carat Plastik ve Metal Yüzey Sprey Astarı | İzmir Pervan"
+    },
+    "carat-mat-parlak-vernik": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/carat-mat-parlak-vernik",
+      "title": "Carat Şeffaf Mat ve Parlak Sprey Vernik | İzmir Pervan"
+    },
+    "motip-pas-sokucu-sprey": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/motip-pas-sokucu-sprey",
+      "title": "MOTIP Pas Sökücü ve Çok Amaçlı Yağlayıcı | İzmir Pervan"
+    },
+    "motip-beyaz-sivi-gres": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/motip-beyaz-sivi-gres",
+      "title": "MOTIP Beyaz Gres, Sıvı Gres & Zincir Spreyi | İzmir Pervan"
+    },
+    "motip-silikon-sprey": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/motip-silikon-sprey",
+      "title": "MOTIP Silikon ve Kalıp Ayırıcı Sprey 500 ml | İzmir Pervan"
+    },
+    "motip-fren-balata-temizleyici": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/motip-fren-balata-temizleyici",
+      "title": "MOTIP Fren Balata & Motor Temizleyici 500 ml | İzmir Pervan"
+    },
+    "motip-kontak-temizleyici": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/motip-kontak-temizleyici",
+      "title": "MOTIP Elektrik Kontak Temizleyici 500 ml | İzmir Pervan"
+    },
+    "motip-cinko-inox-sprey": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/motip-cinko-inox-sprey",
+      "title": "MOTIP Çinko, Alüminyum Çinko & Inox Sprey | İzmir Pervan"
+    },
+    "motip-gaz-alti-kaynak-kesme": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/motip-gaz-alti-kaynak-kesme",
+      "title": "MOTIP Gaz Altı Kaynak ve Kesme Delme Spreyi | İzmir Pervan"
+    },
+    "motip-boya-sokucu-yapiskan": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/motip-boya-sokucu-yapiskan",
+      "title": "MOTIP Boya Sökücü, Yapışkan & Kaçak Spreyi | İzmir Pervan"
+    },
+    "motip-putur-mum-sprey": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/motip-putur-mum-sprey",
+      "title": "MOTIP Araç Altı Pütür ve Mum Spreyi 500 ml | İzmir Pervan"
+    },
+    "motip-isiya-dayanikli-boya": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/motip-isiya-dayanikli-boya",
+      "title": "MOTIP Yüksek Isıya Dayanıklı Sprey Boya | İzmir Pervan"
+    },
+    "motip-klima-temizleyici": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/motip-klima-temizleyici",
+      "title": "MOTIP Klima Temizleyici ve Koku Giderici | İzmir Pervan"
+    },
+    "motip-torpido-deri-tekstil": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/motip-torpido-deri-tekstil",
+      "title": "MOTIP Torpido, Deri & Tekstil Koruyucu | İzmir Pervan"
+    },
+    "motip-jant-lastik-bakim": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/motip-jant-lastik-bakim",
+      "title": "MOTIP Jant Temizleyici & Lastik Tamir Köpüğü | İzmir Pervan"
+    },
+    "motip-cam-cila-bakim": {
+      "brand": "Akçalı Sprey Boya",
+      "brandPage": "/akcali-sprey-boya",
+      "catalogPage": "/katalog/akcali-sprey",
+      "guidePage": "/uygulama/akcali-sprey",
+      "canonical": "/urun/motip-cam-cila-bakim",
+      "title": "MOTIP Yağmur Kaydırıcı, Buğu Önleyici & Cila | İzmir Pervan"
     }
   }
 }

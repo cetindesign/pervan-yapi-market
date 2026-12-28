@@ -4163,6 +4163,153 @@
     syncOutputs();
   }
 
+  /* =================================================================
+     AKÇALI SPREY, VUAL RAL, CARAT & MOTIP KUTU SEÇİCİ (#akcali-studio)
+     ================================================================= */
+  function initAkcaliStudio() {
+    var stage = document.querySelector('.dk-mosaic-dark[data-dk-physics="akcali"]');
+    if (!stage) return;
+
+    var dataEl = document.getElementById("akStudioData");
+    if (!dataEl) return;
+    var payload = null;
+    try { payload = JSON.parse(dataEl.textContent || "{}"); } catch (e) { return; }
+    var scenarios = Array.isArray(payload.scenarios) ? payload.scenarios : [];
+    if (!scenarios.length) return;
+
+    var waPhone = stage.getAttribute("data-wa-phone") || "905323844497";
+    var guideBase = stage.getAttribute("data-ak-guide") || "/uygulama/akcali-sprey";
+
+    var badgeEl = stage.querySelector("[data-ak-badge]");
+    var nameEl = stage.querySelector("[data-ak-name]");
+    var noteEl = stage.querySelector("[data-ak-note]");
+    var unitPillEl = stage.querySelector("[data-ak-unit-pill]");
+    var specEl = stage.querySelector("[data-ak-spec]");
+    var measureLabelEl = stage.querySelector("[data-ak-measure-label]");
+    var summaryEl = stage.querySelector("[data-ak-summary]");
+    var guideLinkEl = stage.querySelector("[data-ak-guide-link]");
+    var waBtn = stage.querySelector("[data-ak-wa]");
+    var waLabelEl = stage.querySelector("[data-ak-wa-label]");
+
+    var sceneImgs = stage.querySelectorAll("[data-ak-scene]");
+    var scenBtns = stage.querySelectorAll("[data-ak-scen]");
+    var presetBtns = stage.querySelectorAll("[data-ak-preset-idx]");
+
+    var activeScen = scenarios[0];
+    var activePresetIdx = 1;
+
+    function syncPresetsUI() {
+      var presets = activeScen.presets || [2, 4, 8];
+      if (activePresetIdx < 0 || activePresetIdx >= presets.length) activePresetIdx = 1;
+      if (measureLabelEl) measureLabelEl.textContent = activeScen.measureLabel || "Alan";
+      presetBtns.forEach(function (btn, idx) {
+        var val = presets[idx] !== undefined ? presets[idx] : presets[0];
+        var on = idx === activePresetIdx;
+        btn.textContent = String(val).replace(".", ",") + " " + (activeScen.measureUnit || "m²");
+        btn.setAttribute("data-ak-measure", String(val));
+        btn.classList.toggle("is-active", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+
+    function syncOutputs() {
+      var presets = activeScen.presets || [2, 4, 8];
+      var activeMeasure = presets[activePresetIdx] !== undefined ? presets[activePresetIdx] : (activeScen.defaultMeasure || 4);
+      var units = Math.max(1, Math.ceil((activeMeasure * activeScen.primaryRate) / activeScen.primaryUnitQty));
+      var secQty = Math.max(1, Math.ceil(activeMeasure * activeScen.secondaryRate));
+      var unitWord = String(activeScen.primaryUnitLabel || "kutu").split(" ")[0];
+      var mUnit = activeScen.measureUnit || "m²";
+      var mStr = String(activeMeasure).replace(".", ",");
+
+      sceneImgs.forEach(function (img) {
+        var on = img.getAttribute("data-ak-scene") === activeScen.id;
+        img.classList.toggle("is-visible", on);
+        if (on) {
+          img.removeAttribute("aria-hidden");
+          img.setAttribute("alt", activeScen.sceneAlt || "");
+        } else {
+          img.setAttribute("aria-hidden", "true");
+          img.setAttribute("alt", "");
+        }
+      });
+
+      if (badgeEl) badgeEl.textContent = activeScen.badge;
+      if (nameEl) nameEl.textContent = activeScen.product;
+      if (noteEl) noteEl.textContent = activeScen.note;
+      if (unitPillEl) unitPillEl.textContent = units + " " + activeScen.primaryUnitLabel.toUpperCase();
+
+      if (specEl) {
+        specEl.innerHTML =
+          '<span class="cm-spec-tag">Sistem Verisi:</span>' +
+          '<span class="cm-spec-val">' + activeScen.specLine + "</span>";
+      }
+
+      if (summaryEl) {
+        summaryEl.innerHTML =
+          "<span><strong>" + units + "</strong> " + activeScen.primaryUnitLabel + " " + activeScen.primaryName + "</span>" +
+          '<span class="kk-summary-sep" aria-hidden="true">/</span>' +
+          "<span><strong>" + secQty + " " + activeScen.secondaryUnitLabel + "</strong> " + activeScen.secondaryName + "</span>";
+      }
+
+      if (guideLinkEl) {
+        guideLinkEl.setAttribute("href", guideBase + "#" + activeScen.guideHash);
+      }
+
+      if (waBtn) {
+        var msg = "Merhaba, " + mStr + " " + mUnit + " " + activeScen.tabLabel + " uygulaması için " +
+          activeScen.primaryName + " (tahmini " + units + " " + activeScen.primaryUnitLabel + ") ve " +
+          activeScen.secondaryName + " (tahmini " + secQty + " " + activeScen.secondaryUnitLabel + ") " +
+          "Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.";
+        waBtn.setAttribute("href", "https://wa.me/" + waPhone + "?text=" + encodeURIComponent(msg));
+      }
+      if (waLabelEl) {
+        waLabelEl.textContent = activeScen.shortProduct + " (" + units + " " + unitWord + ") stok sor \u2192";
+      }
+    }
+
+    scenBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-ak-scen");
+        var found = scenarios.find(function (s) { return s.id === id; });
+        if (!found) return;
+        activeScen = found;
+        activePresetIdx = 1;
+        scenBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-selected", on ? "true" : "false");
+        });
+        syncPresetsUI();
+        syncOutputs();
+      });
+    });
+
+    presetBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var idx = parseInt(btn.getAttribute("data-ak-preset-idx"), 10);
+        if (!isFinite(idx)) return;
+        activePresetIdx = idx;
+        syncPresetsUI();
+        syncOutputs();
+      });
+    });
+
+    if ("IntersectionObserver" in window) {
+      var akObs = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            document.body.classList.toggle("rx-in-view", entry.isIntersecting);
+          });
+        },
+        { threshold: 0.12 }
+      );
+      akObs.observe(stage);
+    }
+
+    syncPresetsUI();
+    syncOutputs();
+  }
+
   initApplicationGuide();
   initHydrophobicStages();
   initRenxmatikStage();
@@ -4175,4 +4322,5 @@
   initTekBoyaStudio();
   initFormulStudio();
   initHakanStudio();
+  initAkcaliStudio();
 })();

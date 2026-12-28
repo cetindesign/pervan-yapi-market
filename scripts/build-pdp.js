@@ -41,12 +41,14 @@ const DATA_FILES = [
   "data/fawori-products.json",
   "data/tek-boya-products.json",
   "data/formul-plastik-products.json",
-  "data/gf-hakan-plastik-products.json"
+  "data/gf-hakan-plastik-products.json",
+  "data/akcali-sprey-products.json"
 ];
 
 // Single source of truth for Yetkili Bayilikler nav & footer links across all generated and root HTML pages.
 // Automatically kept in Turkish (tr-TR) alphabetical order.
 const DEALERS = [
+  { href: "/akcali-sprey-boya", label: "Akçalı Sprey Boya" },
   { href: "/bianca-stella-boya", label: "Bianca Stella" },
   { href: "/cimentas-cimento", label: "Çimentaş Çimento" },
   { href: "/fawori-boya", label: "Fawori Boya & Yalıtım" },
@@ -1771,7 +1773,7 @@ function renderBrandLandingHtml(catalog, productMap) {
     balcovaImgRel,
     urlaImgRel
   ];
-  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.physics !== "stella" && sc.mosaic.physics !== "kalekim" && sc.mosaic.physics !== "cimentas" && sc.mosaic.physics !== "weber" && sc.mosaic.physics !== "marshall" && sc.mosaic.physics !== "fawori" && sc.mosaic.physics !== "tekboya" && sc.mosaic.physics !== "formul" && sc.mosaic.physics !== "hakan" && sc.mosaic.darkImage) {
+  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.physics !== "stella" && sc.mosaic.physics !== "kalekim" && sc.mosaic.physics !== "cimentas" && sc.mosaic.physics !== "weber" && sc.mosaic.physics !== "marshall" && sc.mosaic.physics !== "fawori" && sc.mosaic.physics !== "tekboya" && sc.mosaic.physics !== "formul" && sc.mosaic.physics !== "hakan" && sc.mosaic.physics !== "akcali" && sc.mosaic.darkImage) {
     requiredAssets.push(sc.mosaic.darkImage.replace(/^\/+/, ""));
   }
   if (sc.mosaic.physics === "renxmatik") {
@@ -1860,6 +1862,15 @@ function renderBrandLandingHtml(catalog, productMap) {
       "assets/dk-hakan-sys-htpp-oluk.jpg",
       "assets/dk-hakan-sys-koruge.jpg",
       "assets/dk-hakan-sys-yerden-isitma.jpg"
+    );
+  }
+  if (sc.mosaic.physics === "akcali") {
+    requiredAssets.push(
+      "assets/dk-akcali-sys-mobilya.jpg",
+      "assets/dk-akcali-sys-vual-ral.jpg",
+      "assets/dk-akcali-sys-carat-efekt.jpg",
+      "assets/dk-akcali-sys-oto-soba.jpg",
+      "assets/dk-akcali-sys-motip-teknik.jpg"
     );
   }
   if (sc.mosaic.colorDataFile) {
@@ -2233,7 +2244,9 @@ ${sheetPanelsHtml}
                     ? ` id="formul-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-fm-guide="${escapeHtml(catalog.guidePage || "/uygulama/formul-plastik")}"`
                     : (mosaicPhysics === "hakan"
                       ? ` id="hakan-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-hk-guide="${escapeHtml(catalog.guidePage || "/uygulama/gf-hakan-plastik")}"`
-                      : "")))))))));
+                      : (mosaicPhysics === "akcali"
+                        ? ` id="akcali-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-ak-guide="${escapeHtml(catalog.guidePage || "/uygulama/akcali-sprey")}"`
+                        : ""))))))))));
   const mosaicImgRel = sc.mosaic.darkImage ? sc.mosaic.darkImage.replace(/^\/+/, "") : "";
   const mosaicImgW = sc.mosaic.darkImageWidth || 896;
   const mosaicImgH = sc.mosaic.darkImageHeight || 1200;
@@ -3748,6 +3761,191 @@ ${hkPresetsHtml}
     </div>
    </div>
    <script type="application/json" id="hkStudioData">${hkDataJson}</script>`;
+  } else if (mosaicPhysics === "akcali") {
+    const akScenarios = [
+      {
+        id: "akcali-68",
+        tabLabel: "Akçalı 68 Renk",
+        badge: "400 ML / 2,5 - 3 M² TEK KAT",
+        product: "Akçalı Mat & Parlak Sprey Boya + Astar / Vernik",
+        shortProduct: "Akçalı 68 Renk",
+        note: "68 renk kartelası, kurşunsuz modifiye akrilik formül, 25 - 30 cm mesafeden 2 - 3 ince çapraz katla fırça izi olmadan yenileme.",
+        measureLabel: "Alan",
+        measureUnit: "m²",
+        presets: [2, 4, 8],
+        defaultMeasure: 4,
+        primaryName: "Akçalı 400 ml Sprey",
+        primaryRate: 0.78,
+        primaryUnitQty: 1,
+        primaryUnitLabel: "kutu",
+        secondaryName: "Astar / Vernik (400 ml)",
+        secondaryRate: 0.42,
+        secondaryUnitLabel: "kutu",
+        specLine: "68 resmi renk / 2,5 - 3 m² tek kat / dokunma 20 dk / tam kuruma 24 saat",
+        scene: "assets/dk-akcali-sys-mobilya.jpg",
+        sceneAlt: "Tasarım atölyesinde mat boyanmış ahşap sandalye, metal sehpa ayağı ve sprey boya kutuları",
+        guideHash: "mobilya-ahsap-metal"
+      },
+      {
+        id: "vual-ral",
+        tabLabel: "Vual RAL",
+        badge: "10 RAL KODU / 12 RENK & BİTİŞ",
+        product: "Vual RAL 7016 Antrasit, 9010 Beyaz & 9005 Siyah",
+        shortProduct: "Vual RAL Serisi",
+        note: "Alüminyum doğrama, pergola, çelik kapı ve çoklu dekoratif objelerde uluslararası RAL Classic koduyla tekrar edilebilir renk uyumu.",
+        measureLabel: "Alan",
+        measureUnit: "m²",
+        presets: [2, 4, 8],
+        defaultMeasure: 4,
+        primaryName: "Vual RAL 400 ml Sprey",
+        primaryRate: 0.78,
+        primaryUnitQty: 1,
+        primaryUnitLabel: "kutu",
+        secondaryName: "Vual Uyumlu Astar",
+        secondaryRate: 0.4,
+        secondaryUnitLabel: "kutu",
+        specLine: "RAL 7016, 9010, 9005, 7035, 9006 / 2,5 - 3 m² / dokunma 5 - 20 dk",
+        scene: "assets/dk-akcali-sys-vual-ral.jpg",
+        sceneAlt: "Modern çalışma alanında birebir RAL 7016 antrasit ve RAL 9010 mat beyaz eşleştirilmiş raf ve objeler",
+        guideHash: "vual-ral-eslestirme"
+      },
+      {
+        id: "carat-gu",
+        tabLabel: "Carat Dekoratif",
+        badge: "10 / 45 / 75+ GU / 60 DK KURUMA",
+        product: "MOTIP Carat Colours Mat, Parlak & Metal Efekt",
+        shortProduct: "Carat Colours",
+        note: "Mat (10 GU), Yarı Parlak (45 GU) ve Parlak (75+ GU) parlaklık kontrollü dekoratif seri; dikeyde akma direnci ve 60 dk tam kuruma.",
+        measureLabel: "Alan",
+        measureUnit: "m²",
+        presets: [1.5, 3, 6],
+        defaultMeasure: 3,
+        primaryName: "Carat Colours (400 ml)",
+        primaryRate: 0.75,
+        primaryUnitQty: 1,
+        primaryUnitLabel: "kutu",
+        secondaryName: "Carat Plastik / Metal Astar",
+        secondaryRate: 0.6,
+        secondaryUnitLabel: "kutu",
+        specLine: "1,25 - 1,75 m² / toz tutmama 5 dk / tam kuruma 60 dk / Krom-Altın-Bakır",
+        scene: "assets/dk-akcali-sys-carat-efekt.jpg",
+        sceneAlt: "Galeri ışığında mat 10 GU seramik vazo ile parlak, krom ve bakır efektli tasarım objeleri",
+        guideHash: "carat-dekoratif-gu"
+      },
+      {
+        id: "jant-soba",
+        tabLabel: "Jant & Soba",
+        badge: "OTO JANT, TAMPON & YÜKSEK ISI",
+        product: "Akçalı Jant, Tampon ve Yüksek Hararet Soba Boyası",
+        shortProduct: "Jant & Soba Serisi",
+        note: "Fren tozuna dayanıklı alüminyum/bronz jant boyası, esnek plastik tampon serisi ve astarsız uygulanan silikonlu soba boyası.",
+        measureLabel: "Alan",
+        measureUnit: "m²",
+        presets: [1.5, 3, 6],
+        defaultMeasure: 3,
+        primaryName: "Jant / Soba Spreyi (400 ml)",
+        primaryRate: 0.78,
+        primaryUnitQty: 1,
+        primaryUnitLabel: "kutu",
+        secondaryName: "MOTIP Balata Temizleyici",
+        secondaryRate: 0.45,
+        secondaryUnitLabel: "kutu",
+        specLine: "4 jant için ~2 kutu / sobada astarsız soğuk metale 2 ince kat",
+        scene: "assets/dk-akcali-sys-oto-soba.jpg",
+        sceneAlt: "Temiz atölyede taze boyanmış alüminyum otomobil jantı ve mat siyah yüksek hararet döküm soba",
+        guideHash: "oto-jant-tampon-soba"
+      },
+      {
+        id: "motip-bakim",
+        tabLabel: "MOTIP Bakım",
+        badge: "MOTIP TEKNİK & OTO SERVİS",
+        product: "MOTIP Çinko/Inox, Pas Sökücü, Gres & Temizleyici",
+        shortProduct: "MOTIP Teknik Set",
+        note: "Kaynak dikişlerinde soğuk galvaniz çinko koruma, kalıntısız balata ve kontak temizleyici, PTFE beyaz gres ve araç altı pütür.",
+        measureLabel: "Alan",
+        measureUnit: "m²",
+        presets: [2, 5, 10],
+        defaultMeasure: 5,
+        primaryName: "MOTIP Çinko / Inox (400 ml)",
+        primaryRate: 0.72,
+        primaryUnitQty: 1,
+        primaryUnitLabel: "kutu",
+        secondaryName: "Pas Sökücü / Gres (500 ml)",
+        secondaryRate: 0.3,
+        secondaryUnitLabel: "kutu",
+        specLine: "DIN 50021 çinko koruma / 360° valfli 500 ml bakım / silikonsuz kaynak",
+        scene: "assets/dk-akcali-sys-motip-teknik.jpg",
+        sceneAlt: "Düzenli mekanik servis tezgahında çinko kaplı metal parça, fren diski ve MOTIP teknik bakım spreyleri",
+        guideHash: "motip-teknik-servis"
+      }
+    ];
+    const initAk = akScenarios[0];
+    const initMeasure = initAk.defaultMeasure;
+    const initUnits = Math.max(1, Math.ceil((initMeasure * initAk.primaryRate) / initAk.primaryUnitQty));
+    const initSecQty = Math.max(1, Math.ceil(initMeasure * initAk.secondaryRate));
+    const initWaMsg = `Merhaba, ${initMeasure} ${initAk.measureUnit} ${initAk.tabLabel} uygulaması için ${initAk.primaryName} (tahmini ${initUnits} ${initAk.primaryUnitLabel}) ve ${initAk.secondaryName} (tahmini ${initSecQty} ${initAk.secondaryUnitLabel}) Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`;
+    const initWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(initWaMsg)}`;
+    const initGuideHref = `${catalog.guidePage || "/uygulama/akcali-sprey"}#${initAk.guideHash}`;
+    const akScenesHtml = akScenarios
+      .map((s, idx) => `    <img src="${escapeHtml(s.scene)}?v=1" alt="${idx === 0 ? escapeHtml(s.sceneAlt) : ""}" class="cm-scene${idx === 0 ? " is-visible" : ""}" data-ak-scene="${escapeHtml(s.id)}" width="1200" height="900" loading="lazy" decoding="async"${idx === 0 ? "" : ' aria-hidden="true"'} />`)
+      .join("\n");
+    const akTabsHtml = akScenarios
+      .map((s, idx) => `        <button type="button" class="rx-tab-btn${idx === 0 ? " is-active" : ""}" role="tab" aria-selected="${idx === 0 ? "true" : "false"}" data-ak-scen="${escapeHtml(s.id)}">${escapeHtml(s.tabLabel)}</button>`)
+      .join("\n");
+    const akPresetsHtml = initAk.presets
+      .map((val, idx) => `        <button type="button" class="kk-area-btn${val === initMeasure ? " is-active" : ""}" data-ak-preset-idx="${idx}" data-ak-measure="${val}" aria-pressed="${val === initMeasure ? "true" : "false"}">${String(val).replace(".", ",")} ${escapeHtml(initAk.measureUnit)}</button>`)
+      .join("\n");
+    const akDataJson = JSON.stringify({ scenarios: akScenarios }).replace(/<\/script>/gi, "<\\/script>");
+    mosaicDarkBodyHtml = `   <div class="rx-room cm-room" data-ak-room>
+${akScenesHtml}
+    <div class="rx-room-bar">
+     <span class="rx-room-badge" data-ak-badge>${escapeHtml(initAk.badge)}</span>
+    </div>
+   </div>
+
+   <div class="rx-deck cm-deck">
+    <div class="rx-info-row">
+     <div class="rx-info-main">
+      <h2 class="rx-active-name" data-ak-name>${escapeHtml(initAk.product)}</h2>
+      <p class="rx-active-mood" data-ak-note>${escapeHtml(initAk.note)}</p>
+     </div>
+     <span class="rx-lrv-pill" data-ak-unit-pill title="Tahmini ana ürün kutu adedi">${initUnits} ${escapeHtml(initAk.primaryUnitLabel.toUpperCase())}</span>
+    </div>
+
+    <div class="rx-controls">
+     <div class="rx-tabs-bar">
+      <div class="rx-tabs" role="tablist" aria-label="Akçalı Sprey, Vual, Carat ve MOTIP uygulama senaryosu">
+${akTabsHtml}
+      </div>
+     </div>
+
+     <div class="cm-spec-strip wb-spec-strip" data-ak-spec>
+      <span class="cm-spec-tag">Sistem Verisi:</span>
+      <span class="cm-spec-val">${escapeHtml(initAk.specLine)}</span>
+     </div>
+
+     <div class="kk-area-bar wb-area-bar">
+      <div class="kk-area-presets" role="group" aria-label="Tahmini boyama alanı">
+       <span class="kk-area-label" data-ak-measure-label>${escapeHtml(initAk.measureLabel)}</span>
+${akPresetsHtml}
+      </div>
+      <div class="kk-area-summary" data-ak-summary>
+       <span><strong>${initUnits}</strong> ${escapeHtml(initAk.primaryUnitLabel)} ${escapeHtml(initAk.primaryName)}</span>
+       <span class="kk-summary-sep" aria-hidden="true">/</span>
+       <span><strong>${initSecQty} ${escapeHtml(initAk.secondaryUnitLabel)}</strong> ${escapeHtml(initAk.secondaryName)}</span>
+      </div>
+     </div>
+    </div>
+
+    <div class="rx-foot">
+     <div class="rx-action-row">
+      <a href="${escapeHtml(initGuideHref)}" class="rx-pin-btn kk-guide-btn" data-ak-guide-link>Uygulama Reçetesini Aç &rarr;</a>
+      <a href="${escapeHtml(initWaHref)}" class="rx-wa-btn" data-ak-wa target="_blank" rel="noopener">${waIcon}<span data-ak-wa-label>${escapeHtml(initAk.shortProduct)} (${initUnits} ${escapeHtml(initAk.primaryUnitLabel.split(" ")[0])}) stok sor &rarr;</span></a>
+     </div>
+     <p class="rx-foot-meta">Kutu hesapları 2 - 3 ince kat saha ortalamasıdır; emici yüzeylerde ve koyudan açığa geçişte astar katı önerilir. 36 ürün Balçova ve Urla depolarımızda stokludur.</p>
+    </div>
+   </div>
+   <script type="application/json" id="akStudioData">${akDataJson}</script>`;
   } else {
     mosaicDarkBodyHtml = `   <h2 class="dk-mosaic-dark-title">${escapeHtml(sc.mosaic.darkTitle)}</h2>
    <div class="dk-mosaic-dark-media">
@@ -3795,7 +3993,7 @@ ${heroImgMobileRel
   ? `<link rel="preload" as="image" href="${escapeHtml(heroImgMobileRel)}" media="(max-width: 767px)" fetchpriority="high" />\n<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" media="(min-width: 768px)" fetchpriority="high" />`
   : `<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" fetchpriority="high" />`}
 ${heroLogoRel ? `<link rel="preload" as="image" href="${escapeHtml(heroLogoRel)}" fetchpriority="high" />\n` : ""}<link rel="stylesheet" href="css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.49.0" />
+<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.50.0" />
 
 <script type="application/ld+json">
 ${buildLandingJsonLd(catalog, featuredProducts)}
@@ -4014,7 +4212,7 @@ ${sheetDrawerHtml}
 ${renderFooter(catalog)}
 
 <script src="js/pervan.js?v=37.3.0" defer></script>
-<script src="js/pervan-brand-landing.js?v=20.15.0" defer></script>
+<script src="js/pervan-brand-landing.js?v=20.16.0" defer></script>
 </body>
 </html>
 `;
@@ -4115,7 +4313,7 @@ function renderBrandCatalogHtml(catalog) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.49.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.50.0" />
 
 <script type="application/ld+json">
 ${buildCatalogJsonLd(catalog)}
@@ -4203,7 +4401,7 @@ ${allCardsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.15.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.16.0" defer></script>
 </body>
 </html>
 `;
@@ -4542,7 +4740,7 @@ ${groupsHtml}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.49.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.50.0" />
 
 <script type="application/ld+json">
 ${buildGuideJsonLd(catalog, guideFaqs)}
@@ -4621,7 +4819,7 @@ ${guideFaqsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.15.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.16.0" defer></script>
 </body>
 </html>
 `;

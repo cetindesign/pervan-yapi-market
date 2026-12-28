@@ -308,6 +308,7 @@ test("31. Brand landing URLs and /yetkili-bayilikler/ strip trailing slash in a 
     ["https://pervanyapi.com/tek-boya/", "https://pervanyapi.com/tek-boya"],
     ["https://pervanyapi.com/formul-plastik-pprc/", "https://pervanyapi.com/formul-plastik-pprc"],
     ["https://pervanyapi.com/gf-hakan-plastik/", "https://pervanyapi.com/gf-hakan-plastik"],
+    ["https://pervanyapi.com/akcali-sprey-boya/", "https://pervanyapi.com/akcali-sprey-boya"],
     ["http://www.pervanyapi.com/filli-boya-renxmatik/?utm_source=gsc", "https://pervanyapi.com/filli-boya-renxmatik?utm_source=gsc"],
     ["http://www.pervanyapi.com/yetkili-bayilikler/?utm_source=gsc", "https://pervanyapi.com/yetkili-bayilikler?utm_source=gsc"]
   ];
@@ -494,6 +495,25 @@ test("39. GF Hakan Plastik active PDPs, catalog, guide, and ?item= redirect clea
     ["https://pervanyapi.com/uygulama/gf-hakan-plastik/", "https://pervanyapi.com/uygulama/gf-hakan-plastik"],
     ["http://www.pervanyapi.com/gf-hakan-plastik.html?item=gf-hakan-silenta-premium-boru&utm_source=gsc", "https://pervanyapi.com/urun/gf-hakan-silenta-premium-boru?utm_source=gsc"],
     ["https://pervanyapi.com/gf-hakan-plastik?item=gf-hakan-koruge-boru-sn8", "https://pervanyapi.com/urun/gf-hakan-koruge-boru-sn8"]
+  ];
+  for (const [input, expected] of cases) {
+    assert.equal(getCanonicalRedirect(input), expected);
+    assert.equal(getCanonicalRedirect(expected.split("?")[0]), null);
+  }
+});
+
+test("40. Akcali Sprey active PDPs, catalog, guide, and ?item= redirect cleanly in 1 hop", () => {
+  const cases = [
+    ["https://pervanyapi.com/urun/akcali-sprey-duz-mat.html", "https://pervanyapi.com/urun/akcali-sprey-duz-mat"],
+    ["https://pervanyapi.com/urun/vual-ral-antrasit-gri/", "https://pervanyapi.com/urun/vual-ral-antrasit-gri"],
+    ["https://pervanyapi.com/urun/carat-sprey-mat-10gu.html", "https://pervanyapi.com/urun/carat-sprey-mat-10gu"],
+    ["https://pervanyapi.com/urun/motip-cinko-inox-sprey/", "https://pervanyapi.com/urun/motip-cinko-inox-sprey"],
+    ["https://pervanyapi.com/katalog/akcali-sprey.html", "https://pervanyapi.com/katalog/akcali-sprey"],
+    ["https://pervanyapi.com/katalog/akcali-sprey/", "https://pervanyapi.com/katalog/akcali-sprey"],
+    ["https://pervanyapi.com/uygulama/akcali-sprey.html", "https://pervanyapi.com/uygulama/akcali-sprey"],
+    ["https://pervanyapi.com/uygulama/akcali-sprey/", "https://pervanyapi.com/uygulama/akcali-sprey"],
+    ["http://www.pervanyapi.com/akcali-sprey-boya.html?item=akcali-sprey-duz-mat&utm_source=gsc", "https://pervanyapi.com/urun/akcali-sprey-duz-mat?utm_source=gsc"],
+    ["https://pervanyapi.com/akcali-sprey-boya?item=motip-fren-balata-temizleyici", "https://pervanyapi.com/urun/motip-fren-balata-temizleyici"]
   ];
   for (const [input, expected] of cases) {
     assert.equal(getCanonicalRedirect(input), expected);

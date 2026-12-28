@@ -56,7 +56,8 @@ const CANONICAL_LANDING_PATHS = new Set([
   "/fawori-boya",
   "/tek-boya",
   "/formul-plastik-pprc",
-  "/gf-hakan-plastik"
+  "/gf-hakan-plastik",
+  "/akcali-sprey-boya"
 ]);
 
 const LEGACY_PAGE_REDIRECTS = {

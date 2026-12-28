@@ -2049,7 +2049,8 @@ body.rf-brand-page .bl-sheet-backdrop {
 .dk-mosaic-dark[data-dk-physics="fawori"],
 .dk-mosaic-dark[data-dk-physics="tekboya"],
 .dk-mosaic-dark[data-dk-physics="formul"],
-.dk-mosaic-dark[data-dk-physics="hakan"] {
+.dk-mosaic-dark[data-dk-physics="hakan"],
+.dk-mosaic-dark[data-dk-physics="akcali"] {
   --rx-wall: #405E66;
   --rx-ink: #1C2127;
   --rx-ink-muted: #525D69;
@@ -2119,6 +2120,12 @@ body.rf-brand-page .bl-sheet-backdrop {
   --rx-ink-muted: #475766;
 }
 
+.dk-mosaic-dark[data-dk-physics="akcali"] {
+  --rx-wall: #3C3A8F;
+  --rx-ink: #16181F;
+  --rx-ink-muted: #4E5361;
+}
+
 .dk-mosaic-dark[data-dk-physics="renxmatik"]::after,
 .dk-mosaic-dark[data-dk-physics="stella"]::after,
 .dk-mosaic-dark[data-dk-physics="kalekim"]::after,
@@ -2128,7 +2135,8 @@ body.rf-brand-page .bl-sheet-backdrop {
 .dk-mosaic-dark[data-dk-physics="fawori"]::after,
 .dk-mosaic-dark[data-dk-physics="tekboya"]::after,
 .dk-mosaic-dark[data-dk-physics="formul"]::after,
-.dk-mosaic-dark[data-dk-physics="hakan"]::after {
+.dk-mosaic-dark[data-dk-physics="hakan"]::after,
+.dk-mosaic-dark[data-dk-physics="akcali"]::after {
   display: none;
 }
 
