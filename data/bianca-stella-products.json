@@ -39,7 +39,7 @@
     "catalogSearchPlaceholder": "Ürün adı veya yüzey ara (örn: Stella, Liquid Diamond, Maximo, PVC, kapı)",
     "heroImage": "assets/dk-bianca-hero-v2.jpg",
     "heroImageMobile": "assets/dk-bianca-hero-mobile-v2.jpg",
-    "heroImageAlt": "Bianca Stella ile kırmadan yenilenmiş mat taş rengi mutfak dolapları ve adaçayı seramik duvarlı Ege mutfağı",
+    "heroImageAlt": "Bianca Stella ile kırmadan yenilenmiş mat taş rengi mutfak dolapları ve adaçayı seramik duvarlı mutfak",
     "metaLabel": "Bianca Stella Yetkili Bayi, İzmir",
     "h1": "Bianca Stella Dönüşüm Boyası ve Sıvı Elmas Sistemleri",
     "lead": "Balçova ve Urla mağazalarımızdan renk kartelası eşliğinde perakende teslim, İzmir ve Yarımada projelerine aynı gün sevkiyat.",
@@ -97,11 +97,11 @@
       "floatCtaLabel": "Fiyat & Stok Sor",
       "heroWordmark": "BİANCA STELLA",
       "heroTagline": "KIRMADAN YÜZEY DÖNÜŞÜMÜ / İZMİR YETKİLİ BAYİ",
-      "manifestoEyebrow": "BİANCA STELLA NEDİR?",
+      "manifestoEyebrow": "STELLA DÖNÜŞÜM",
       "manifestoTitle": "KIRMADAN, ASTAR İSTEMEDEN DÖNÜŞÜM",
       "manifestoParagraphs": [
-        "Bianca Stella, seramik, fayans, lake mutfak dolabı, cam, metal ve laminat gibi zorlu yüzeylere astar ve zımpara gerektirmeden tutunan su bazlı saf akrilik dönüşüm boyasıdır. EN 71-3 sertifikalı kokusuz formülüyle ev içinde yaşam devam ederken mutfak ve banyoları moloz çıkarmadan yeniler.",
-        "Pervan Yapı Balçova ve Urla mağazalarında resmi Bianca Stella renk kartelasını yerinde inceleyebilir, yüzeyinize göre Liquid Diamond sıvı elmas veya Maximo 2K sıvı cam koruyucuyla birlikte eksiksiz set olarak aynı gün teslim alabilirsiniz."
+        "Bianca Stella, seramik, fayans, lake mutfak dolabı, cam, metal ve laminat yüzeylere astar ve zımpara gerektirmeden tutunan su bazlı saf akrilik dönüşüm boyasıdır. EN 71-3 belgeli kokusuz yapısıyla mutfak ve banyoları kırım yapmadan yeniler.",
+        "Balçova ve Urla mağazalarımızda fiziksel Bianca Stella renk kartelasını inceleyebilir; yüzeyinize uygun Liquid Diamond sıvı elmas veya Maximo 2K sıvı cam koruyucu ile kadife rulo takımını aynı gün teslim alabilirsiniz."
       ],
       "mosaic": {
         "darkTitle": "Mutfakta canlı renk önizleme",
@@ -112,17 +112,17 @@
           {
             "tone": "light",
             "title": "EN 71-3 gıda ve oyuncak güvenliği",
-            "body": "Kokusuz, su bazlı saf akrilik formülü mutfak tezgahı, çocuk odası mobilyası ve kapalı banyolarda rahatsız edici solvent kokusu olmadan güvenle uygulanır."
+            "body": "Kokusuz, su bazlı saf akrilik formülü mutfak tezgahı, çocuk odası mobilyası ve kapalı banyolarda solvent kokusu olmadan uygulanır."
           },
           {
             "tone": "ice",
             "title": "Astar ve zımpara gerektirmeyen tutunma",
-            "body": "Sırlı fayans, parlak lake dolap, cam, metal ve PVC yüzeylere özel yağ temizliği sonrasında doğrudan kilitlenir; soyulma ve kabarma yapmaz."
+            "body": "Sırlı fayans, parlak lake dolap, cam, metal ve PVC yüzeylere yağ ve kireç temizliği sonrası doğrudan tutunur; kabarma ve soyulma yapmaz."
           },
           {
             "tone": "slate",
             "title": "Liquid Diamond ve Maximo koruma katı",
-            "body": "Açık ve beyaz tonlarda sararmayan su bazlı Liquid Diamond, yoğun ıslak zemin ve duş fayanslarında ise solvent bazlı 2K Maximo Sıvı Cam koruyucu önerilir."
+            "body": "Açık ve beyaz tonlarda sararmayan su bazlı Liquid Diamond, sürekli su gören duş ve banyo zeminlerinde ise solvent bazlı 2K Maximo Sıvı Cam kullanılır."
           }
         ]
       },
@@ -141,41 +141,41 @@
           "ctaLabel": "Koruyucu Sistemler",
           "href": "/katalog/bianca-stella#biancaProtection",
           "image": "assets/dk-bianca-sys-banyo.jpg",
-          "imageAlt": "Bianca koruyucu sıvı cam kaplamalı mat grej seramik duvarlı modern Ege banyosu"
+          "imageAlt": "Bianca koruyucu sıvı cam kaplamalı mat grej seramik duvarlı banyo"
         }
       ],
-      "whyEyebrow": "NEDEN BİANCA STELLA?",
+      "whyEyebrow": "YÜZEY KURALLARI",
       "whyLabels": {
-        "advantages": "HANGİ SORUNLARI ÇÖZER?",
+        "advantages": "YÜZEY DÖNÜŞÜMÜNDE ÇÖZDÜKLERİ",
         "options": "ÜRÜN GRUPLARI",
-        "surfaceGuide": "DOĞRU KORUYUCU NASIL SEÇİLİR?"
+        "surfaceGuide": "DOĞRU KORUYUCU SEÇİMİ"
       },
       "whyAdvantages": [
         {
           "title": "Tadilat Molozu Olmadan Mutfak ve Banyo Yenileme",
-          "desc": "Mevcut fayansları kırmadan ve dolap kapaklarını sökmeden hafta sonu içinde bambaşka bir renk ve mat saten dokuya geçiş sağlar."
+          "desc": "Mevcut fayansları kırmadan ve dolap kapaklarını sökmeden hafta sonu içinde yeni renk ve mat saten dokuya geçiş yapılır."
         },
         {
           "title": "Zımpara ve Astar Katını Ortadan Kaldırır",
-          "desc": "Çapraz bağlı saf akrilik kopolimer teknolojisi sayesinde cam, sırlı seramik ve pürüzsüz laminat yüzeylere doğrudan tutunur."
+          "desc": "Çapraz bağlı saf akrilik kopolimer yapısı sayesinde cam, sırlı seramik ve pürüzsüz laminat yüzeylere doğrudan tutunur."
         },
         {
           "title": "Su, Deterjan ve Darbeye Karşı 2K Koruma",
-          "desc": "Boyama sonrasında uygulanan Liquid Diamond veya Maximo 2K Sıvı Cam katmanı, tezgah ve duş içi yüzeyleri temizlik kimyasallarına ve çizilmelere kapatır."
+          "desc": "Boyama sonrası sürülen Liquid Diamond veya Maximo 2K Sıvı Cam katmanı, tezgah ve duş içi yüzeyleri temizlik kimyasallarına ve çizilmelere karşı korur."
         },
         {
           "title": "PVC Doğrama ve Panel Kapılar İçin Özel Seriler",
-          "desc": "Sararmış beyaz PVC pencereler Bianca Boypen ile antrasit veya ahşap tonlara, çizilmiş Amerikan kapılar Bianca Panelca ile fabrika bitişine kavuşur."
+          "desc": "Sararmış beyaz PVC pencereler Bianca Boypen ile antrasit veya ahşap tonlara, çizilmiş Amerikan kapılar Bianca Panelca ile yenilenir."
         }
       ],
       "whySurfaceGuide": [
         {
           "title": "Beyaz ve Açık Tonlarda Liquid Diamond",
-          "desc": "Beyaz (0101), Antik Beyaz (1020) ve açık bej tonlu mutfak dolapları ile tezgahlarda sararma riski taşımayan su bazlı ve kokusuz Liquid Diamond (600 gr takım, 8 - 10 m²) kullanılmalıdır."
+          "desc": "Beyaz (0101), Antik Beyaz (1020) ve açık bej tonlu mutfak dolapları ile tezgahlarda sararma yapmayan su bazlı ve kokusuz Liquid Diamond (600 gr takım, 8 - 10 m²) kullanılmalıdır."
         },
         {
           "title": "Duş İçi Fayans ve Yoğun Islak Hacimde Maximo 2K",
-          "desc": "Sürekli suya ve yoğun kullanıma maruz kalan banyo zemini ve duş duvarlarında 4 kat güçlü solvent bazlı Maximo 2K Sıvı Cam (0.5 kg takım, 4 - 6 m²) maksimum kimyasal direnç sağlar."
+          "desc": "Sürekli suya ve yoğun kullanıma maruz kalan banyo zemini ve duş duvarlarında 4 kat dirençli solvent bazlı Maximo 2K Sıvı Cam (0.5 kg takım, 4 - 6 m²) yüksek kimyasal dayanım verir."
         },
         {
           "title": "Silikon Sökümü ve Yağ Arındırma Şartı",
@@ -187,9 +187,9 @@
         }
       ],
       "appsEyebrow": "UYGULAMALAR",
-      "appsTitle": "Her yüzey için hazır reçeteler.",
+      "appsTitle": "6 yenileme işi için uygulama adımları",
       "releasesEyebrow": "ÖNE ÇIKANLAR",
-      "releasesTitle": "En çok kullanılan 6 Bianca Stella ürünü",
+      "releasesTitle": "En sık kullanılan 6 Bianca Stella ürünü",
       "releases": [
         {
           "productId": "bianca-stella-saf-akrilik",
@@ -206,7 +206,7 @@
           "tabLabel": "Liquid Diamond",
           "tdsSpec": "Su Bazlı 2K / Sararmaz Koruyucu",
           "sceneImage": "assets/dk-bianca-sys-banyo.jpg",
-          "sceneAlt": "Liquid Diamond koruyucu ile mühürlenmiş saten banyo seramikleri",
+          "sceneAlt": "Liquid Diamond koruyucu ile kaplanmış saten banyo seramikleri",
           "sceneCaption": "Su bazlı, kokusuz ve sararmayan çift bileşenli sıvı elmas koruyucu; 600 gr set ile tek katta 8 - 10 m² koruma."
         },
         {
@@ -242,12 +242,12 @@
           "tabLabel": "Bianca Boypen",
           "tdsSpec": "PVC Pencere & Kapı / UV Dayanımlı",
           "sceneImage": "assets/dk-bianca-sys-pvc.jpg",
-          "sceneAlt": "Bianca Boypen ile antrasit renge boyanmış Ege villası PVC pencere doğraması",
-          "sceneCaption": "Ege güneşine ve UV ışınlarına dirençli, eski beyaz PVC doğramaları antrasit veya yeni tonlara dönüştüren su bazlı boya."
+          "sceneAlt": "Bianca Boypen ile antrasit renge boyanmış PVC pencere doğraması",
+          "sceneCaption": "Güneşe ve UV ışınlarına dirençli, eski beyaz PVC doğramaları antrasit veya yeni tonlara çeviren su bazlı boya."
         }
       ],
       "dealerEyebrow": "YETKİLİ BAYİ",
-      "dealerTitle": "Balçova ve Urla mağazalarımız",
+      "dealerTitle": "Balçova ve Urla kartela ve stok",
       "faqEyebrow": "SIKÇA SORULANLAR",
       "faqTitle": "Bianca Stella hakkında merak edilenler"
     },
@@ -277,7 +277,7 @@
         "deptTarget": "biancaTransform",
         "defaultArea": 18,
         "image": "assets/dk-bianca-sys-mutfak.jpg",
-        "imageAlt": "Bianca Stella Saf Akrilik ve Liquid Diamond ile yenilenmiş modern Ege mutfağı",
+        "imageAlt": "Bianca Stella Saf Akrilik ve Liquid Diamond ile yenilenmiş mutfak",
         "desc": "Mutfak dolapları ve tezgah arası seramikleri kırmadan, astar veya zımpara yapmadan yenileyen, beyaz ve açık tonlarda sararmayan su bazlı dönüşüm sistemi.",
         "steps": [
           {
@@ -323,7 +323,7 @@
         "deptTarget": "biancaProtection",
         "defaultArea": 20,
         "image": "assets/dk-bianca-sys-banyo.jpg",
-        "imageAlt": "Bianca Stella ve Maximo 2K Sıvı Cam ile yenilenmiş su geçirimsiz Ege banyosu",
+        "imageAlt": "Bianca Stella ve Maximo 2K Sıvı Cam ile yenilenmiş su geçirimsiz banyo",
         "desc": "Eski banyo fayanslarını ve duş içi ıslak yüzeyleri kırmadan yenileyen, eski silikonu söküp 2K Maximo Sıvı Cam ile suya tam kapatan banyo sistemi.",
         "steps": [
           {
@@ -369,7 +369,7 @@
         "deptTarget": "biancaArchitectural",
         "defaultArea": 15,
         "image": "assets/dk-bianca-sys-pvc.jpg",
-        "imageAlt": "Bianca Boypen PVC boyası ile antrasit renge dönüştürülmüş Ege villası penceresi",
+        "imageAlt": "Bianca Boypen PVC boyası ile antrasit renge boyanmış PVC pencere",
         "desc": "Güneşten sararmış veya rengini değiştirmek istediğiniz PVC pencereleri sökmeden UV dayanımlı fabrika bitişine kavuşturur.",
         "steps": [
           {
@@ -541,7 +541,7 @@
     "faqs": [
       {
         "q": "Bianca Stella öncesi zımpara veya astar gerekir mi?",
-        "a": "Hayır. Bianca Stella saf akrilik formülü sayesinde fayans, lake mutfak dolabı, cam, metal ve laminat yüzeylere astar ve zımpara gerektirmeden doğrudan tutunur. Uygulama öncesi yüzeyin yağ, kireç ve eski silikondan tamamen arındırılıp kurulanması yeterlidir."
+        "a": "Astar veya zımpara gerekmez. Bianca Stella saf akrilik formülüyle fayans, lake mutfak dolabı, cam, metal ve laminat yüzeylere doğrudan tutunur. Uygulama öncesi yüzeyin yağ, kireç ve eski silikondan tamamen arındırılıp kurulanması yeterlidir."
       },
       {
         "q": "Beyaz mutfak dolabında sararma olmaması için Maximo mu Liquid Diamond mı kullanmalıyım?",
@@ -557,11 +557,11 @@
       },
       {
         "q": "İzmir Balçova ve Urla mağazalarınızda Bianca Stella renk kartelası ve stok var mı?",
-        "a": "Evet. Pervan Yapı Balçova ve Urla mağazalarımızda fiziksel Bianca Stella renk kartelasını inceleyebilir; Saf Akrilik, Liquid Diamond, Maximo 2K, Silfex ve kadife rulo ekipmanlarını stoktan aynı gün teslim alabilirsiniz."
+        "a": "Balçova ve Urla mağazalarımızda fiziksel Bianca Stella renk kartelasını inceleyebilir; Saf Akrilik, Liquid Diamond, Maximo 2K, Silfex ve kadife rulo ekipmanlarını stoktan aynı gün teslim alabilirsiniz."
       },
       {
         "q": "Sararmış beyaz PVC pencereler ve Amerikan panel kapılar boyanabilir mi?",
-        "a": "Evet. PVC doğramalar için UV dayanımlı ve esnek Bianca Boypen PVC Boyası, Amerikan panel kapılar için ise fırça izi bırakmayan Bianca Panelca Su Bazlı Kapı Boyası stoklarımızda hazır bulunur."
+        "a": "PVC doğramalar için UV dayanımlı ve esnek Bianca Boypen PVC Boyası, Amerikan panel kapılar için fırça izi bırakmayan Bianca Panelca Su Bazlı Kapı Boyası stoklarımızda hazır bulunur."
       }
     ]
   },

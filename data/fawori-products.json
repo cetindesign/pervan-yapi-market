@@ -38,7 +38,7 @@
     "logoWidth": 600,
     "logoHeight": 600,
     "catalogSearchPlaceholder": "Ürün, seri veya grup ara (örn: Kozmik İpek, Optimix, Fenomen, Tempo, sprey, rulo)",
-    "catalogIntro": "Betek üretimi 76 resmi Fawori Boya, Optimix Isı Yalıtım ve Tempo ürünü Balçova showroom ile Urla ana depomuzda tek çatı altında stokludur. İç cephede Kozmik İpek, Ultra Soft Mat, Silikonlu Mat, Panel Kapı Boyası ve Tempo serileri Fawori renk makinemizde karteladan anında hazırlanır. Dış cephede %100 saf akrilik Fenomen ve Premium Silikonlu boyalar; mantolamada karbonlu ve beyaz EPS levhalardan F160 donatı filesine, dübel, profil, harç ve mineral kaplamalara kadar 17 kalem Optimix sistemi; ahşap, metal, sprey ve uygulama rulolarıyla birlikte İzmir ve Yarımada şantiyelerine aynı gün teslim edilir.",
+    "catalogIntro": "Betek üretimi 76 resmi Fawori Boya, Optimix Isı Yalıtım ve Tempo ürünü Balçova mağazamız ile Urla ana depomuzda stokludur. İç cephede Kozmik İpek, Ultra Soft Mat, Silikonlu Mat, Panel Kapı Boyası ve Tempo serileri Fawori renk makinemizde karteladan anında hazırlanır. Dış cephede %100 saf akrilik Fenomen ve Premium Silikonlu boyalar; mantolamada karbonlu ve beyaz EPS levhalardan F160 donatı filesine, dübel, profil, harç ve mineral kaplamalara kadar 17 kalem Optimix sistemi; ahşap, metal, sprey ve uygulama rulolarıyla birlikte İzmir ve Yarımada şantiyelerine aynı gün teslim edilir.",
     "heroImage": "assets/dk-fawori-hero-v1.jpg",
     "heroImageMobile": "assets/dk-fawori-hero-mobile-v1.jpg",
     "heroImageAlt": "Altın saat gün ışığı alan sıcak sıvalı galeri duvarı, siyah çelik avlu kapıları, zeytin ağacı ve traverten zemin",
@@ -99,7 +99,7 @@
       "floatCtaLabel": "Fiyat & Stok Sor",
       "heroWordmark": "FAWORI",
       "heroTagline": "BOYA, RENK MAKİNESİ & OPTİMİX MANTOLAMA / İZMİR",
-      "manifestoEyebrow": "FAWORI NEDİR?",
+      "manifestoEyebrow": "FAWORI VE OPTİMİX",
       "manifestoTitle": "BOYADAN MANTOLAMAYA TEK BETEK SİSTEMİ",
       "manifestoParagraphs": [
         "Bir bina yenilemesinde iç cephe boyası, fayans üstü dönüşüm astarı, dış cephe ısı yalıtım levhası, dübel, file, mineral kaplama ve son kat dış boya ayrı markalardan toplandığında katman uyumsuzluğu ve tedarik gecikmesi yaşanır.",
@@ -145,11 +145,11 @@
           "imageAlt": "İzmir'de mineral kaplamalı ve keskin köşe profilli mantolamalı modern konut cephesi"
         }
       ],
-      "whyEyebrow": "NEDEN FAWORI?",
+      "whyEyebrow": "SİSTEM AYRIMI",
       "whyLabels": {
-        "advantages": "ŞANTİYEDE HANGİ SORUNLARI ÇÖZER?",
+        "advantages": "ŞANTİYEDE ÇÖZDÜĞÜ İŞLER",
         "options": "ÜRÜN GRUPLARI",
-        "surfaceGuide": "DOĞRU FAWORI VE OPTİMİX SİSTEMİ NASIL SEÇİLİR?"
+        "surfaceGuide": "DOĞRU FAWORI VE OPTİMİX SEÇİMİ"
       },
       "whyAdvantages": [
         {
@@ -157,8 +157,8 @@
           "desc": "Balçova ve Urla şubelerimizde Kozmik İpek, Ultra Soft Mat, Panel Kapı ve Fenomen dış cephe boyalarını kartela koduyla dakikalar içinde hazırlayıp teslim ediyoruz."
         },
         {
-          "title": "Eksiksiz 17 Kalem Optimix Mantolama Lojistiği",
-          "desc": "Levha, harç, F160 file, PVC köşe, fuga ve denizlik profili ile beton/tuğla/taşyünü dübellerini tek palet listesinde toplayarak şantiye beklemesini ortadan kaldırır."
+          "title": "17 Kalem Optimix Mantolama Lojistiği",
+          "desc": "Levha, harç, F160 file, PVC köşe, fuga ve denizlik profili ile beton/tuğla/taşyünü dübellerini tek palet listesinde toplayarak şantiye beklemesini keser."
         },
         {
           "title": "Fayans Kırmadan ve Yağlı Boya Kazımadan Yenileme",
@@ -183,14 +183,14 @@
           "desc": "Tuğla ve gazbeton duvarlarda Plastik Çivili Dübel, sert betonarme kolon-perdelerde Çelik Çivili Beton Dübeli, taşyünü cephelerde ise Çelik Çivili Taşyünü Dübeli + 9 cm Pul kullanılır."
         },
         {
-          "title": "Fawori ile Tempo Serisi Hangi Projede Tercih Edilir?",
-          "desc": "Uzun ömürlü konut, sahil villası ve özel kartela tonlarında Fawori ana serisi; kiralık daire yenileme, depo ve bütçe odaklı geniş metraj şantiyelerde Betek Tempo serisi öne çıkar."
+          "title": "Fawori Ana Seri ile Tempo Proje Serisi Ayrımı",
+          "desc": "Uzun ömürlü konut, sahil villası ve özel kartela tonlarında Fawori ana serisi; kiralık daire yenileme, depo ve bütçe odaklı geniş metraj şantiyelerde Betek Tempo serisi kullanılır."
         }
       ],
       "appsEyebrow": "UYGULAMALAR",
-      "appsTitle": "Her yüzey için hazır Fawori reçeteleri.",
+      "appsTitle": "6 iş kolu için boya ve Optimix sırası",
       "releasesEyebrow": "ÖNE ÇIKANLAR",
-      "releasesTitle": "En çok seçilen 6 Fawori ve Optimix ürünü",
+      "releasesTitle": "En sık seçilen 6 Fawori ve Optimix ürünü",
       "releases": [
         {
           "productId": "fawori-kozmik-ipek",
@@ -216,8 +216,8 @@
           "tabLabel": "Fenomen Saf Akrilik",
           "tdsSpec": "%100 Saf Akrilik / 15 L",
           "sceneImage": "assets/dk-fawori-sys-dis-cephe.jpg",
-          "sceneAlt": "Urla kıyısında taş kaide üzerinde mat sıcak beyaz boyalı çağdaş Ege villası",
-          "sceneCaption": "Ege sahilinde UV güneşi ve deniz tuzu nemine karşı elastomerik %100 saf akrilik dış cephe boyası."
+          "sceneAlt": "Urla'da taş kaide üzerinde mat sıcak beyaz boyalı villa cephesi",
+          "sceneCaption": "UV güneş ışığına ve deniz tuzu nemine dirençli %100 saf akrilik dış cephe boyası."
         },
         {
           "productId": "fawori-optimix-eps-isi-yalitim-levhasi-karbonlu",
@@ -248,7 +248,7 @@
         }
       ],
       "dealerEyebrow": "YETKİLİ BAYİ",
-      "dealerTitle": "Balçova ve Urla mağazalarımız",
+      "dealerTitle": "Balçova ve Urla Fawori ve Optimix stoğu",
       "faqEyebrow": "SIKÇA SORULANLAR",
       "faqTitle": "Fawori ve Optimix hakkında merak edilenler"
     },
@@ -326,7 +326,7 @@
         "deptTarget": "faworiExterior",
         "defaultArea": 140,
         "image": "assets/dk-fawori-sys-dis-cephe.jpg",
-        "imageAlt": "Urla kıyısında taş kaide üzerinde mat sıcak beyaz boyalı çağdaş Ege villası",
+        "imageAlt": "Urla'da taş kaide üzerinde mat sıcak beyaz boyalı villa cephesi",
         "desc": "Sahil cephelerinde tuz ve UV direnci için Premium Dış Cephe Astarı ve %100 saf akrilik Fenomen iki kat dış cephe boya reçetesi.",
         "steps": [
           {
@@ -595,7 +595,7 @@
     "faqs": [
       {
         "q": "Balçova veya Urla mağazanızda Fawori renk makinesi ile özel renk hazırlıyor musunuz?",
-        "a": "Evet. Mağazamızdaki Fawori renk makinesinde Kozmik İpek, Ultra Soft Mat, Silikonlu Mat, Panel Kapı Boyası, Fenomen Saf Akrilik ve Premium Silikonlu dış cephe boyalarını karteladan seçtiğiniz tonda bilgisayarlı ölçümle anında hazırlıyoruz."
+        "a": "Mağazalarımızdaki Fawori renk makinesinde Kozmik İpek, Ultra Soft Mat, Silikonlu Mat, Panel Kapı Boyası, Fenomen Saf Akrilik ve Premium Silikonlu dış cephe boyalarını karteladan seçtiğiniz tonda bilgisayarlı dozajla anında hazırlıyoruz."
       },
       {
         "q": "Fawori Kozmik İpek ile Ultra Soft Mat arasındaki fark nedir?",
@@ -607,7 +607,7 @@
       },
       {
         "q": "Fawori Seramik Üstü Astar ile mutfak veya banyo fayansı kırılmadan boyanır mı?",
-        "a": "Evet. Yüzeydeki yağ, sabun ve kireç kalıntıları tamamen temizlenip kurutulduktan sonra Fawori Seramik Üstü Astar inceltilmeden tek kat uygulanır. 4 - 6 saat kuruma ardından uygun son kat boyaya geçilerek kırım ve moloz olmadan yenileme yapılır."
+        "a": "Yüzeydeki yağ, sabun ve kireç kalıntıları tamamen temizlenip kurutulduktan sonra Fawori Seramik Üstü Astar inceltilmeden tek kat uygulanır. 4 - 6 saat kuruma ardından uygun son kat boyaya geçilerek kırım ve moloz olmadan yenileme yapılır."
       },
       {
         "q": "Fawori Konsantre Astar ile Marshall Konsantre Astar farkı ve seyreltme oranı nedir?",
@@ -615,7 +615,7 @@
       },
       {
         "q": "Tempo boya ürünleri Fawori üretimi midir, hangi projelerde seçilmelidir?",
-        "a": "Evet, Tempo Betek Boya'nın (Fawori üreticisi) ekonomik proje serisidir. Kiralık daire yenileme, depo, bahçe duvarı ve bütçe öncelikli geniş metraj şantiyelerde Tempo Özel İpek Silikonlu, Silikonlu Mat, Özel Plastik, Brüt Beton Astarı ve Dış Cephe ürünleri tercih edilir."
+        "a": "Tempo, Betek Boya'nın (Fawori üreticisi) ekonomik proje serisidir. Kiralık daire yenileme, depo, bahçe duvarı ve bütçe öncelikli geniş metraj şantiyelerde Tempo Özel İpek Silikonlu, Silikonlu Mat, Özel Plastik, Brüt Beton Astarı ve Dış Cephe ürünleri kullanılır."
       }
     ]
   },

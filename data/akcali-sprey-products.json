@@ -101,7 +101,7 @@
       "floatCtaLabel": "Fiyat & Stok Sor",
       "heroWordmark": "AKÇALI SPREY",
       "heroTagline": "68 RENK, VUAL RAL, CARAT & MOTIP / İZMİR",
-      "manifestoEyebrow": "AKÇALI SPREY NEDİR?",
+      "manifestoEyebrow": "AKÇALI VE MOTIP",
       "manifestoTitle": "FIRÇA İZİ OLMADAN HIZLI YENİLEME",
       "manifestoParagraphs": [
         "Girintili bir sandalye ayağını, çizilmiş antrasit alüminyum doğramayı, paslı bir kaynak dikişini ya da solmuş bir otomobil jantını fırçayla boyamak iz ve kalınlık bırakır. Yanlış parlaklık veya astarsız uygulama ise kısa sürede soyulmaya yol açar.",
@@ -125,7 +125,7 @@
           {
             "tone": "slate",
             "title": "MOTIP Teknik & Oto Bakım Spreyleri",
-            "body": "Pas sökücü, PTFE beyaz gres, fren balata ve kontak temizleyici, soğuk galvaniz çinko/inox, araç altı pütür ve klima hijyenine kadar eksiksiz servis stoğu."
+            "body": "Pas sökücü, PTFE beyaz gres, fren balata ve kontak temizleyici, soğuk galvaniz çinko/inox, araç altı pütür ve klima bakım spreyleri tek reyonda stokludur."
           }
         ]
       },
@@ -147,11 +147,11 @@
           "imageAlt": "Düzenli mekanik servis tezgahında çinko kaplı metal parçalar, elektrik bağlantısı ve teknik bakım spreyleri"
         }
       ],
-      "whyEyebrow": "NEDEN AKÇALI?",
+      "whyEyebrow": "SPREY KURALLARI",
       "whyLabels": {
-        "advantages": "ATÖLYE VE ŞANTİYEDE NEYİ ÇÖZER?",
+        "advantages": "ATÖLYE VE ŞANTİYEDE ÇÖZDÜKLERİ",
         "options": "4 RESMİ SPREY AİLESİ",
-        "surfaceGuide": "DOĞRU SPREY VE ASTAR NASIL SEÇİLİR?"
+        "surfaceGuide": "DOĞRU SPREY VE ASTAR SEÇİMİ"
       },
       "whyAdvantages": [
         {
@@ -177,11 +177,11 @@
           "desc": "Geniş 68 renk kartelası, metalik, floresan, jant ve soba için Akçalı seçilir. Doğrama veya birden çok objede standart RAL kodu (7016, 9010, 9005) tutturulacaksa Vual; 60 dakikada kuruyan, 10/45/75 GU parlaklık kontrollü dekoratif bitişte Carat Colours tercih edilir."
         },
         {
-          "title": "Hangi Yüzeyde Hangi Astar Şarttır?",
+          "title": "Yüzeye Göre Astar Seçimi",
           "desc": "Ham demir ve ferforjede pası kesmek için Akçalı Antipas Astar, kesilmiş galvaniz kaynak dikişlerinde MOTIP Çinko Sprey kullanılır. PVC, sert plastik ve tamponlarda boyanın soyulmaması için mutlaka Carat Plastik Yüzey Astarı (Plastic Primer) uygulanır."
         },
         {
-          "title": "Soba ve Egzoz Boyasında Neden Astar Atılmaz?",
+          "title": "Soba ve Egzoz Boyasında Astarsız Uygulama Kuralı",
           "desc": "Standart astarlar 100°C üzerinde yanıp yumuşadığı için üstündeki yüksek hararet boyasını kabartır. Akçalı Soba Boyası ve MOTIP Isıya Dayanıklı Boya tel fırçayla temizlenmiş çıplak ve soğuk metale doğrudan uygulanır."
         },
         {
@@ -190,7 +190,7 @@
         }
       ],
       "appsEyebrow": "SPREY SİSTEMLERİ",
-      "appsTitle": "5 uygulama için hazır sprey reçetesi.",
+      "appsTitle": "5 uygulama için sprey ve astar sırası",
       "releasesEyebrow": "ÖNE ÇIKANLAR",
       "releasesTitle": "En sık seçilen 6 Akçalı ve MOTIP ürünü",
       "releases": [
@@ -250,7 +250,7 @@
         }
       ],
       "dealerEyebrow": "YETKİLİ BAYİ",
-      "dealerTitle": "Balçova ve Urla mağazalarımız",
+      "dealerTitle": "Balçova ve Urla sprey ve MOTIP stoğu",
       "faqEyebrow": "SIKÇA SORULANLAR",
       "faqTitle": "Akçalı Sprey hakkında merak edilenler"
     },
@@ -410,7 +410,7 @@
             "stepNum": "ALT",
             "role": "KROM, ALTIN & BAKIR EFEKT",
             "productId": "carat-krom-altin-bakir-efekt",
-            "note": "Aydınlatma ve az dokunulan dekoratif parçalarda ayna krom, altın, bakır veya bronz efekt.",
+            "note": "Aydınlatma ve az dokunulan dekoratif parçalarda parlak krom, altın, bakır veya bronz efekt.",
             "calcNote": "Dekoratif metal efekt alternatifi"
           }
         ]
@@ -566,7 +566,7 @@
       },
       {
         "q": "Soba boyası veya yüksek ısıya dayanıklı sprey boya altına astar sürülür mü?",
-        "a": "Hayır. Standart astarlar yüksek sıcaklıkta yumuşayıp yanarak üstündeki ısıya dayanıklı boyayı kabartır. Akçalı Yüksek Hararet Soba Boyası ve MOTIP Isıya Dayanıklı Boya tel fırça ile pastan temizlenmiş çıplak, yağsız ve soğuk metale doğrudan 2 ince kat uygulanmalıdır."
+        "a": "Astar sürülmez. Standart astarlar yüksek sıcaklıkta yumuşayıp yanarak üstündeki ısıya dayanıklı boyayı kabartır. Akçalı Yüksek Hararet Soba Boyası ve MOTIP Isıya Dayanıklı Boya tel fırça ile pastan temizlenmiş çıplak, yağsız ve soğuk metale doğrudan 2 ince kat uygulanmalıdır."
       },
       {
         "q": "Plastik tampon, PVC veya alüminyum doğrama boyarken neden astar gerekir?",
@@ -574,7 +574,7 @@
       },
       {
         "q": "İzmir Balçova ve Urla mağazalarınızda Akçalı'nın tüm renkleri ve MOTIP teknik spreyler stokta mı?",
-        "a": "Evet. Akçalı'nın 68 renk kartelası (düz, metalik, yaldız, floresan, jant, tampon, soba, vernik), Vual RAL serisi, Carat Colours dekoratif boyaları ve MOTIP teknik bakım spreylerinin tamamı (balata temizleyici, kontak temizleyici, beyaz gres, çinko, pütür, klima ve oto bakım) Balçova mağazamız ile Urla ana depomuzda stokludur."
+        "a": "Akçalı'nın 68 renk kartelası (düz, metalik, yaldız, floresan, jant, tampon, soba, vernik), Vual RAL serisi, Carat Colours dekoratif boyaları ve MOTIP teknik bakım spreylerinin tamamı (balata temizleyici, kontak temizleyici, beyaz gres, çinko, pütür, klima ve oto bakım) Balçova mağazamız ile Urla ana depomuzda stokludur."
       }
     ]
   },

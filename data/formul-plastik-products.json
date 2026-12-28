@@ -101,7 +101,7 @@
       "floatCtaLabel": "Fiyat & Stok Sor",
       "heroWordmark": "FORMÜL PLASTİK",
       "heroTagline": "PPRC BORU, PİRİNÇ GEÇİŞ & TESİSAT / İZMİR",
-      "manifestoEyebrow": "FORMÜL PLASTİK NEDİR?",
+      "manifestoEyebrow": "FORMÜL TESİSAT",
       "manifestoTitle": "SIVA ALTINDA 50 YILLIK SIZDIRMAZLIK",
       "manifestoParagraphs": [
         "Sıva altı tesisatta yapılan boru, pirinç diş veya conta hatası kırım olmadan düzelmez. Termal genleşmesi kontrolsüz borular sıcak su şaftında sarkar, düşük kaliteli pirinç rakorlar sıkma torkunda sıyrılır, ince etli PVC kolonlar ses ve koku kaçırır.",
@@ -147,11 +147,11 @@
           "imageAlt": "Mantar başlıklı EPS izolasyon plakası üzerine döşenmiş kırmızı EVOH PE-RT borular ve pirinç kollektör"
         }
       ],
-      "whyEyebrow": "NEDEN FORMÜL PLASTİK?",
+      "whyEyebrow": "TESİSAT KRİTERLERİ",
       "whyLabels": {
-        "advantages": "ŞANTİYEDE HANGİ SORUNLARI ÇÖZER?",
+        "advantages": "ŞANTİYEDE ÇÖZDÜĞÜ İŞLER",
         "options": "TESİSAT GRUPLARI",
-        "surfaceGuide": "DOĞRU BORU VE EK PARÇA NASIL SEÇİLİR?"
+        "surfaceGuide": "DOĞRU BORU VE EK PARÇA SEÇİMİ"
       },
       "whyAdvantages": [
         {
@@ -160,24 +160,24 @@
         },
         {
           "title": "Tork Altında Dönmeyen MS 58 Pirinç Kilit",
-          "desc": "Yüksek basınçlı enjeksiyonla PPRC gövdeye kilitlenen CW617N / MS 58 pirinç rakorlar ve altıgen anahtar ağızları armatür montajında çatlama ve sızıntı riskini keser."
+          "desc": "Yüksek basınçlı enjeksiyonla PPRC gövdeye sabitlenen CW617N / MS 58 pirinç rakorlar ve altıgen anahtar ağızları armatür montajında çatlama ve sızıntı riskini keser."
         },
         {
           "title": "3,2 mm Ağır Seri Tip 2 PVC ile Sessiz Kolon",
           "desc": "TS EN 1329-1 Tip 2 kalın etli PVC atık su boruları düşey şaftta akış sesini düşürür, dudaklı elastomer contasıyla koku geçişini önler."
         },
         {
-          "title": "Aynı Depoda Eksiksiz Çap ve Aksesuar Uyumu",
+          "title": "Aynı Depoda Tam Çap ve Aksesuar Uyumu",
           "desc": "Ø20 mm daire hattından Ø110 mm PPRC ana kolona, Ø50-Ø200 mm PVC giderden 12 ağızlı debili kollektöre kadar tüm sistem parçaları Balçova ve Urla depolarında birlikte bulunur."
         }
       ],
       "whySurfaceGuide": [
         {
-          "title": "Cam Elyaf PN20 mi, PN25 mi, Standart Düz PPRC mi?",
+          "title": "Cam Elyaf PN20, PN25 ve Standart Düz PPRC Ayrımı",
           "desc": "Daire içi soğuk su dağıtımında standart PN20 veya PN16 yeterlidir. Sıcak su ve kalorifer hatlarında sarkmayı önlemek için cam elyaf PN20, hidroforlu yüksek katlı ana kolon ve kazan dairelerinde kalın etli cam elyaf PN25 seçilir."
         },
         {
-          "title": "Alüminyum Folyolu Boru Ne Zaman Gerekir?",
+          "title": "Alüminyum Folyolu Borunun Kullanım Alanı",
           "desc": "Kapalı devre radyatör ısıtma hatlarında çelik petek ve kombi eşanjörünün korozyondan korunması için DIN 4726 oksijen bariyerli alüminyum folyolu PN25 boru tercih edilir; kaynak öncesi tıraşlama aparatı ile folyo soyulur."
         },
         {
@@ -185,12 +185,12 @@
           "desc": "Bina içi ana düşey kolonlarda, bodrum tavan askılarında ve toprak altı yatay hatlarda 3,2 mm et kalınlıklı Tip 2 ağır seri kullanılmalıdır. Tip 1 hafif seri yalnızca kat içi kısa lavabo ve süzgeç bağlantılarında uygundur."
         },
         {
-          "title": "Yerden Isıtmada Oksijen Bariyerli PE-RT Neden Şarttır?",
+          "title": "Yerden Isıtmada Oksijen Bariyerli PE-RT Gerekliliği",
           "desc": "5 katmanlı EVOH bariyerli 16×2,0 mm PE-RT boru tesisat suyuna oksijen difüzyonunu engelleyerek kombi pompası, eşanjör ve pirinç debili kollektörde çamurlaşma ve pas oluşumunu önler."
         }
       ],
       "appsEyebrow": "TESİSAT SİSTEMLERİ",
-      "appsTitle": "5 tesisat hattı için hazır metraj reçetesi.",
+      "appsTitle": "5 tesisat hattı için metraj reçetesi",
       "releasesEyebrow": "ÖNE ÇIKANLAR",
       "releasesTitle": "Şantiyede en sık seçilen 6 Formül ürünü",
       "releases": [
@@ -250,7 +250,7 @@
         }
       ],
       "dealerEyebrow": "YETKİLİ BAYİ",
-      "dealerTitle": "Balçova ve Urla mağazalarımız",
+      "dealerTitle": "Balçova ve Urla PPRC ve PVC depoları",
       "faqEyebrow": "SIKÇA SORULANLAR",
       "faqTitle": "Formül Plastik hakkında merak edilenler"
     },
@@ -610,11 +610,11 @@
     "faqs": [
       {
         "q": "Cam elyaf takviyeli PPRC boru ile standart düz PPRC arasındaki fark nedir?",
-        "a": "Standart düz PPRC borular sıcak su hatlarında yüksek termal uzama gösterip zamanla sarkma yapabilir. Formül cam elyaf takviyeli PN20 ve PN25 kompozit borularda orta katmandaki cam elyaf takviyesi termal genleşmeyi %75 azaltır; üstelik alüminyum folyo gibi tıraşlama gerektirmez, 260°C soket paftasında doğrudan kaynatılır."
+        "a": "Standart düz PPRC borular sıcak su hatlarında yüksek termal uzama gösterip zamanla sarkma yapabilir. Formül cam elyaf takviyeli PN20 ve PN25 kompozit borularda orta katmandaki cam elyaf takviyesi termal genleşmeyi %75 azaltır; alüminyum folyo gibi tıraşlama gerektirmez ve 260°C soket paftasında doğrudan kaynatılır."
       },
       {
         "q": "Formül MS 58 pirinç geçiş rakorları anahtarla sıkarken plastikten sıyrılır mı?",
-        "a": "Hayır. Formül pirinç ek parçalarında CW617N / MS 58 pirinç kovanın dış yüzeyinde çift yönlü tırtıl kilit kanalları bulunur ve PPRC gövdeye yüksek basınçlı enjeksiyonla sabitlenir. Doğru torkta montajda dönme veya diş sıyırma yaşanmaz."
+        "a": "Formül pirinç ek parçalarında CW617N / MS 58 pirinç kovanın dış yüzeyinde çift yönlü tırtıl kilit kanalları bulunur ve PPRC gövdeye yüksek basınçlı enjeksiyonla sabitlenir. Doğru torkta montajda dönme veya diş sıyırma yaşanmaz."
       },
       {
         "q": "PVC atık su kolonlarında Tip 2 ağır seri ile Tip 1 hafif seri nerede kullanılır?",

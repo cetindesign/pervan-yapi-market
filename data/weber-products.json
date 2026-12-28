@@ -99,10 +99,10 @@
       "floatCtaLabel": "Fiyat & Stok Sor",
       "heroWordmark": "WEBER",
       "heroTagline": "YAPI KİMYASALLARI / İZMİR YETKİLİ BAYİ",
-      "manifestoEyebrow": "WEBER NEDİR?",
+      "manifestoEyebrow": "WEBER SİSTEMİ",
       "manifestoTitle": "YÜZEYDEN ZEMİNE UYUMLU ŞANTİYE SİSTEMİ",
       "manifestoParagraphs": [
-        "Büyük ebatlı porselen kaplama, açık teras yalıtımı veya yerden ısıtmalı zemin şapı tek başına bir torba ürünle çözülmez. Astar, su yalıtımı, yapıştırıcı ve derz farklı sınıflardan karıştırıldığında Ege güneşinde genleşme çatlağı ve kabarma kaçınılmaz olur.",
+        "Büyük ebat porselen kaplama, açık teras yalıtımı veya yerden ısıtmalı zemin şapı tek başına bir torba ürünle yürümez. Astar, su yalıtımı, yapıştırıcı ve derz farklı sınıflardan karıştırıldığında yaz güneşinde genleşme çatlağı ve kabarma çıkar.",
         "Balçova ve Urla depolarımızda weberkol tozsuz konfor yapıştırıcıları, weberdry 30 kg ve 26 kg yalıtım setlerini, weberjoint derzleri, weberep R3/R4 tamir harçlarını ve weberfloor zemin serilerini uyumlu katmanlar halinde stokluyoruz."
       ],
       "mosaic": {
@@ -134,7 +134,7 @@
           "ctaLabel": "Yapıştırıcı & Derz",
           "href": "/katalog/weber#weberTile",
           "image": "assets/dk-weber-sys-porselen.jpg",
-          "imageAlt": "Ege villasında büyük ebat honlu porselen zemin karoları ve hassas derz uygulaması"
+          "imageAlt": "Büyük ebat honlu porselen zemin karoları ve hassas derz uygulaması"
         },
         {
           "title": "Weberdry Su Yalıtım Sistemleri",
@@ -145,11 +145,11 @@
           "imageAlt": "Çeşme kıyı villasında su yalıtımlı mozaik yüzme havuzu ve traverten kenar detayı"
         }
       ],
-      "whyEyebrow": "NEDEN WEBER?",
+      "whyEyebrow": "KATMAN KURALLARI",
       "whyLabels": {
-        "advantages": "ŞANTİYEDE HANGİ SORUNLARI ÇÖZER?",
+        "advantages": "ŞANTİYEDE ÇÖZDÜĞÜ İŞLER",
         "options": "ÜRÜN GRUPLARI",
-        "surfaceGuide": "DOĞRU WEBER KATMANI NASIL SEÇİLİR?"
+        "surfaceGuide": "DOĞRU WEBER KATMANI SEÇİMİ"
       },
       "whyAdvantages": [
         {
@@ -188,9 +188,9 @@
         }
       ],
       "appsEyebrow": "UYGULAMALAR",
-      "appsTitle": "Her yüzey için hazır Weber reçeteleri.",
+      "appsTitle": "6 şantiye uygulaması için Weber sırası",
       "releasesEyebrow": "ÖNE ÇIKANLAR",
-      "releasesTitle": "En çok kullanılan 6 Weber şantiye ürünü",
+      "releasesTitle": "En sık kullanılan 6 Weber ürünü",
       "releases": [
         {
           "productId": "weberkol-flex-konfor",
@@ -198,7 +198,7 @@
           "tabLabel": "Flex Konfor",
           "tdsSpec": "EN 12004 C2TE S1 / 25 kg",
           "sceneImage": "assets/dk-weber-sys-porselen.jpg",
-          "sceneAlt": "Ege villasında weberkol flex konfor ile döşenmiş büyük ebat porselen salon zemini",
+          "sceneAlt": "Weberkol flex konfor ile döşenmiş büyük ebat porselen salon zemini",
           "sceneCaption": "60x120 ve büyük format porselen karolarda tozsuz uygulama ve yüksek esneklik sunan C2TE S1 yapıştırıcı."
         },
         {
@@ -207,8 +207,8 @@
           "tabLabel": "Flex Ekstra",
           "tdsSpec": "EN 12004 C2TE S2 / 25 kg",
           "sceneImage": "assets/dk-weber-sys-teras.jpg",
-          "sceneAlt": "Dış cephe ve güneş gören Ege teraslarında weberkol flex ekstra uygulaması",
-          "sceneCaption": "Mega plaka porselen, yoğun güneş gören dış cephe ve zorlu ısıl genleşmeler için C2TE S2 ultra esnek yapıştırıcı."
+          "sceneAlt": "Dış cephe ve güneş gören teraslarda weberkol flex ekstra uygulaması",
+          "sceneCaption": "Mega plaka porselen, güneş gören dış cephe ve yoğun ısıl genleşme için C2TE S2 esnek yapıştırıcı."
         },
         {
           "productId": "weberdry-ss-10",
@@ -225,7 +225,7 @@
           "tabLabel": "Weberjoint Flex",
           "tdsSpec": "EN 13888 CG2WA / 20 kg",
           "sceneImage": "assets/dk-weber-sys-banyo.jpg",
-          "sceneAlt": "Modern Ege banyosunda weberjoint flex su itici esnek derz dolgu uygulaması",
+          "sceneAlt": "Modern banyoda weberjoint flex su itici esnek derz dolgu uygulaması",
           "sceneCaption": "Yerden ısıtmalı zeminler, teraslar ve yoğun trafikli alanlarda çatlamayan su itici CG2WA elastik derz."
         },
         {
@@ -248,7 +248,7 @@
         }
       ],
       "dealerEyebrow": "YETKİLİ BAYİ",
-      "dealerTitle": "Balçova ve Urla mağazalarımız",
+      "dealerTitle": "Balçova ve Urla Weber şantiye stoğu",
       "faqEyebrow": "SIKÇA SORULANLAR",
       "faqTitle": "Saint-Gobain Weber hakkında merak edilenler"
     },
@@ -278,7 +278,7 @@
         "deptTarget": "weberTile",
         "defaultArea": 60,
         "image": "assets/dk-weber-sys-porselen.jpg",
-        "imageAlt": "Büyük ebat honlu porselen zemin karoları ve hassas derzli Ege villası salonu",
+        "imageAlt": "Büyük ebat honlu porselen zemin karoları ve hassas derzli salon zemini",
         "desc": "Büyük ebatlı porselen ve yerden ısıtmalı zeminlerde astar, tozsuz S1/S2 çift taraflı tarama yapıştırıcı ve CG2WA elastik derz sistemi.",
         "steps": [
           {
@@ -326,7 +326,7 @@
         "deptTarget": "weberDry",
         "defaultArea": 25,
         "image": "assets/dk-weber-sys-banyo.jpg",
-        "imageAlt": "Modern traverten seramik kaplı ve gizli süzgeçli Ege banyosu",
+        "imageAlt": "Modern traverten seramik kaplı ve gizli süzgeçli banyo",
         "desc": "Kapalı ıslak hacimlerde duvar-zemin birleşimlerini pah bandıyla güvene alan, SS-7 easy yarı elastik yalıtım ve silikonlu derz paketi.",
         "steps": [
           {
@@ -595,7 +595,7 @@
     "faqs": [
       {
         "q": "Weberkol flex konfor ile weberkol flex ekstra arasındaki fark nedir?",
-        "a": "Her ikisi de büyük ebat porselen ve granit karolar için yüksek performanslı polimer katkılı yapıştırıcılardır. Weberkol flex konfor (C2TE S1) tozsuz konfor teknolojisiyle iç mekan tadilatlarında ve 60x120 cm porselenlerde idealdir; weberkol flex ekstra (C2TE S2) daha yüksek esnekliğiyle mega plakalar ve yoğun güneş gören dış cephelerde tercih edilir."
+        "a": "İkisi de büyük ebat porselen ve granit karolar için polimer katkılı yapıştırıcılardır. Weberkol flex konfor (C2TE S1) tozsuz yapısıyla iç mekan tadilatlarında ve 60x120 cm porselenlerde kullanılır; weberkol flex ekstra (C2TE S2) daha yüksek esnekliğiyle mega plakalar ve güneş gören dış cephelerde seçilir."
       },
       {
         "q": "Weberdry SS-10 ile weberdry SS-7 easy arasındaki fark ve set ağırlığı nedir?",
@@ -603,7 +603,7 @@
       },
       {
         "q": "Weberkol fermafix kova yapıştırıcı mıdır, hangi sınıftadır?",
-        "a": "Hayır, weberkol fermafix 25 kg kraft torbada sunulan TS EN 12004 C1TE sınıfı çimento esaslı seramik yapıştırıcısıdır. Kayma özelliği azaltılmış ve açık bekletme süresi uzatılmış yapısıyla iç mekan duvar ve zemin seramiklerinde kullanılır."
+        "a": "Kova değil, 25 kg kraft torbada gelen TS EN 12004 C1TE sınıfı çimento esaslı seramik yapıştırıcısıdır. Kayma özelliği azaltılmış ve açık bekletme süresi uzatılmış yapısıyla iç mekan duvar ve zemin seramiklerinde kullanılır."
       },
       {
         "q": "1 torba (25 kg) Weber seramik yapıştırıcı kaç m² alan kaplar?",
@@ -615,7 +615,7 @@
       },
       {
         "q": "Balçova ve Urla depolarınızdan paletli Weber şantiye teslimi yapıyor musunuz?",
-        "a": "Evet. Pervan Yapı Balçova ve Urla depolarımızda 30 Weber ürününün tamamı taze üretim tarihli stoktur. Tek torbadan komple palet sevkiyatına kadar İzmir, Urla, Güzelbahçe, Seferihisar ve Çeşme şantiyelerine aynı gün araç planlıyoruz."
+        "a": "Balçova ve Urla depolarımızda 30 Weber ürününün tamamı taze üretim tarihli stoktur. Tek torbadan komple palet sevkiyatına kadar İzmir, Urla, Güzelbahçe, Seferihisar ve Çeşme şantiyelerine aynı gün araç planlıyoruz."
       }
     ]
   },

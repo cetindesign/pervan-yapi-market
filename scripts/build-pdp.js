@@ -300,6 +300,16 @@ function assertCatalog(catalog, filePath) {
     }
     if (!Array.isArray(p.applicationNotes) || p.applicationNotes.length < 2) {
       errors.push(`[${p.id}] Must have at least 2 applicationNotes`);
+    } else {
+      for (let ni = 0; ni < p.applicationNotes.length; ni++) {
+        const note = p.applicationNotes[ni];
+        const hasText = typeof note === "string"
+          ? note.trim().length > 0
+          : Boolean(note && typeof note === "object" && (String(note.title || "").trim() || String(note.body || "").trim()));
+        if (!hasText) {
+          errors.push(`[${p.id}] Empty applicationNotes[${ni}]`);
+        }
+      }
     }
     for (const [key] of REQUIRED_SPECS) {
       if (!p.specs || !p.specs[key] || !String(p.specs[key]).trim()) {
@@ -626,14 +636,24 @@ function assertSeoStandards(allPages, options = {}) {
       if (/<p\s+class="brand-title">/i.test(mainHub)) {
         errors.push(`[seo:heading:${label}] Brand titles must use <h2>, found <p class="brand-title">`);
       }
+      const hubEmptyMain = mainHub.match(/<(h[1-6]|p|li|dt|dd)\b[^>]*>\s*<\/\1>/i);
+      if (hubEmptyMain) {
+        errors.push(`[seo:empty-tag:${label}] Empty <${hubEmptyMain[1]}> tag in <main>: "${hubEmptyMain[0]}"`);
+      }
     }
     if (isRootEntityOnly) continue;
 
+    // 1d-2. Disallow empty semantic text tags inside <main> across all 710 generated pages
+    const pageMainPart = (html.match(/<main\b[\s\S]*?<\/main>/i) || [""])[0];
+    const emptyMainTag = pageMainPart.match(/<(h[1-6]|p|li|dt|dd)\b[^>]*>\s*<\/\1>/i);
+    if (emptyMainTag) {
+      errors.push(`[seo:empty-tag:${label}] Empty <${emptyMainTag[1]}> tag in <main>: "${emptyMainTag[0]}"`);
+    }
+
     // 1e. Landing BreadcrumbList <-> visible <main> link parity
     if (label.startsWith("landing:")) {
-      const mainPart = (html.match(/<main\b[\s\S]*?<\/main>/i) || [""])[0];
       const ldAll = ldBlocks.map((m) => m[1]).join("\n");
-      if (ldAll.includes(`${SITE_ORIGIN}/yetkili-bayilikler`) && !/<a\b[^>]*href="\/yetkili-bayilikler"/i.test(mainPart)) {
+      if (ldAll.includes(`${SITE_ORIGIN}/yetkili-bayilikler`) && !/<a\b[^>]*href="\/yetkili-bayilikler"/i.test(pageMainPart)) {
         errors.push(`[seo:crumb:${label}] BreadcrumbList references /yetkili-bayilikler without visible link in <main>`);
       }
     }
@@ -931,27 +951,102 @@ function buildStoreEntities(catalog) {
   ];
 }
 
+function getBrandMeasureProfile(catalog) {
+  const physics = catalog && catalog.landing && catalog.landing.showcase && catalog.landing.showcase.mosaic
+    ? catalog.landing.showcase.mosaic.physics
+    : "";
+  if (physics === "cimentas") {
+    return {
+      isNonM2: true,
+      unitType: "volume",
+      pdpCoverageCta: "Dozaj hesapla",
+      sysGuideCta: "Dozajı Hesapla",
+      sheetGuideCta: "Dozaj Hesaplayıcıyı Aç",
+      guideBandTitle: "Döküm işine göre dozaj ve torba adedini hesaplayın.",
+      guideBandDescSuffix: "işleri için Çimentaş dozaj reçeteleri ve canlı torba hesaplayıcı.",
+      appsFootNoun: "uygulama",
+      catFootTitle: "İşe göre doğru çimento sınıfını seçin"
+    };
+  }
+  if (physics === "formul" || physics === "hakan") {
+    return {
+      isNonM2: true,
+      unitType: "linear",
+      pdpCoverageCta: "Hat metrajı hesapla",
+      sysGuideCta: "Hat Metrajı Hesapla",
+      sheetGuideCta: "Metraj Hesaplayıcıyı Aç",
+      guideBandTitle: "Hat uzunluğuna göre boru ve ek parça adetlerini hesaplayın.",
+      guideBandDescSuffix: `hatları için ${catalog.brand} sistem reçeteleri ve canlı metraj hesaplayıcı.`,
+      appsFootNoun: "tesisat sistemi",
+      catFootTitle: "Hatta göre doğru boru sistemini seçin"
+    };
+  }
+  if (physics === "akcali") {
+    return {
+      isNonM2: false,
+      unitType: "can",
+      pdpCoverageCta: "Kutu hesabı",
+      sysGuideCta: "Kutu Adedini Hesapla",
+      sheetGuideCta: "Kutu Hesaplayıcıyı Aç",
+      guideBandTitle: "Boyayacağınız alana göre kutu sayısını ve astarı hesaplayın.",
+      guideBandDescSuffix: "uygulamaları için Akçalı sprey reçeteleri ve canlı kutu hesaplayıcı.",
+      appsFootNoun: "uygulama",
+      catFootTitle: "Yüzeye göre doğru sprey ve astarı seçin"
+    };
+  }
+  return {
+    isNonM2: false,
+    unitType: "area",
+    pdpCoverageCta: "m² hesapla",
+    sysGuideCta: "m² Sarfiyatı Hesapla",
+    sheetGuideCta: "m² Hesaplayıcıyı Aç",
+    guideBandTitle: "Yüzeyinize göre katman sırasını ve metrajı hesaplayın.",
+    guideBandDescSuffix: `uygulamaları için ${catalog.brand} sistem reçeteleri ve canlı m² sarfiyat hesaplayıcı.`,
+    appsFootNoun: "yüzey",
+    catFootTitle: "Yüzeye uygun katman sistemini seçin"
+  };
+}
+
 function buildPdpFaqs(catalog, p) {
   if (Array.isArray(p.faqs) && p.faqs.length > 0) {
     return p.faqs;
   }
+  const profile = getBrandMeasureProfile(catalog);
   const hasM2 = /m²/i.test((p.specs && p.specs.coverage) || "");
   const usagePreview = (p.usageAreas || []).slice(0, 4).join("; ");
+
+  let q2;
+  let a2;
+  if (profile.unitType === "volume") {
+    q2 = `${p.name} hangi torba ağırlıklarında satılır ve dozajı nedir?`;
+    a2 = `${p.name}, ${p.specs.packaging} olarak stoklanır. Referans dozaj ${p.specs.consumption}, karşılık gelen kaplama ${p.specs.coverage} aralığındadır. Döküm hacminizi WhatsApp'tan iletirseniz gereken torba sayısını çıkarırız.`;
+  } else if (profile.unitType === "linear") {
+    q2 = `${p.name} hangi çap ve paketlerde bulunur, basınç değeri nedir?`;
+    a2 = `${p.name}, ${p.specs.packaging} seçenekleriyle stoklanır. Bağlantı ve tüketim bilgisi: ${p.specs.consumption}; basınç veya hat değeri: ${p.specs.coverage}. Tesisat metrajınızı WhatsApp'tan paylaşırsanız boy ve ek parça listesini hazırlarız.`;
+  } else if (profile.unitType === "can") {
+    q2 = `${p.name} tek kutuyla ne kadar alan boyar ve ambalajı nedir?`;
+    a2 = `${p.name}, ${p.specs.packaging} olarak satılır. Önerilen uygulama sarfiyatı ${p.specs.consumption}, ortalama kaplama ${p.specs.coverage} düzeyindedir. Boyayacağınız yüzeyin ölçüsünü WhatsApp'tan iletirseniz gereken kutu adedini netleştiririz.`;
+  } else {
+    q2 = hasM2
+      ? `${p.name} kaç m² alan kaplar ve hangi ambalajlarda bulunur?`
+      : `${p.name} sarfiyatı ve ambalaj seçenekleri nelerdir?`;
+    a2 = `${p.name}, ${p.specs.packaging} ambalajlarında stoklanır. Önerilen sarfiyat ${p.specs.consumption}, ortalama kaplama ${p.specs.coverage} düzeyindedir. Uygulama ölçünüzü WhatsApp'tan paylaşırsanız yüzey durumuna göre net ambalaj adedini çıkarırız.`;
+  }
+
+  const q3 = profile.unitType === "linear"
+    ? `${p.name} hangi tesisat hatlarında kullanılır ve dayanım sınırı nedir?`
+    : `${p.name} hangi yüzeylerde kullanılır ve kuruma süresi nedir?`;
+  const a3 = profile.unitType === "linear"
+    ? `Başlıca kullanım yerleri: ${usagePreview}. İşletme ve dayanım bilgisi: ${p.specs.curing}.`
+    : `Başlıca kullanım yerleri: ${usagePreview}. Kuruma ve servis bilgisi: ${p.specs.curing}.`;
+
   return [
     {
-      q: `${p.name} İzmir, Balçova, Urla ve Çeşme'de nereden temin edilir?`,
-      a: `${p.name}, ${catalog.brand} İzmir yetkili bayisi Pervan Yapı'nın Balçova (Eğitim Mah., her gün 08:30 - 19:30, ${catalog.balcovaPhoneDisplay}) ve Urla (Kalabak Mah., Pzt - Cmt 07:30 - 18:30, ${catalog.urlaPhoneDisplay}) mağaza ve depolarında orijinal ambalajlı stoktan teslim edilir. Balçova, Narlıdere, Güzelbahçe, Urla, Seferihisar, Alaçatı ve Çeşme şantiyelerine stoklu siparişlerde aynı gün sevkiyat planlanır.`
+      q: `${p.name} İzmir Balçova ve Urla'da stoktan alınabilir mi?`,
+      a: `${p.name}, ${catalog.brand} İzmir yetkili bayisi Pervan Yapı'nın Balçova (Eğitim Mah., her gün 08:30 - 19:30, ${catalog.balcovaPhoneDisplay}) ve Urla (Kalabak Mah., Pzt - Cmt 07:30 - 18:30, ${catalog.urlaPhoneDisplay}) depolarında orijinal ambalajıyla bulunur. Balçova, Narlıdere, Güzelbahçe, Urla, Seferihisar, Alaçatı ve Çeşme şantiyelerine stoklu kalemlerde aynı gün sevkiyat çıkarıyoruz.`
     },
-    {
-      q: hasM2
-        ? `${p.name} kaç m² alan kaplar ve hangi ambalajlarda satılır?`
-        : `${p.name} sarfiyatı ve ambalaj seçenekleri nelerdir?`,
-      a: `Ambalaj seçenekleri: ${p.specs.packaging}. Sarfiyat: ${p.specs.consumption}. Kaplama verisi: ${p.specs.coverage}. Uygulama alanı ölçünüzü WhatsApp üzerinden paylaşarak net ambalaj adedi hesaplatabilirsiniz.`
-    },
-    {
-      q: `${p.name} nerelerde kullanılır ve uygulama koşulları nedir?`,
-      a: `Başlıca kullanım alanları: ${usagePreview}. Kuruma ve servis bilgisi: ${p.specs.curing}.`
-    }
+    { q: q2, a: a2 },
+    { q: q3, a: a3 }
   ];
 }
 
@@ -1133,7 +1228,7 @@ function renderFooter(catalog) {
   <div class="footer-sizer">
    <div>
     <a class="footer-logo" title="PERVAN" href="/">Pervan</a>
-    <div class="copyright">&copy; 1998 &ndash; 2026 Pervan Yapı Market &amp; Taahhüt. Balçova / İzmir</div>
+    <div class="copyright">&copy; 1998 - 2026 Pervan Yapı Market &amp; Taahhüt. Balçova / İzmir</div>
    </div>
 
    <div class="menu-container">
@@ -1208,10 +1303,11 @@ function renderPdpHtml(catalog, p, productMap) {
   const coverageGuideHref = catalog.guidePage
     ? (matchedSystem ? `${catalog.guidePage}#${matchedSystem.id}` : catalog.guidePage)
     : "";
+  const profile = getBrandMeasureProfile(catalog);
   const coverageText = (p.specs && (p.specs.coverage || p.specs.consumption)) || "";
   const coverageLabel = p.specs && p.specs.coverage ? "Kaplama" : "Sarfiyat";
   const coverageLinkHtml = coverageGuideHref
-    ? ` <a href="${escapeHtml(coverageGuideHref)}" class="pdp-coverage-link">m² hesapla &rarr;</a>`
+    ? ` <a href="${escapeHtml(coverageGuideHref)}" class="pdp-coverage-link">${escapeHtml(profile.pdpCoverageCta)} &rarr;</a>`
     : "";
   const coverageHtml = coverageText
     ? `\n      <p class="pdp-size-coverage"><strong>${coverageLabel}:</strong> ${escapeHtml(coverageText)}${coverageLinkHtml}</p>`
@@ -1248,10 +1344,21 @@ function renderPdpHtml(catalog, p, productMap) {
     .join("\n");
 
   const notesHtml = p.applicationNotes
-    .map((note) => `      <div class="pdp-note">
-       <h3>${escapeHtml(note.title)}</h3>
-       <p>${escapeHtml(note.body)}</p>
-      </div>`)
+    .map((note) => {
+      if (typeof note === "string") {
+        const text = note.trim();
+        if (!text) return "";
+        return `      <div class="pdp-note">\n       <p>${escapeHtml(text)}</p>\n      </div>`;
+      }
+      const title = String((note && note.title) || "").trim();
+      const body = String((note && note.body) || "").trim();
+      if (!title && !body) return "";
+      const parts = [];
+      if (title) parts.push(`       <h3>${escapeHtml(title)}</h3>`);
+      if (body) parts.push(`       <p>${escapeHtml(body)}</p>`);
+      return `      <div class="pdp-note">\n${parts.join("\n")}\n      </div>`;
+    })
+    .filter(Boolean)
     .join("\n");
 
   const relatedHtml = (p.relatedIds || [])
@@ -1329,8 +1436,8 @@ function renderPdpHtml(catalog, p, productMap) {
           ? `${catalog.guidePage}#${matchedSystem.id}`
           : guidePageHref;
         const sysGuideLabel = catalog.guidePage
-          ? "m² Sarfiyatı Hesapla &rarr;"
-          : `Tüm ${escapeHtml(catalog.brand)} Yüzey Çözümleri &rarr;`;
+          ? `${escapeHtml(profile.sysGuideCta)} &rarr;`
+          : `Tüm ${escapeHtml(catalog.brand)} Uygulama Çözümleri &rarr;`;
         return `\n  <section class="pdp-system" aria-label="${escapeHtml(sysHeading)}">
    <div class="pdp-system-card">
     <div class="pdp-system-media">
@@ -1364,8 +1471,8 @@ ${sysStepsHtml}
    <div class="pdp-guide-band-inner">
     <div>
      <p class="pdp-system-eyebrow">${escapeHtml(guideEyebrow)}</p>
-     <h2 class="pdp-guide-band-title">Yüzeyinize göre katman sırası ve metrajı hesaplayın.</h2>
-     <p class="pdp-guide-band-desc">${escapeHtml(surfaceList)} uygulamaları için ${escapeHtml(catalog.brand)} sistem reçeteleri ve canlı sarfiyat hesaplayıcı.</p>
+     <h2 class="pdp-guide-band-title">${escapeHtml(profile.guideBandTitle)}</h2>
+     <p class="pdp-guide-band-desc">${escapeHtml(surfaceList)} ${escapeHtml(profile.guideBandDescSuffix)}</p>
     </div>
     <a href="${escapeHtml(catalog.guidePage)}" class="pdp-btn pdp-btn-primary pdp-guide-band-cta">${escapeHtml(guideHeading)} &rarr;</a>
    </div>
@@ -1468,7 +1575,7 @@ ${sizeButtonsHtml}
 
      <div class="pdp-availability-row">
       <div class="pdp-availability">
-       <a href="/balcova-showroom">Balçova</a> ve <a href="/urla-lojistik-depo">Urla</a> mağaza ile depolarımızdan teslim.
+       <a href="/balcova-showroom">Balçova</a> ve <a href="/urla-lojistik-depo">Urla</a> depolarımızdan stoktan teslim.
       </div>
       <button type="button" id="pdpShareBtn" class="pdp-share-btn"><span id="pdpShareLabel">Paylaş</span></button>
      </div>
@@ -1526,7 +1633,7 @@ ${systemSectionHtml}
    <div class="pdp-faq-grid">
     <div>
      <h2 class="pdp-block-title">Sıkça Sorulan Sorular</h2>
-     <p class="pdp-faq-lead">${escapeHtml(p.name)} hakkında İzmir, Balçova, Urla ve Çeşme stok, teslimat ve uygulama bilgileri.</p>
+     <p class="pdp-faq-lead">${escapeHtml(p.name)} için Balçova ve Urla stok, teslimat ve uygulama bilgileri.</p>
     </div>
     <div class="pdp-faq-list">
 ${pdpFaqsHtml}
@@ -2058,11 +2165,12 @@ ${processMetricsHtml}
     })
     .join("\n");
 
+  const profile = getBrandMeasureProfile(catalog);
   const landingGuideHeading = landing.guideHeading || "Uygulama Rehberi ve m² Hesabı";
   const appsFootHtml = hasGuidePage
     ? `\n  <div class="dk-wrap">
    <div class="dk-apps-foot">
-    <p class="dk-apps-foot-note">Tüm ${(landing.systems || []).length} yüzey için katman sırası, alternatif ürün ayrımı ve canlı metraj hesabı.</p>
+    <p class="dk-apps-foot-note">Tüm ${(landing.systems || []).length} ${escapeHtml(profile.appsFootNoun)} için adım sırası, alternatif ürün ayrımı ve canlı hesaplayıcı.</p>
     <a href="${escapeHtml(catalog.guidePage)}" class="dk-apps-foot-link"><span>${escapeHtml(catalog.brand)} ${escapeHtml(landingGuideHeading)}</span><span aria-hidden="true">&rarr;</span></a>
    </div>
   </div>`
@@ -2129,7 +2237,7 @@ ${sheetPanelsHtml}
   </div>
   <div class="bl-sheet-foot">
    <a href="${escapeHtml(waHref)}" class="bl-btn bl-btn-primary" id="blSheetWa" target="_blank" rel="noopener">${waIcon}<span>Bu Çözüm İçin WhatsApp&#39;tan Sor</span></a>
-   <a href="${escapeHtml(catalog.guidePage || catalogPage)}" class="bl-sheet-cat-link" id="blSheetCatLink">${catalog.guidePage ? "m² Hesaplayıcıyı Aç &rarr;" : "Bu kategorideki tüm ürünler"}</a>
+   <a href="${escapeHtml(catalog.guidePage || catalogPage)}" class="bl-sheet-cat-link" id="blSheetCatLink">${catalog.guidePage ? `${escapeHtml(profile.sheetGuideCta)} &rarr;` : "Bu kategorideki tüm ürünler"}</a>
   </div>
  </div>
 </div>\n`;
@@ -2654,7 +2762,7 @@ ${kkSwatchesHtml}
         thickCm: 10,
         specLine: "2 gün >= 10 MPa / 28 gün 32,5 - 52,5 MPa / sülfat dirençli SR",
         scene: "assets/dk-cimentas-sys-sahil.webp",
-        sceneAlt: "Ege kıyısında deniz suyuna dayanıklı temel ve istinat betonu",
+        sceneAlt: "Kıyı şeridinde deniz suyuna dayanıklı temel ve istinat betonu",
         guideHash: "sahil-temel-sr"
       }
     ];
@@ -2791,7 +2899,7 @@ ${cmTabsHtml}
         secondaryUnitLabel: "kg",
         specLine: "1K UV dayanımlı poliüretan / 2 kat 1,5 - 2,0 kg/m² / + Pah Bandı",
         scene: "assets/dk-weber-sys-teras.jpg",
-        sceneAlt: "Ege sahilinde UV dayanımlı poliüretan membran kaplı açık teras",
+        sceneAlt: "UV dayanımlı poliüretan membran kaplı açık teras",
         guideHash: "acik-teras-yalitimi"
       },
       {
@@ -2917,7 +3025,7 @@ ${wbTabsHtml}
         secondaryUnitLabel: "L",
         specLine: "2 kat ~0,21 L/m² (15 L kova ~70 m²) / + Saten Alçı Astarı (20-25 m²/L)",
         scene: "assets/dk-marshall-sys-silinebilir.jpg",
-        sceneAlt: "Sabah ışığında ipeksi mat beyaz boyalı çağdaş Ege villası salon duvarları",
+        sceneAlt: "Gün ışığı alan ipeksi mat beyaz boyalı salon duvarları",
         guideHash: "silinebilir-ic-cephe"
       },
       {
@@ -2945,7 +3053,7 @@ ${wbTabsHtml}
         badge: "AKRİKOR %100 SAF AKRİLİK",
         product: "Anti Alkali Astar + Akrikor Saf Akrilik",
         shortProduct: "Akrikor Saf Akrilik",
-        note: "Urla ve Çeşme kıyısında deniz tuzu serpintisine ve yoğun Ege güneşine dirençli %100 saf akrilik cephe",
+        note: "Urla ve Çeşme cephelerinde deniz tuzuna ve UV ışınlarına dirençli %100 saf akrilik dış cephe boyası",
         primaryName: "Akrikor Saf Akrilik",
         primaryRate: 0.16,
         primaryUnitQty: 15,
@@ -2955,7 +3063,7 @@ ${wbTabsHtml}
         secondaryUnitLabel: "L",
         specLine: "2 kat ~0,16 L/m² (15 L kova ~90 m²) / + Akrikor Anti Alkali+Örtücü Astar",
         scene: "assets/dk-marshall-sys-akrikor.jpg",
-        sceneAlt: "Çeşme kıyısında güneş ve deniz nemine dayanıklı mat beyaz boyalı çağdaş Ege villası",
+        sceneAlt: "Çeşme'de güneş ve deniz nemine dayanıklı mat beyaz boyalı dış cephe",
         guideHash: "sahil-dis-cephe-akrikor"
       },
       {
@@ -3090,7 +3198,7 @@ ${mrTabsHtml}
         badge: "%100 SAF AKRİLİK / SAHİL",
         product: "Premium Dış Astar + Fenomen Saf Akrilik",
         shortProduct: "Fenomen Saf Akrilik",
-        note: "Urla ve Çeşme sahil cephelerinde UV güneşine ve deniz nemine direnen elastomerik dış cephe boyası",
+        note: "Urla ve Çeşme dış cephelerinde UV ışınlarına ve deniz nemine direnen saf akrilik dış cephe boyası",
         primaryName: "Fenomen Saf Akrilik",
         primaryRate: 0.21,
         primaryUnitQty: 15,
@@ -3100,7 +3208,7 @@ ${mrTabsHtml}
         secondaryUnitLabel: "kg",
         specLine: "2 kat ~0,21 L/m² (15 L kova ~70 m²) / Renk makinesiyle özel dış tonlar",
         scene: "assets/dk-fawori-sys-dis-cephe.jpg",
-        sceneAlt: "Urla kıyısında taş kaide üzerinde mat sıcak beyaz boyalı çağdaş Ege villası",
+        sceneAlt: "Urla'da taş kaide üzerinde mat sıcak beyaz boyalı villa cephesi",
         guideHash: "fenomen-sahil-dis-cephe"
       },
       {
@@ -3273,7 +3381,7 @@ ${fwTabsHtml}
         badge: "1,5 MM ÇATLAK KÖPRÜ / 2 KAT",
         product: "TEK 202 Flexible Mat Dış Cephe",
         shortProduct: "202 Flexible Mat",
-        note: "Ege sahilinde 1,5 mm kılcal sıva çatlaklarını köprüleyen, yüksek UV ve alkali dirençli saf akrilik dış boya.",
+        note: "1,5 mm kılcal sıva çatlaklarını köprüleyen, UV ve alkali dirençli saf akrilik dış cephe boyası.",
         primaryName: "TEK 202 Flexible Mat",
         primaryRate: 0.24,
         primaryUnitQty: 15,
@@ -3283,7 +3391,7 @@ ${fwTabsHtml}
         secondaryUnitLabel: "kg",
         specLine: "2 kat ~0,24 L/m² (15 L kova ~62 m²) / + 502 Silikonlu Dış Astar",
         scene: "assets/dk-tekboya-sys-dis-cephe.jpg",
-        sceneAlt: "Urla kıyısında pürüzsüz beyaz boyalı çağdaş Ege konut dış cephesi",
+        sceneAlt: "Urla'da pürüzsüz beyaz boyalı konut dış cephesi",
         guideHash: "sahil-dis-cephe"
       },
       {
@@ -3584,7 +3692,7 @@ ${fmPresetsHtml}
         badge: "FRAUNHOFER IBP / 12-18 dB(A)",
         product: "GF Hakan Silenta Premium 13 dB & Akustik Ek Parçalar",
         shortProduct: "Silenta Sessiz Seri",
-        note: "3 katmanlı mineral katkılı gövde, 45° akustik çatal, 2×45° sessiz taban dönüşü ve EPDM lastikli ses kelepçesiyle fısıltı altında şaft.",
+        note: "3 katmanlı mineral katkılı gövde, 45° akustik çatal, 2×45° sessiz taban dönüşü ve EPDM lastikli kelepçeyle 12-18 dB(A) sessiz kolon.",
         measureLabel: "Hat",
         measureUnit: "m",
         presets: [25, 45, 90],
@@ -3630,7 +3738,7 @@ ${fmPresetsHtml}
         badge: "EN 607 UV OLUK / 95°C HT-PP",
         product: "GF Hakan UV PVC Yağmur Oluğu & 95°C HT-PP Gider",
         shortProduct: "UV Oluk & HT-PP",
-        note: "Ege sahil havasında paslanmayan UV PVC yarım daire çatı yağmur oluğu, EPDM contalı iniş hunisi ve 95°C dayanımlı HT-PP sıcak gider.",
+        note: "Tuzlu kıyı havasında paslanmayan UV PVC yarım daire çatı yağmur oluğu, EPDM contalı iniş hunisi ve 95°C dayanımlı HT-PP gider hattı.",
         measureLabel: "Saçak",
         measureUnit: "m",
         presets: [20, 40, 80],
@@ -3644,7 +3752,7 @@ ${fmPresetsHtml}
         secondaryUnitLabel: "parça",
         specLine: "EN 607 UV katkılı 4 m boy / 50-60 cm askı aralığı / Ø75-Ø100 iniş",
         scene: "assets/dk-hakan-sys-htpp-oluk.jpg",
-        sceneAlt: "Ege taş villa saçağında gri UV PVC yarım daire yağmur oluğu, iniş hunisi ve kelepçeli iniş borusu",
+        sceneAlt: "Taş villa saçağında gri UV PVC yarım daire yağmur oluğu, iniş hunisi ve kelepçeli iniş borusu",
         guideHash: "htpp-ve-yagmur-olugu"
       },
       {
@@ -4225,6 +4333,7 @@ function renderBrandCatalogHtml(catalog) {
   const brandLogoRel = landing.logo ? landing.logo.replace(/^\/+/, "") : "";
   const logoW = landing.logoWidth || 1120;
   const logoH = landing.logoHeight || 249;
+  const profile = getBrandMeasureProfile(catalog);
   const catalogSearchPlaceholder = landing.catalogSearchPlaceholder || "Ürün adı veya yüzey ara (örn: Liquid Glass, havuz, nem)";
   const catalogSystemsSummary = ((landing.systems || []).map((s) => s.tabLabel.toLocaleLowerCase("tr-TR")).slice(0, 5).join(", ")) || "yüzey";
   const bodyThemeAttr = buildThemeStyleAttr(catalog);
@@ -4385,8 +4494,8 @@ ${allCardsHtml}
  <section class="bl-cat-foot" aria-label="Teknik Destek ve Sistem Seçimi">
   <div class="bl-wrap bl-cat-foot-inner">
    <div>
-    <h2 class="bl-chapter-title">Yüzeyinize uygun katman sistemini seçin</h2>
-    <p class="bl-chapter-sub">${escapeHtml(catalogSystemsSummary.charAt(0).toLocaleUpperCase("tr-TR") + catalogSystemsSummary.slice(1))} reçeteleri için uygulama rehberini inceleyin veya WhatsApp&#39;tan sorun.</p>
+    <h2 class="bl-chapter-title">${escapeHtml(profile.catFootTitle)}</h2>
+    <p class="bl-chapter-sub">${escapeHtml(catalogSystemsSummary.charAt(0).toLocaleUpperCase("tr-TR") + catalogSystemsSummary.slice(1))} reçeteleri için uygulama rehberine bakın veya WhatsApp&#39;tan sorun.</p>
    </div>
    <div class="bl-cat-foot-actions">
     <a href="${escapeHtml(catalog.guidePage || `${catalog.brandPage}#sistem-secici`)}" class="bl-btn bl-btn-outline">${catalog.guidePage ? escapeHtml(landing.guideHeading || "Uygulama Rehberi & m² Hesabı") : "Uygulama Rehberi"}</a>
@@ -4408,20 +4517,35 @@ ${renderFooter(catalog)}
 }
 
 function buildGuideFaqs(catalog) {
+  const profile = getBrandMeasureProfile(catalog);
   const systems = (catalog.landing && catalog.landing.systems) || [];
   const surfaceList = systems.map((s) => s.tabLabel).join(", ");
+
+  let q1;
+  let a1;
+  if (profile.unitType === "volume") {
+    q1 = `${catalog.brand} dozaj rehberindeki kg ve torba değerleri nasıl hesaplanır?`;
+    a1 = `Hesaplayıcı her TS EN 197-1 çimento sınıfı için referans döküm kalınlığını ve kg/m³ dozaj aralığını baz alır. Taşıyıcı betonarme işlerde statik proje reçetesi esastır; kesin torba ve palet sayısı için metrajınızı Balçova (${catalog.balcovaPhoneDisplay}) veya Urla (${catalog.urlaPhoneDisplay}) ekibimizle paylaşabilirsiniz.`;
+  } else if (profile.unitType === "linear") {
+    q1 = `${catalog.brand} uygulama rehberindeki metraj ve parça adetleri nasıl hesaplanır?`;
+    a1 = `Hesaplayıcı hat uzunluğuna veya ısıtma alanına göre boru boyu, kangal metrajı ve ortalama ek parça tüketimini baz alır. Nihai parça listesi tesisat projesindeki dirsek, çatal ve vana sayısına göre değişir; proje metrajınızı Balçova (${catalog.balcovaPhoneDisplay}) veya Urla (${catalog.urlaPhoneDisplay}) ekibimize ileterek kesin liste alabilirsiniz.`;
+  } else if (profile.unitType === "can") {
+    q1 = `${catalog.brand} sprey reçetelerindeki kutu adetleri nasıl hesaplanır?`;
+    a1 = `Hesaplayıcı her 400 ml veya 500 ml spreyin teknik veri föyündeki (TDS) kat sayısı ve kaplama aralığını esas alır. Emici ahşap, koyudan açığa renk geçişi veya çok parçalı objeler için gereken kutu ve astar adedini Balçova (${catalog.balcovaPhoneDisplay}) ya da Urla (${catalog.urlaPhoneDisplay}) ekibimizle netleştirebilirsiniz.`;
+  } else {
+    q1 = `${catalog.brand} uygulama reçetelerindeki m² sarfiyat değerleri nasıl hesaplanır?`;
+    a1 = `Hesaplayıcı her ürünün teknik veri föyündeki (TDS) önerilen kat sayısı ve m² sarfiyat aralığını esas alır. Yüzeyin emiciliği, çatlak yoğunluğu ve eski kaplama durumuna göre net ambalaj adedi teyidi için ölçünüzü Balçova (${catalog.balcovaPhoneDisplay}) veya Urla (${catalog.urlaPhoneDisplay}) ekibimizle paylaşabilirsiniz.`;
+  }
+
   return [
-    {
-      q: `${catalog.brand} uygulama reçetelerindeki m² sarfiyat değerleri nasıl hesaplanır?`,
-      a: `Hesaplayıcı her ürünün teknik veri föyündeki (TDS) önerilen kat sayısı ve m² sarfiyat aralığını esas alır. Yüzeyin emiciliği, çatlak yoğunluğu ve eski kaplama durumuna göre net ambalaj adedi teyidi için metrajınızı Balçova (${catalog.balcovaPhoneDisplay}) veya Urla (${catalog.urlaPhoneDisplay}) ekibimizle paylaşabilirsiniz.`
-    },
+    { q: q1, a: a1 },
     {
       q: `Katman sırası ile alternatif ürünler arasındaki fark nedir?`,
-      a: `01, 02, 03 olarak numaralanan ürünler aynı yüzeyde sırayla üst üste uygulanan sistem katmanlarıdır. Alternatif olarak ayrılan ürünler ise farklı yüzey, doku veya iklim koşulları için tek başına ya da tamamlayıcı olarak seçilir.`
+      a: `01, 02, 03 olarak numaralanan ürünler aynı uygulamada sırayla birlikte kullanılan ana kalemlerdir. ALT olarak ayrılan ürünler ise farklı yüzey, çap veya çalışma koşulları için tek başına ya da tamamlayıcı olarak seçilir.`
     },
     {
       q: `${catalog.brand} sistem ürünleri İzmir, Balçova, Urla ve Çeşme'ye stoktan teslim edilir mi?`,
-      a: `${surfaceList} uygulamalarına ait tüm ${catalog.brand} ürünleri Pervan Yapı'nın Balçova (her gün 08:30 - 19:30) ve Urla (Pzt - Cmt 07:30 - 18:30) mağaza ile depolarında stokludur. Balçova, Narlıdere, Güzelbahçe, Urla, Seferihisar, Alaçatı ve Çeşme şantiyelerine stoklu siparişlerde aynı gün sevkiyat planlanır.`
+      a: `${surfaceList} uygulamalarına ait tüm ${catalog.brand} ürünleri Pervan Yapı'nın Balçova (her gün 08:30 - 19:30) ve Urla (Pzt - Cmt 07:30 - 18:30) depolarında stokludur. Balçova, Narlıdere, Güzelbahçe, Urla, Seferihisar, Alaçatı ve Çeşme şantiyelerine stoklu siparişlerde aynı gün sevkiyat çıkarıyoruz.`
     }
   ];
 }
@@ -4510,6 +4634,7 @@ function renderBrandGuideHtml(catalog, productMap) {
   const canonicalUrl = `${SITE_ORIGIN}${catalog.guidePage}`;
   const catalogPage = catalog.catalogPage || catalog.brandPage;
   const ogImageAbs = `${SITE_ORIGIN}/${(landing.shareOgImage || landing.ogImage).replace(/^\/+/, "")}`;
+  const profile = getBrandMeasureProfile(catalog);
   const guideHeading = landing.guideHeading || "Uygulama Rehberi ve m² Hesabı";
   const brandLogoRel = landing.logo ? landing.logo.replace(/^\/+/, "") : "";
   const logoW = landing.logoWidth || 1120;
@@ -4578,6 +4703,25 @@ function renderBrandGuideHtml(catalog, productMap) {
       const area = Math.max(1, Math.round(Number(sys.defaultArea) || 50));
       const areaUnit = sys.areaUnit || "m²";
       const isLinearUnit = areaUnit !== "m²";
+      const isVolumeBrand = profile.unitType === "volume";
+      const isCanBrand = profile.unitType === "can";
+      const calcRegionLabel = isLinearUnit
+        ? `${sys.tabLabel} Hat Metraj Hesaplayıcı`
+        : (isVolumeBrand
+          ? `${sys.tabLabel} Dozaj ve Torba Hesaplayıcı`
+          : (isCanBrand ? `${sys.tabLabel} Kutu Adedi Hesaplayıcı` : `${sys.tabLabel} m² Sarfiyat Hesaplayıcı`));
+      const calcEyebrow = isLinearUnit
+        ? "Canlı Hat Metraj Hesabı"
+        : (isVolumeBrand
+          ? "Canlı Dozaj ve Torba Hesabı"
+          : (isCanBrand ? "Canlı Kutu Adedi Hesabı" : "Canlı m² Sarfiyat Hesabı"));
+      const calcSub = isLinearUnit
+        ? "Tahmini boru hattı uzunluğunu girin, ana parça adetleri anında güncellensin."
+        : (isVolumeBrand
+          ? "Döküm alanını girin, referans kalınlık için gereken kg miktarı anında güncellensin."
+          : (isCanBrand
+            ? "Boyayacağınız alanı girin, gereken sprey kutu adedi anında güncellensin."
+            : "Uygulama alanını girin, ana katman miktarları anında güncellensin."));
       const presets = getAreaPresets(area);
       const { primarySteps, altSteps, isSequentialPackage } = classifySystemSteps(sys);
       const typeLabel = isSequentialPackage ? "UYGULAMA PAKETİ" : "YÜZEY ÇÖZÜMÜ";
@@ -4655,10 +4799,10 @@ ${altRowsHtml}
    <div class="gd-workbench">
     <div class="bl-wrap">
      <div class="gd-workbench-grid">
-      <div class="gd-calc-panel" role="region" aria-label="${escapeHtml(sys.tabLabel)} ${isLinearUnit ? "Hat Metraj Hesaplayıcı" : "m² Sarfiyat Hesaplayıcı"}">
+      <div class="gd-calc-panel" role="region" aria-label="${escapeHtml(calcRegionLabel)}">
        <div class="gd-calc-head">
-        <p class="gd-calc-eyebrow">${isLinearUnit ? "Canlı Hat Metraj Hesabı" : "Canlı m² Sarfiyat Hesabı"}</p>
-        <p class="gd-calc-sub">${isLinearUnit ? "Tahmini boru hattı uzunluğunu girin, ana parça adetleri anında güncellensin." : "Uygulama alanını girin, ana katman miktarları anında güncellensin."}</p>
+        <p class="gd-calc-eyebrow">${escapeHtml(calcEyebrow)}</p>
+        <p class="gd-calc-sub">${escapeHtml(calcSub)}</p>
        </div>
        <div class="gd-calc-controls">
         <div class="gd-stepper">
@@ -4791,7 +4935,7 @@ ${sectionsHtml}
    <div class="gd-faq-grid">
     <div>
      <h2 class="gd-faq-title">Sıkça Sorulan Sorular</h2>
-     <p class="gd-faq-lead">Sarfiyat hesabı, katman sırası ve Balçova, Urla, Çeşme şantiye teslimatı hakkında temel bilgiler.</p>
+     <p class="gd-faq-lead">${profile.unitType === "volume" ? "Dozaj hesabı, çimento sınıfı seçimi ve Balçova, Urla, Çeşme şantiye teslimatı hakkında temel bilgiler." : (profile.unitType === "linear" ? "Hat metrajı, boru sınıfı seçimi ve Balçova, Urla, Çeşme şantiye teslimatı hakkında temel bilgiler." : (profile.unitType === "can" ? "Kutu hesabı, astar sırası ve Balçova, Urla, Çeşme stok teslimatı hakkında temel bilgiler." : "Sarfiyat hesabı, katman sırası ve Balçova, Urla, Çeşme şantiye teslimatı hakkında temel bilgiler."))}</p>
     </div>
     <div class="gd-faq-list">
 ${guideFaqsHtml}
@@ -4803,7 +4947,7 @@ ${guideFaqsHtml}
  <section class="bl-cat-foot" aria-label="Katalog ve Stok Desteği">
   <div class="bl-wrap bl-cat-foot-inner">
    <div>
-    <h2 class="bl-chapter-title">Metrajınıza göre en uygun ambalajı birlikte netleştirelim</h2>
+    <h2 class="bl-chapter-title">Metrajı paylaşın, ambalaj adedini çıkaralım</h2>
     <p class="bl-chapter-sub">Tüm ${catalog.products.length} ${escapeHtml(catalog.brand)} ürününü katalogda karşılaştırın veya Balçova ve Urla ekiplerimizden stok teyidi alın.</p>
    </div>
    <div class="bl-cat-foot-actions">
@@ -5040,8 +5184,24 @@ function build() {
         throw new Error(`[${label}] Disallowed UI bullet/middot separator detected: "${hit ? hit[0].trim() : ""}"`);
       }
     };
+    const assertNoEmptyTextTags = (html, label) => {
+      const mainPart = (html.match(/<main\b[\s\S]*?<\/main>/i) || [""])[0];
+      const mainHit = mainPart.match(/<(h[1-6]|p|li|dt|dd)\b[^>]*>\s*<\/\1>/i);
+      if (mainHit) {
+        throw new Error(`[${label}] Empty <${mainHit[1]}> tag detected inside <main>: "${mainHit[0]}"`);
+      }
+      const outsideMain = mainPart ? html.replace(mainPart, "") : html;
+      const sanitizedOutside = outsideMain
+        .replace(/<h2\s+class="bl-sheet-title"\s+id="blSheetTitle"><\/h2>/gi, "")
+        .replace(/<p\s+class="bl-sheet-surface"\s+id="blSheetSurface"><\/p>/gi, "");
+      const outHit = sanitizedOutside.match(/<(h[1-6]|p|li|dt|dd)\b[^>]*>\s*<\/\1>/i);
+      if (outHit) {
+        throw new Error(`[${label}] Empty <${outHit[1]}> tag detected: "${outHit[0]}"`);
+      }
+    };
     for (const pg of brandPagesForGraph) {
       assertNoUiBullets(pg.html, pg.label);
+      assertNoEmptyTextTags(pg.html, pg.label);
       const ldMatch = pg.html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
       if (!ldMatch) throw new Error(`[${pg.label}] Missing JSON-LD block`);
       const parsed = JSON.parse(ldMatch[1]);

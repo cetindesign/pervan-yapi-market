@@ -40,7 +40,7 @@
     "logoWidth": 1012,
     "logoHeight": 177,
     "catalogSearchPlaceholder": "Boru veya seri ara (örn: Silenta 13 dB, PP-RCT, HT-PP, SN8 koruge, PE 100, derinkuyu, PE-Xa)",
-    "catalogIntro": "GF Hakan Plastik'in (Georg Fischer) 36 resmi üstyapı ve altyapı boru ürünü Balçova mağazamız ile Urla ana depomuzda stokludur. Fraunhofer IBP testli 12-18 dB(A) Silenta FR, Silenta Premium, Silenta 3A ve halojensiz Silenta Extreme sessiz atık su sistemleri, yeni nesil beta kristal yapılı Aquasystem PP-RCT ve PP-R temiz su boruları, 95°C HT-PP, UV yağmur oluğu, SN8/SN4 çift cidarlı koruge kanalizasyon, PE muayene bacası, delikli temel drenaj, PE 100 içme suyu, derinkuyu sondaj boruları ile EVOH PE-Xa / PE-RT yerden ısıtma serileri İzmir, Urla ve Çeşme şantiyelerine stoktan sevk edilir.",
+    "catalogIntro": "GF Hakan Plastik'in (Georg Fischer) 36 resmi üstyapı ve altyapı boru ürünü Balçova mağazamız ile Urla ana depomuzda stokludur. Fraunhofer IBP testli 12-18 dB(A) Silenta FR, Silenta Premium, Silenta 3A ve halojensiz Silenta Extreme sessiz atık su sistemleri, beta kristal yapılı Aquasystem PP-RCT ve PP-R temiz su boruları, 95°C HT-PP, UV yağmur oluğu, SN8/SN4 çift cidarlı koruge kanalizasyon, PE muayene bacası, delikli temel drenaj, PE 100 içme suyu, derinkuyu sondaj boruları ile EVOH PE-Xa / PE-RT yerden ısıtma serileri İzmir, Urla ve Çeşme şantiyelerine stoktan sevk edilir.",
     "heroImage": "assets/dk-hakan-hero-v1.jpg",
     "heroImageMobile": "assets/dk-hakan-hero-mobile-v1.jpg",
     "heroImageAlt": "Koyu mimari brüt beton tesisat galerisinde açık mavi Silenta akustik atık su kolonu, 45 derece çatal ve mavi şeritli beyaz Aquasystem PP-RCT temiz su boruları",
@@ -49,7 +49,7 @@
     "lead": "Balçova ve Urla depolarımızda Fraunhofer testli 12-18 dB(A) Silenta sessiz boru, Aquasystem PP-RCT, SN8 koruge, PE 100, derinkuyu ve PE-Xa yerden ısıtma stoğu.",
     "whatsappText": "Merhaba, GF Hakan Plastik Silenta sessiz boru, Aquasystem PP-RCT, SN8 koruge, PE 100, derinkuyu veya yerden ısıtma için Balçova / Urla stok ve fiyat bilgisi almak istiyorum.",
     "statementTitle": "Bina içi akustik şafttan parsel altı SN8 korugeye 36 kalem tek marka stoğu.",
-    "statementBody": "Georg Fischer mühendisliğiyle üretilen 12-18 dB(A) Silenta sessiz atık su ailesi, yeni nesil Aquasystem PP-RCT temiz su boruları, 95°C HT-PP, yağmur oluğu, SN8/SN4 koruge kanalizasyon, delikli temel drenaj, PE 100 şebeke, mavi derinkuyu sondaj ve PE-Xa yerden ısıtma grupları Balçova ve Urla depolarımızda tam çap aralığında hazırdır.",
+    "statementBody": "Georg Fischer üretimi 12-18 dB(A) Silenta sessiz atık su ailesi, Tip 4 Aquasystem PP-RCT temiz su boruları, 95°C HT-PP, yağmur oluğu, SN8/SN4 koruge kanalizasyon, delikli temel drenaj, PE 100 şebeke, mavi derinkuyu sondaj ve PE-Xa yerden ısıtma grupları Balçova ve Urla depolarımızda tam çap aralığında hazırdır.",
     "statementStats": [
       {
         "value": "36 Ürün",
@@ -101,11 +101,11 @@
       "floatCtaLabel": "Fiyat & Stok Sor",
       "heroWordmark": "GF HAKAN PLASTİK",
       "heroTagline": "SİLENTA AKUSTİK, PP-RCT & ALTYAPI / İZMİR",
-      "manifestoEyebrow": "GF HAKAN NEDİR?",
+      "manifestoEyebrow": "GF HAKAN BORU",
       "manifestoTitle": "ŞAFTTA SESSİZLİK, ALTYAPIDA GÜÇ",
       "manifestoParagraphs": [
-        "İyi bir yapıda tesisat duyulmaz, su basıncı düşmez ve toprak altı hatları yıllar sonra çökmez. Sıradan PVC kolonlar her sifonda katlara gürültü taşır, zayıf altyapı boruları araç yükünde ezilir ve paslanan sondaj boruları kuyu ömrünü kısaltır.",
-        "Georg Fischer'in Türkiye üssü GF Hakan Plastik'in Fraunhofer testli 12-18 dB(A) Silenta sessiz boruları, yeni nesil Aquasystem PP-RCT temiz su hatları, SN8 koruge kanalizasyon, PE 100 şebeke, derinkuyu sondaj ve PE-Xa yerden ısıtma sistemlerini Balçova ve Urla depolarımızdan eksiksiz teslim ediyoruz."
+        "Sıva altı tesisatta sessiz boru, basınç sınıfı ve toprak altı halka rijitliği baştan doğru seçilmezse arıza kırım gerektirir. İnce etli PVC kolon ses taşır, düşük sınıflı altyapı borusu araç yükünde ezilir ve paslanan sondaj borusu kuyu ömrünü kısaltır.",
+        "GF Hakan Plastik'in Fraunhofer testli 12-18 dB(A) Silenta sessiz borularını, Tip 4 Aquasystem PP-RCT temiz su hatlarını, SN8 koruge kanalizasyon, PE 100 şebeke, derinkuyu sondaj ve PE-Xa yerden ısıtma sistemlerini Balçova ve Urla depolarımızdan stoktan veriyoruz."
       ],
       "mosaic": {
         "darkTitle": "GF Hakan hat metraj ve sistem seçici",
@@ -115,7 +115,7 @@
           {
             "tone": "light",
             "title": "Fraunhofer Testli 12-18 dB(A) Silenta Ailesi",
-            "body": "Silenta FR (12 dB, B-s1,d0), Silenta Premium (13 dB), Silenta 3A (16 dB) ve halojensiz Silenta Extreme (18 dB) ile otel, hastane ve villalarda şaft sesini fısıltı altına indirin."
+            "body": "Silenta FR (12 dB, B-s1,d0), Silenta Premium (13 dB), Silenta 3A (16 dB) ve halojensiz Silenta Extreme (18 dB) ile otel, hastane ve villalarda şaft sesini 12-18 dB(A) aralığında tutun."
           },
           {
             "tone": "ice",
@@ -147,20 +147,20 @@
           "imageAlt": "Temiz çakıl yataklamalı villa parsel altyapı hendeğinde siyah çift cidarlı SN8 koruge boru, mavi şeritli PE 100 ve delikli drenaj borusu"
         }
       ],
-      "whyEyebrow": "NEDEN GF HAKAN?",
+      "whyEyebrow": "AKUSTİK VE ALTYAPI",
       "whyLabels": {
-        "advantages": "ŞANTİYEDE HANGİ SORUNLARI ÇÖZER?",
+        "advantages": "ŞANTİYEDE ÇÖZDÜĞÜ İŞLER",
         "options": "ÜSTYAPI & ALTYAPI GRUPLARI",
-        "surfaceGuide": "DOĞRU GF HAKAN SERİSİ NASIL SEÇİLİR?"
+        "surfaceGuide": "DOĞRU GF HAKAN SERİSİ SEÇİMİ"
       },
       "whyAdvantages": [
         {
           "title": "4 Ayrı Akustik ve Yangın Sınıfında Silenta Seçeneği",
-          "desc": "Sıradan PVC boruların 28-35 dB(A) gürültüsü yerine projenin bütçesine ve yangın yönetmeliğine göre 12 dB Silenta FR, 13 dB Premium, 16 dB 3A veya halojensiz B-s1,d0 Silenta Extreme seçilebilir."
+          "desc": "Standart PVC boruların 28-35 dB(A) gürültüsü yerine projenin bütçesine ve yangın yönetmeliğine göre 12 dB Silenta FR, 13 dB Premium, 16 dB 3A veya halojensiz B-s1,d0 Silenta Extreme seçilebilir."
         },
         {
           "title": "PP-RCT ile %20 Daha Yüksek Akış ve Düşük Pompa Yükü",
-          "desc": "Yeni nesil beta kristal yapılı Aquasystem PP-RCT cam elyaf borular, aynı dış çapta daha geniş iç kesit sunarak büyük şantiyelerde basınç kaybını ve hidrofor enerjisini azaltır."
+          "desc": "Beta kristal yapılı Tip 4 Aquasystem PP-RCT cam elyaf borular, aynı dış çapta daha geniş iç kesit vererek büyük şantiyelerde basınç kaybını ve hidrofor enerjisini azaltır."
         },
         {
           "title": "Üstyapı ve Parsel Altyapısı Tek Depodan Çıkar",
@@ -177,7 +177,7 @@
           "desc": "Otel, hastane ve rezidanslarda en düşük ses ve B-s1,d0 alev geciktirme için Silenta FR (12 dB) veya halojensiz şartnamelerde Silenta Extreme (18 dB) seçilir. Villa ve nitelikli konutlarda 95°C dayanımlı 3 katmanlı Silenta Premium (13 dB) veya bütçe odaklı Silenta 3A (16 dB) kullanılır."
         },
         {
-          "title": "Aquasystem PP-RCT mi, Cam Elyaf PP-R mi, Folyolu Boru mu?",
+          "title": "Aquasystem PP-RCT, Cam Elyaf PP-R ve Folyolu Boru Ayrımı",
           "desc": "Yüksek katlı bina ana kolonları, kazan daireleri ve chiller hatlarında %20 yüksek debili Aquasystem PP-RCT seçilir. Daire içi sıcak-soğuk hatlarda tıraşsız cam elyaf PP-R, kapalı devre çelik radyatör hatlarında oksijen bariyerli folyolu PP-R uygulanır."
         },
         {
@@ -190,7 +190,7 @@
         }
       ],
       "appsEyebrow": "BORU SİSTEMLERİ",
-      "appsTitle": "5 şantiye hattı için hazır metraj reçetesi.",
+      "appsTitle": "5 üstyapı ve altyapı hattı reçetesi",
       "releasesEyebrow": "ÖNE ÇIKANLAR",
       "releasesTitle": "Şantiyede en sık seçilen 6 GF Hakan ürünü",
       "releases": [
@@ -250,7 +250,7 @@
         }
       ],
       "dealerEyebrow": "YETKİLİ BAYİ",
-      "dealerTitle": "Balçova ve Urla mağazalarımız",
+      "dealerTitle": "Balçova ve Urla GF Hakan stok noktaları",
       "faqEyebrow": "SIKÇA SORULANLAR",
       "faqTitle": "GF Hakan Plastik hakkında merak edilenler"
     },
@@ -408,8 +408,8 @@
         "areaUnit": "metre",
         "defaultArea": 40,
         "image": "assets/dk-hakan-sys-htpp-oluk.jpg",
-        "imageAlt": "Ege taş villa saçağında UV dayanımlı gri PVC yarım daire yağmur oluğu, iniş hunisi ve düşey iniş borusu",
-        "desc": "Ege sahil villalarında tuzlu havaya dayanıklı EN 607 UV PVC çatı yağmur oluğu inişleri ile 95°C sıcak deşarjlı mutfak ve çamaşırhane HT-PP gider sistemi.",
+        "imageAlt": "Taş villa saçağında UV dayanımlı gri PVC yarım daire yağmur oluğu, iniş hunisi ve düşey iniş borusu",
+        "desc": "Tuzlu kıyı havasında paslanmayan EN 607 UV PVC çatı yağmur oluğu inişleri ile 95°C sıcak deşarjlı mutfak ve çamaşırhane HT-PP gider sistemi.",
         "surfaceNote": "EN 607 UV oluk (50-60 cm kelepçe aralığı), DIN EN 1451 95°C HT-PP",
         "deptTarget": "hakanHtppPanel",
         "steps": [
@@ -609,7 +609,7 @@
       },
       {
         "q": "Aquasystem PP-RCT borunun klasik PP-R borudan farkı nedir?",
-        "a": "PP-RCT (Tip 4) beta kristal yapısı sayesinde 70°C üzerindeki sürekli sıcak su ve ısıtma devrelerinde daha yüksek hidrostatik dayanım sunar. Bu sayede aynı dış çapta daha ince et kalınlığı ile %20'ye varan daha geniş iç akış kesiti sağlar; cam elyaf orta katmanıyla tıraşlama gerektirmez ve 260°C soket füzyonla doğrudan kaynatılır."
+        "a": "PP-RCT (Tip 4) beta kristal yapısıyla 70°C üzerindeki sürekli sıcak su ve ısıtma devrelerinde daha yüksek hidrostatik dayanım verir. Aynı dış çapta daha ince et kalınlığı ile %20'ye varan daha geniş iç akış kesiti açar; cam elyaf orta katmanıyla tıraşlama gerektirmez ve 260°C soket füzyonla doğrudan kaynatılır."
       },
       {
         "q": "Villa ve site parsel altyapısında SN8 ile SN4 koruge boru nerede seçilir?",

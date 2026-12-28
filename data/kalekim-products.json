@@ -98,11 +98,11 @@
       "floatCtaLabel": "Fiyat & Stok Sor",
       "heroWordmark": "KALEKİM",
       "heroTagline": "YAPI KİMYASALLARI / İZMİR YETKİLİ BAYİ",
-      "manifestoEyebrow": "KALEKİM NEDİR?",
+      "manifestoEyebrow": "KALEKİM SİSTEMİ",
       "manifestoTitle": "KAROYA VE YÜZEYE GÖRE DOĞRU HARÇ",
       "manifestoParagraphs": [
         "Standart iç mekan yapıştırıcısı açık terasta güneşi, alttan ısıtmalı zeminde sıcaklık farkını taşımaz. 60x120 porselen karoda veya havuz kaplamasında sınıf seçimi yanlış yapıldığında karo bir iki yıl içinde boşluk yapıp atar.",
-        "Balçova ve Urla depolarımızda C1TE, C2TE ve C2TE S1 yapıştırıcıları, 32 renkli Fugaflex derz kartelasını, İzolatex su yalıtım setlerini, TamirArt tamir harçlarını ve Tecnica epoksi ürünlerini bir arada bulabilirsiniz."
+        "Balçova ve Urla depolarımızda C1TE, C2TE ve C2TE S1 yapıştırıcıları, 32 renkli Fugaflex derz kartelasını, İzolatex su yalıtım setlerini, TamirArt tamir harçlarını ve Tecnica epoksi ürünlerini stoktan veriyoruz."
       ],
       "mosaic": {
         "darkTitle": "Yapıştırıcı sınıfı ve derz rengi seçici",
@@ -145,11 +145,11 @@
           "imageAlt": "Su yalıtımlı sonsuzluk havuzu cam mozaik ve traverten kenar detayı"
         }
       ],
-      "whyEyebrow": "NEDEN KALEKİM?",
+      "whyEyebrow": "SINIF VE STANDART",
       "whyLabels": {
-        "advantages": "ŞANTİYEDE HANGİ SORUNLARI ÇÖZER?",
+        "advantages": "ŞANTİYEDE ÇÖZDÜĞÜ İŞLER",
         "options": "ÜRÜN GRUPLARI",
-        "surfaceGuide": "DOĞRU YAPIŞTIRICI VE YALITIM NASIL SEÇİLİR?"
+        "surfaceGuide": "DOĞRU YAPIŞTIRICI VE YALITIM SEÇİMİ"
       },
       "whyAdvantages": [
         {
@@ -188,9 +188,9 @@
         }
       ],
       "appsEyebrow": "UYGULAMALAR",
-      "appsTitle": "Her yüzey için hazır TDS reçeteleri.",
+      "appsTitle": "6 uygulama için EN 12004 reçeteleri",
       "releasesEyebrow": "ÖNE ÇIKANLAR",
-      "releasesTitle": "En çok kullanılan 6 Kalekim şantiye ürünü",
+      "releasesTitle": "En sık kullanılan 6 Kalekim ürünü",
       "releases": [
         {
           "productId": "1054-technoflex",
@@ -207,7 +207,7 @@
           "tabLabel": "1051 Kalekim",
           "tdsSpec": "EN 12004 C1TE / 25 kg",
           "sceneImage": "assets/dk-kalekim-sys-banyo.jpg",
-          "sceneAlt": "Modern traverten kaplı Ege banyosunda 1051 Kalekim seramik yapıştırıcısı uygulaması",
+          "sceneAlt": "Modern traverten kaplı banyoda 1051 Kalekim seramik yapıştırıcısı uygulaması",
           "sceneCaption": "Düşeyde kayma yapmayan, uzatılmış açık bekleme süreli C1TE sınıfı iç mekan seramik ve fayans yapıştırıcısı."
         },
         {
@@ -248,7 +248,7 @@
         }
       ],
       "dealerEyebrow": "YETKİLİ BAYİ",
-      "dealerTitle": "Balçova ve Urla mağazalarımız",
+      "dealerTitle": "Balçova ve Urla Kalekim depoları",
       "faqEyebrow": "SIKÇA SORULANLAR",
       "faqTitle": "Kalekim hakkında merak edilenler"
     },
@@ -278,7 +278,7 @@
         "deptTarget": "kalekimTile",
         "defaultArea": 25,
         "image": "assets/dk-kalekim-sys-banyo.jpg",
-        "imageAlt": "3023 İzolatex su yalıtımlı ve traverten seramik kaplı modern Ege banyosu",
+        "imageAlt": "3023 İzolatex su yalıtımlı ve traverten seramik kaplı banyo",
         "desc": "Islak hacimlerde seramik altı su sızıntısını 3023 İzolatex ile kesen, kayma yapmayan 1051 veya 1054 yapıştırıcı ve silikon katkılı 2200 Ultrafuga ile tamamlanan banyo sistemi.",
         "steps": [
           {
@@ -599,11 +599,11 @@
       },
       {
         "q": "4042 ve 4043 Technoplast mantolama levha sıvası olarak kullanılır mı?",
-        "a": "Hayır. 4042 Technoplast Micro 7 (3 - 7 mm) ve 4043 Technoplast Maxi Extra (10 - 25 mm) tuğla, bims, gazbeton ve brüt beton duvarlar için geliştirilmiş çimento esaslı hazır duvar sıvalarıdır. EPS, XPS ve taşyünü mantolama levhaları için 1057 Foamtech ve 1169 Mantotech serisi kullanılır."
+        "a": "Mantolama levha sıvası olarak kullanılmaz. 4042 Technoplast Micro 7 (3 - 7 mm) ve 4043 Technoplast Maxi Extra (10 - 25 mm) tuğla, bims, gazbeton ve brüt beton duvarlar için üretilen çimento esaslı hazır duvar sıvalarıdır. EPS, XPS ve taşyünü mantolama levhalarında 1057 Foamtech ve 1169 Mantotech serisi kullanılır."
       },
       {
         "q": "İzmir Balçova ve Urla depolarınızdan Kalekim paletli şantiye teslimi yapıyor musunuz?",
-        "a": "Evet. Pervan Yapı Balçova ve Urla depolarımızda 1051, 1054 Technoflex, 1055 Granitech, 2300 Fugaflex, 3024 İzolatex Plus, TamirArt ve Tecnica serileri stokludur. Tek torbadan komple palet sevkiyatına kadar İzmir, Urla, Güzelbahçe, Seferihisar ve Çeşme şantiyelerine aynı gün teslimat yapıyoruz."
+        "a": "Balçova ve Urla depolarımızda 1051, 1054 Technoflex, 1055 Granitech, 2300 Fugaflex, 3024 İzolatex Plus, TamirArt ve Tecnica serileri stokludur. Tek torbadan komple palet sevkiyatına kadar İzmir, Urla, Güzelbahçe, Seferihisar ve Çeşme şantiyelerine aynı gün teslimat yapıyoruz."
       }
     ]
   },

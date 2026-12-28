@@ -41,11 +41,11 @@
     "heroImageMobile": "assets/dk-filli-hero-mobile-v1.jpg",
     "heroImageAlt": "Filli Boya 2026 Yılın Rengi Irmak 65 ile boyanmış mimari salon iç mekanı",
     "metaLabel": "Filli Boya Yetkili Bayi, İzmir",
-    "h1": "Filli Boya & RenXMatik Renk Laboratuvarı",
+    "h1": "Filli Boya & RenXMatik Bilgisayarlı Renk Merkezi",
     "lead": "Balçova ve Urla mağazalarımızda bilgisayarlı RenXMatik™ renk hazırlama, perakende teslim ve Yarımada şantiyelerine paletli sevkiyat.",
     "whatsappText": "Merhaba, Filli Boya ürünleri ve RenXMatik renk hazırlama hakkında Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.",
     "statementTitle": "İzmir'de RenXMatik™ renk doğruluğu ve tam sistem cephe stoğu.",
-    "statementBody": "Balçova ve Urla mağazalarımızda Filli Boya iç ve dış cephe serilerini, WoodMaXX ahşap ürünlerini, Aqua Reno yenileme boyalarını ve Capatect Dalmaçyalı mantolama paketlerini eksiksiz stokluyoruz.",
+    "statementBody": "Balçova ve Urla depolarımızda Filli Boya iç ve dış cephe serilerini, WoodMaXX ahşap ürünlerini, Aqua Reno yenileme boyalarını ve Capatect Dalmaçyalı mantolama paketlerini stokluyoruz.",
     "statementStats": [
       {
         "value": "246 Ürün",
@@ -96,12 +96,12 @@
       "heroTone": "dark",
       "floatCtaLabel": "Fiyat & Stok Sor",
       "heroWordmark": "FİLLİ BOYA",
-      "heroTagline": "RENXMATİK™ RENK LABORATUVARI / İZMİR YETKİLİ BAYİ",
-      "manifestoEyebrow": "FİLLİ BOYA NEDİR?",
+      "heroTagline": "RENXMATİK™ RENK MAKİNESİ / İZMİR YETKİLİ BAYİ",
+      "manifestoEyebrow": "FİLLİ BOYA STOĞU",
       "manifestoTitle": "RENKTE DOĞRULUK, CEPHEDE ÖMÜR",
       "manifestoParagraphs": [
-        "Türkiye'nin lider yapı boyası ve mantolama markası Filli Boya, iç mekanlarda tam silinebilir Momento serisi, Ege güneşine ve deniz tuzuna dayanıklı Aqusto dış cephe boyaları ve Capatect Dalmaçyalı ısı yalıtım sistemleriyle yapıları baştan sona korur.",
-        "Pervan Yapı Balçova ve Urla mağazalarındaki RenXMatik™ bilgisayarlı renk makineleriyle seçtiğiniz ton dakikalar içinde standart reçeteyle hazırlanır; perakende kutudan şantiye paletine kadar aynı gün teslim edilir."
+        "Filli Boya'nın iç cephede silinebilir Momento serisini, kıyı cepheleri için Aqusto dış boyalarını, WoodMaXX ahşap grubunu ve Capatect Dalmaçyalı mantolama sistemini stoktan veriyoruz.",
+        "Balçova ve Urla şubelerimizdeki RenXMatik™ makinelerinde seçtiğiniz renk kodu birkaç dakikada reçetesine göre basılır; tek kutudan şantiye paletine kadar aynı gün teslim edilir."
       ],
       "mosaic": {
         "darkTitle": "RenXMatik™ renk doğruluğu",
@@ -194,16 +194,16 @@
           "imageAlt": "Ege kıyısında beyaz dış cephe boyalı modern villa ve havuz terası"
         }
       ],
-      "whyEyebrow": "NEDEN FİLLİ BOYA?",
+      "whyEyebrow": "SEÇİM REHBERİ",
       "whyLabels": {
-        "advantages": "HANGİ İHTİYAÇLARI ÇÖZER?",
+        "advantages": "YÜZEY BAZLI BOYA ÇÖZÜMLERİ",
         "options": "ÜRÜN GRUPLARI",
-        "surfaceGuide": "DOĞRU SİSTEM NASIL SEÇİLİR?"
+        "surfaceGuide": "DOĞRU SİSTEM SEÇİMİ"
       },
       "whyAdvantages": [
         {
           "title": "Tam Silinebilir ve Düşük Kokulu İç Mekanlar",
-          "desc": "Aktif silikon teknolojili Momento Silan ve tam mat Momento Max ile ışık yansıması olmadan homojen duvar dokusu ve kolay leke temizliği sağlar."
+          "desc": "Aktif silikon teknolojili Momento Silan ve tam mat Momento Max, ışık yansıması olmadan homojen duvar dokusu ve kolay leke temizliği verir."
         },
         {
           "title": "Kıyı İklimine Dayanıklı Dış Cephe Boyaları",
@@ -215,7 +215,7 @@
         },
         {
           "title": "Capatect Dalmaçyalı ile Cephe Isı Tasarrufu",
-          "desc": "Karbonlu EPS levha, elyaf donatı sıvası, alkali dayanımlı file ve rüzgar emişine dayanıklı dübel paketiyle eksiksiz dış cephe mantolaması sunar."
+          "desc": "Karbonlu EPS levha, elyaf donatı sıvası, alkali dayanımlı file ve rüzgar emişine dayanıklı dübel paketiyle tam sistem dış cephe mantolaması kurulur."
         }
       ],
       "whySurfaceGuide": [
@@ -237,7 +237,7 @@
         }
       ],
       "appsEyebrow": "UYGULAMALAR",
-      "appsTitle": "Her yüzey için hazır reçeteler.",
+      "appsTitle": "6 yüzey için boya ve mantolama sırası",
       "releasesEyebrow": "ÖNE ÇIKANLAR",
       "releasesTitle": "Filli Boya'da en çok sorulan 6 seri",
       "releases": [
@@ -297,9 +297,9 @@
         }
       ],
       "dealerEyebrow": "İZMİR STOK",
-      "dealerTitle": "Balçova ve Urla mağazalarımız.",
+      "dealerTitle": "Balçova ve Urla RenXMatik şubeleri",
       "faqEyebrow": "SSS",
-      "faqTitle": "En çok sorulanlar"
+      "faqTitle": "Filli Boya hakkında sık sorulanlar"
     },
     "proofStrip": [
       {
@@ -398,7 +398,7 @@
             "stepNum": "2",
             "role": "Su İtici Silikonlu Son Kat (2 Kat)",
             "productId": "aqusto-silan",
-            "note": "DuoMax su iticilik teknolojisiyle kıyı tuzu, nem ve UV ışınlarına tam koruma",
+            "note": "DuoMax su iticilik yapısıyla kıyı tuzu, nem ve UV ışınlarına dirençli son kat",
             "rateMin": 0.18,
             "rateMax": 0.25,
             "unit": "L",
@@ -534,7 +534,7 @@
         "shortSurface": "Dış cephe ısı yalıtım paketi",
         "defaultArea": 120,
         "title": "Capatect Dalmaçyalı tam sistem dış cephe ısı yalıtımı",
-        "desc": "Karbonlu EPS levha, polimer yapıştırma harcı, elyaf donatı sıvası, 160 gr file ve rüzgar emişine dayanıklı dübel ile eksiksiz mantolama.",
+        "desc": "Karbonlu EPS levha, polimer yapıştırma harcı, elyaf donatı sıvası, 160 gr file ve rüzgar emişine dayanıklı dübelden oluşan komple mantolama paketi.",
         "surfaceNote": "Tuğla, gazbeton, bims ve brüt beton apartman ile villa cepheleri",
         "image": "assets/dk-app-isi-v2.jpg",
         "imageAlt": "Ege güneşi altında beyaz ısı yalıtımlı modern villa dış cephesi",
@@ -720,7 +720,7 @@
       },
       {
         "q": "Mutfak dolapları ve banyo fayansları kırmadan Filli Boya ile boyanabilir mi?",
-        "a": "Evet. Aqua Reno Mutfak boyası MDF, laminat ve membran kapaklara; Aqua Reno Banyo boyası ise fayans ve seramik yüzeylere kırma dökme olmadan uygulanır. Tezgah, yer fayansı ve yoğun temaslı yüzeylerde iki kat Aqua Reno Koruyucu Şeffaf Vernik ile yüzey direnci tamamlanır."
+        "a": "Aqua Reno Mutfak boyası MDF, laminat ve membran kapaklara; Aqua Reno Banyo boyası ise fayans ve seramik yüzeylere kırma dökme olmadan uygulanır. Tezgah, yer fayansı ve yoğun temaslı yüzeylerde iki kat Aqua Reno Koruyucu Şeffaf Vernik ile yüzey direnci tamamlanır."
       },
       {
         "q": "15 litre Filli Boya iç cephe boyası ortalama kaç m² alan boyar?",
@@ -728,7 +728,7 @@
       },
       {
         "q": "Capatect Dalmaçyalı mantolama sistemini tam paket olarak Urla ve Çeşme şantiyelerine sevk ediyor musunuz?",
-        "a": "Evet. Capatect Dalmaçyalı karbonlu EPS levhalar, yapıştırma harcı, elyaf donatı sıvası, 160 gr donatı filesi, mekanik dübel ve fileli köşe profilleri Balçova ve Urla depolarımızdan metrajınıza göre tam sistem halinde şantiyenize sevk edilir."
+        "a": "Capatect Dalmaçyalı karbonlu EPS levhalar, yapıştırma harcı, elyaf donatı sıvası, 160 gr donatı filesi, mekanik dübel ve fileli köşe profillerini Balçova ve Urla depolarımızdan metrajınıza göre tam paket halinde şantiyenize sevk ediyoruz."
       }
     ]
   },

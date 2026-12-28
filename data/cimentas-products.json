@@ -41,7 +41,7 @@
     "catalogIntro": "İzmir ve Yarımada şantiyeleri için stokladığımız 6 TS EN 197-1 Çimentaş çimentosu bu katalogda yer alır. Yapısal betonarme işlerinde erken dayanım için CEM I 42,5 R ve CEM I 52,5 R Portland serileri, zemin şapı ile kaba sıvada işlenebilirlik için CEM II/B-M (L-W) 42,5 R ve CEM II/B-M (P-L) 32,5 N kompoze sınıfları, kıyı temelleri ve tuzlu yeraltı suyu temasında CEM IV/B (P) 32,5 R-SR sülfata dayanıklı puzolanik seri, pratik harç ve tamir uygulamalarında İDEALCEM seçilir. Tüm seriler Balçova ve Urla depolarımızda 50 kg ve 25 kg kraft torba olarak taze fabrika partileriyle stokludur.",
     "heroImage": "assets/dk-cimentas-hero-v2.jpg",
     "heroImageMobile": "assets/dk-cimentas-hero-mobile-v2.jpg",
-    "heroImageAlt": "Gün ışığında brüt beton kolonlar, kalıp dokulu yapı duvarları ve zeytin ağaçlı çağdaş Ege avlusu",
+    "heroImageAlt": "Gün ışığında brüt beton kolonlar, kalıp dokulu yapı duvarları ve avlulu betonarme yapı",
     "metaLabel": "Çimentaş Yetkili Bayi, İzmir",
     "h1": "Çimentaş Torbalı Çimento, Portland, Kompoze ve Sülfat Dayanımlı Seri",
     "lead": "Balçova ve Urla depolarımızdan 50 kg ve 25 kg kraft torba perakende ile paletli stok teslimi; İzmir, Urla ve Çeşme şantiyelerine aynı gün sevkiyat.",
@@ -99,7 +99,7 @@
       "floatCtaLabel": "Fiyat & Stok Sor",
       "heroWordmark": "ÇİMENTAŞ",
       "heroTagline": "TORBALI ÇİMENTO / İZMİR YETKİLİ BAYİ",
-      "manifestoEyebrow": "ÇİMENTAŞ NEDİR?",
+      "manifestoEyebrow": "ÇİMENTAŞ TORBALI",
       "manifestoTitle": "İŞE GÖRE ÇİMENTO, TAZE TORBA STOĞU",
       "manifestoParagraphs": [
         "Kolon betonu, zemin şapı, duvar sıvası ve deniz kenarı temeli aynı torbayla yürümez. Sıvada 52,5 R kullanmak duvarı çatlatır; kıyı temelinde sülfata dayanıksız çimento seçmek donatıyı yıllar içinde yorar.",
@@ -145,11 +145,11 @@
           "imageAlt": "Ege kıyısında deniz suyuna dayanıklı temel ve istinat betonu yapısı"
         }
       ],
-      "whyEyebrow": "NEDEN ÇİMENTAŞ?",
+      "whyEyebrow": "SINIF SEÇİMİ",
       "whyLabels": {
-        "advantages": "ŞANTİYEDE HANGİ SORUNLARI ÇÖZER?",
+        "advantages": "ŞANTİYEDE ÇÖZDÜĞÜ İŞLER",
         "options": "ÇİMENTO GRUPLARI",
-        "surfaceGuide": "DOĞRU ÇİMENTO SINIFI NASIL SEÇİLİR?"
+        "surfaceGuide": "DOĞRU ÇİMENTO SINIFI SEÇİMİ"
       },
       "whyAdvantages": [
         {
@@ -188,7 +188,7 @@
         }
       ],
       "appsEyebrow": "UYGULAMALAR",
-      "appsTitle": "4 şantiye işine TS EN 197-1 dozajları.",
+      "appsTitle": "4 şantiye işine TS EN 197-1 dozajları",
       "releasesEyebrow": "ÖNE ÇIKANLAR",
       "releasesTitle": "Çimentaş'ın 6 TS EN 197-1 çimento serisi",
       "releases": [
@@ -248,7 +248,7 @@
         }
       ],
       "dealerEyebrow": "YETKİLİ BAYİ",
-      "dealerTitle": "Balçova ve Urla mağazalarımız",
+      "dealerTitle": "Balçova ve Urla torbalı çimento stoğu",
       "faqEyebrow": "SIKÇA SORULANLAR",
       "faqTitle": "Çimentaş hakkında merak edilenler"
     },
@@ -424,7 +424,7 @@
     "faqs": [
       {
         "q": "Çimentaş torbalı çimento hem 50 kg hem 25 kg olarak stoklarınızda var mı?",
-        "a": "Evet. Pervan Yapı Balçova ve Urla depolarımızda Çimentaş torbalı çimentolar hem 50 kg hem 25 kg kraft torba olarak stokludur. Kat aralarına taşıma ve tadilat işlerinde 25 kg, kaba yapı ve toplu şantiye işlerinde 50 kg ve paletli teslim seçenekleri sunulur."
+        "a": "Balçova ve Urla depolarımızda Çimentaş torbalı çimentolar hem 50 kg hem 25 kg kraft torba olarak stokludur. Kat aralarına taşıma ve tadilat işlerinde 25 kg, kaba yapı ve toplu şantiye işlerinde 50 kg ve paletli teslim veriyoruz."
       },
       {
         "q": "CEM I 42,5 R ile CEM II/B-M 42,5 R arasındaki fark nedir?",

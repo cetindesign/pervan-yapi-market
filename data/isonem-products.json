@@ -25,13 +25,13 @@
     "logo": "assets/isonem-logo-color.png",
     "heroImage": "assets/dk-isonem-hero-v7.jpg",
     "heroImageMobile": "assets/dk-isonem-hero-mobile-v2.jpg",
-    "heroImageAlt": "Ege denizine uzanan brüt beton ve traverten kıyı terası, parapet duvarına çarpıp havaya sıçrayan dalga ve ön planda suyu boncuklayan kuru traverten zemin",
+    "heroImageAlt": "Deniz kenarında brüt beton ve traverten teras, parapet duvarı ve üzerinde su damlacıkları tutunan kuru traverten zemin",
     "metaLabel": "İsonem Yetkili Bayi, İzmir",
     "h1": "İsonem Su Yalıtımı ve Teknik Kaplamalar",
-    "lead": "Balçova ve Urla yapı market mağazalarımızdan perakende teslim, her iki şubemizin deposundan İzmir ve Yarımada şantiyelerine sevkiyat.",
+    "lead": "Balçova ve Urla mağazalarımızdan perakende teslim, depolarımızdan İzmir ve Yarımada şantiyelerine aynı gün sevkiyat.",
     "whatsappText": "Merhaba, İsonem su yalıtımı ve teknik kaplamalar hakkında stok ve güncel fiyat bilgisi almak istiyorum.",
-    "statementTitle": "Ege ikliminde teras, havuz ve temel için tam seri sistem stoğu.",
-    "statementBody": "İzmir yetkili bayisi olarak İsonem'in astar, tamir harcı ve son kat ürünlerini uyumlu sistemler halinde stokluyoruz. Perakende kovadan paletli şantiye siparişine kadar Balçova ve Urla şubelerimizden aynı gün teslim alabilirsiniz.",
+    "statementTitle": "Teras, havuz, bodrum ve cephe için 36 kalem İsonem stoğu.",
+    "statementBody": "İzmir yetkili bayisi olarak İsonem'in astar, tamir harcı ve son kat ürünlerini uyumlu sistemler halinde stokluyoruz. Perakende kovadan paletli şantiye siparişine kadar Balçova ve Urla depolarımızdan aynı gün teslim ediyoruz.",
     "statementStats": [
       {
         "value": "36 Ürün",
@@ -84,11 +84,11 @@
       "floatCtaLabel": "Fiyat & Stok Sor",
       "heroWordmark": "İSONEM",
       "heroTagline": "SU VE ISI YALITIMI / İZMİR YETKİLİ BAYİ",
-      "manifestoEyebrow": "İSONEM NEDİR?",
+      "manifestoEyebrow": "İSONEM SİSTEMİ",
       "manifestoTitle": "TERASTAN TEMELE YAPI KORUMASI",
       "manifestoParagraphs": [
-        "2004 yılında İzmir'de kurulan İsonem, kendi Ar-Ge laboratuvarlarında geliştirdiği su yalıtımı, rutubet önleyici boya, ısı yalıtımı ve zemin kaplama çözümleriyle bugün yaklaşık 120 ülkede yapıları koruyor.",
-        "Seramik kırmadan balkon ve banyo su yalıtımından nemli duvarların kurtarılmasına, açık beton teraslardan yüzme havuzlarına kadar tüm İsonem ürünleri Pervan Yapı Balçova ve Urla mağaza ile depolarından aynı gün temin ediliyor."
+        "2004'te İzmir'de kurulan İsonem, İTOB OSB'deki tesisinde su yalıtımı, rutubet boyası, ısı yalıtım boyası ve epoksi zemin ürünleri üretir.",
+        "Seramik kırmadan balkon yalıtımından nemli bodrum duvarlarına, açık beton teraslardan yüzme havuzlarına kadar 36 İsonem ürününü Balçova ve Urla depolarımızdan aynı gün teslim ediyoruz."
       ],
       "mosaic": {
         "darkTitle": "Su geçirmeyen yapı fiziği",
@@ -98,17 +98,17 @@
           {
             "tone": "light",
             "title": "Kırmadan teras ve banyo yalıtımı",
-            "body": "Fayans, mermer veya cam mozaiği sökmeden derz ve yüzey sızıntılarını kesen şeffaf sıvı cam çözümleriyle tadilat masrafı ve moloz ortadan kalkar."
+            "body": "Fayans, mermer veya cam mozaiği sökmeden derz ve yüzey sızıntılarını kesen şeffaf sıvı cam ile kırım masrafı ve moloz çıkmaz."
           },
           {
             "tone": "ice",
             "title": "Rutubet, küf ve boya kabarmasına son",
-            "body": "Bodrum katlardan nemli iç duvarlara kadar suyun ilerleyişini durduran özel bariyerlerle duvarlar kurur, kabarma ve tuz kusması tekrarlamaz."
+            "body": "Bodrum katlarda ve nemli duvarlarda suyun ilerleyişini kesen MS 82 ve MS 20 ile duvar kurur, kabarma ve tuz kusması durur."
           },
           {
             "tone": "slate",
-            "title": "Evin her katmanı tek markada",
-            "body": "Açık teras ve çatı su yalıtımından havuz kaplamalarına, iç ve dış cephe ısı yalıtım boyalarından epoksi zeminlere kadar uyumlu ürün ailesi tek çatı altında buluşur."
+            "title": "36 ürünlük tam yalıtım serisi",
+            "body": "Açık teras ve çatı membranlarından havuz kaplamalarına, ısı boyalarından epoksi zeminlere kadar uyumlu katmanları aynı depodan veriyoruz."
           }
         ]
       },
@@ -119,7 +119,7 @@
           "ctaLabel": "Zemin ve Sıvı Cam Ürünleri",
           "href": "/katalog/isonem#isonemFloor",
           "image": "assets/dk-isonem-split-glass-v2.jpg",
-          "imageAlt": "Gün batımı ışığında Ege traverten terasta şeffaf sıvı cam üzerinde boncuklanan su damlacıkları"
+          "imageAlt": "Traverten terasta şeffaf sıvı cam üzerinde boncuklanan su damlacıkları"
         },
         {
           "title": "Su Yalıtımı Sistemleri",
@@ -127,55 +127,55 @@
           "ctaLabel": "Su Yalıtımı Ürünleri",
           "href": "/katalog/isonem#isonemWaterproofing",
           "image": "assets/dk-isonem-split-armor-v2.jpg",
-          "imageAlt": "Güneşli Ege modern villa terasında eksiz su yalıtımı, beyaz parapet pah detayı ve gökyüzü yansıması"
+          "imageAlt": "Açık beton terasta eksiz su yalıtımı ve beyaz parapet pah detayı"
         }
       ],
-      "whyEyebrow": "NEDEN İSONEM?",
+      "whyEyebrow": "SAHA KRİTERLERİ",
       "whyLabels": {
-        "advantages": "HANGİ SORUNLARI ÇÖZER?",
+        "advantages": "SAHADA ÇÖZDÜĞÜ İŞLER",
         "options": "ÜRÜN GRUPLARI",
-        "surfaceGuide": "DOĞRU ÜRÜN NASIL SEÇİLİR?"
+        "surfaceGuide": "YÜZEYE GÖRE ÜRÜN SEÇİMİ"
       },
       "whyAdvantages": [
         {
           "title": "Kırma Dökme Olmadan Hızlı Yalıtım",
-          "desc": "Mevcut seramik, doğal taş veya mermer kaplı balkon, teras, banyo ve havuzlarda tadilat çıkarmadan doğrudan yüzey üzerine uygulanabilen şeffaf su yalıtımı sunar."
+          "desc": "Seramik, doğal taş veya mermer kaplı balkon, teras, banyo ve havuzlarda kırım yapmadan doğrudan yüzey üzerine uygulanan şeffaf sıvı cam serisi bulunur."
         },
         {
-          "title": "Ege Güneşine ve Kış Yağmuruna Dayanım",
-          "desc": "Yazın yüksek çatı sıcaklığında çatlamayan, kışın şiddetli yağmurda su geçirmeyen esnek sürme membranlarla açık terasları uzun yıllar güvenle korur."
+          "title": "Sıcak Çatı ve Kış Yağmuruna Dayanım",
+          "desc": "Yazın çatı sıcaklığında çatlamayan, kışın şiddetli yağmurda su geçirmeyen esnek sürme membranlarla açık teraslar korunur."
         },
         {
           "title": "Rutubet, Küf ve Kabarma Kontrolü",
-          "desc": "Nemli duvarlarda boya kabarmasına ve küf kokusuna yol açan su buharı ile tuz kusmasını kaynağında durduran iç ve dış cephe çözümleri sunar."
+          "desc": "Nemli duvarlarda boya kabarmasına ve küf kokusuna yol açan su buharı ile tuz kusmasını durduran MS 82 ve MS 20 iç-dış cephe ürünleri stokludur."
         },
         {
-          "title": "Isı Tasarrufu ve Mekan Konforu",
-          "desc": "İç ve dış cephe ısı yalıtım boyalarıyla duvar yüzeyindeki terlemeyi ve ısı kaybını azaltır; ses yalıtımı ve yangın koruma boyalarıyla yaşam alanlarını destekler."
+          "title": "Isı Kaybı ve Duvar Terlemesi Kontrolü",
+          "desc": "İç ve dış cephe ısı yalıtım boyaları duvar yüzeyindeki soğuk köprü terlemesini ve ısı geçişini azaltır; ses ve yangın koruma boyaları tamamlayıcı seçenek verir."
         }
       ],
       "whySurfaceGuide": [
         {
           "title": "Yüzey Türüne Göre Seçim",
-          "desc": "Fayans ve mermer gibi parlak zeminlerde yüzeye tutunan şeffaf sıvı cam; doğal taş ve tuğla cephelerde ise dokuyu değiştirmeden içine işleyen su itici ürünler tercih edilir."
+          "desc": "Fayans ve mermer gibi parlak zeminlerde yüzeye tutunan şeffaf sıvı cam; doğal taş ve tuğla cephelerde ise dokuyu değiştirmeden içine işleyen su itici ürünler kullanılır."
         },
         {
           "title": "Terasın Kullanım Şekli",
-          "desc": "Üzerinde yürünülen açık beton teraslarda güneşe ve yaya trafiğine dayanıklı sürme membranlar şap veya seramik kaplamaya gerek kalmadan tek başına yeterlidir."
+          "desc": "Üzerinde yürünülen açık beton teraslarda güneşe ve yaya trafiğine dayanıklı ISONEM SB, üzerine şap veya seramik kaplamaya gerek kalmadan tek başına uygulanır."
         },
         {
           "title": "Mevsim ve Sıcaklık Koşulları",
-          "desc": "İzmir'in sıcak yaz günleri ve serin kış ayları için ayrı hava sıcaklıklarına göre hazırlanmış seri seçenekleriyle yılın her döneminde sağlıklı uygulama yapılır."
+          "desc": "Yazlık (18 - 40°C) ve kışlık (5 - 17°C) formül seçenekleriyle mevsim sıcaklığına uygun malzeme seçilir."
         },
         {
           "title": "Astar ve Hazırlık Adımı",
-          "desc": "Kalıcı yalıtımın anahtarı temiz yüzey ve doğru astardır. Pervan Yapı ekibi, yalıtım yapacağınız alanın fotoğrafına göre doğru ürün ve metraj listesini ücretsiz çıkarır."
+          "desc": "Kalıcı yalıtım temiz yüzey ve doğru astarla başlar. Yalıtım yapacağınız alanın fotoğrafını WhatsApp'tan iletirseniz ürün ve metraj listesini çıkarırız."
         }
       ],
       "appsEyebrow": "UYGULAMALAR",
-      "appsTitle": "Her yüzey için hazır paketler.",
+      "appsTitle": "6 yalıtım alanı için katman reçetesi",
       "releasesEyebrow": "ÖNE ÇIKANLAR",
-      "releasesTitle": "En çok tercih edilen 6 İsonem ürünü",
+      "releasesTitle": "En sık talep edilen 6 İsonem ürünü",
       "releases": [
         {
           "productId": "isonem-liquid-glass",
@@ -233,9 +233,9 @@
         }
       ],
       "dealerEyebrow": "İZMİR STOK",
-      "dealerTitle": "Balçova ve Urla mağazalarımız.",
+      "dealerTitle": "Balçova ve Urla İsonem stok noktaları",
       "faqEyebrow": "SSS",
-      "faqTitle": "En çok sorulanlar"
+      "faqTitle": "İsonem hakkında sık sorulanlar"
     },
     "proofStrip": [
       {
@@ -549,23 +549,23 @@
       },
       {
         "q": "Açık beton terasta su yalıtımının üzerine şap veya seramik döşemek gerekir mi?",
-        "a": "Hayır. ISONEM SB açık teras ve beton çatılarda güneşe ve hafif yaya trafiğine dayanıklı olarak geliştirildiği için üzerine şap ya da seramik kaplama zorunlu değildir. Uygun astarın ardından iki kat halinde uygulanarak eksiz ve yürünür bir yalıtım yüzeyi oluşturur."
+        "a": "Gerekmez. ISONEM SB açık teras ve beton çatılarda güneşe ve hafif yaya trafiğine dayanıklı üretildiği için üzerine şap ya da seramik kaplamak zorunlu değildir. Uygun astar sonrası iki kat sürülerek yürünür bir yalıtım yüzeyi kurar."
       },
       {
         "q": "Dışarıdan kazı yapılamayan bodrum ve temel duvarlarında su sızıntısı içeriden nasıl kesilir?",
-        "a": "Toprak altında kalan bodrum, perde duvar ve su depolarında aktif su akan noktalar önce şok tıkaç harcı ISONEM M 36 ile kapatılır. Ardından betonun gözeneklerine işleyerek kristal yapı oluşturan ISONEM M 35 iki kat halinde içeriden uygulanarak su basıncı kalıcı olarak durdurulur."
+        "a": "Toprak altında kalan bodrum, perde duvar ve su depolarında aktif su akan noktalar önce şok tıkaç harcı ISONEM M 36 ile kapatılır. Ardından betonun gözeneklerine işleyerek kristal yapı oluşturan ISONEM M 35 iki kat halinde içeriden uygulanarak su basıncı durdurulur."
       },
       {
         "q": "Seramik veya cam mozaik kaplı yüzme havuzlarındaki su kaçağı kırmadan çözülür mü?",
-        "a": "Evet. Mevcut havuz seramiğini veya cam mozaiğini sökmeden sızıntıları kesmek için havuz kimyasallarına ve güneşe dayanıklı şeffaf ISONEM Pool Transparent uygulanır. Yeni betonarme havuzlarda ise epoksi astar üzerine elastik havuz kaplaması ISONEM Pool tercih edilir."
+        "a": "Mevcut havuz seramiğini veya cam mozaiğini sökmeden sızıntıları kesmek için havuz kimyasallarına ve güneşe dayanıklı şeffaf ISONEM Pool Transparent uygulanır. Yeni betonarme havuzlarda ise epoksi astar üzerine elastik havuz kaplaması ISONEM Pool kullanılır."
       },
       {
         "q": "İç duvar terlemesi ve dış cephe ısı kaybı için boya ile yalıtım mümkün mü?",
-        "a": "Sıvalı iç ve dış cephelerde uygun astarın ardından uygulanan ISONEM Thermal Paint, yapısındaki vakumlu mikro kürecikler sayesinde duvar yüzeyindeki ısı geçişini dengeler; kışın soğuk duvarlarda oluşan terlemeyi ve yazın cepheden gelen güneş ısısını azaltır."
+        "a": "Sıvalı iç ve dış cephelerde uygun astarın ardından uygulanan ISONEM Thermal Paint, yapısındaki vakumlu mikro küreciklerle duvar yüzeyindeki ısı geçişini düşürür; kışın soğuk duvarlardaki terlemeyi ve yazın cephe ısınmasını azaltır."
       },
       {
         "q": "İsonem nerede üretilir ve İzmir'de orijinal ürün ile metraj hesabı nereden alınır?",
-        "a": "2004 yılında İzmir'de kurulan İsonem, İTOB Organize Sanayi Bölgesi'ndeki kendi Ar-Ge ve üretim tesisinde geliştirdiği 36 farklı yalıtım ve yapı kimyasalı ürününü yaklaşık 120 ülkeye ihraç eder. İzmir yetkili bayisi Pervan Yapı'da tüm seri stokludur: Balçova ve Urla yapı market mağazalarımızdan perakende teslim alabilir, her iki şubemizin deposundan şantiye ve villa siparişlerinizi paletli sevk ettirebilir, WhatsApp'tan alan fotoğrafı göndererek ücretsiz metraj ve ürün listesi çıkarabilirsiniz."
+        "a": "İsonem ürünlerini 2004'ten beri İzmir İTOB Organize Sanayi Bölgesi'ndeki tesisinde üretir. İzmir yetkili bayisi Pervan Yapı'da 36 ürünlük tam seri stokludur: Balçova ve Urla mağazalarımızdan perakende alabilir, depolarımızdan şantiye siparişlerinizi paletli sevk ettirebilir, WhatsApp'tan alan fotoğrafı göndererek metraj listesi çıkarabilirsiniz."
       }
     ]
   },

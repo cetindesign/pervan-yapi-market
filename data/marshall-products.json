@@ -41,7 +41,7 @@
     "catalogIntro": "İzmir, Balçova ve Urla şubelerimizde stokladığımız 45 resmi AkzoNobel Marshall, Hammerite ve Cuprinol ürünü bu katalogda toplanır. İç cephede SİL-PAK Plus, SİL-PAK, Luksima, Maximum, Antibakteriyel Hijyen, Silikonlu ve Fit serileri; Ege sahil iklimine yönelik dış cephede %100 saf akrilik Akrikor, silikonlu, grenli, Protect ve elastik Su Kalkanı sistemleri; zemin hazırlığında Saten Alçı, Geçiş, İzolasyon, Anti Alkali astarlar ve hazır macunlar; metal ve ahşapta direkt pas üstü Hammerite, Cuprinol ve Özel Cam Cila stoktan teslim edilir.",
     "heroImage": "assets/dk-marshall-hero-v1.jpg",
     "heroImageMobile": "assets/dk-marshall-hero-mobile-v1.jpg",
-    "heroImageAlt": "Urla kıyısında alacakaranlıkta ipeksi mat beyaz sıvalı çağdaş Ege villası, antrasit doğramalar ve traverten avlu",
+    "heroImageAlt": "Urla'da alacakaranlıkta ipeksi mat beyaz sıvalı villa cephesi, antrasit doğramalar ve traverten avlu",
     "metaLabel": "Marshall (AkzoNobel) Yetkili Bayi, İzmir",
     "h1": "Marshall İç ve Dış Cephe Boyaları, Akrikor ve Hammerite Sistemleri",
     "lead": "Balçova ve Urla depolarımızdan perakende ve proje bazlı stok teslimi; İzmir, Urla ve Çeşme şantiyelerine aynı gün sevkiyat.",
@@ -99,11 +99,11 @@
       "floatCtaLabel": "Fiyat & Stok Sor",
       "heroWordmark": "MARSHALL",
       "heroTagline": "AKZONOBEL BOYA SİSTEMLERİ / İZMİR YETKİLİ BAYİ",
-      "manifestoEyebrow": "MARSHALL NEDİR?",
+      "manifestoEyebrow": "MARSHALL SİSTEMİ",
       "manifestoTitle": "ASTARDAN SON KATA AKZONOBEL BOYA SİSTEMİ",
       "manifestoParagraphs": [
-        "İç mekanda silinince parlayan duvarlar, yeni alçıda emicilik farkıyla dalgalanan boya veya Çeşme güneşinde erken tebeşirlenen dış cephe çoğu zaman yanlış astar ve boya eşleşmesinden çıkar. Tek kova seçimi yerine yüzeyin kimyasına uygun sistem kurmak gerekir.",
-        "Balçova showroom ve Urla depomuzda SİL-PAK Plus, Luksima ve Maximum iç cephe boyalarını, %100 saf akrilik Akrikor ile elastik Su Kalkanı cephe sistemlerini, Saten Alçı, Geçiş ve Anti Alkali astarları, direkt pas üstü Hammerite ve Cuprinol ahşap koruyucuları bir arada stokluyoruz."
+        "İç mekanda silinince parlayan duvarlar, yeni alçıda emicilik farkıyla dalgalanan boya veya güneş alan cephede erken tebeşirlenme çoğu zaman yanlış astar ve boya eşleşmesinden çıkar. Tek kova seçimi yerine yüzeyin durumuna uygun sistem kurmak gerekir.",
+        "Balçova mağazamızda ve Urla depomuzda SİL-PAK Plus, Luksima ve Maximum iç cephe boyalarını, %100 saf akrilik Akrikor ile elastik Su Kalkanı cephe sistemlerini, Saten Alçı, Geçiş ve Anti Alkali astarları, direkt pas üstü Hammerite ve Cuprinol ahşap koruyucuları stoktan veriyoruz."
       ],
       "mosaic": {
         "darkTitle": "Marshall yüzey ve m² litre hesabı seçici",
@@ -134,7 +134,7 @@
           "ctaLabel": "İç Cephe & Astar",
           "href": "/katalog/marshall#marshallInterior",
           "image": "assets/dk-marshall-sys-silinebilir.jpg",
-          "imageAlt": "Sabah ışığında ipeksi mat beyaz boyalı çağdaş Ege villası salon duvarları"
+          "imageAlt": "Gün ışığında ipeksi mat beyaz boyalı salon duvarları"
         },
         {
           "title": "Akrikor Sahil Dış Cephe & Su Kalkanı",
@@ -142,14 +142,14 @@
           "ctaLabel": "Dış Cephe Sistemleri",
           "href": "/katalog/marshall#marshallExterior",
           "image": "assets/dk-marshall-sys-akrikor.jpg",
-          "imageAlt": "Çeşme kıyısında güneş ve deniz nemine dayanıklı mat beyaz boyalı çağdaş Ege villası"
+          "imageAlt": "Çeşme'de güneş ve deniz nemine dayanıklı mat beyaz boyalı villa cephesi"
         }
       ],
-      "whyEyebrow": "NEDEN MARSHALL?",
+      "whyEyebrow": "BOYA SEÇİMİ",
       "whyLabels": {
-        "advantages": "HANGİ BOYA SORUNLARINI ÇÖZER?",
+        "advantages": "YÜZEYDE ÇÖZDÜĞÜ SORUNLAR",
         "options": "ÜRÜN GRUPLARI",
-        "surfaceGuide": "DOĞRU MARSHALL SİSTEMİ NASIL SEÇİLİR?"
+        "surfaceGuide": "DOĞRU MARSHALL SİSTEMİ SEÇİMİ"
       },
       "whyAdvantages": [
         {
@@ -172,7 +172,7 @@
       "whySurfaceGuide": [
         {
           "title": "SİL-PAK Plus, Luksima ve Maximum Arasındaki Seçim",
-          "desc": "En yüksek leke iticilik ve çizilme direnci için SİL-PAK Plus; parlama yapmayan kadifemsi özel mat doku için Luksima; geniş metrajda litre başına maksimum alan için Maximum serisi seçilir."
+          "desc": "En yüksek leke iticilik ve çizilme direnci için SİL-PAK Plus; parlama yapmayan kadifemsi özel mat doku için Luksima; geniş metrajda litre başına en yüksek kaplama verimi için Maximum serisi seçilir."
         },
         {
           "title": "Yeni Sıva ile Eski Boyalı Dış Cephede Astar Ayrımı",
@@ -188,9 +188,9 @@
         }
       ],
       "appsEyebrow": "UYGULAMALAR",
-      "appsTitle": "Her yüzey için hazır Marshall reçeteleri.",
+      "appsTitle": "6 yüzey için astar ve son kat sırası",
       "releasesEyebrow": "ÖNE ÇIKANLAR",
-      "releasesTitle": "En çok kullanılan 6 Marshall sistem ürünü",
+      "releasesTitle": "En sık kullanılan 6 Marshall ürünü",
       "releases": [
         {
           "productId": "sil-pak-plus",
@@ -198,7 +198,7 @@
           "tabLabel": "SİL-PAK Plus",
           "tdsSpec": "8 - 12 m²/L / 2,5 - 15 L",
           "sceneImage": "assets/dk-marshall-sys-silinebilir.jpg",
-          "sceneAlt": "Sabah ışığında ipeksi mat beyaz boyalı çağdaş Ege villası salon duvarları",
+          "sceneAlt": "Gün ışığında ipeksi mat beyaz boyalı salon duvarları",
           "sceneCaption": "Su ve yağ bazlı lekeleri iten, çizilmeye dirençli tam silinebilir mat iç cephe boyası."
         },
         {
@@ -216,8 +216,8 @@
           "tabLabel": "Akrikor Saf Akrilik",
           "tdsSpec": "%100 Saf Akrilik / 15 - 25 L",
           "sceneImage": "assets/dk-marshall-sys-akrikor.jpg",
-          "sceneAlt": "Çeşme kıyısında Akrikor Saf Akrilik ile boyanmış modern beyaz Ege villası",
-          "sceneCaption": "Ege güneşine ve deniz tuzu serpintisine karşı uzun ömürlü %100 saf akrilik dış cephe boyası."
+          "sceneAlt": "Çeşme'de Akrikor Saf Akrilik ile boyanmış beyaz villa dış cephesi",
+          "sceneCaption": "Yoğun güneş ve deniz tuzu serpintisine karşı %100 saf akrilik dış cephe boyası."
         },
         {
           "productId": "akrikor-su-kalkani",
@@ -248,7 +248,7 @@
         }
       ],
       "dealerEyebrow": "YETKİLİ BAYİ",
-      "dealerTitle": "Balçova ve Urla mağazalarımız",
+      "dealerTitle": "Balçova ve Urla Marshall mağazaları",
       "faqEyebrow": "SIKÇA SORULANLAR",
       "faqTitle": "Marshall Boya hakkında merak edilenler"
     },
@@ -278,7 +278,7 @@
         "deptTarget": "marshallInterior",
         "defaultArea": 80,
         "image": "assets/dk-marshall-sys-silinebilir.jpg",
-        "imageAlt": "Sabah ışığında ipeksi mat beyaz boyalı çağdaş Ege villası salon duvarları",
+        "imageAlt": "Gün ışığında ipeksi mat beyaz boyalı salon duvarları",
         "desc": "Yeni veya yenilenen iç duvarlarda saten alçı tozunu bağlayan astar, leke itici iki kat SİL-PAK Plus ve damlatmayan tavan boyası reçetesi.",
         "steps": [
           {
@@ -374,7 +374,7 @@
         "deptTarget": "marshallExterior",
         "defaultArea": 140,
         "image": "assets/dk-marshall-sys-akrikor.jpg",
-        "imageAlt": "Çeşme kıyısında güneş ve deniz nemine dayanıklı mat beyaz boyalı çağdaş Ege villası",
+        "imageAlt": "Çeşme'de güneş ve deniz nemine dayanıklı mat beyaz boyalı villa cephesi",
         "desc": "Kıyı iklimindeki tuz kusması ve yoğun UV radyasyonuna karşı dış cephe macunu, Anti Alkali örtücü astar ve %100 saf akrilik Akrikor reçetesi.",
         "steps": [
           {
@@ -605,7 +605,7 @@
       },
       {
         "q": "Hammerite metal boyası gerçekten antipas olmadan paslı demire sürülür mü?",
-        "a": "Evet. Hammerite Düz ve Çekiçlenmiş metal boyaları Direct to Rust formülüyle gevşek pas pulları tel fırçayla alındıktan sonra doğrudan paslı demir ve çelik yüzeylere ayrı antipas çekmeden iki dolgun kat uygulanır. Yeni çıplak demir veya klasik parlak sistemde ise Marshall Enamel Antipas üzerine Luxe Parlak tercih edilir."
+        "a": "Hammerite Düz ve Çekiçlenmiş metal boyaları Direct to Rust formülüyle gevşek pas pulları tel fırçayla alındıktan sonra paslı demir ve çelik yüzeylere ayrı antipas çekmeden iki dolgun kat uygulanır. Yeni çıplak demir veya klasik parlak sistemde Marshall Enamel Antipas üzerine Luxe Parlak kullanılır."
       },
       {
         "q": "Balçova ve Urla mağazalarınızdan Marshall boya renk ve stok teyidini nasıl alabilirim?",

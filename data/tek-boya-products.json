@@ -99,7 +99,7 @@
       "floatCtaLabel": "Fiyat & Stok Sor",
       "heroWordmark": "TEK BOYA",
       "heroTagline": "YAT VERNİĞİ, MUKAVİM & CEPHE SİSTEMLERİ / İZMİR",
-      "manifestoEyebrow": "TEK BOYA NEDİR?",
+      "manifestoEyebrow": "TEK BOYA KODLARI",
       "manifestoTitle": "MARİN AHŞAPTAN CEPHEYE 61 KODLU ÇÖZÜM",
       "manifestoParagraphs": [
         "Ege kıyılarında güneş ve deniz tuzu en hızlı şekilde ahşap pergoleleri, güverteleri, ferforje korkulukları ve kılcal çatlaklı dış cepheleri yıpratır. Standart vernik ve genel amaçlı boyalar birkaç mevsimde sararır, kabuklaşır veya pas kusar.",
@@ -145,11 +145,11 @@
           "imageAlt": "İzmir teras parapeti üzerinde nem ve su yalıtımlı temiz mineral duvar yüzeyi"
         }
       ],
-      "whyEyebrow": "NEDEN TEK BOYA?",
+      "whyEyebrow": "KOD SEÇİMİ",
       "whyLabels": {
-        "advantages": "ŞANTİYEDE HANGİ SORUNLARI ÇÖZER?",
+        "advantages": "ŞANTİYEDE ÇÖZDÜĞÜ İŞLER",
         "options": "ÜRÜN GRUPLARI",
-        "surfaceGuide": "DOĞRU TEK BOYA KODU NASIL SEÇİLİR?"
+        "surfaceGuide": "DOĞRU TEK BOYA KODU SEÇİMİ"
       },
       "whyAdvantages": [
         {
@@ -171,7 +171,7 @@
       ],
       "whySurfaceGuide": [
         {
-          "title": "403 Özel Yat Vernik mi, 406 Tik Yağı mı?",
+          "title": "403 Özel Yat Vernik ile 406 Tik Yağı Ayrımı",
           "desc": "Parlak, dolgun ve su geçirmez film tabakası istenen pergola, tekne ve ahşap doğramalarda 403 Özel Yat Vernik; sürekli çıplak ayakla basılan havuz kenarı tik decklerde film oluşturmayan 406 Tik Yağı seçilir."
         },
         {
@@ -183,14 +183,14 @@
           "desc": "506 İzolan tozuyan zemini güçlendiren şeffaf astardır. 507 Su Kes elastik opak izolasyon astarıdır; parapet, dere ve çatlak riskli teraslarda elyaf takviyeli 508 Elyaflı Su Kes kullanılır."
         },
         {
-          "title": "303 Antipas + 302 Sentetik mi, 308 Trio-Max mı?",
-          "desc": "Deniz kıyısı yüksek korozyonlu ferforje ve çelikte iki kat 303 Antipas + iki kat 302/305 Sentetik en uzun ömrü verir; hızlı tek-ürün bakım işlerinde 3'ü 1 arada 308 Trio-Max pratiklik sağlar."
+          "title": "303 Antipas + 302 Sentetik ile 308 Trio-Max Ayrımı",
+          "desc": "Deniz kıyısı yüksek korozyonlu ferforje ve çelikte iki kat 303 Antipas + iki kat 302/305 Sentetik en uzun ömrü verir; hızlı tek ürün bakım işlerinde 3'ü 1 arada 308 Trio-Max pratik çözüm sunar."
         }
       ],
       "appsEyebrow": "UYGULAMALAR",
-      "appsTitle": "Her yüzey için hazır TEK Boya reçeteleri.",
+      "appsTitle": "6 yüzey için TEK Boya kod sırası",
       "releasesEyebrow": "ÖNE ÇIKANLAR",
-      "releasesTitle": "En çok seçilen 6 TEK Boya ürünü",
+      "releasesTitle": "En sık seçilen 6 TEK Boya ürünü",
       "releases": [
         {
           "productId": "403-ozel-yat-vernik",
@@ -216,7 +216,7 @@
           "tabLabel": "202 Flexible Mat",
           "tdsSpec": "1,5 mm Çatlak Köprü / 15 L",
           "sceneImage": "assets/dk-tekboya-sys-dis-cephe.jpg",
-          "sceneAlt": "Urla kıyısında pürüzsüz beyaz boyalı çağdaş Ege konut dış cephesi",
+          "sceneAlt": "Urla'da pürüzsüz beyaz boyalı konut dış cephesi",
           "sceneCaption": "Kılcal sıva çatlaklarını 1,5 mm'ye kadar köprüleyen, sahil iklimine dayanıklı saf akrilik dış cephe boyası."
         },
         {
@@ -248,7 +248,7 @@
         }
       ],
       "dealerEyebrow": "YETKİLİ BAYİ",
-      "dealerTitle": "Balçova ve Urla mağazalarımız",
+      "dealerTitle": "Balçova ve Urla TEK Boya depoları",
       "faqEyebrow": "SIKÇA SORULANLAR",
       "faqTitle": "TEK Boya hakkında merak edilenler"
     },
@@ -374,7 +374,7 @@
         "deptTarget": "tekExteriorPanel",
         "defaultArea": 140,
         "image": "assets/dk-tekboya-sys-dis-cephe.jpg",
-        "imageAlt": "Urla kıyısında pürüzsüz beyaz boyalı çağdaş Ege konut dış cephesi",
+        "imageAlt": "Urla'da pürüzsüz beyaz boyalı konut dış cephesi",
         "desc": "502 Silikonlu Dış Cephe Astarı üzerine 1,5 mm çatlak köprüleyen 202 Flexible Mat veya kir tutmayan ipek parlak 201 Blissful dış cephe reçetesi.",
         "steps": [
           {
@@ -495,7 +495,7 @@
             "stepNum": "Alt",
             "role": "Tek Ürün Hızlı Bakım: 308 Trio-Max Power",
             "productId": "308-trio-max-power-son-kat",
-            "note": "Antipas + astar + son kat bir arada iki kat (~0,16 - 0,20 L/m²)",
+            "note": "Antipas, astar ve son kat tek kutuda iki kat (~0,16 - 0,20 L/m²)",
             "rateMin": 0.16,
             "rateMax": 0.2,
             "unit": "L"
@@ -605,7 +605,7 @@
       },
       {
         "q": "TEK 113 Mukavim dış cephe boyası mıdır, nerelerde kullanılır?",
-        "a": "TEK 113 Mukavim saf akrilik esaslı, solventsiz ve kokusuz su bazlı yağlı boya parlaklığında lüks son kat boyadır. Ağırlıklı olarak sık silinen mutfak, koridor, hastane, okul ve merdiven duvarları ile uygun astarlı ahşaplarda kullanılır. Kılcal sıva çatlağı olan dış cepheler için ise 202 Flexible Mat veya 201 Blissful dış cephe boyaları tercih edilir."
+        "a": "TEK 113 Mukavim saf akrilik esaslı, solventsiz ve kokusuz su bazlı yağlı boya parlaklığında parlak son kat boyadır. Ağırlıklı olarak sık silinen mutfak, koridor, hastane, okul ve merdiven duvarları ile uygun astarlı ahşaplarda kullanılır. Kılcal sıva çatlağı olan dış cepheler için 202 Flexible Mat veya 201 Blissful dış cephe boyaları seçilir."
       },
       {
         "q": "TEK 506 İzolan Astar ile 508 Elyaflı Su Kes arasındaki fark nedir?",
@@ -613,7 +613,7 @@
       },
       {
         "q": "Eski yağlı boyalı duvarı kazımadan su bazlı TEK Boya uygulanır mı?",
-        "a": "Evet. Parlak eski sentetik yüzey hafif zımparalanıp toz ve yağdan temizlendikten sonra tek kat TEK 505 Değişim Astarı uygulanır. Kuruma tamamlandıktan sonra üzerine TEK 113 Mukavim, 105 Satensi veya 401 Su Bazlı Panel Kapı Boyası güvenle sürülebilir."
+        "a": "Parlak eski sentetik yüzey hafif zımparalanıp toz ve yağdan temizlendikten sonra tek kat TEK 505 Değişim Astarı uygulanır. Kuruma tamamlandıktan sonra üzerine TEK 113 Mukavim, 105 Satensi veya 401 Su Bazlı Panel Kapı Boyası soyulma olmadan sürülür."
       },
       {
         "q": "Alüminyum, galvaniz sac ve sert PVC doğrama boyamadan önce hangi TEK astar kullanılır?",
