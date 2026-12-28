@@ -38,10 +38,10 @@
     "logoWidth": 1000,
     "logoHeight": 383,
     "catalogSearchPlaceholder": "Ürün, kod veya grup ara (örn: 403 Yat Vernik, Mukavim, İzolan, Su Kes, Flexible, Zirve)",
-    "catalogIntro": "1994'ten bu yana yerli üretim yapan TEK Boya'nın 61 resmi ürünü Balçova mağazamız ile Urla ana depomuzda stokludur. Çeşme ve Urla kıyılarında ahşap pergola, güverte ve tekneler için seçilen 403 Özel Yat Vernik, 404 Özel Cam Cila ve 406 Tik Yağı; kokusuz 113 Mukavim su bazlı yağlı boya ve 105 Satensi iç cephe serileri; 201 Blissful, 202 Flexible çatlak köprüleyen dış cepheler; 506 İzolan, 508 Elyaflı Su Kes, 501 Anti-leke ve 309 Joker astarlar ile Zirve sentetik, endüstriyel ve yol çizgi boyaları hazır ambalaj ve kartela siparişiyle İzmir genelinde aynı gün sevk edilir.",
+    "catalogIntro": "1994'ten bu yana yerli üretim yapan TEK Boya'nın 61 resmi ürünü Balçova mağazamız ile Urla ana depomuzda stokludur. Ahşap pergola ve teknelerde 403 Özel Yat Vernik, 404 Özel Cam Cila ve 406 Tik Yağı; iç cephede kokusuz 113 Mukavim ve 105 Satensi; dış cephede 201 Blissful ile 202 Flexible serileri hazırdır. 506 İzolan, 508 Elyaflı Su Kes, 501 Anti-leke ve 309 Joker astarlar ile Zirve sentetik, endüstriyel ve yol çizgi boyalarını İzmir genelinde aynı gün sevk ediyoruz.",
     "heroImage": "assets/dk-tekboya-hero-v1.jpg",
     "heroImageMobile": "assets/dk-tekboya-hero-mobile-v1.jpg",
-    "heroImageAlt": "Çeşme kıyısında parlak marin yat vernikli tik ahşap pergola ve güneşli güverte pavyonu, koyu gölgeli mimari niş ve Ege denizi ufku",
+    "heroImageAlt": "Çeşme kıyısında parlak marin yat vernikli tik ahşap pergola ve güneşli güverte pavyonu, koyu gölgeli mimari niş ve deniz ufku",
     "metaLabel": "TEK Boya Yetkili Bayi, İzmir",
     "h1": "TEK Boya Yat Verniği, Mukavim ve Cephe Sistemleri",
     "lead": "Balçova ve Urla depolarımızda 403 Özel Yat Vernik, 404 Cam Cila, 113 Mukavim, 506 İzolan ve 61 kalem taze TEK Boya stoğu.",
@@ -102,7 +102,7 @@
       "manifestoEyebrow": "TEK BOYA KODLARI",
       "manifestoTitle": "MARİN AHŞAPTAN CEPHEYE 61 KODLU ÇÖZÜM",
       "manifestoParagraphs": [
-        "Ege kıyılarında güneş ve deniz tuzu en hızlı şekilde ahşap pergoleleri, güverteleri, ferforje korkulukları ve kılcal çatlaklı dış cepheleri yıpratır. Standart vernik ve genel amaçlı boyalar birkaç mevsimde sararır, kabuklaşır veya pas kusar.",
+        "Kıyı bölgelerinde güneş ve deniz tuzu en hızlı şekilde ahşap pergoleleri, güverteleri, ferforje korkulukları ve kılcal çatlaklı dış cepheleri yıpratır. Standart vernik ve genel amaçlı boyalar birkaç mevsimde sararır, kabuklaşır veya pas kusar.",
         "1994'ten bu yana yerli sermayeyle üretim yapan TEK Boya'nın 403 Özel Yat Vernik, 404 Cam Cila, 406 Tik Yağı, kokusuz 113 Mukavim su bazlı yağlı boya, 202 Flexible dış cephe, 506 İzolan, 508 Elyaflı Su Kes ve 703 Yol Çizgi dahil 61 ürününü Balçova ve Urla depolarımızdan hazır ambalaj ve kartela siparişiyle teslim ediyoruz."
       ],
       "mosaic": {
@@ -631,10 +631,10 @@
       "name": "TEK 403 Özel Yat Vernik",
       "deptId": "tekWoodVernikPanel",
       "badge": "Marin Yat Verniği",
-      "tag": "Üretan alkid reçineli, deniz nemi ve UV güneşine dayanıklı parlak yat verniği",
+      "tag": "Üretan alkid uzun yağ reçineli, deniz nemi ve UV güneşine dirençli parlak marin yat verniği",
       "seoTitle": "TEK 403 Özel Yat Vernik (2,5 L / 12,5 L) | İzmir Pervan",
-      "seoDescription": "TEK 403 Özel Yat Vernik üretan alkid reçineli parlak dış mekan ahşap ve deniz verniği (0,75 L, 2,5 L, 12,5 L). Balçova ve Urla depolarında stokta.",
-      "summary": "Üretan alkid esaslı, yüksek dolgu gücüne sahip, güneş ışığı, yağmur, deniz suyu ve mekanik darbelere karşı esnek film oluşturan parlak marin yat verniği.",
+      "seoDescription": "TEK 403 Özel Yat Vernik (0,75 L, 2,5 L, 12,5 L). Üretan alkid reçineli parlak marin ahşap verniği, 12-15 m²/L verimle pergola ve teknelere.",
+      "summary": "Üretan alkid uzun yağ reçinesi sayesinde sıcaklık farkında ve deniz neminde çatlamayan esnek, dolgun parlak film kurar. Kabuklaşmadan genleşmeye uyum verdiği için güneş alan dış pergola, tekne ve ahşap doğramalarda standart iç verniklerden ayrılır.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -654,12 +654,12 @@
         "color": "Şeffaf Parlak",
         "curing": "Dokunma 3 - 4 saat, katlar arası 24 saat",
         "standard": "TEK Boya Kod 403 / Sınıf 1 üretan alkid vernik",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Ham ahşapta ilk kat %10 - %15 sentetik tinerle inceltilerek gözeneklere yedirilir, sonraki iki kat inceltilmeden uygulanır.",
-        "Katlar arasında 24 saat kuruma beklenmeli ve ince zımpara ile toz alınmalıdır.",
-        "Yağlı egzotik ahşaplarda (tik, iroko) uygulama öncesi yüzey tinerle silinip yağından arındırılmalıdır."
+        "Ham ahşapta ilk katı %10 - %15 sentetik tinerle açarak gözeneklere yedirin, ikinci ve üçüncü katları inceltmeden sürün.",
+        "Katlar arasında 24 saat kuruma bekleyin ve her kat öncesi ince zımparayla hafif yoklama yapıp tozu alın.",
+        "Tik ve iroko gibi yağlı egzotik ahşapları verniklemeden önce tinerli bezle silerek yüzey yağını alın."
       ],
       "relatedIds": [
         "402-vernikli-ahsap-koruyucu",
@@ -675,10 +675,10 @@
       "name": "TEK 404 Özel Cam Cila",
       "deptId": "tekWoodVernikPanel",
       "badge": "Yüksek Parlak Cila",
-      "tag": "Yüksek dolgu güçlü, çizilmeye ve sararmaya dirençli parlak ahşap cam cilası",
+      "tag": "Masif parke, merdiven ve doğramalarda çizilme direnci yüksek parlak üretan alkid cam cilası",
       "seoTitle": "TEK 404 Özel Cam Cila Ahşap Verniği | İzmir Pervan",
-      "seoDescription": "TEK 404 Özel Cam Cila parke, merdiven ve iç-dış ahşap yüzeyler için yüksek dolgu güçlü parlak üretan alkid cila (0,75 L, 2,5 L, 12,5 L). Balçova ve Urla'da.",
-      "summary": "Üretan alkid reçineli yapısıyla ahşap parke, merdiven basamağı, masa ve lambri yüzeylerde parlak, sert ve darbe dirençli koruyucu film oluşturan cam cilası.",
+      "seoDescription": "TEK 404 Özel Cam Cila (0,75 L, 2,5 L, 12,5 L). Parke ve ahşap merdivenler için 12-15 m²/L verimli, kurşunsuz parlak üretan alkid cila.",
+      "summary": "Yüksek dolgu güçlü üretan alkid yapısı ahşap parke, merdiven basamağı ve masalarda sert, darbe dirençli parlak film oluşturur. Yat verniğine göre daha sert ve çizilmeye dayanıklı kuruduğundan 48 saat sonra iç mekan yaya trafiğini rahatça taşır.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -698,12 +698,12 @@
         "color": "Şeffaf Parlak",
         "curing": "Dokunma 3 - 4 saat, katlar arası 24 saat, yaya trafiği 48 saat",
         "standard": "TEK Boya Kod 404 / TS EN ISO 9001",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yüzey zımparalanıp tozdan arındırıldıktan sonra ilk kat %10 sentetik tinerle, ikinci ve üçüncü kat inceltilmeden sürülür.",
-        "Katlar arasında 24 saat bekleyip hafif zımpara yapmak camsı yüzey düzgünlüğünü artırır.",
-        "Kurşun içermez; uygulama sırasında ortam havalandırılmalıdır."
+        "Zımparalanıp tozdan arındırılan ahşapta ilk katı %10 sentetik tinerle, sonraki iki katı inceltmeden sürün.",
+        "24 saatlik kat aralarında hafif ince zımpara yapıp tozu almak yüzey düzgünlüğünü artırır.",
+        "Kurşunsuz formüllü solvent ciladır; uygulama ve kuruma boyunca pencereleri açık tutarak ortamı havalandırın."
       ],
       "relatedIds": [
         "403-ozel-yat-vernik",
@@ -719,10 +719,10 @@
       "name": "TEK 402 Vernikli Ahşap Koruyucu",
       "deptId": "tekWoodVernikPanel",
       "badge": "Renkli Ahşap Koruyucu",
-      "tag": "UV filtreli, ahşap damarını gösteren yarı parlak solvent bazlı ahşap koruyucu",
+      "tag": "Uzun yağ alkid reçinesiyle ahşabın damarını kapatmadan renklendiren UV filtreli ahşap koruyucu",
       "seoTitle": "TEK 402 Vernikli Ahşap Koruyucu (2,5 L) | İzmir Pervan",
-      "seoDescription": "TEK 402 Vernikli Ahşap Koruyucu uzun yağ alkid reçineli, UV dirençli renkli dış ve iç mekan ahşap koruyucu (0,75 L, 2,5 L, 12,5 L). Balçova ve Urla'da stokta.",
-      "summary": "Uzun yağ alkid reçinesiyle ahşaba derinlemesine işleyen, doğal damar dokusunu örtmeden güneş, yağmur ve neme karşı koruyan dekoratif renkli ahşap koruyucu.",
+      "seoDescription": "TEK 402 Vernikli Ahşap Koruyucu (0,75 L, 2,5 L, 12,5 L). Uzun yağ alkid reçineli, UV filtreli yarı parlak renkli iç ve dış ahşap koruma.",
+      "summary": "Ahşap dokusunun içine işleyerek doğal damar desenini örtmeden güneş, yağmur ve neme karşı yarı parlak renkli koruma verir. Çam, meşe ve maun tonlarında renklendirme sağladığı gibi açık havada 403 Özel Yat Vernik altında renkli astar görevi de görür.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -742,12 +742,12 @@
         "color": "TEK Boya ahşap koruyucu kartela tonları",
         "curing": "Dokunma 3 - 4 saat, katlar arası 24 saat",
         "standard": "TEK Boya Kod 402 / Kurşunsuz alkid formül",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kullanımdan önce dibindeki renk pigmentleri tamamen homojenleşene kadar iyice karıştırılmalıdır.",
-        "İnceltmeden fırça ile ahşap damarları yönünde iki kat uygulanır.",
-        "Yoğun deniz ve güneş gören pergolelerde üzerine TEK 403 Özel Yat Vernik ile ek koruma sağlanabilir."
+        "Kutu dibine çöken renk pigmentleri tamamen karışana kadar uygulamadan önce iyice karıştırın.",
+        "İnceltmeden fırça ile ahşap damarları yönünde 24 saat arayla iki kat uygulayın.",
+        "Sürekli güneş ve tuzlu rüzgar alan pergolelerde üzerine TEK 403 Özel Yat Vernik geçerek koruma ömrünü uzatın."
       ],
       "relatedIds": [
         "403-ozel-yat-vernik",
@@ -763,10 +763,10 @@
       "name": "TEK 102 Aqualife Su Bazlı Ahşap Koruyucu",
       "deptId": "tekWoodVernikPanel",
       "badge": "Su Bazlı Ahşap",
-      "tag": "Kokusuz, nefes alan ve UV dirençli saf akrilik su bazlı ahşap koruyucu",
+      "tag": "Kokusuz, düşük VOC değerli ve buhar geçirgen saf akrilik ipek mat su bazlı ahşap koruyucu",
       "seoTitle": "TEK 102 Aqualife Su Bazlı Ahşap Koruyucu | İzmir Pervan",
-      "seoDescription": "TEK 102 Aqualife saf akrilik, kokusuz ve UV dirençli su bazlı iç-dış ahşap koruyucu (0,75 L, 2,5 L, 15 L). Balçova ve Urla depolarında stokta.",
-      "summary": "Saf akrilik reçineli, düşük VOC değerli ve kokusuz yapısıyla iç ve dış ahşap yüzeylerde su iticilik ile nefes alma dengesini bir arada sunan ipek mat ahşap koruyucu.",
+      "seoDescription": "TEK 102 Aqualife Su Bazlı Ahşap Koruyucu (0,75 - 15 L). Kokusuz, nefes alan saf akrilik ipek mat koruma; iç-dış lambri ve kapılara.",
+      "summary": "Saf akrilik su bazlı yapısıyla solvent kokusu bırakmaz; dışarıdan yağmur suyunu iterken ahşabın içindeki nemin buharlaşmasına izin verir. Katlar arası 4 - 6 saatte kuruduğu için yaşanılan evlerde iç lambri ve dış doğramaları aynı gün yenilemeye elverişlidir.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -786,12 +786,12 @@
         "color": "TEK Boya Aqualife ahşap tonları",
         "curing": "Dokunma 1 - 2 saat, katlar arası 4 - 6 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 102 / Düşük VOC su bazlı sistem",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kullanıma hazırdır; yüzey toz ve eski gevşek tabakalardan zımpara ile arındırıldıktan sonra en az iki kat uygulanır.",
-        "Yüksek su buharı geçirgenliği sayesinde ahşap içindeki nemin dışarı çıkmasına izin verir.",
-        "Uygulama ekipmanları iş bitiminde su ile kolayca temizlenir."
+        "Kullanıma hazırdır; eski gevşek tabakaları zımparalayıp tozu temizledikten sonra en az iki kat sürün.",
+        "Buhar geçirgen film sayesinde ahşap içindeki rutubet dışarı çıkar ve kabuklaşma yaşanmaz.",
+        "Uygulama bitiminde fırça ve ekipmanları doğrudan temiz suyla yıkayın."
       ],
       "relatedIds": [
         "402-vernikli-ahsap-koruyucu",
@@ -807,10 +807,10 @@
       "name": "TEK 406 Tik Yağı (Teak Oil)",
       "deptId": "tekWoodVernikPanel",
       "badge": "Doğal Ahşap Yağı",
-      "tag": "Tik ve iroko gibi sert dış mekan ahşaplarını besleyen koruyucu bakım yağı",
+      "tag": "Tik ve iroko deck ahşaplarında film oluşturmadan derine işleyen doğal bakım ve besleme yağı",
       "seoTitle": "TEK 406 Tik Yağı (Teak Oil) Ahşap Bakım Yağı | İzmir",
-      "seoDescription": "TEK 406 Tik Yağı (Teak Oil) havuz kenarı deck, bahçe mobilyası, tik ve iroko ahşaplar için doğal yağ karışımlı koruyucu bakım yağı. Balçova ve Urla'da.",
-      "summary": "Seçilmiş doğal yağ karışımıyla tik, iroko ve benzeri sert ahşapların dokusuna işleyen, yüzeyde kabuklaşan film tabakası oluşturmadan ahşabı nem ve çatlamadan koruyan bakım yağı.",
+      "seoDescription": "TEK 406 Tik Yağı Teak Oil (0,75 L, 2,5 L, 15 L). Havuz kenarı deck, bahçe mobilyası ve güverteler için kabuklaşmayan doğal ahşap yağı.",
+      "summary": "Doğal yağ karışımı tik, iroko ve sert dış ahşapların gözeneklerine işleyerek yüzeyde soyulacak bir film tabakası bırakmadan çatlamayı önler. Vernik gibi kabuk atmadığından çıplak ayakla basılan havuz kenarı decklerde sezon başı zımparasız tek kat tazelenir.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -830,12 +830,12 @@
         "color": "Doğal Şeffaf (ahşabın kendi tonunu canlandırır)",
         "curing": "Katlar arası 6 - 12 saat, tam emilim 24 saat",
         "standard": "TEK Boya Kod 406 / Teak Oil dış mekan bakım serisi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Ahşap kuru, temiz ve eski vernikten arındırılmış olmalıdır; fırça veya bezle damar yönünde sürülür.",
-        "Uygulamadan 15 - 20 dakika sonra ahşabın emmediği fazla yağ temiz pamuklu bezle silinmelidir.",
-        "Çeşme ve Urla güneşinde sezon başı tek kat yenileme ile ahşabın grileşmesi önlenir."
+        "Eski vernikten arındırılmış kuru ahşaba fırça veya temiz bezle damar yönünde sürün.",
+        "Sürdükten 15 - 20 dakika sonra ahşabın emmediği fazla yağı pamuklu bezle mutlaka silin.",
+        "Yoğun güneş alan havuz kenarı decklerde her sezon başı tek kat yenileme yaparak grileşmeyi önleyin."
       ],
       "relatedIds": [
         "403-ozel-yat-vernik",
@@ -851,10 +851,10 @@
       "name": "TEK 401 Su Bazlı Panel Kapı Boyası",
       "deptId": "tekWoodVernikPanel",
       "badge": "Kokusuz Kapı Boyası",
-      "tag": "Amerikan panel kapı ve pervazlar için sararmayan, kokusuz su bazlı boya",
+      "tag": "Amerikan panel kapı, pervaz ve dolap kapakları için kokusuz ve sararmayan yarı parlak boya",
       "seoTitle": "TEK 401 Su Bazlı Panel Kapı Boyası | İzmir Pervan",
-      "seoDescription": "TEK 401 Su Bazlı Panel Kapı Boyası Amerikan panel kapı ve pervazlar için kokusuz, silinebilir, yarı parlak akrilik boya (0,75 L, 2,5 L). Balçova ve Urla'da.",
-      "summary": "Amerikan panel kapı ve ahşap pervazlar için geliştirilen, kokusuz ve düşük VOC yapısıyla yaşanılan evlerde rahatça uygulanabilen, kir ve leke tutmayan yarı parlak akrilik son kat boya.",
+      "seoDescription": "TEK 401 Su Bazlı Panel Kapı Boyası (0,75 L, 2,5 L). Kokusuz, sararmayan yarı parlak akrilik boya; 2,5 L ile 3-4 adet çift yüzlü kapı.",
+      "summary": "Düşük VOC değerli ve kokusuz akrilik yapısıyla yaşanılan evlerde Amerikan panel kapıları sararmadan yeniler. Solventli 405 serisinden farklı olarak koku bırakmaz ve 4 - 6 saatte ikinci kata hazır hale gelerek aynı gün montaj imkanı tanır.",
       "sizes": [
         "0,75 L",
         "2,5 L"
@@ -873,12 +873,12 @@
         "color": "Beyaz ve TEK Boya panel kapı kartela tonları",
         "curing": "Dokunma 1 - 2 saat, katlar arası 4 - 6 saat, tam sertleşme 24 saat",
         "standard": "TEK Boya Kod 401 / Düşük VOC su bazlı formül",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Eski boyalı parlak kapılarda hafif zımpara ve toz alma sonrası inceltmeden veya %5 su ile iki kat sürülür.",
-        "Sentetik yağlı boyalı eski kapıdan su bazlıya geçerken önce TEK 505 Değişim Astarı uygulanmalıdır.",
-        "Pürüzsüz yüzey için parmak saten rulo veya yumuşak kestirme fırçası önerilir."
+        "Sağlam parlak kapıları ince zımparayla matlaştırıp tozunu aldıktan sonra inceltmeden ya da %5 suyla iki kat sürün.",
+        "Eski sentetik yağlı boyalı kapıları su bazlıya çevirirken önce TEK 505 Değişim Astarı çekin.",
+        "Fırça izi bırakmayan pürüzsüz yüzey için parmak saten rulo ve yumuşak kestirme fırçası kullanın."
       ],
       "relatedIds": [
         "405-solvent-bazli-panel-kapi-boyasi",
@@ -894,10 +894,10 @@
       "name": "TEK 405 Solvent Bazlı Panel Kapı Boyası",
       "deptId": "tekWoodVernikPanel",
       "badge": "Yarı Mat Kapı Boyası",
-      "tag": "Yüksek kapatıcılıklı, sararmaya ve darbelere dayanıklı yarı mat kapı boyası",
+      "tag": "Yoğun kullanılan panel kapı ve doğramalar için darbe dirençli, sararmayan yarı mat alkid boya",
       "seoTitle": "TEK 405 Solvent Bazlı Panel Kapı Boyası | İzmir Pervan",
-      "seoDescription": "TEK 405 Solvent Bazlı Panel Kapı Boyası yüksek örtücülüklü, silinebilir ve sararmaya dirençli yarı mat Amerikan panel kapı boyası. Balçova ve Urla'da.",
-      "summary": "Yüksek örtücülüğü ve yarı mat pürüzsüz yayılımıyla Amerikan panel kapılar ve ahşap doğramalarda darbe, silinme ve sararmaya dirençli kurşunsuz sentetik kapı boyası.",
+      "seoDescription": "TEK 405 Solvent Bazlı Panel Kapı Boyası (0,75 - 15 L). Kurşunsuz alkid yarı mat kapı boyası; 12-15 m²/L verim, yüksek çizilme direnci.",
+      "summary": "Kurşunsuz alkid reçinesiyle konut, ofis ve otel kapılarında çizilmeye, darbelere ve sararmaya dayanıklı yarı mat yüzey verir. Su bazlı 401'e kıyasla mekanik darbe ve yoğun el temasına daha sert direndiğinden otel ve atölye kapılarında öne çıkar.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -917,12 +917,12 @@
         "color": "Beyaz ve TEK Boya panel kapı tonları",
         "curing": "Dokunma 3 - 4 saat, katlar arası 16 - 24 saat",
         "standard": "TEK Boya Kod 405 / Kurşunsuz yarı mat kapı serisi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%5 - %10 sentetik tinerle inceltilerek iki ince kat halinde uygulanır.",
-        "Ham ahşap ve MDF yüzeylerde son kat öncesi TEK 304 Astar Boya kullanılması önerilir.",
-        "Katlar arasında en az 16 saat kuruma beklenmelidir."
+        "İki ince kat uygulama için %5 - %10 sentetik tinerle açıp saten rulo veya fırçayla sürün.",
+        "Ham ahşap ve MDF yüzeylerde son kat öncesi TEK 304 Sentetik Astar Boya çekerek gözenekleri doldurun.",
+        "Katlar arasında en az 16 saat tam kuruma süresi bırakın."
       ],
       "relatedIds": [
         "401-su-bazli-panel-kapi-boyasi",
@@ -938,10 +938,10 @@
       "name": "TEK 113 Mukavim Su Bazlı Yağlı Boya",
       "deptId": "tekInteriorPanel",
       "badge": "Su Bazlı Son Kat",
-      "tag": "Kokusuz, solventsiz, yağlı boya parlaklığında kir ve leke tutmayan saf akrilik boya",
+      "tag": "Solvent kokusu olmadan yağlı boya parlaklığı ve tam silinebilirlik veren saf akrilik son kat",
       "seoTitle": "TEK 113 Mukavim Su Bazlı Yağlı Boya (15 L) | İzmir",
-      "seoDescription": "TEK 113 Mukavim saf akrilik, kokusuz ve solventsiz su bazlı yağlı boya (2,5 L, 7,5 L, 15 L). Hastane, okul ve mutfak duvarları için Balçova ve Urla'da.",
-      "summary": "Saf akrilik reçine esaslı, yağlı boya parlaklığı ile silinebilirliğini solvent kokusu olmadan sunan, duvar, ahşap ve ıslak hacimlere uygun esnek su bazlı son kat boya.",
+      "seoDescription": "TEK 113 Mukavim Su Bazlı Yağlı Boya (2,5 - 15 L). %100 saf akrilik, kokusuz ve solventsiz parlak son kat; 15 L'de iki katta 90-115 m².",
+      "summary": "%100 saf akrilik esnek film yapısıyla geleneksel yağlı boyanın parlaklığını ve yıkama direncini solvent kokusu olmadan verir. Hastane, okul ve mutfak gibi sık temizlenen duvarlarda mekanı boşaltmadan uygulama kolaylığı sağlar.",
       "sizes": [
         "2,5 L",
         "7,5 L",
@@ -960,13 +960,13 @@
         "coverage": "15 L kova ile iki katta yaklaşık 90 - 115 m²",
         "color": "Beyaz ve TEK Boya iç cephe kartelası",
         "curing": "Dokunma 1 saat, katlar arası 4 - 6 saat, tam kuruma 24 saat",
-        "standard": "TEK Boya Kod 113 / TS 5808 su bazlı lüks son kat",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "standard": "TEK Boya Kod 113 / TS 5808 su bazlı parlak son kat",
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "İlk katta %10 - %15, ikinci katta %5 - %10 temiz su ile inceltilerek saten rulo ile iki kat uygulanır.",
-        "Eski solvent bazlı yağlı boyalı duvarlarda önce TEK 505 Değişim Astarı atılmalıdır.",
-        "Yeni alçılı duvarlarda TEK 509 Alçı Astarı veya TEK 514 Silikonlu Örtücü Astar önerilir."
+        "İlk katta %10 - %15, ikinci katta %5 - %10 temiz su ekleyerek saten rulo ile iki kat geçin.",
+        "Eski solvent yağlı boyalı duvarların üzerine doğrudan sürmeyin; önce TEK 505 Değişim Astarı atın.",
+        "Yeni saten alçılı duvarlarda TEK 509 Alçı Astarı veya TEK 514 Silikonlu Örtücü Astar ile emiciliği dengeleyin."
       ],
       "relatedIds": [
         "101-akustik-su-bazli-parlak-ic-cephe-boyasi",
@@ -982,10 +982,10 @@
       "name": "TEK 101 Akustik Su Bazlı Parlak Boya",
       "deptId": "tekInteriorPanel",
       "badge": "Parlak İç Cephe",
-      "tag": "Biyositsiz, solventsiz ve yağlı boya parlaklığında kir tutmayan akrilik latex boya",
+      "tag": "Biyositsiz, solventsiz ve yağlı boya parlaklığında kir tutmayan reolojik akrilik latex iç boya",
       "seoTitle": "TEK 101 Akustik Su Bazlı Parlak Boya | İzmir Pervan",
-      "seoDescription": "TEK 101 Akustik su bazlı, solventsiz ve kokusuz parlak akrilik latex iç cephe boyası (2,5 L, 7,5 L, 15 L). Balçova ve Urla depolarında stokta.",
-      "summary": "Reolojik akrilik latex bağlayıcılı, solventsiz ve biyosit içermeyen formülüyle yağlı boya parlaklığı ve yüksek silinme direnci sunan iç mekan ve ahşap son kat boyası.",
+      "seoDescription": "TEK 101 Akustik Su Bazlı Parlak Boya (2,5 - 15 L). Solventsiz ve kokusuz akrilik latex son kat; 12-16 m²/L verimle hijyenik duvarlara.",
+      "summary": "Biyosit ve solvent içermeyen reolojik akrilik latex bağlayıcısı, sık temizlenen çocuk odası, kreş ve klinik duvarlarında parlak kir tutmaz yüzey kurar. Kimyasal koku hassasiyeti olan iç mekanlarda duvarla birlikte astarlı ahşap doğramalarda da kullanılır.",
       "sizes": [
         "2,5 L",
         "7,5 L",
@@ -1005,12 +1005,12 @@
         "color": "Beyaz ve TEK Boya kartela tonları",
         "curing": "Dokunma 1 saat, katlar arası 4 - 6 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 101 / Düşük VOC, solventsiz",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Temiz ve kuru astarlı yüzeye %5 - %10 su ile inceltilerek iki kat halinde uygulanır.",
-        "Parlak yüzey kusurları daha belirgin gösterdiğinden alçı zımparası özenle tamamlanmalıdır.",
-        "Eski sentetik boya üzerinde TEK 505 Değişim Astarı kullanılmalıdır."
+        "Astarlanmış temiz duvara %5 - %10 temiz su ekleyip iki kat halinde sürün.",
+        "Parlak son kat duvar dalgalarını belirgin gösterdiği için boyadan önce alçı zımparasını titizlikle bitirin.",
+        "Altında eski sentetik yağlı boya varsa kabarmayı önlemek için önce TEK 505 Değişim Astarı sürün."
       ],
       "relatedIds": [
         "113-mukavim-son-kat-su-bazli-yagli-boya",
@@ -1026,10 +1026,10 @@
       "name": "TEK 105 Satensi İpek Mat",
       "deptId": "tekInteriorPanel",
       "badge": "Tam Silinebilir İpek",
-      "tag": "Portakal kokulu, neme dayanıklı ve tam silinebilir satensi mat iç cephe boyası",
+      "tag": "Aromatik portakal kokulu, buhar ve neme dirençli tam silinebilir satensi ipek mat iç boya",
       "seoTitle": "TEK 105 Satensi İpek Mat İç Cephe Boyası | İzmir",
-      "seoDescription": "TEK 105 Satensi Mat aromatik portakal kokulu, tam silinebilir, neme dayanıklı ipek mat iç cephe boyası (2,5 L, 7,5 L, 15 L). Balçova ve Urla'da stokta.",
-      "summary": "Satensi ipek mat dokusu, aromatik portakal kokusu ve yüksek silinme direnciyle konut salonları, koridorlar ve buharlı yaşam alanları için geliştirilmiş iç cephe boyası.",
+      "seoDescription": "TEK 105 Satensi İpek Mat (2,5 L, 7,5 L, 15 L). Portakal kokulu, tam silinebilir stiren akrilik ipek mat iç cephe boyası, 12-15 m²/L.",
+      "summary": "Satensi ipek mat dokusu, aromatik portakal kokusu ve yüksek silinme direnciyle konut salonları ile buharlı yaşam alanlarında temiz duvarlar sağlar. Parlak 113 Mukavim'e göre daha yumuşak yansıma verdiğinden oturma odalarında ışık parlamasını kırar.",
       "sizes": [
         "2,5 L",
         "7,5 L",
@@ -1049,12 +1049,12 @@
         "color": "Beyaz ve TEK Boya iç cephe kartelası",
         "curing": "Dokunma 1 saat, katlar arası 4 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 105 / TS 5808",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%10 - %15 temiz su ile inceltilerek saten rulo ile iki kat uygulanır.",
-        "Emici yeni alçıda TEK 509 Alçı Astarı veya TEK 514 Silikonlu Örtücü Astar kullanılmalıdır.",
-        "Katlar arası en az 4 saat kuruma beklenmelidir."
+        "Saten rulo uygulamasına geçerken kovayı %10 - %15 temiz su ile açıp iki kat çekin.",
+        "Emici yeni saten alçıda TEK 509 Alçı Astarı veya TEK 514 Silikonlu Örtücü Astar kullanın.",
+        "İkinci katı uygulamadan önce en az 4 saat kuruma süresi tanıyın."
       ],
       "relatedIds": [
         "106-silikonlu-ipek-mat-plastik",
@@ -1070,10 +1070,10 @@
       "name": "TEK 106 Silikonlu İpek Mat Plastik",
       "deptId": "tekInteriorPanel",
       "badge": "Silikonlu İpek Mat",
-      "tag": "Silikon ve hidron katkılı, silindikten sonra rengini koruyan ipek mat boya",
+      "tag": "Silikon ve hidron katkısıyla silinirken rengini koruyan, nefes alan ipek mat duvar boyası",
       "seoTitle": "TEK 106 Silikonlu İpek Mat İç Cephe Boyası | İzmir",
-      "seoDescription": "TEK 106 Silikonlu İpek Mat Plastik silikon ve hidron katkılı, silinebilir, nefes alan iç cephe duvar boyası (2,5 L, 7,5 L, 15 L). Balçova ve Urla'da.",
-      "summary": "Silikon ve hidron katkısıyla silinmeye karşı rengini koruyan, nem ve buhara dayanıklı, yüksek kapatıcılıklı ipek mat su bazlı iç cephe boyası.",
+      "seoDescription": "TEK 106 Silikonlu İpek Mat Plastik (2,5 - 15 L). Silikon ve hidron katkılı, 11-15 m²/L verimli silinebilir iç cephe boyası (TS 5808).",
+      "summary": "Silikon ve hidron katkılı stiren akrilik reçinesi, silinme sonrası renk solmasını ve parlama izini sınırlar. Yüksek buhar geçirgenliği sayesinde nemli kıyı konutlarında kabarma yapmadan uzun süre temizliğini korur.",
       "sizes": [
         "2,5 L",
         "7,5 L",
@@ -1093,12 +1093,12 @@
         "color": "Beyaz ve TEK Boya iç cephe kartelası",
         "curing": "Dokunma 1 saat, katlar arası 4 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 106 / TS 5808",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%10 - %15 su ile inceltilerek iki kat halinde uygulanır.",
-        "Koyu renkten açık renge geçişte TEK 514 Silikonlu İç Cephe Örtücü Astar sarfiyatı düşürür.",
-        "Tozuyan yüzeylerde astarlama atlanmamalıdır."
+        "İki kat uygulama için boyayı %10 - %15 temiz su ekleyip iyice karıştırarak sürün.",
+        "Koyu eski renkten açık tona dönerken sarfiyatı düşürmek için önce TEK 514 Silikonlu Örtücü Astar atın.",
+        "Tozuyan sıva ve ham alçı üzerinde astar katını atlamayın."
       ],
       "relatedIds": [
         "105-satensi-mat",
@@ -1114,10 +1114,10 @@
       "name": "TEK 114 Endam Silikonlu İpek Mat",
       "deptId": "tekInteriorPanel",
       "badge": "Endam İpek Mat",
-      "tag": "Hidron ve silikon katkılı, kokusuz ve yüksek örtücülüklü Endam ipek mat boya",
+      "tag": "Hidron ve silikon katkılı, 0,75 L rötuştan 15 L kovaya kokusuz Endam ipek mat iç cephe boyası",
       "seoTitle": "TEK 114 Endam Silikonlu İpek Mat Boya | İzmir Pervan",
-      "seoDescription": "TEK 114 Endam Silikonlu İpek Mat hidron ve silikon katkılı, kokusuz, nefes alan iç cephe boyası (0,75 L, 2,5 L, 15 L). Balçova ve Urla depolarında.",
-      "summary": "Özel hidron ve silikon katkısıyla yüksek kapatıcılık ve nefes alan pürüzsüz ipek mat yüzey sağlayan, kokusuz Endam serisi iç cephe boyası.",
+      "seoDescription": "TEK 114 Endam Silikonlu İpek Mat (0,75 L, 2,5 L, 15 L). Kokusuz, hidron ve silikon katkılı pürüzsüz ipek mat duvar boyası, 12-15 m²/L.",
+      "summary": "Hidron ve silikon katkısıyla pürüzsüz ipek mat yüzey ve yüksek örtücülük veren kokusuz Endam serisi duvar boyasıdır. Endam Sedef efektli odak duvarlarıyla aynı kartelada ton uyumu kurmak için 0,75 L'den 15 L'ye seçenek sunar.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -1137,12 +1137,12 @@
         "color": "Beyaz ve TEK Boya Endam kartela tonları",
         "curing": "Dokunma 1 saat, katlar arası 4 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 114 / TS 5808",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%10 - %15 temiz su ile inceltilerek iki kat saten rulo ile uygulanır.",
-        "Yüzeydeki gevşek eski boya kazınmalı, emici alçıda TEK 509 Alçı Astarı kullanılmalıdır.",
-        "Ortam sıcaklığı +5 °C ile +30 °C arasında olmalıdır."
+        "Saten ruloyla iki kat sürmeden önce %10 - %15 temiz su ile inceltip homojen karıştırın.",
+        "Gevşek eski boyaları kazıyıp temizleyin, yeni emici alçıda TEK 509 Alçı Astarı çekin.",
+        "Uygulama sırasında mekan sıcaklığının +5 °C ile +30 °C arasında olmasını sağlayın."
       ],
       "relatedIds": [
         "103-endam-dekoratif-sedef-efektli-boya",
@@ -1158,10 +1158,10 @@
       "name": "TEK 103 Endam Dekoratif Sedef Boya",
       "deptId": "tekInteriorPanel",
       "badge": "Sedef Efektli",
-      "tag": "Işık açısına göre sedefli desen oluşturan %100 su bazlı dekoratif iç boya",
+      "tag": "Işığın geliş açısına göre sedefli desen oluşturan kullanıma hazır %100 akrilik dekoratif boya",
       "seoTitle": "TEK 103 Endam Sedef Efektli Dekoratif Boya | İzmir",
-      "seoDescription": "TEK 103 Endam Dekoratif Sedef Efektli Boya ışık açısına göre desen veren kokusuz, ipek parlak iç mekan dekoratif boya (0,75 L, 2,5 L, 12 L). Balçova ve Urla'da.",
-      "summary": "Özel sedef pigmentleriyle ışığın geliş açısına göre farklı ton ve desen derinliği oluşturan, kullanıma hazır, kokusuz ve silinebilir %100 akrilik dekoratif iç cephe boyası.",
+      "seoDescription": "TEK 103 Endam Dekoratif Sedef Boya (0,75 L, 2,5 L, 12 L). Kokusuz, silinebilir sedef efektli odak duvar boyası; 2,5 L'de 15-22 m².",
+      "summary": "Sedef pigmentleri ışığın geliş açısına göre duvarda yumuşak ton geçişleri ve desen derinliği yaratır. Tampon, efekt rulosu veya fırça tekniğine göre farklı doku verdiği için TV ünitesi arkası ve lobi odak duvarlarında kullanılır.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -1181,12 +1181,12 @@
         "color": "TEK Boya Endam Sedef efekt kartelası",
         "curing": "Dokunma 1 - 2 saat, katlar arası 4 - 6 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 103 / Kokusuz dekoratif seri",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kullanıma hazırdır; öncesinde zeminin pürüzsüz alçılı ve uygun tonlu TEK 114 Endam veya TEK 514 astar ile kapatılmış olması gerekir.",
-        "İstenilen dokuya göre efekt rulosu, tampon veya dekoratif fırça ile şekillendirilir.",
-        "Geniş duvarlarda ek izi kalmaması için ıslak-üzerine-ıslak çalışma önerilir."
+        "Kullanıma hazırdır; önce duvarı pürüzsüz saten alçıya getirip tonuna uygun TEK 114 Endam veya TEK 514 astarla kapatın.",
+        "İstediğiniz desene göre efekt rulosu, tampon veya dekoratif fırçayla doku verin.",
+        "Geniş salon duvarlarında ek izi kalmaması için yüzeyi kesmeden ıslak-üzerine-ıslak ilerleyin."
       ],
       "relatedIds": [
         "114-endam-silikonlu-ipek-mat",
@@ -1202,10 +1202,10 @@
       "name": "TEK 107 Süper Plastik",
       "deptId": "tekInteriorPanel",
       "badge": "Mat Plastik Boya",
-      "tag": "Yüksek kapatıcılıklı, nefes alan ve silinebilir mat iç cephe plastik boyası",
+      "tag": "Yüksek kapatıcılıklı, nefes alan ve parlama yapmayan mat stiren akrilik iç cephe boyası",
       "seoTitle": "TEK 107 Süper Plastik İç Cephe Boyası (15 L) | İzmir",
-      "seoDescription": "TEK 107 Süper Plastik nefes alan, yüksek kapatıcılıklı, mat su bazlı iç cephe plastik duvar boyası (0,75 L, 2,5 L, 7,5 L, 15 L). Balçova ve Urla'da.",
-      "summary": "Stiren akrilik bağlayıcısıyla duvarın nefes almasını koruyan, parlama yapmayan mat dokusu ve yüksek kapatıcılığıyla konut yenilemelerinde sık kullanılan plastik duvar boyası.",
+      "seoDescription": "TEK 107 Süper Plastik iç cephe boyası (0,75 - 15 L). TS 5808, nefes alan mat duvar dokusu; 15 L kovada iki katta 80-100 m² alan.",
+      "summary": "Stiren akrilik bağlayıcısıyla duvarın buhar geçirgenliğini bozmadan yüksek kapatıcılık ve parlama yapmayan mat bitiş verir. Silikonlu ipek mat istemeyen ve eski plastik boyalı yüzeyleri ekonomik yenileyen şantiyelerde tercih edilir.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -1226,12 +1226,12 @@
         "color": "Beyaz ve TEK Boya iç cephe kartelası",
         "curing": "Dokunma 1 saat, katlar arası 3 - 4 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 107 / TS 5808",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%15 - %20 temiz su ile inceltilerek iki kat rulo veya fırça ile uygulanır.",
-        "Emici alçı ve yeni sıva üzerinde TEK 509 Alçı Astarı veya TEK 512 Örtücü Astar önerilir.",
-        "Katlar arasında en az 3 saat kuruma beklenir."
+        "İki kat rulo veya fırça uygulamasında kovayı %15 - %20 temiz suyla açın.",
+        "Emici saten alçı ve yeni sıvalarda boya öncesi TEK 509 Alçı Astarı veya TEK 512 Örtücü Astar çekin.",
+        "Katlar arasında en az 3 saat kuruma süresi bırakın."
       ],
       "relatedIds": [
         "108-universal-plastik",
@@ -1247,10 +1247,10 @@
       "name": "TEK 108 Üniversal Plastik",
       "deptId": "tekInteriorPanel",
       "badge": "Klasik Mat Plastik",
-      "tag": "Nefes alan, kolay sürülen ve yüksek örtücülüklü emülsiyon iç cephe boyası",
+      "tag": "Sıva, alçıpan ve betopan iç duvarlarda kolay yayılan nefes alan klasik mat emülsiyon boya",
       "seoTitle": "TEK 108 Üniversal Plastik İç Cephe Boyası | İzmir",
-      "seoDescription": "TEK 108 Üniversal Plastik nefes alan, kolay yayılan mat emülsiyon iç cephe boyası (2,5 L, 7,5 L, 15 L). Balçova ve Urla depolarında stokta.",
-      "summary": "Sıva, beton, alçıpan ve betopan iç duvarlarda kolay yayılım, yüksek kapatıcılık ve buhar geçirgenliği sunan klasik mat emülsiyon iç cephe boyası.",
+      "seoDescription": "TEK 108 Üniversal Plastik iç cephe duvar boyası (2,5 L, 7,5 L, 15 L). Kolay yayılan nefes alan mat emülsiyon, 15 L'de iki katta 75-95 m².",
+      "summary": "Konut ve ofis tadilatlarında sıva, beton, betopan ve alçıpan yüzeylere kolay yayılan klasik mat emülsiyon duvar boyasıdır. Bütçe öncelikli yenilemelerde TS 5808 standardında nefes alan ve rulo izi göstermeyen sade mat yüzey bırakır.",
       "sizes": [
         "2,5 L",
         "7,5 L",
@@ -1270,12 +1270,12 @@
         "color": "Beyaz ve açık iç cephe tonları",
         "curing": "Dokunma 1 saat, katlar arası 3 - 4 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 108 / TS 5808",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%15 - %20 oranında temiz su ile inceltilip iki kat uygulanır.",
-        "Tozuyan yüzeyler uygulama öncesi TEK 506 İzolan Astar veya TEK 517 Üniversal Astar ile sağlamlaştırılmalıdır.",
-        "Düşük sıcaklıklarda (+5 °C altı) uygulama yapılmamalıdır."
+        "Rulo ve fırça sürümü için %15 - %20 oranında temiz su ekleyip iki kat geçin.",
+        "Tozuyan eski sıvalarda boyadan önce TEK 506 İzolan Astar veya TEK 517 Üniversal Astar ile zemini bağlayın.",
+        "Ortam ve duvar sıcaklığı +5 °C'nin altındayken boyama yapmayın."
       ],
       "relatedIds": [
         "107-super-plastik",
@@ -1291,10 +1291,10 @@
       "name": "TEK 109 Özel Tavan Boyası",
       "deptId": "tekInteriorPanel",
       "badge": "Mat Tavan Boyası",
-      "tag": "Yüksek beyazlıklı, nefes alan ve sararmayan tam mat iç mekan tavan boyası",
+      "tag": "Yüksek beyazlıklı, sararmayan ve rulo ek izini azaltan tam mat iç mekan tavan boyası",
       "seoTitle": "TEK 109 Özel Tavan Boyası (20 kg) | İzmir Pervan",
-      "seoDescription": "TEK 109 Tavan Plastik yüksek kapatıcılıklı, sararmayan, nefes alan tam mat beyaz tavan boyası (3,5 kg, 10 kg, 20 kg). Balçova ve Urla'da stokta.",
-      "summary": "Yüksek beyazlık ve tam mat dokusuyla tavanlarda ışık parlamasını ve rulo ek izini azaltan, nefes alan akrilik kopolimer iç mekan tavan boyası.",
+      "seoDescription": "TEK 109 Özel Tavan Boyası (3,5 kg, 10 kg, 20 kg). Sararmayan, nefes alan tam mat beyaz tavan boyası; 20 kg'da iki katta 60-80 m².",
+      "summary": "Tam mat beyaz dokusu tavanlarda yan ışıktan doğan parlamayı ve rulo ek izlerini örter, nefes alan yapısıyla banyo ve mutfak buharına dayanır. Sararmaya dirençli beyazlığıyla alçıpan asma tavan ve kartonpiyerlerde tek ton bütünlük verir.",
       "sizes": [
         "3,5 kg",
         "10 kg",
@@ -1314,12 +1314,12 @@
         "color": "Tam Mat Beyaz",
         "curing": "Dokunma 1 saat, katlar arası 2 - 4 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 109 / TS 5808",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "İlk katta %20, ikinci katta %15 temiz su ile inceltilerek iki kat uygulanır.",
-        "İs, sigara dumanı veya su akıntısı lekeli tavanlarda önce TEK 501 Anti-leke Astar kullanılmalıdır.",
-        "Tavan rulosuyla tek yönde tarayarak bitirmek ek izini önler."
+        "İlk katta %20, ikinci katta %15 temiz su ile açıp iki kat halinde sürün.",
+        "İs, sigara dumanı veya kurumuş su lekesi olan tavanlara boya öncesi TEK 501 Anti-leke Astar atın.",
+        "Son taramayı pencereden gelen ışık yönünde tek istikamette bitirerek ek izini engelleyin."
       ],
       "relatedIds": [
         "112-zirve-plastik-tavan-boyasi",
@@ -1335,10 +1335,10 @@
       "name": "TEK 110 Zirve Silikonlu İç Cephe Boyası",
       "deptId": "tekInteriorPanel",
       "badge": "Zirve Silikonlu",
-      "tag": "Silikon katkılı, yarı mat dokulu ve sararmayan Zirve serisi iç cephe boyası",
+      "tag": "Toplu konut ve tadilatlar için silikon katkılı, sararmayan yarı mat Zirve iç cephe boyası",
       "seoTitle": "TEK 110 Zirve Silikonlu İç Cephe Boyası (20 kg) | İzmir",
-      "seoDescription": "TEK 110 Zirve Silikonlu Plastik yarı mat, sararmayan, kolay yayılan su bazlı iç cephe duvar boyası (3,5 kg, 10 kg, 20 kg). Balçova ve Urla'da stokta.",
-      "summary": "Silikon katkılı yarı mat yapısıyla beton, tuğla, sıva ve alçıpan iç mekan duvarlarında çatlama ve dökülme yapmadan uzun süreli beyazlık sunan Zirve serisi iç cephe boyası.",
+      "seoDescription": "TEK 110 Zirve Silikonlu İç Cephe Boyası (3,5 kg, 10 kg, 20 kg). Silikon katkılı yarı mat proje boyası; 20 kg'da iki katta 70-95 m².",
+      "summary": "Silikon katkılı yarı mat stiren akrilik yapısıyla beton, sıva ve alçıpan duvarlarda çatlama yapmadan temiz görünüm verir. Zirve proje serisinde 111 Plastik'ten farklı olarak silikon katkısıyla daha kolay silinen yüzey sunar.",
       "sizes": [
         "3,5 kg",
         "10 kg",
@@ -1358,12 +1358,12 @@
         "color": "Beyaz ve Zirve iç cephe tonları",
         "curing": "Dokunma 1 saat, katlar arası 3 - 4 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 110 / Zirve Proje Serisi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%15 - %20 temiz su ile inceltilerek iki kat uygulanır.",
-        "Emici yeni yüzeylerde TEK 517 Zirve Üniversal Astar ile zemin hazırlanmalıdır.",
-        "Yüzey gevşek boya ve tozdan tamamen temizlenmelidir."
+        "Kovayı %15 - %20 temiz suyla inceltip iki kat halinde rulo ile sürün.",
+        "Yeni sıva ve emici yüzeylerde önce TEK 517 Zirve Üniversal Astar ile emiciliği dengeleyin.",
+        "Boya öncesi gevşek eski boya kabarmalarını kazıyıp duvar tozunu silin."
       ],
       "relatedIds": [
         "111-zirve-plastik",
@@ -1379,10 +1379,10 @@
       "name": "TEK 111 Zirve Plastik İç Cephe Boyası",
       "deptId": "tekInteriorPanel",
       "badge": "Zirve Plastik",
-      "tag": "Nefes alan, yüksek kapatıcılıklı ve kolay sürülen ekonomik Zirve iç boyası",
+      "tag": "Geniş metrajlı şantiye ve kiralık daire yenilemeleri için yüksek kapatıcılı Zirve plastik boya",
       "seoTitle": "TEK 111 Zirve Plastik İç Cephe Boyası (20 kg) | İzmir",
-      "seoDescription": "TEK 111 Zirve Plastik nefes alan, yüksek beyazlıklı ve kolay sürülen akrilik iç cephe boyası (3,5 kg, 10 kg, 20 kg). Balçova ve Urla depolarında.",
-      "summary": "Yüksek kapatıcılık ve kolay yayılım sunan, beton, sıva ve alçıpan iç mekan yüzeylerinde nefes alan ekonomik Zirve serisi plastik duvar boyası.",
+      "seoDescription": "TEK 111 Zirve Plastik İç Cephe Boyası (3,5 kg, 10 kg, 20 kg). Nefes alan ekonomik proje boyası, 20 kg kovada iki katta 70-95 m².",
+      "summary": "Bütçe öncelikli toplu konut, ofis ve depo boyamalarında kolay yayılım ve nefes alan mat yüzey veren Zirve serisi plastik duvar boyasıdır. Geniş metrajlı kiralık daire ve şantiye teslimlerinde hızlı kapatıcılıkla işçiliği azaltır.",
       "sizes": [
         "3,5 kg",
         "10 kg",
@@ -1402,12 +1402,12 @@
         "color": "Beyaz ve açık iç mekan tonları",
         "curing": "Dokunma 1 saat, katlar arası 3 - 4 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 111 / Zirve Proje Serisi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%15 - %20 temiz su ile inceltilerek iki kat halinde uygulanır.",
-        "Tozuyan ve yüksek emici yüzeylerde önce TEK 517 Zirve Üniversal Astar sürülmelidir.",
-        "Uygulama sonrası ekipmanlar su ile yıkanır."
+        "İki kat uygulama için temiz suyla %15 - %20 oranında açıp homojen karıştırın.",
+        "Tozuyan ve yüksek emici yüzeylerde önce TEK 517 Zirve Üniversal Astar çekin.",
+        "İş bitiminde rulo ve fırçaları kurumadan temiz suyla yıkayın."
       ],
       "relatedIds": [
         "110-zirve-silikonlu-plastik",
@@ -1423,10 +1423,10 @@
       "name": "TEK 112 Zirve Plastik Tavan Boyası",
       "deptId": "tekInteriorPanel",
       "badge": "Zirve Tavan",
-      "tag": "Ekonomik şantiye ve konut tavanları için yüksek kapatıcılıklı mat tavan boyası",
+      "tag": "Şantiye ve konut tavanlarında yüksek beyazlık ve tam mat görünüm veren Zirve tavan boyası",
       "seoTitle": "TEK 112 Zirve Tavan Boyası (20 kg) | İzmir Pervan",
-      "seoDescription": "TEK 112 Zirve Plastik Tavan Boyası yüksek beyazlıklı, nefes alan ekonomik mat tavan boyası (3,5 kg, 10 kg, 20 kg). Balçova ve Urla depolarında.",
-      "summary": "Sıva, alçıpan, betopan ve eski boyalı iç tavanlarda kolay sürülen, yüksek beyazlık ve tam mat görünüm sağlayan Zirve proje serisi tavan boyası.",
+      "seoDescription": "TEK 112 Zirve Plastik Tavan Boyası (3,5 kg, 10 kg, 20 kg). Ekonomik tam mat beyaz şantiye tavan boyası; 20 kg'da iki katta 60-75 m².",
+      "summary": "Sıva, alçıpan ve betopan tavanlarda kolay sürüm ve mat beyaz kapatıcılık veren Zirve proje serisi tavan boyasıdır. Toplu konut ve ofis tadilatlarında Zirve iç duvar serisiyle uyumlu ekonomik tavan çözümü sunar.",
       "sizes": [
         "3,5 kg",
         "10 kg",
@@ -1446,12 +1446,12 @@
         "color": "Mat Beyaz",
         "curing": "Dokunma 1 saat, katlar arası 2 - 4 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 112 / Zirve Proje Serisi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%15 - %20 temiz su ile inceltilerek iki kat rulo ile uygulanır.",
-        "Lekeli ve isli tavanlarda uygulama öncesi TEK 501 Anti-leke Astar kullanılmalıdır.",
-        "Katlar arasında tam kuruma beklenmeden ikinci kata geçilmemelidir."
+        "Rulo sürümü için %15 - %20 temiz su ekleyerek iki kat uygulayın.",
+        "İs veya kurumuş su akıntısı lekesi bulunan tavanlara boya öncesi TEK 501 Anti-leke Astar çekin.",
+        "İlk kat 2 - 4 saat tam kuruyana kadar ikinci kata geçmeyin."
       ],
       "relatedIds": [
         "109-tavan-plastik",
@@ -1467,10 +1467,10 @@
       "name": "TEK 129 Boyalüx Plastik İç Cephe Boyası",
       "deptId": "tekInteriorPanel",
       "badge": "Proje Plastik",
-      "tag": "Nefes alan, kolay sürülen ve geniş alanlara uygun ekonomik iç cephe boyası",
+      "tag": "Depo, kiralık konut ve hızlı beyazlatma işleri için nefes alan ekonomik Boyalüx plastik boya",
       "seoTitle": "TEK 129 Boyalüx Plastik İç Cephe Boyası | İzmir Pervan",
-      "seoDescription": "TEK 129 Boyalüx Plastik yüksek buhar geçirgenliğine sahip, kolay yayılan ekonomik iç cephe duvar boyası (0,75 L, 2,5 L, 15 L). Balçova ve Urla'da.",
-      "summary": "Beton, tuğla, alçıpan ve sıva iç duvarlarda nefes alma özelliğini koruyan, kolay sürülen ve bütçe dostu Boyalüx serisi plastik iç cephe boyası.",
+      "seoDescription": "TEK 129 Boyalüx Plastik İç Cephe Boyası (0,75 L, 2,5 L, 15 L). Yüksek buhar geçirgenlikli ekonomik mat boya, 15 L'de iki katta 70-90 m².",
+      "summary": "Beton, tuğla, sıva ve alçıpan iç duvarlarda buhar geçirgenliğini koruyan bütçe odaklı Boyalüx plastik boyadır. Depo, otopark ve hızlı beyazlatma gereken alanlarda 0,75 L'den 15 L'ye ambalajla pratik çözüm verir.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -1490,12 +1490,12 @@
         "color": "Beyaz ve temel iç cephe tonları",
         "curing": "Dokunma 1 saat, katlar arası 3 - 4 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 129 / TS 5808",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%15 - %20 temiz su ile inceltilerek iki kat uygulanır.",
-        "Emici ve tozuyan sıva yüzeylerde astar uygulaması kapatıcılığı artırır.",
-        "Yüzey kuru, temiz ve yağsız olmalıdır."
+        "İki kat uygulamada kovayı %15 - %20 temiz suyla inceltip sürün.",
+        "Emici ham sıva ve tozuyan yüzeylerde astar çekmek hem örtücülüğü artırır hem boya tüketimini azaltır.",
+        "Uygulama öncesi duvarın kuru, temiz ve yağ kalıntısından arınmış olmasını sağlayın."
       ],
       "relatedIds": [
         "111-zirve-plastik",
@@ -1511,10 +1511,10 @@
       "name": "TEK 201 Blissful Silikonlu Dış Cephe",
       "deptId": "tekExteriorPanel",
       "badge": "İpek Parlak Dış Cephe",
-      "tag": "Silikon ve özel akrilik reçineli, kir tutmayan uzun ömürlü canlı dış cephe boyası",
+      "tag": "APEO içermeyen özel akrilik ve silikon reçineli, kir tutmayan canlı ipek parlak dış cephe boyası",
       "seoTitle": "TEK 201 Blissful Silikonlu Dış Cephe Boyası | İzmir",
-      "seoDescription": "TEK 201 Blissful silikon ve akrilik reçineli, kir tutmayan, canlı ipek parlak dış cephe boyası (7,5 L, 15 L). Urla ve Çeşme sahil cepheleri için stokta.",
-      "summary": "Silikon ve özel APEO içermeyen akrilik reçine birleşimiyle dış cephelerde parlak ipek mat görünüm, düşük kir tutma ve yüksek su buharı geçirgenliği sağlayan sahil sınıfı dış cephe boyası.",
+      "seoDescription": "TEK 201 Blissful Silikonlu Dış Cephe Boyası (7,5 L, 15 L). Kir tutmayan canlı ipek parlak TS 7847 cephe boyası, 15 L'de iki katta 65-85 m².",
+      "summary": "Silikon ve APEO içermeyen özel akrilik reçine kombinasyonu dış cephelerde yağmur suyuyla yıkanan düşük kir tutmalı ipek parlak film kurar. Mat 203 Silikonlu'dan farklı olarak canlı ipek parlaklığıyla egzoz ve toz birikimini sınırlar.",
       "sizes": [
         "7,5 L",
         "15 L"
@@ -1533,12 +1533,12 @@
         "color": "Beyaz ve TEK Boya dış cephe kartelası",
         "curing": "Dokunma 1 - 2 saat, katlar arası 4 - 6 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 201 / TS 7847 dış cephe standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Uygulama öncesi cephe yüzeyi TEK 502 Silikonlu Dış Cephe Astarı ile hazırlanmalıdır.",
-        "%10 temiz su ile inceltilerek iki kat dış cephe rulosuyla uygulanır.",
-        "Direkt öğle güneşinde ve yağış riski olan saatlerde uygulama yapılmamalıdır."
+        "Son kat öncesi cepheyi TEK 502 Silikonlu Dış Cephe Astarı ile hazırlayın.",
+        "Dış cephe rulosuyla iki kat geçerken %10 temiz suyla inceltin.",
+        "Öğle güneşinin doğrudan vurduğu sıcak cephelerde ve yağış beklenen saatlerde boyama yapmayın."
       ],
       "relatedIds": [
         "202-flexible-mat-dis-cephe",
@@ -1554,10 +1554,10 @@
       "name": "TEK 202 Flexible Mat Dış Cephe",
       "deptId": "tekExteriorPanel",
       "badge": "Çatlak Köprüleyen",
-      "tag": "Saf akrilik reçineli, 1,5 mm'ye kadar kılcal çatlak köprüleyen elastik cephe boyası",
+      "tag": "1,5 mm'ye kadar kılcal sıva çatlaklarını köprüleyen %100 saf akrilik elastik mat dış cephe boyası",
       "seoTitle": "TEK 202 Flexible Mat Elastik Dış Cephe Boyası | İzmir",
-      "seoDescription": "TEK 202 Flexible Mat saf akrilik, 1,5 mm sıva çatlaklarını köprüleyen, UV ve alkali dirençli elastik dış cephe boyası (7,5 L, 15 L). Balçova ve Urla'da.",
-      "summary": "Saf akrilik elastik film yapısıyla bina oturması ve ısı genleşmesinden doğan 1,5 mm'ye kadar kılcal sıva çatlaklarını köprüleyen, sert iklim ve sahil tuzuna dirençli mat dış cephe boyası.",
+      "seoDescription": "TEK 202 Flexible Mat Dış Cephe (7,5 L, 15 L). %100 saf akrilik, 1,5 mm çatlak köprüleyen elastik cephe boyası; 15 L'de 55-75 m².",
+      "summary": "%100 saf akrilik elastik filmi bina oturması ve ısı farkından doğan 1,5 mm'ye kadar kılcal sıva çatlaklarını açılmadan köprüler. Standart dış boyaların kılcal çatlaklarda yarıldığı güney-batı cephelerde ve tuzlu kıyı havasında bütünlüğünü korur.",
       "sizes": [
         "7,5 L",
         "15 L"
@@ -1576,12 +1576,12 @@
         "color": "Beyaz ve TEK Boya dış cephe kartelası",
         "curing": "Dokunma 1 - 2 saat, katlar arası 4 - 6 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 202 / 1,5 mm çatlak köprüleme elastik seri",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Elastik film kalınlığını korumak için ilk kat en fazla %10, ikinci kat %5 su ile inceltilerek uygulanır.",
-        "Tozuyan ve emici cephelerde TEK 502 Silikonlu Dış Cephe Astarı veya TEK 506 İzolan Astar ile zemin güçlendirilmelidir.",
-        "1,5 mm'den büyük yapısal çatlaklar uygulama öncesi elastik dolgu ile onarılmalıdır."
+        "Elastik film kalınlığını inceltmemek için ilk katı en fazla %10, ikinci katı %5 suyla açarak sürün.",
+        "Tozuyan ve yüksek emici cephelerde önce TEK 502 Silikonlu Dış Cephe Astarı veya TEK 506 İzolan Astar atın.",
+        "1,5 mm'yi aşan derin yapısal çatlakları boyadan önce elastik dolgu malzemesiyle onarın."
       ],
       "relatedIds": [
         "201-blissful-silikonlu-canli-parlak-dis-cephe",
@@ -1597,10 +1597,10 @@
       "name": "TEK 203 Silikonlu Dış Cephe Boyası",
       "deptId": "tekExteriorPanel",
       "badge": "Silikonlu Dış Cephe",
-      "tag": "Silikon, hidron ve waks katkılı, tuzlu ve nemli iklime dayanıklı mat cephe boyası",
+      "tag": "Silikon, hidron ve waks katkısıyla su iten, buhar geçirgen TS 7847 mat dış cephe boyası",
       "seoTitle": "TEK 203 Silikonlu Dış Cephe Boyası (15 L) | İzmir",
-      "seoDescription": "TEK 203 Silikonlu Dış Cephe silikon, hidron ve özel waks katkılı, nefes alan, su itici mat dış cephe boyası (7,5 L, 15 L). Balçova ve Urla'da stokta.",
-      "summary": "Silikon, hidron ve özel waks katkısıyla dışarıdan yağmur suyunu iterken içerideki nemin dışarı çıkmasına izin veren, deniz ve orman iklimine uyumlu mat dış cephe boyası.",
+      "seoDescription": "TEK 203 Silikonlu Dış Cephe Boyası (7,5 L, 15 L). Silikon, hidron ve waks katkılı su itici mat cephe boyası; 15 L'de iki katta 65-85 m².",
+      "summary": "Silikon, hidron ve özel waks katkıları dışarıdan yağmur suyunu iterken duvar içindeki nemin buharlaşmasına izin verir. Mantolama ve mineral sıvalı konut cephelerinde parlama yapmayan mat dokusuyla uzun bakım aralığı sunar.",
       "sizes": [
         "7,5 L",
         "15 L"
@@ -1619,12 +1619,12 @@
         "color": "Beyaz ve TEK Boya dış cephe kartelası",
         "curing": "Dokunma 1 - 2 saat, katlar arası 4 - 6 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 203 / TS 7847",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "TEK 502 Silikonlu Dış Cephe Astarı ile astarlanmış yüzeye %10 - %15 su ile inceltilerek iki kat uygulanır.",
-        "Yüksek alkali taze sıvalarda en az 3 - 4 hafta kürlenme beklenmelidir.",
-        "Rüzgarlı ve çok sıcak saatlerde gölge cephe takibiyle boyama yapılmalıdır."
+        "TEK 502 Silikonlu Dış Cephe Astarı kuruduktan sonra %10 - %15 temiz suyla açarak iki kat uygulayın.",
+        "Yüksek alkali taze çimento sıvaların en az 3 - 4 hafta kürlenmesini bekleyin.",
+        "Sıcak yaz günlerinde rüzgarlı ve güneş gören cephe yerine gölge takibiyle çalışın."
       ],
       "relatedIds": [
         "201-blissful-silikonlu-canli-parlak-dis-cephe",
@@ -1640,10 +1640,10 @@
       "name": "TEK 204 Akrilik Dış Cephe Boyası",
       "deptId": "tekExteriorPanel",
       "badge": "Akrilik Dış Cephe",
-      "tag": "UV ve yüksek alkali dirençli, solmayan mat akrilik dış cephe boyası",
+      "tag": "Yüksek alkali ve UV ışınlarına dayanıklı, solmayan TS 7847 mat akrilik dış cephe boyası",
       "seoTitle": "TEK 204 Akrilik Dış Cephe Boyası (15 L) | İzmir Pervan",
-      "seoDescription": "TEK 204 Akrilik Dış Cephe UV ışınlarına ve yüksek alkaliye dayanıklı, solmayan mat dış cephe duvar boyası (7,5 L, 15 L). Balçova ve Urla'da stokta.",
-      "summary": "Yüksek alkali ve UV dayanımıyla mineral sıva, beton ve bahçe duvarlarında uzun süre renk canlılığını koruyan, kolay yayılan stiren akrilik mat dış cephe boyası.",
+      "seoDescription": "TEK 204 Akrilik Dış Cephe Boyası (7,5 L, 15 L). UV ve alkali dirençli stiren akrilik mat cephe boyası; bahçe duvarı ve binalara.",
+      "summary": "Stiren akrilik bağlayıcısı güneş ışınları ve sıva alkalisi altında rengini korur, bahçe duvarı ve bina cephelerinde kolay yayılır. Silikonlu serilere göre daha ekonomik bir bütçeyle briket, beton ve ihata duvarlarında UV direnci verir.",
       "sizes": [
         "7,5 L",
         "15 L"
@@ -1662,12 +1662,12 @@
         "color": "Beyaz ve TEK Boya dış cephe kartelası",
         "curing": "Dokunma 1 - 2 saat, katlar arası 4 - 6 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 204 / TS 7847",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Uygulama öncesi TEK 503 Akrilik Dış Cephe Astarı ile yüzey emiciliği dengelenmelidir.",
-        "%10 - %15 temiz su ile inceltilerek iki kat rulo ile uygulanır.",
-        "Yüzey toz, gevşek sıva ve yosundan tamamen temizlenmelidir."
+        "Cephe emiciliğini eşitlemek için boya öncesi TEK 503 Akrilik Dış Cephe Astarı çekin.",
+        "Rulo uygulamasına geçerken %10 - %15 temiz su ile inceltip 4 - 6 saat arayla iki kat sürün.",
+        "Yüzeydeki toz, yosun ve gevşek kabaran sıvaları başlamadan tamamen kazıyıp temizleyin."
       ],
       "relatedIds": [
         "203-silikonlu-dis-cephe",
@@ -1683,10 +1683,10 @@
       "name": "TEK 205 Silikonlu Grenli Dış Cephe",
       "deptId": "tekExteriorPanel",
       "badge": "Silikonlu Grenli",
-      "tag": "Rulo ile desen verilen, sıva bozukluklarını örten silikonlu dış cephe kaplaması",
+      "tag": "Silikon ve hidron katkılı, mercan ruloyla sıva dalgalarını örten 20 kg tekstürlü dış kaplama",
       "seoTitle": "TEK 205 Silikonlu Grenli Kaplama (20 kg) | İzmir Pervan",
-      "seoDescription": "TEK 205 Silikonlu Grenli Dış Cephe rulo ile desen verilen, sıva kusurlarını örten esnek ve su itici dış cephe kaplaması (20 kg). Balçova ve Urla'da.",
-      "summary": "Silikon ve hidron katkılı esnek yapısıyla dış cephedeki sıva dalgalanmalarını ve yüzey bozukluklarını gizleyen, rulo ile istenen dokuda şekillendirilen tekstürlü dış cephe kaplaması.",
+      "seoDescription": "TEK 205 Silikonlu Grenli Dış Cephe (20 kg). Sıva hatalarını gizleyen su itici tekstürlü cephe kaplaması; 20 kg kovada 15-24 m².",
+      "summary": "Silikon ve hidron katkılı kalın dokulu yapısı dış cephedeki sıva dalgalanmalarını ve eski yama izlerini tek katta gizler. Akrilik 206 Grenli'ye kıyasla silikon katkısıyla yağmur suyunu iter ve deniz nemi alan cephelerde daha geç kirlenir.",
       "sizes": [
         "20 kg"
       ],
@@ -1704,12 +1704,12 @@
         "color": "Beyaz ve TEK Boya dış cephe kartelası",
         "curing": "Dokunma 3 - 4 saat, tam kuruma 24 - 48 saat",
         "standard": "TEK Boya Kod 205 / Tekstürlü dış cephe kaplama standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Uygulama öncesi TEK 515 Silikonlu Dış Cephe Kaplama Astarı ile zemin tonu ve aderansı hazırlanmalıdır.",
-        "İnceltilmeden veya en fazla %5 su ile mercan rulo kullanarak tek seferde homojen desen verilir.",
-        "Cephede ek izi bırakmamak için çalışma cephe bitimlerine kadar kesintisiz yürütülmelidir."
+        "Zemin tonunu eşitlemek ve gren tutunmasını artırmak için önce TEK 515 Silikonlu Kaplama Astarı çekin.",
+        "İnceltmeden veya en fazla %5 su ekleyerek mercan rulo ile tek seferde eşit desen verin.",
+        "Cephe ortasında ek izi kalmaması için çalışmayı bina köşesine veya derze kadar durmadan bitirin."
       ],
       "relatedIds": [
         "206-akrilik-grenli-dis-cephe",
@@ -1725,10 +1725,10 @@
       "name": "TEK 206 Akrilik Grenli Dış Cephe",
       "deptId": "tekExteriorPanel",
       "badge": "Akrilik Grenli",
-      "tag": "Mevsimsel ısı farklarına dayanıklı, rulo desenli mat akrilik dış kaplama",
+      "tag": "Isı farkı ve darbelere dayanıklı, mercan rulo desenli 20 kg akrilik tekstürlü dış cephe kaplaması",
       "seoTitle": "TEK 206 Akrilik Grenli Dış Cephe (20 kg) | İzmir Pervan",
-      "seoDescription": "TEK 206 Akrilik Grenli Dış Cephe sıva kusurlarını kapatan, rulo ile desen verilen esnek akrilik tekstürlü dış cephe kaplaması (20 kg). Balçova ve Urla'da.",
-      "summary": "Mevsimsel ısı farkları, yağış ve fiziksel darbelere dayanıklı esnek yapısıyla dış duvarlardaki sıva kusurlarını tek uygulamada örten akrilik esaslı tekstürlü kaplama.",
+      "seoDescription": "TEK 206 Akrilik Grenli Dış Cephe (20 kg). TS 7847 esnek akrilik portakal kabuğu cephe kaplaması; 0,8-1,3 kg/m² sarfiyat, 15-24 m².",
+      "summary": "Esnek stiren akrilik dolgusuyla mevsimsel ısı farklarına dayanır ve kaba sıva pürüzlerini tek uygulamada kapatır. Mercan ruloyla çekildiğinde portakal kabuğu dokusu vererek düz boya öncesi pahalı sıva düzeltme işçiliğini azaltır.",
       "sizes": [
         "20 kg"
       ],
@@ -1746,12 +1746,12 @@
         "color": "Beyaz ve TEK Boya dış cephe kartelası",
         "curing": "Dokunma 3 - 4 saat, tam kuruma 24 - 48 saat",
         "standard": "TEK Boya Kod 206 / TS 7847",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yüzey TEK 503 Akrilik Dış Cephe Astarı veya TEK 515 Kaplama Astarı ile astarlandıktan sonra uygulanır.",
-        "Mercan rulo ile aşağı-yukarı aynı baskıyla geçilerek eşit gren dokusu elde edilir.",
-        "İsteğe bağlı olarak tam kuruma sonrası üzerine akrilik dış cephe boyası sürülebilir."
+        "Uygulama öncesi duvarı TEK 503 Akrilik Dış Cephe Astarı veya TEK 515 Kaplama Astarı ile hazırlayın.",
+        "Mercan ruloyu aşağı-yukarı aynı baskıyla çekerek tüm cephede eşit gren yüksekliği yakalayın.",
+        "İsterseniz 48 saat tam kuruma sonrası üzerine akrilik dış cephe boyası geçebilirsiniz."
       ],
       "relatedIds": [
         "205-silikonlu-grenli-dis-cephe",
@@ -1767,10 +1767,10 @@
       "name": "TEK 207 Sun Shine Dış Cephe Vernik",
       "deptId": "tekExteriorPanel",
       "badge": "Su Bazlı Dış Vernik",
-      "tag": "%100 akrilik, donma-çözülme ve UV dirençli parlak renksiz dış cephe verniği",
+      "tag": "%100 saf akrilik, donma-çözülme ve UV dirençli parlak renksiz su bazlı dış cephe koruyucu vernik",
       "seoTitle": "TEK 207 Sun Shine Su Bazlı Dış Cephe Vernik | İzmir",
-      "seoDescription": "TEK 207 Sun Shine %100 akrilik su bazlı, kir tutmayan, su itici ve nefes alan parlak dış cephe koruyucu verniği (2,5 L, 15 L). Balçova ve Urla'da.",
-      "summary": "%100 akrilik su bazlı yapısıyla boyalı cepheler, dekoratif kaplamalar ve mineral yüzeyler üzerinde renksiz, parlak, kir tutmayan ve nefes alan koruyucu film oluşturan dış cephe verniği.",
+      "seoDescription": "TEK 207 Sun Shine Dış Cephe Vernik (2,5 L, 15 L). %100 saf akrilik renksiz parlak cephe verniği; kir tutmaz, nefes alır, 10-14 m²/L.",
+      "summary": "%100 saf akrilik şeffaf film boyalı dış cepheleri, traverten ve brüt beton duvarları kir, egzoz isi ve UV etkisinden korur. Donma-çözülme döngüsüne dayanıklı su bazlı yapısı cephenin nefes almasını kesmeden şeffaf koruma katmanı oluşturur.",
       "sizes": [
         "2,5 L",
         "15 L"
@@ -1789,12 +1789,12 @@
         "color": "Şeffaf Parlak (renksiz)",
         "curing": "Dokunma 1 - 2 saat, katlar arası 4 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 207 / Düşük VOC %100 akrilik",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kullanıma hazırdır; yüzey toz, yağ ve gevşek parçacıklardan arındırıldıktan sonra iki ince kat sürülür.",
-        "Emiciliği çok yüksek taş ve tuğla yüzeylerde ilk kat %10 su ile inceltilebilir.",
-        "Dış cephe boyası üzerine uygulanacaksa boyanın en az 24 saat kurumuş olması gerekir."
+        "Kullanıma hazırdır; toz ve yağdan temizlenmiş kuru cepheye fırça veya rulo ile iki ince kat sürün.",
+        "Çok gözenekli ham taş veya tuğla yüzeylerde ilk katı %10 temiz suyla açarak zemine yedirin.",
+        "Taze boyanmış dış cephelerin üzerine geçmek için boyanın en az 24 saat kurumasını bekleyin."
       ],
       "relatedIds": [
         "208-su-bazli-tas-vernik",
@@ -1810,10 +1810,10 @@
       "name": "TEK 208 Su Bazlı Taş Vernik",
       "deptId": "tekExteriorPanel",
       "badge": "Doğal Taş Verniği",
-      "tag": "Alaçatı taşı, kültür tuğlası ve doğal taşları koruyan parlak su bazlı taş verniği",
+      "tag": "Alaçatı taşı, kültür tuğlası ve doğal taşta tozuma ve su emmeyi kesen %100 akrilik taş verniği",
       "seoTitle": "TEK 208 Su Bazlı Doğal Taş Verniği | İzmir Pervan",
-      "seoDescription": "TEK 208 Su Bazlı Taş Vernik doğal taş, Alaçatı taşı, kültür tuğlası ve beton için sararmayan su itici parlak vernik (0,75 - 15 L). Balçova ve Urla'da.",
-      "summary": "Doğal taş, kültür taşı, dekoratif tuğla ve mineral yüzeylerde su emmeyi, tozlanmayı ve kir tutmayı önleyen, nefes alan %100 akrilik şeffaf su bazlı taş verniği.",
+      "seoDescription": "TEK 208 Su Bazlı Taş Vernik (0,75 - 15 L). Alaçatı taşı, doğal taş ve kültür tuğlasında sararmayan su itici parlak koruma, 8-12 m²/L.",
+      "summary": "%100 saf akrilik şeffaf formülü Alaçatı taşı, patlatma taş ve kültür tuğlasında su emmeyi, tozlanmayı ve kir tutmayı önler. Taşın doğal damarını sararmadan canlandırır ve düşey taş duvarlarda nefes alan parlak koruma sağlar.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -1833,12 +1833,12 @@
         "color": "Şeffaf Parlak (taş rengini canlandırır)",
         "curing": "Dokunma 1 saat, katlar arası 4 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 208 / Kokusuz su bazlı taş koruma",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Taş yüzeyi kuru, yosunsuz ve tozsuz olmalıdır; fırça veya rulo ile doygun iki kat uygulanır.",
-        "Sürekli su biriken yatay havuz içi zeminlerde değil, düşey ve süzülen taş yüzeylerde kullanılmalıdır.",
-        "Kuruduğunda sararma yapmaz ve taşın doğal buhar çıkışını engellemez."
+        "Taş yüzeydeki yosun, toz ve harç kalıntılarını temizleyip kuruttuktan sonra fırça veya ruloyla iki doygun kat sürün.",
+        "Sürekli su dolu havuz içi veya göllenen yatay zeminler yerine düşey ve süzülen taş yüzeylerde kullanın.",
+        "Kuruduğunda sararma yapmaz ve doğal taşın nefes almasını kesmez."
       ],
       "relatedIds": [
         "207-sun-shine-su-bazli-dis-cephe-vernik",
@@ -1854,10 +1854,10 @@
       "name": "TEK 209 Zirve Silikonlu Dış Cephe Boyası",
       "deptId": "tekExteriorPanel",
       "badge": "Zirve Dış Cephe",
-      "tag": "Silikon katkılı, UV dayanımlı ve yüksek örtücülüklü Zirve dış cephe boyası",
+      "tag": "Apartman, site ve bahçe duvarları için UV dayanımlı ve su itici ekonomik Zirve silikonlu dış boya",
       "seoTitle": "TEK 209 Zirve Silikonlu Dış Cephe Boyası | İzmir Pervan",
-      "seoDescription": "TEK 209 Zirve Silikonlu Dış Cephe Boyası UV dayanımlı, nefes alan, ekonomik silikonlu mat dış cephe boyası (0,75 L, 2,5 L, 15 L). Balçova ve Urla'da.",
-      "summary": "Geniş metrajlı apartman, site ve bahçe duvarı projelerinde silikon katkılı su iticilik ile UV renk direncini ekonomik bütçede sunan Zirve serisi mat dış cephe boyası.",
+      "seoDescription": "TEK 209 Zirve Silikonlu Dış Cephe Boyası (0,75 - 15 L). Ekonomik silikonlu mat cephe boyası; 15 L kovada iki katta 60-80 m² kaplama.",
+      "summary": "Geniş metrajlı site cepheleri ve bahçe duvarlarında silikonlu su iticilik ile UV renk direncini Zirve proje bütçesinde sunar. Sıva, beton ve eski boyalı ihata duvarlarında 0,75 L'den 15 L'ye ambalajla hem rötuşa hem tam cepheye uyar.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -1877,12 +1877,12 @@
         "color": "Beyaz ve TEK Boya dış cephe / RAL kartelası",
         "curing": "Dokunma 1 - 2 saat, katlar arası 4 - 6 saat, tam kuruma 24 saat",
         "standard": "TEK Boya Kod 209 / Zirve Proje Serisi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Uygulama öncesi TEK 517 Zirve Üniversal Astar ile yüzey emiciliği dengelenmelidir.",
-        "%10 - %15 temiz su ile inceltilerek iki kat rulo ile uygulanır.",
-        "Yağmur beklenmeyen +5 °C üstü hava koşullarında uygulanmalıdır."
+        "Emiciliği eşitlemek ve boya sarfiyatını azaltmak için önce TEK 517 Zirve Üniversal Astar çekin.",
+        "İki kat dış cephe boyası için kovayı %10 - %15 temiz suyla inceltip sürün.",
+        "Yağmur beklenmeyen ve hava sıcaklığının +5 °C üzerinde olduğu günlerde boyayın."
       ],
       "relatedIds": [
         "210-zirve-silikonlu-grenli-dis-cephe-boyasi",
@@ -1898,10 +1898,10 @@
       "name": "TEK 210 Zirve Silikonlu Grenli Kaplama",
       "deptId": "tekExteriorPanel",
       "badge": "Zirve Grenli",
-      "tag": "İri dokulu görünüm veren, sıva kusurlarını gizleyen silikonlu Zirve grenli kaplama",
+      "tag": "İnce sıva, gazbeton ve tuğla cephelerde iri dokuyla kusur kapatan 3,5 - 20 kg Zirve grenli kaplama",
       "seoTitle": "TEK 210 Zirve Silikonlu Grenli Kaplama (20 kg) | İzmir",
-      "seoDescription": "TEK 210 Zirve Silikonlu Grenli ince sıva, gazbeton, tuğla ve beton cepheler için iri dokulu dış cephe kaplaması (3,5 kg, 10 kg, 20 kg). Balçova ve Urla'da.",
-      "summary": "İnce sıva, beton, gazbeton ve briket dış duvarlarda mercan rulo ile belirgin iri doku oluşturarak yüzey bozukluklarını kapatan ekonomik Zirve silikonlu grenli dış cephe kaplaması.",
+      "seoDescription": "TEK 210 Zirve Silikonlu Grenli Kaplama (3,5 kg, 10 kg, 20 kg). İri dokulu tekstürlü dış cephe kaplaması; 20 kg'da 14-22 m² alan.",
+      "summary": "Mercan rulo ile belirgin iri doku oluşturarak ince sıva, gazbeton ve briket dış duvarlardaki yama izlerini gizler. 3,5 kg ve 10 kg küçük kovaları sayesinde büyük kova açmadan lokal cephe tamiratlarında da rahat kullanılır.",
       "sizes": [
         "3,5 kg",
         "10 kg",
@@ -1921,12 +1921,12 @@
         "color": "Beyaz ve TEK Boya dış cephe tonları",
         "curing": "Dokunma 3 - 4 saat, tam kuruma 24 - 48 saat",
         "standard": "TEK Boya Kod 210 / Zirve Proje Serisi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "TEK 517 Zirve Üniversal Astar veya TEK 515 Kaplama Astarı sonrası mercan rulo ile uygulanır.",
-        "Desen birliği için kova inceltmeden veya en fazla %5 su ile karıştırılmalıdır.",
-        "Doğrudan yoğun güneş ve rüzgar altında çalışmaktan kaçınılmalıdır."
+        "Önce TEK 517 Zirve Üniversal Astar veya TEK 515 Kaplama Astarı atıp ardından mercan ruloyla çekin.",
+        "Doku derinliğini kaybetmemek için ürünü inceltmeden veya en fazla %5 suyla karıştırın.",
+        "Doğrudan kızgın güneş ve kuvvetli rüzgar altında çalışmaktan kaçının."
       ],
       "relatedIds": [
         "205-silikonlu-grenli-dis-cephe",
@@ -1942,10 +1942,10 @@
       "name": "TEK 302 Süper Lüks Sentetik Yağlı Boya",
       "deptId": "tekSyntheticPanel",
       "badge": "Parlak Sentetik",
-      "tag": "Yüksek parlaklıklı, fırça izi bırakmayan ve darbelere dayanıklı kurşunsuz yağlı boya",
+      "tag": "0,175 L rötuştan 15 L tenekeye, ferforje ve ahşapta ayna parlaklığı veren kurşunsuz alkid boya",
       "seoTitle": "TEK 302 Süper Lüks Sentetik Yağlı Boya | İzmir Pervan",
-      "seoDescription": "TEK 302 Süper Lüks Sentetik Yağlı Boya metal, ferforje ve ahşap için yüksek parlaklıklı, çizilmeye dayanıklı son kat (0,175 - 15 L). Balçova ve Urla'da.",
-      "summary": "Kurşun içermeyen alkid reçinesi, yüksek örtme gücü ve ayna parlaklığıyla iç ve dış mekan metal, ferforje, korkuluk ve ahşap doğramalarda uzun ömürlü son kat yağlı boya.",
+      "seoDescription": "TEK 302 Süper Lüks Sentetik Yağlı Boya (0,175 - 15 L). TS 39 kurşunsuz parlak alkid boya; 12-16 m²/L verimle metal ve ahşap doğramaya.",
+      "summary": "Kurşunsuz alkid reçinesi, yüksek örtme gücü ve fırça izi bırakmayan yayılımıyla ferforje, korkuluk ve ahşap doğramalarda parlak koruma sağlar. 0,175 L'den 15 L'ye altı farklı teneke boyuyla küçük rötuşlardan büyük demir doğrama işlerine kadar uzanır.",
       "sizes": [
         "0,175 L",
         "0,375 L",
@@ -1968,12 +1968,12 @@
         "color": "Beyaz, siyah ve TEK Boya sentetik kartela renkleri",
         "curing": "Dokunma 3 - 4 saat, katlar arası 16 - 24 saat",
         "standard": "TEK Boya Kod 302 / TS 39 kurşunsuz sentetik son kat",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Çıplak demir ve çelik yüzeylerde paslanmayı önlemek için önce 2 kat TEK 303 Antipas uygulanmalıdır.",
-        "%5 - %10 sentetik tinerle inceltilerek fırça, rulo veya tabanca ile iki kat sürülür.",
-        "Ahşap yüzeylerde son kat öncesi TEK 304 Astar Boya kullanılması örtücülüğü artırır."
+        "Çıplak demir ve çelik yüzeylerde paslanmayı durdurmak için önce iki kat TEK 303 Antipas uygulayın.",
+        "Fırça, rulo veya tabanca sürümü için %5 - %10 sentetik tinerle inceltip 16 - 24 saat arayla iki kat geçin.",
+        "Ham ahşap doğramalarda boya öncesi TEK 304 Sentetik Astar Boya çekerek örtücülüğü artırın."
       ],
       "relatedIds": [
         "303-antipas-boya",
@@ -1989,10 +1989,10 @@
       "name": "TEK 301 Yarı Mat Saten Boya",
       "deptId": "tekSyntheticPanel",
       "badge": "Yarı Mat Saten",
-      "tag": "Fırça ve rulo izi bırakmayan, neme dayanıklı solvent bazlı saten son kat boya",
+      "tag": "Parlama yapmayan satensi yarı mat dokulu, neme ve silinmeye dayanıklı kurşunsuz sentetik boya",
       "seoTitle": "TEK 301 Yarı Mat Saten Yağlı Boya | İzmir Pervan",
-      "seoDescription": "TEK 301 Yarı Mat Saten Boya fırça izi bırakmayan, neme ve rutubete dayanıklı kurşunsuz sentetik saten boya (0,75 L, 3,75 L, 15 L). Balçova ve Urla'da.",
-      "summary": "Parlak yağlı boyanın keskin yansımasını istemeyen mekanlarda satensi ipek yarı mat doku, yüksek kapatıcılık ve nem direnci sunan kurşunsuz alkid son kat boya.",
+      "seoDescription": "TEK 301 Yarı Mat Saten Yağlı Boya (0,75 L, 3,75 L, 15 L). Fırça izsiz, neme dirençli alkid saten boya; 3,75 L ile iki katta 22-28 m².",
+      "summary": "Keskin parlak yansıma istenmeyen merdiven boşlukları, kapılar ve antipaslı metallerde satensi yarı mat doku verir. Parlak 302 ile tam mat 305 arasında dengeli bir silinme ve yansıma düzeyi aranan duvar ve doğramalar için seçilir.",
       "sizes": [
         "0,75 L",
         "3,75 L",
@@ -2012,12 +2012,12 @@
         "color": "Beyaz ve TEK Boya saten kartela tonları",
         "curing": "Dokunma 3 - 4 saat, katlar arası 16 - 24 saat",
         "standard": "TEK Boya Kod 301 / Kurşunsuz alkid saten",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%5 - %10 sentetik tinerle inceltilerek saten rulo veya fırçayla iki kat uygulanır.",
-        "Emici alçı duvarlarda öncesinde TEK 304 Astar Boya kullanılması homojen yarı mat görünüm verir.",
-        "Uygulama sırasında mekan iyi havalandırılmalıdır."
+        "Saten rulo veya fırçayla iki kat geçerken boyayı %5 - %10 sentetik tinerle açın.",
+        "Emici alçı duvarlarda dalgasız yarı mat görünüm almak için önce TEK 304 Sentetik Astar Boya sürün.",
+        "Solvent içerdiğinden boyama ve kuruma boyunca pencereleri açık tutun."
       ],
       "relatedIds": [
         "302-super-luks-sentetik-yagli-boya",
@@ -2033,10 +2033,10 @@
       "name": "TEK 305 Süper Lüks Sentetik Mat Boya",
       "deptId": "tekSyntheticPanel",
       "badge": "Mat Sentetik",
-      "tag": "Parlama yapmayan tam mat dokulu, fırça izi bırakmayan sentetik son kat boya",
+      "tag": "Siyah ferforje, çelik pergola ve doğramalarda ışık yansıtmayan derin mat kurşunsuz alkid boya",
       "seoTitle": "TEK 305 Süper Lüks Sentetik Mat Boya | İzmir Pervan",
-      "seoDescription": "TEK 305 Süper Lüks Sentetik Mat Boya ferforje, demir ve ahşapta parlama yapmayan mat dokulu kurşunsuz alkid boya (0,75 L, 2,5 L, 15 L). Balçova ve Urla'da.",
-      "summary": "Modern siyah ferforje, çelik pergola ve ahşap doğramalarda ışığı yansıtmayan derin mat yüzey, yüksek kapatıcılık ve düzgün yayılım sağlayan kurşunsuz sentetik son kat boya.",
+      "seoDescription": "TEK 305 Süper Lüks Sentetik Mat Boya (0,75 L, 2,5 L, 15 L). Parlama yapmayan derin mat ferforje, çelik pergola ve ahşap boyası.",
+      "summary": "Mat siyah ferforje kapılar, loft çelik profiller ve ahşap panjurlarda parlama yapmayan derin mat yüzey kurar. Işığı kıran dokusu kaynak zımparası ve metal yüzey dalgalarını parlak yağlı boyaya göre belirgin ölçüde gizler.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -2056,12 +2056,12 @@
         "color": "Mat Beyaz, Mat Siyah ve kartela tonları",
         "curing": "Dokunma 3 - 4 saat, katlar arası 16 - 24 saat",
         "standard": "TEK Boya Kod 305 / Kurşunsuz mat sentetik",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Matlaştırıcı ajanların dibe çökmemesi için kullanmadan önce mutlaka iyice karıştırılmalıdır.",
-        "%5 - %10 sentetik tinerle inceltilerek iki ince kat halinde sürülür.",
-        "Demir ve çelik yüzeylerde öncesinde TEK 303 Antipas uygulanmalıdır."
+        "Dibe çöken matlaştırıcı pigmentlerin dağılması için kutuyu açtığınızda tabandan iyice karıştırın.",
+        "İki ince kat uygulamada %5 - %10 sentetik tiner ekleyerek 16 - 24 saat arayla sürün.",
+        "Ham demir ve ferforjede pas oluşumunu kesmek için önce TEK 303 Antipas uygulayın."
       ],
       "relatedIds": [
         "302-super-luks-sentetik-yagli-boya",
@@ -2077,10 +2077,10 @@
       "name": "TEK 303 Antipas",
       "deptId": "tekSyntheticPanel",
       "badge": "Pas Önleyici Astar",
-      "tag": "Demir ve çelik yüzeyleri korozyondan koruyan kurşunsuz sentetik pas astarı",
+      "tag": "Demir, ferforje ve çelik konstrüksiyonlarda korozyonu durduran kurşunsuz Gri ve Kırmızı Oksit astar",
       "seoTitle": "TEK 303 Sentetik Antipas Metal Astarı | İzmir Pervan",
-      "seoDescription": "TEK 303 Antipas demir, ferforje ve çelik konstrüksiyonlar için korozyon önleyici kurşunsuz sentetik metal astarı (0,75 L, 2,5 L, 12,5 L). Balçova ve Urla'da.",
-      "summary": "İç ve dış mekan demir, çelik konstrüksiyon, korkuluk ve bahçe kapılarında pas oluşumunu engelleyen, son kat yağlı boyanın aderansını artıran antikorozif sentetik metal astarı.",
+      "seoDescription": "TEK 303 Sentetik Antipas (0,75 L, 2,5 L, 12,5 L). Kurşunsuz antikorozif metal astarı; Gri ve Kırmızı Oksit, 2,5 L'de iki katta 14-17 m².",
+      "summary": "Kurşunsuz antikorozif alkid formülüyle bahçe kapısı, ferforje ve çelik çatı makaslarını paslanmaya karşı korur ve sentetik son katın tutunmasını güçlendirir. Gri ve Kırmızı Oksit seçenekleriyle açık veya koyu renk son kat altında ton kolaylığı verir.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -2100,12 +2100,12 @@
         "color": "Gri, Kırmızı Oksit",
         "curing": "Dokunma 2 - 3 saat, katlar arası 12 - 16 saat",
         "standard": "TEK Boya Kod 303 / Antikorozif metal astarı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Uygulama öncesi gevşek pas, yağ ve kaynak cürufu tel fırça ve tinerle tamamen temizlenmelidir.",
-        "%5 - %10 sentetik tinerle inceltilerek deniz ikliminde iki çapraz kat uygulanması önerilir.",
-        "Kuruduktan sonra TEK 302 Süper Lüks Sentetik veya TEK 305 Mat Sentetik son kat ile kapatılır."
+        "Çelikteki gevşek pası, yağı ve kaynak cürufunu tel fırça ve tinerle tamamen arındırmadan sürmeyin.",
+        "Deniz nemi alan dış mekan demirlerinde %5 - %10 sentetik tinerle inceltip iki çapraz kat atın.",
+        "12 - 16 saat kuruma sonrası TEK 302 Süper Lüks Sentetik veya TEK 305 Mat Sentetik ile kapatın."
       ],
       "relatedIds": [
         "302-super-luks-sentetik-yagli-boya",
@@ -2121,10 +2121,10 @@
       "name": "TEK 306 Zirve Sentetik Boya",
       "deptId": "tekSyntheticPanel",
       "badge": "Zirve Sentetik",
-      "tag": "Ekonomik projeler için parlak, hızlı kuruyan ve örtücü Zirve yağlı boya",
+      "tag": "Şantiye, atölye ve demir çit boyamaları için parlak ve örtücü Zirve serisi ekonomik yağlı boya",
       "seoTitle": "TEK 306 Zirve Sentetik Yağlı Boya | İzmir Pervan",
-      "seoDescription": "TEK 306 Zirve Sentetik Boya metal ve ahşap yüzeyler için yüksek örtücülüklü, parlak ekonomik sentetik boya (0,7 L, 2 L, 12 L). Balçova ve Urla'da.",
-      "summary": "Atölye, şantiye ve genel bakım işlerinde metal ve ahşap yüzeylere parlak görünüm, yüksek kapatıcılık ve ekonomik metraj verimi sunan Zirve serisi sentetik yağlı boya.",
+      "seoDescription": "TEK 306 Zirve Sentetik Boya (0,7 L, 2 L, 12 L). Atölye ve şantiye metal-ahşap boyamaları için ekonomik parlak alkid boya, 11-14 m²/L.",
+      "summary": "Şantiye demir korkulukları, depo aksamları ve genel bakım işlerinde parlak kapatıcılık ile ekonomik metraj verir. TEK 307 Zirve Antipas üzerine iki kat çekildiğinde çit, direk ve demir kapılarda bütçe dostu metal sistemi tamamlar.",
       "sizes": [
         "0,7 L",
         "2 L",
@@ -2144,12 +2144,12 @@
         "color": "Beyaz, siyah ve Zirve sentetik tonları",
         "curing": "Dokunma 3 - 4 saat, katlar arası 16 - 24 saat",
         "standard": "TEK Boya Kod 306 / Zirve Proje Serisi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%5 - %10 sentetik tinerle inceltilerek iki kat fırça veya rulo ile uygulanır.",
-        "Çıplak metal yüzeylerde önce TEK 307 Zirve Antipas kullanılmalıdır.",
-        "Katlar arasında 16 saat kuruma beklenir."
+        "Fırça veya rulo uygulamasına geçerken %5 - %10 sentetik tinerle inceltip iki kat sürün.",
+        "Çıplak demir yüzeylerde son kat öncesi TEK 307 Zirve Antipas ile pas koruması kurun.",
+        "İkinci katı çekmeden önce en az 16 saat kuruma süresi bırakın."
       ],
       "relatedIds": [
         "307-zirve-antipas-boya",
@@ -2165,10 +2165,10 @@
       "name": "TEK 307 Zirve Antipas",
       "deptId": "tekSyntheticPanel",
       "badge": "Zirve Antipas",
-      "tag": "Şantiye ve atölye metalleri için ekonomik kurşunsuz pas önleyici astar",
+      "tag": "Şantiye demir imalatları ve çelik profiller için ekonomik kurşunsuz Gri ve Kırmızı Oksit antipas",
       "seoTitle": "TEK 307 Zirve Antipas Metal Astarı | İzmir Pervan",
-      "seoDescription": "TEK 307 Zirve Antipas iç ve dış demir-çelik yüzeyler için ekonomik pas önleyici mat sentetik astar (0,7 L, 1,7 L, 10 L). Balçova ve Urla'da stokta.",
-      "summary": "Demir profil, ferforje ve çelik konstrüksiyonları korozyona karşı koruyan, üzerine gelecek Zirve sentetik boyanın tutunmasını güçlendiren ekonomik mat pas astarı.",
+      "seoDescription": "TEK 307 Zirve Antipas (0,7 L, 1,7 L, 10 L). Demir doğrama ve çelik profiller için ekonomik mat sentetik pas astarı, 10-13 m²/L.",
+      "summary": "Atölye ve şantiye çelik imalatlarını paslanmadan koruyan, üzerine gelecek Zirve sentetik boyanın tutunmasını artıran ekonomik alkid pas astarıdır. Seri demir doğrama ve çatı profillerinde 306 Zirve Sentetik altında hızlı korozyon tabanı kurar.",
       "sizes": [
         "0,7 L",
         "1,7 L",
@@ -2188,12 +2188,12 @@
         "color": "Gri, Kırmızı Oksit",
         "curing": "Dokunma 2 - 3 saat, katlar arası 12 - 16 saat",
         "standard": "TEK Boya Kod 307 / Zirve Proje Serisi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Metal yüzeydeki pas, yağ ve kir tel fırça ve tinerle temizlendikten sonra %5 - %10 sentetik tinerle uygulanır.",
-        "Dış mekan uygulamalarında iki kat antipas atılması pas direncini belirgin artırır.",
-        "Son kat olarak TEK 306 Zirve Sentetik veya TEK 302 Süper Lüks önerilir."
+        "Demir üzerindeki pas, yağ ve tozu tel fırça ve tinerle temizledikten sonra %5 - %10 sentetik tinerle sürün.",
+        "Açık hava çelik konstrüksiyonlarında pas direncini yükseltmek için iki kat antipas uygulayın.",
+        "Kuruma sonrası üzerine TEK 306 Zirve Sentetik veya TEK 302 Süper Lüks son kat geçin."
       ],
       "relatedIds": [
         "306-zirve-sentetik-boya",
@@ -2209,10 +2209,10 @@
       "name": "TEK 308 Trio-Max Power 3'ü 1 Arada Boya",
       "deptId": "tekSyntheticPanel",
       "badge": "3'ü 1 Arada Metal",
-      "tag": "Antipas, astar ve parlak son katı tek kutuda birleştiren direkt metal boyası",
+      "tag": "Pas önleyici astar ve parlak son katı tek kutuda birleştiren hızlı 3'ü 1 arada direkt metal boyası",
       "seoTitle": "TEK 308 Trio-Max Power 3'ü 1 Arada Metal Boyası | İzmir",
-      "seoDescription": "TEK 308 Trio-Max Power antikorozif koruma, astar ve parlak son katı tek üründe sunan direkt metal boyası (0,75 L, 2,5 L, 15 L). Balçova ve Urla'da.",
-      "summary": "Uzun yağ alkid reçinesi ve antikorozif pigmentleriyle pas önleyici astar ve parlak son kat görevini tek üründe birleştirerek metal boyamada işçilik süresini kısaltan 3'ü 1 arada son kat.",
+      "seoDescription": "TEK 308 Trio-Max Power 3'ü 1 Arada Metal Boyası (0,75 - 15 L). Antipas, astar ve parlak son kat tek üründe; 2,5 L ile iki katta 12-16 m².",
+      "summary": "Uzun yağ alkid reçinesi ve antikorozif pigmentleriyle antipas, astar ve parlak son katı tek kutuda sunar. Ayrı antipas katına vakit olmayan ferforje ve bahçe kapısı yenilemelerinde işçilik süresini yarıya indirir.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -2232,12 +2232,12 @@
         "color": "TEK Boya Trio-Max metal kartela renkleri",
         "curing": "Dokunma 2 - 3 saat, katlar arası 12 - 16 saat",
         "standard": "TEK Boya Kod 308 / Direkt metal 3'ü 1 arada formül",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Gevşek pas ve yağ temizlendikten sonra ayrı antipas gerektirmeden iki kat halinde doğrudan uygulanır.",
-        "%5 - %10 sentetik tinerle inceltilebilir.",
-        "Deniz kıyısı ağır tuzlu atmosferde iki tam kapalı kat film kalınlığı sağlanmalıdır."
+        "Gevşek pas pullarını ve yağı temizledikten sonra ayrı antipas atmadan doğrudan iki kat sürün.",
+        "Gerektiğinde yalnızca %5 - %10 sentetik tinerle kıvamını ayarlayın.",
+        "Kıyı nemi gören bahçe kapı ve korkuluklarda tam film kalınlığı için iki kapalı kat çekin."
       ],
       "relatedIds": [
         "302-super-luks-sentetik-yagli-boya",
@@ -2253,10 +2253,10 @@
       "name": "TEK 506 İzolan Astar",
       "deptId": "tekPrimersPanel",
       "badge": "Şeffaf İzolasyon Astarı",
-      "tag": "Zayıf ve emici zemini güçlendiren, boya sarfiyatını azaltan şeffaf iç-dış astar",
+      "tag": "Tozuyan eski sıva ve emici duvarları derinlemesine güçlendiren şeffaf iç ve dış izolasyon astarı",
       "seoTitle": "TEK 506 İzolan Astar İç ve Dış Cephe (15 kg) | İzmir",
-      "seoDescription": "TEK 506 İzolan Astar tozuyan sıva ve emici zemini güçlendiren, tuz kusmasını ve boya sarfiyatını azaltan şeffaf su bazlı astar (1 - 15 kg). Balçova ve Urla'da.",
-      "summary": "Akrilik kopolimer esaslı şeffaf yapısıyla iç ve dış cephelerdeki tozuyan, yüksek emici veya zayıf mineral zeminlere işleyerek sağlam bağlayıcı köprü kuran ve boya sarfiyatını düşüren izolasyon astarı.",
+      "seoDescription": "TEK 506 İzolan Astar (1 kg, 3 kg, 10 kg, 15 kg). Tozuyan sıva, tuz kusması ve yüksek emici duvarlar için şeffaf bağlayıcı; 15 kg'da 100-180 m².",
+      "summary": "Akrilik kopolimer şeffaf yapısıyla iç ve dış cephelerdeki tozuyan, kireçli ve aşırı emici mineral zeminleri derinlemesine bağlar. Dış duvarlarda tuz kusmasını sınırlarken hem iç hem dış son kat boyaların tüketimini belirgin ölçüde düşürür.",
       "sizes": [
         "1 kg",
         "3 kg",
@@ -2277,12 +2277,12 @@
         "color": "Şeffaf (kuruyunca renksiz)",
         "curing": "Kuruma 2 - 4 saat, son kat boya 6 - 12 saat sonra",
         "standard": "TEK Boya Kod 506 / İç-dış şeffaf bağlayıcı astar",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yüzey emiciliğine göre temiz suyla uygun oranda seyreltilip fırça veya rulo ile tek kat uygulanır.",
-        "Yüzeyde camsı parlak tabaka bırakacak aşırı yoğun uygulamadan kaçınılmalıdır.",
-        "Kuruma tamamlandıktan sonra iç veya dış cephe son kat boyasına geçilir."
+        "Zeminin emicilik durumuna göre temiz suyla uygun oranda seyreltip rulo veya fırçayla tek kat sürün.",
+        "Yüzeyde parlak camsı kabuk bırakacak aşırı yoğun uygulamadan kaçının; astar zeminin içine işlemelidir.",
+        "6 - 12 saat kuruma dolduktan sonra seçilen iç veya dış cephe son kat boyasına geçin."
       ],
       "relatedIds": [
         "507-su-kes-astari",
@@ -2298,10 +2298,10 @@
       "name": "TEK 507 Su Kes Astarı",
       "deptId": "tekPrimersPanel",
       "badge": "Elastik Su İzolasyonu",
-      "tag": "Saf akrilik elastik, çatlama yapmayan opak su yalıtım astarı ve kaplaması",
+      "tag": "Kuzey cephe, parapet ve denizlik altlarında su geçirmez elastik bariyer kuran opak su yalıtımı",
       "seoTitle": "TEK 507 Su Kes Elastik İzolasyon Astarı (20 kg) | İzmir",
-      "seoDescription": "TEK 507 Su Kes Astarı saf akrilik elastik, çatlama yapmayan, sızdırmaz opak su yalıtım astarı (1 kg, 3,5 kg, 10 kg, 20 kg). Balçova ve Urla'da stokta.",
-      "summary": "Özel modifiye saf akrilik kopolimer yapısıyla çatlama ve kırılma yapmadan su geçirmez elastik bariyer oluşturan, yağış ve neme maruz kalan yüzeyler için geliştirilmiş opak su kes astarı.",
+      "seoDescription": "TEK 507 Su Kes Astarı (1 kg, 3,5 kg, 10 kg, 20 kg). Saf akrilik elastik opak su yalıtım astarı; iki katta 0,75-1,2 kg/m², üzeri boyanır.",
+      "summary": "Özel modifiye saf akrilik elastik yapısı çatlama ve kırılma yapmadan düşey duvar ve parapetlerde su geçirmez opak film kurar. Kuruduktan sonra üzeri dış cephe boyasıyla kapatılabildiği için kuzey cephe ve denizlik altlarında görünüm bütünlüğü bozulmaz.",
       "sizes": [
         "1 kg",
         "3,5 kg",
@@ -2322,12 +2322,12 @@
         "color": "Beyaz (opak, üzeri boyanabilir)",
         "curing": "Katlar arası 4 - 6 saat, tam su direnci 24 - 48 saat",
         "standard": "TEK Boya Kod 507 / Elastik likit izolasyon serisi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "İlk kat %20 su ile inceltilerek astar katı olarak, sonraki 1 - 2 kat inceltmeden çapraz yönde sürülür.",
-        "Göllenme yapan geniş teraslarda donatı olarak elyaf katkılı TEK 508 Elyaflı Su Kes tercih edilmelidir.",
-        "Yağmur ihtimali olan ve +5 °C altındaki havalarda uygulanmamalıdır."
+        "İlk katı %20 suyla açarak astar gibi sürün, sonraki 1 - 2 katı inceltmeden 4 - 6 saat arayla çapraz geçin.",
+        "Su birikme ihtimali olan düz teras ve çatı derelerinde bunun yerine TEK 508 Elyaflı Su Kes seçin.",
+        "Yağmur beklenen veya sıcaklığın +5 °C altına düştüğü günlerde uygulama yapmayın."
       ],
       "relatedIds": [
         "508-elyafli-su-kes-astari",
@@ -2343,10 +2343,10 @@
       "name": "TEK 508 Elyaflı Su Kes Astarı",
       "deptId": "tekPrimersPanel",
       "badge": "Elyaflı Su Yalıtımı",
-      "tag": "Silikonlu, mikro elyaf takviyeli ve kullanıma hazır elastik likit su yalıtımı",
+      "tag": "Teras, parapet ve gizli yağmur dereleri için silikonlu, mikro elyaf takviyeli elastik su yalıtımı",
       "seoTitle": "TEK 508 Elyaflı Su Kes Su Yalıtımı (20 kg) | İzmir",
-      "seoDescription": "TEK 508 Elyaflı Su Kes silikonlu, saf akrilik, elyaf katkılı kullanıma hazır elastik su yalıtım kaplaması (2,5 kg, 10 kg, 20 kg). Balçova ve Urla'da.",
-      "summary": "Silikon ve modifiye saf akrilik reçine içindeki mikro elyaf takviyesiyle yüksek çatlak köprüleme ve alkali direnci sunan, tek bileşenli kullanıma hazır elastik su yalıtım ürünü.",
+      "seoDescription": "TEK 508 Elyaflı Su Kes (2,5 kg, 10 kg, 20 kg). Silikonlu, mikro elyaf takviyeli likit su yalıtımı; teras ve derelerde 1,0-1,5 kg/m².",
+      "summary": "Silikon ve saf akrilik reçine içindeki mikro elyaf donatısı, teras, balkon ve gizli derelerde hareketli kılcal çatlakları yırtılmadan köprüler. Standart 507 Su Kes'ten farklı olarak lifli gövdesiyle hafif bakım trafiği gören eğimli teras ve oluklarda öne çıkar.",
       "sizes": [
         "2,5 kg",
         "10 kg",
@@ -2366,12 +2366,12 @@
         "color": "Beyaz (güneş yansıtıcı mat beyaz)",
         "curing": "Katlar arası 6 saat, tam kürlenme 48 saat",
         "standard": "TEK Boya Kod 508 / Elyaf takviyeli elastik membran",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Öncesinde zemin TEK 506 İzolan Astar ile astarlanmalı, ardından TEK 508 Elyaflı Su Kes inceltilmeden en az 2 çapraz kat uygulanmalıdır.",
-        "Köşe ve parapet dönüşlerinde kalınlık artırılmalı, hareketli derzlerde file takviyesi yapılmalıdır.",
-        "Su biriken eğimsiz çukurlar uygulama öncesi tamir harcıyla tesviye edilmelidir."
+        "Önce zemini TEK 506 İzolan Astar ile bağlayın, ardından TEK 508 Elyaflı Su Kes'i inceltmeden en az iki çapraz kat sürün.",
+        "Parapet dönüşlerinde ve köşelerde kat kalınlığını artırın, çalışan çatlaklarda donatı filesi gömün.",
+        "Suyun göllendiği eğimsiz çukurları yalıtımdan önce tamir harcıyla tesviye ederek gidere eğim verin."
       ],
       "relatedIds": [
         "507-su-kes-astari",
@@ -2387,10 +2387,10 @@
       "name": "TEK 501 Anti-leke Astar",
       "deptId": "tekPrimersPanel",
       "badge": "İs & Leke Örtücü",
-      "tag": "Kurum, is, nikotin ve su akıntısı lekelerini hapseden solvent bazlı örtücü astar",
+      "tag": "İs, baca akıntısı, nikotin ve kurumuş su lekelerinin boyaya kusmasını kesen solvent mat astar",
       "seoTitle": "TEK 501 Anti-leke İs ve Leke Örtücü Astar | İzmir",
-      "seoDescription": "TEK 501 Anti-leke Astar duvar ve tavanlardaki is, baca akıntısı, nikotin ve su lekelerinin kusmasını engelleyen mat astar (0,25 - 4 kg). Balçova ve Urla'da.",
-      "summary": "Duvar ve tavanlarda su bazlı boyanın kapatamadığı kurum, baca akıntısı, nikotin, su sızıntısı ve yağ lekelerini hapsederek son kat boyaya kusmasını engelleyen solvent bazlı mat örtücü astar.",
+      "seoDescription": "TEK 501 Anti-leke Astar (0,25 - 4 kg). Soba isi, sigara ve kurumuş su lekesini örten kurşunsuz solvent astar; 4-6 saatte boyaya hazır.",
+      "summary": "Su bazlı boyaların kapatamadığı kurum, baca akıntısı, nikotin, yağ ve sarı su lekelerini film altında hapseder. Hızlı kuruyan solvent formülü sayesinde 4 - 6 saat içinde üzerine su bazlı tavan veya duvar boyası çekmeye izin verir.",
       "sizes": [
         "0,25 kg",
         "0,5 kg",
@@ -2411,12 +2411,12 @@
         "color": "Mat Beyaz",
         "curing": "Dokunma 30 - 60 dk, son kat boya 4 - 6 saat sonra",
         "standard": "TEK Boya Kod 501 / Kurşunsuz leke kesici astar",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Su sızıntısı kaynağı mutlaka kesilmiş ve duvar tamamen kurumuş olmalıdır.",
-        "Leke üzerine inceltmeden 1 - 2 kat sürülür; kuruduktan sonra üzerine her türlü su bazlı iç cephe veya tavan boyası uygulanabilir.",
-        "Uygulama sırasında pencere açılarak ortam havalandırılmalıdır."
+        "Aktif su kaçağı varken sürmeyin; önce sızıntı kaynağını kesip duvarın tamamen kurumasını bekleyin.",
+        "Lekeli bölgeye inceltmeden 1 - 2 kat uygulayın; kuruyunca üstüne istediğiniz su bazlı boyayı geçebilirsiniz.",
+        "Solvent bazlı olduğu için uygulama boyunca pencereleri açarak mekanı havalandırın."
       ],
       "relatedIds": [
         "109-tavan-plastik",
@@ -2432,10 +2432,10 @@
       "name": "TEK 505 Değişim Astarı",
       "deptId": "tekPrimersPanel",
       "badge": "Geçiş Astarı",
-      "tag": "Eski solvent yağlı boyadan su bazlı boyaya geçiş sağlayan yüksek aderanslı astar",
+      "tag": "Eski yağlı boyalı duvar ve kapıları kazımadan su bazlı boyaya dönüştüren yüksek aderanslı astar",
       "seoTitle": "TEK 505 Değişim Astarı Geçiş Astarı (20 kg) | İzmir",
-      "seoDescription": "TEK 505 Değişim Astarı eski yağlı boyalı duvar ve kapılardan su bazlı boyaya sorunsuz geçiş sağlayan mat astar (1 kg, 3,5 kg, 10 kg, 20 kg). Balçova ve Urla'da.",
-      "summary": "Eski solvent bazlı yağlı boya filmlerini kazımadan üzerine su bazlı iç veya dış cephe boyalarının sağlam tutunmasını sağlayan, yüksek kapatıcılıklı mat dönüşüm geçiş astarı.",
+      "seoDescription": "TEK 505 Değişim Astarı (1 kg, 3,5 kg, 10 kg, 20 kg). Eski sentetik yağlı boyadan su bazlıya geçiş için mat astar; 7-10 m²/kg verim.",
+      "summary": "Eski solvent bazlı yağlı boyalı merdiven, mutfak ve kapı yüzeylerini kazıma zahmeti olmadan su bazlı boyaya hazırlar. Parlak alkid yüzeyle yeni su bazlı boya arasında soyulmayı önleyen mat beyaz aderans köprüsü kurar.",
       "sizes": [
         "1 kg",
         "3,5 kg",
@@ -2456,12 +2456,12 @@
         "color": "Mat Beyaz",
         "curing": "Dokunma 1 - 2 saat, son kat boya 6 - 12 saat sonra",
         "standard": "TEK Boya Kod 505 / Solventten su bazlıya geçiş astarı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Parlak eski yağlı boya yüzeyi hafif zımparalanıp toz ve yağdan temizlendikten sonra %5 - %10 su ile tek kat uygulanır.",
-        "Kuruma sonrası üzerine TEK 113 Mukavim, TEK 105 Satensi veya TEK 401 Su Bazlı Panel Kapı Boyası sürülebilir.",
-        "Kabaran gevşek eski boya tabakaları uygulama öncesi spatula ile kazınmalıdır."
+        "Parlak eski yağlı boyayı hafif zımparayla matlaştırıp yağını sildikten sonra %5 - %10 suyla tek kat sürün.",
+        "6 - 12 saat kuruma sonrası üzerine TEK 113 Mukavim, TEK 105 Satensi veya TEK 401 Panel Kapı Boyası çekin.",
+        "Kabarmış gevşek eski boyaları uygulamadan önce spatula ile tamamen kazıyın."
       ],
       "relatedIds": [
         "113-mukavim-son-kat-su-bazli-yagli-boya",
@@ -2477,10 +2477,10 @@
       "name": "TEK 509 Alçı Astarı",
       "deptId": "tekPrimersPanel",
       "badge": "Alçı Astarı",
-      "tag": "Yüksek emici saten alçı yüzeylerde tozuma ve çatlağı önleyen hazır alçı astarı",
+      "tag": "Saten alçı ve alçıpan yüzeylerde serbest tozu bağlayıp rulo izini kesen kullanıma hazır şeffaf astar",
       "seoTitle": "TEK 509 Alçı Astarı Saten Alçı İçin (15 L) | İzmir",
-      "seoDescription": "TEK 509 Alçı Astarı saten alçı ve alçıpanlarda tozuma, kabarma ve boya sarfiyatını azaltan kullanıma hazır renksiz astar (0,75 - 15 L). Balçova ve Urla'da.",
-      "summary": "Yüksek emici saten alçı ve alçıpan yüzeylerdeki serbest tozu bağlayarak son kat boyanın hızlı kuruyup rulo izi yapmasını ve zamanla dökülmesini önleyen kullanıma hazır şeffaf alçı astarı.",
+      "seoDescription": "TEK 509 Alçı Astarı (0,75 - 15 L). Yeni saten alçı ve alçıpanda tozuma ve boya dalgalanmasını önleyen hazır şeffaf astar, 10-12 m²/L.",
+      "summary": "Yüksek emici yeni saten alçı ve alçıpandaki serbest tozu bağlayarak son kat boyanın hızlı kuruyup rulo ek izi yapmasını önler. İnceltme gerektirmeden kullanıma hazır gelir ve 4 - 6 saat içinde ipek mat veya satensi son kata zemin açar.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -2501,12 +2501,12 @@
         "color": "Şeffaf (renksiz)",
         "curing": "Dokunma 1 saat, son kat boya 4 - 6 saat sonra",
         "standard": "TEK Boya Kod 509 / Hazır alçı yüzey astarı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kullanıma hazırdır; alçı zımpara tozu temizlendikten sonra rulo veya fırça ile tek kat sürülür.",
-        "Yüzeyde camsı tabaka bırakmamak için tek kat doygun ama akıtmayan uygulama yeterlidir.",
-        "Tam kuruma ardından TEK 105 Satensi, TEK 106 Silikonlu İpek Mat veya TEK 113 Mukavim uygulanır."
+        "Alçı zımpara tozunu fırça veya nemli bezle aldıktan sonra inceltmeden rulo veya fırçayla tek kat geçin.",
+        "Yüzeyde camsı parlak kabuk bırakmamak için akıtmayan doygun tek katla yetinin.",
+        "4 - 6 saat kuruma sonrası TEK 105 Satensi, TEK 106 Silikonlu İpek Mat veya TEK 113 Mukavim uygulayın."
       ],
       "relatedIds": [
         "105-satensi-mat",
@@ -2522,10 +2522,10 @@
       "name": "TEK 512 İç Cephe Örtücü Astar",
       "deptId": "tekPrimersPanel",
       "badge": "Örtücü İç Astar",
-      "tag": "Dolgun beyaz örtücülüğüyle son kat iç cephe boya tüketimini düşüren mat astar",
+      "tag": "Yeni sıva ve koyu renkli iç duvarlarda zemin tonunu tek katta eşitleyen 20 kg pigmentli astar",
       "seoTitle": "TEK 512 İç Cephe Örtücü Astar (20 kg) | İzmir Pervan",
-      "seoDescription": "TEK 512 İç Cephe Örtücü Astar yüksek beyazlık ve dolgun film yapısıyla son kat boya sarfiyatını azaltan su bazlı mat iç astar (20 kg). Balçova ve Urla'da.",
-      "summary": "Yüksek beyazlığı ve dolgun pigment yapısıyla yeni sıvalı veya koyu renkli iç duvarlarda zemin tonunu eşitleyip son kat boya sarfiyatını azaltan stiren akrilik örtücü iç cephe astarı.",
+      "seoDescription": "TEK 512 İç Cephe Örtücü Astar (20 kg). Dolgun mat beyaz pigmentli stiren akrilik astar; 20 kg kovada tek katta 140-190 m² duvar.",
+      "summary": "Dolgun beyaz pigment yapısıyla yeni kaba alçı, sıva ve koyu eski boyalarda zemin rengini tek katta beyazlaştırır. Şeffaf 509 Alçı Astarı'ndan farklı olarak renk perdeleme gücüyle koyu duvardan açık tona dönüşte kat sayısını azaltır.",
       "sizes": [
         "20 kg"
       ],
@@ -2543,12 +2543,12 @@
         "color": "Mat Beyaz",
         "curing": "Dokunma 1 saat, son kat boya 4 - 6 saat sonra",
         "standard": "TEK Boya Kod 512 / Pigmentli iç cephe astarı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%10 - %15 temiz su ile inceltilerek rulo ile tek kat uygulanır.",
-        "Tozuyan ham alçı üzerinde önce şeffaf bağlayıcı TEK 509 Alçı Astarı tercih edilmelidir.",
-        "Kuruma sonrası iki kat iç cephe boyasına geçilir."
+        "Tek kat rulo uygulamasına geçerken %10 - %15 temiz suyla açıp homojen karıştırın.",
+        "Çok tozuyan ham saten alçılarda bunun yerine şeffaf bağlayıcı TEK 509 Alçı Astarı seçin.",
+        "Astar kuruduktan 4 - 6 saat sonra iki kat iç cephe boyasını uygulayın."
       ],
       "relatedIds": [
         "514-silikonlu-ic-cephe-ortucu-astar",
@@ -2564,10 +2564,10 @@
       "name": "TEK 514 Silikonlu İç Cephe Örtücü Astar",
       "deptId": "tekPrimersPanel",
       "badge": "Silikonlu İç Astar",
-      "tag": "Silikon katkılı, yüksek buhar geçirgenliğine sahip opak beyaz iç cephe astarı",
+      "tag": "Silikonlu ipek mat ve satensi boyalar altında nefes alan dolgun beyaz zemin kuran 20 kg iç astar",
       "seoTitle": "TEK 514 Silikonlu İç Cephe Örtücü Astar (20 kg) | İzmir",
-      "seoDescription": "TEK 514 Silikonlu İç Cephe Örtücü Astar silikon katkılı, nefes alan, yüksek kapatıcılıklı mat iç cephe astarı (20 kg). Balçova ve Urla depolarında.",
-      "summary": "Silikon katkısıyla yüksek su buharı geçirgenliğini korurken dolgun beyaz film oluşturarak silikonlu ipek mat ve satensi iç cephe boyalarına düzgün zemin hazırlayan örtücü astar.",
+      "seoDescription": "TEK 514 Silikonlu İç Cephe Örtücü Astar (20 kg). Nefes alan silikonlu mat beyaz iç astar; tek katta 140-190 m² örtücülük.",
+      "summary": "Silikon katkılı stiren akrilik yapısıyla duvarın buhar geçirgenliğini korurken dolgun mat beyaz film verir. TEK 105 Satensi, 106 Silikonlu ve 114 Endam ile aynı silikonlu tabanı paylaştığı için nemli odalarda daha güçlü sistem uyumu sunar.",
       "sizes": [
         "20 kg"
       ],
@@ -2585,12 +2585,12 @@
         "color": "Mat Beyaz",
         "curing": "Dokunma 1 saat, son kat boya 4 - 6 saat sonra",
         "standard": "TEK Boya Kod 514 / Silikonlu örtücü iç astar",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%10 - %15 temiz su ile inceltilerek tek kat halinde rulo ile uygulanır.",
-        "Silikonlu son kat boyalarla aynı kimyasal yapıyı paylaştığı için yüksek aderans verir.",
-        "Yüzey kuru, temiz ve kabarmış eski boyadan arındırılmış olmalıdır."
+        "Rulo uygulamasına başlarken %10 - %15 temiz su ekleyip tek kat homojen sürün.",
+        "Silikonlu son kat serilerle aynı kimyasal tabanı paylaştığı için yüksek aderans verir.",
+        "Kuru, temiz ve gevşek boyadan arındırılmış duvarlarda uygulayın."
       ],
       "relatedIds": [
         "106-silikonlu-ipek-mat-plastik",
@@ -2606,10 +2606,10 @@
       "name": "TEK 513 Saydam Yüzey Astarı",
       "deptId": "tekPrimersPanel",
       "badge": "Kaygan Zemin Astarı",
-      "tag": "Seramik üstü seramik ve camsı kaygan zeminler için yüksek tutunma astarı",
+      "tag": "Seramik üstü seramik, mermer ve cam mozaik gibi kaygan yüzeylerde tutunma kuran geçiş astarı",
       "seoTitle": "TEK 513 Saydam Yüzey Astarı Seramik Üstü | İzmir Pervan",
-      "seoDescription": "TEK 513 Saydam Yüzey Astarı seramik üstü seramik, mermer ve camsı parlak zeminlerde yapışma köprüsü kuran su bazlı astar (1 kg, 3,5 kg). Balçova ve Urla'da.",
-      "summary": "Seramik, fayans, cam mozaik ve cilalı mermer gibi emiciliği olmayan parlak ve kaygan iç mekan zeminlerde yeni kaplama veya sıva öncesi mekanik tutunma yüzeyi oluşturan özel geçiş astarı.",
+      "seoDescription": "TEK 513 Saydam Yüzey Astarı (1 kg, 3,5 kg). Eski fayansı kırmadan seramik üstü seramik ve mermer için mat dokulu aderans astarı.",
+      "summary": "Fayans, seramik, cam mozaik ve cilalı mermer gibi emiciliği olmayan parlak iç yüzeylerde mekanik tutunma dokusu oluşturur. Banyo ve mutfaklarda eski fayansı kırıp moloz çıkarmadan seramik üstü seramik veya yeni kaplama yapmaya imkan verir.",
       "sizes": [
         "1 kg",
         "3,5 kg"
@@ -2617,7 +2617,7 @@
       "usageAreas": [
         "Mutfak ve banyolarda eski fayansı kırmadan seramik üstü seramik uygulamaları",
         "Cilalı mermer, granit ve cam mozaik gibi kaygan iç mekan yüzeyleri",
-        "Emiciliği sıfır olan parlak yüzeylerde sıva ve yapıştırıcı öncesi tutunma",
+        "Emiciliği olmayan parlak yüzeylerde sıva ve yapıştırıcı öncesi tutunma",
         "Hızlı ve molozsuz banyo-mutfak yenileme işleri"
       ],
       "specs": {
@@ -2628,12 +2628,12 @@
         "color": "Şeffaf / Mat Dokulu",
         "curing": "Kuruma 2 - 4 saat, kaplama uygulaması 6 - 12 saat sonra",
         "standard": "TEK Boya Kod 513 / Camsı yüzey geçiş astarı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Fayans üzerindeki yağ, sabun artığı ve kireç iyice temizlenip kurutulduktan sonra inceltilmeden tek kat sürülür.",
-        "Kuruma tamamlandıktan sonra esnek sınıf yapıştırıcı veya uygun kaplamaya geçilir.",
-        "Sürekli su içinde kalan havuz içi yüzeylerde kullanılmamalıdır."
+        "Fayans üzerindeki yağ, sabun kalıntısı ve kireci temizleyip kuruttuktan sonra inceltmeden tek kat sürün.",
+        "Astar kuruduktan 6 - 12 saat sonra esnek seramik yapıştırıcısı veya kaplama sürün.",
+        "Sürekli su içinde kalan yüzme havuzu içi yüzeylerde kullanmayın."
       ],
       "relatedIds": [
         "504-brut-beton-astari",
@@ -2649,10 +2649,10 @@
       "name": "TEK 502 Silikonlu Dış Cephe Astarı",
       "deptId": "tekPrimersPanel",
       "badge": "Silikonlu Dış Astar",
-      "tag": "Dolgun örtücülüklü, silikon katkılı dış cephe son kat hazırlık astarı",
+      "tag": "Silikonlu ve elastik dış cephe boyaları öncesi emiciliği dengeleyen 20 kg silikonlu dış astar",
       "seoTitle": "TEK 502 Silikonlu Dış Cephe Astarı (20 kg) | İzmir",
-      "seoDescription": "TEK 502 Silikonlu Dış Cephe Astarı silikonlu ve elastik dış cephe boyaları öncesi aderansı artıran, sarfiyatı azaltan mat dış astar (20 kg). Balçova ve Urla'da.",
-      "summary": "Silikon katkılı stiren akrilik yapısıyla yeni sıva, beton ve eski dış cephelerde emiciliği eşitleyen, TEK 201 Blissful, 202 Flexible ve 203 Silikonlu boyaların tutunmasını artıran dış cephe astarı.",
+      "seoDescription": "TEK 502 Silikonlu Dış Cephe Astarı (20 kg). TEK 201 Blissful, 202 Flexible ve 203 Silikonlu altı mat beyaz astar, 100-135 m².",
+      "summary": "Silikon katkılı stiren akrilik formülü yeni sıva, beton ve mantolama cephelerinde emiciliği eşitler, TEK 201, 202 ve 203 son katların sarfiyatını düşürür. Nefes alan mat beyaz tabakasıyla renk değiştiren dış cephelerde alt tonu dengeler.",
       "sizes": [
         "20 kg"
       ],
@@ -2670,12 +2670,12 @@
         "color": "Mat Beyaz",
         "curing": "Dokunma 1 - 2 saat, son kat boya 6 - 12 saat sonra",
         "standard": "TEK Boya Kod 502 / Silikonlu dış cephe astarı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%10 - %15 temiz su ile inceltilerek dış cephe rulosuyla tek kat sürülür.",
-        "Taze çimento sıvalar en az 3 - 4 hafta kürlendikten sonra astarlanmalıdır.",
-        "Aşırı tozuyan eski cephelerde önce TEK 506 İzolan Astar ile zemin sağlamlaştırılabilir."
+        "Dış cephe rulosuyla tek kat çekerken %10 - %15 temiz su ekleyip karıştırın.",
+        "Taze çimento sıvaların en az 3 - 4 hafta kürlenmesini beklemeden astarlamaya geçmeyin.",
+        "Aşırı tozuyan eski cephelerde önce TEK 506 İzolan Astar ile zemin sağlamlaştırması yapın."
       ],
       "relatedIds": [
         "201-blissful-silikonlu-canli-parlak-dis-cephe",
@@ -2691,10 +2691,10 @@
       "name": "TEK 503 Akrilik Dış Cephe Astarı",
       "deptId": "tekPrimersPanel",
       "badge": "Akrilik Dış Astar",
-      "tag": "Son kat dış cephe boya tüketimini azaltan dolgun film yapılı akrilik dış astar",
+      "tag": "Akrilik dış cephe boyası ve grenli kaplama altında dolgun film kuran 20 kg akrilik dış astar",
       "seoTitle": "TEK 503 Akrilik Dış Cephe Astarı (20 kg) | İzmir Pervan",
-      "seoDescription": "TEK 503 Akrilik Dış Cephe Astarı sıva ve beton cephelerde son kat akrilik boyanın tutunmasını güçlendiren mat dış cephe astarı (20 kg). Balçova ve Urla'da.",
-      "summary": "Yüksek kapatma gücü ve dolgun film yapısıyla yeni veya eski dış cephe sıvalarında sağlam alt kat oluşturan, akrilik dış cephe boyalarıyla uyumlu su bazlı dış cephe astarı.",
+      "seoDescription": "TEK 503 Akrilik Dış Cephe Astarı (20 kg). Sıva ve beton cephelerde TEK 204 ve 206 öncesi pigmentli mat dış astar; 100-135 m².",
+      "summary": "Dolgun pigmentli akrilik kopolimer yapısıyla emişken dış cephe sıvalarında sağlam alt kat oluşturur. TEK 204 Akrilik ve 206 Akrilik Grenli öncesinde sıva gözeneklerini doyurarak son kat boyanın tutunmasını artırır.",
       "sizes": [
         "20 kg"
       ],
@@ -2712,12 +2712,12 @@
         "color": "Mat Beyaz",
         "curing": "Dokunma 1 - 2 saat, son kat boya 6 - 12 saat sonra",
         "standard": "TEK Boya Kod 503 / Akrilik dış cephe astarı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%10 - %15 temiz su ile inceltilerek rulo veya fırça ile tek kat uygulanır.",
-        "Yüzeydeki gevşek kabarmış eski boyalar temizlenmeli, çatlaklar doldurulmalıdır.",
-        "Yağmurlu veya +5 °C altındaki havalarda uygulanmamalıdır."
+        "Fırça veya dış cephe rulosuyla tek kat sürmeden önce %10 - %15 temiz su ile açın.",
+        "Kabarmış eski boyaları kazıyıp çatlakları tamir ettikten sonra astarlayın.",
+        "Yağmurlu havalarda ve sıcaklığın +5 °C altında olduğu günlerde uygulama yapmayın."
       ],
       "relatedIds": [
         "204-akrilik-dis-cephe",
@@ -2733,10 +2733,10 @@
       "name": "TEK 504 Brüt Beton Astarı",
       "deptId": "tekPrimersPanel",
       "badge": "Brüt Beton Astarı",
-      "tag": "Pürüzsüz kalıp betonunda sıva ve alçı tutunmasını sağlayan saf akrilik astar",
+      "tag": "Pürüzsüz kalıp betonunda sıva ve alçının dökülmesini önleyen pembe kontrol tonlu brüt beton astarı",
       "seoTitle": "TEK 504 Brüt Beton Astarı (20 kg) | İzmir Pervan",
-      "seoDescription": "TEK 504 Brüt Beton Astarı kalıp beton kolon, perde ve tavanlarda alçı ile çimento sıvanın aderansını artıran su bazlı astar (20 kg). Balçova ve Urla'da.",
-      "summary": "Pürüzsüz kalıp beton kolon, perde ve tavan yüzeylerinde kılcal gözenekleri doldurup pürüzlü tutunma köprüsü kurarak sıva, alçı ve son kat kaplamaların dökülmesini önleyen saf akrilik brüt beton astarı.",
+      "seoDescription": "TEK 504 Brüt Beton Astarı (20 kg). Tünel ve plywood kalıp betonunda sıva-alçı tutunma astarı; pembe kontrol tonu, 80-110 m².",
+      "summary": "Tünel kalıp ve plywood kalıptan çıkmış parlak beton kolon, perde ve tavanlarda pürüzlü tutunma köprüsü kurar. Pembe kontrol tonu sayesinde sahada astarlanmamış kör nokta kalmadan alçı ve çimento sıvanın dökülmesini engeller.",
       "sizes": [
         "20 kg"
       ],
@@ -2754,12 +2754,12 @@
         "color": "Açık Pembe / Kırmızımsı Kontrol Tonu",
         "curing": "Kuruma 4 - 6 saat, sıva veya alçı uygulaması 24 saat sonra",
         "standard": "TEK Boya Kod 504 / Brüt beton aderans astarı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kalıp yağı, toz ve gevşek beton şerbeti temizlendikten sonra homojen karıştırılıp rulo ile tek kat uygulanır.",
-        "Kontrol rengi sayesinde astarlanmamış kör nokta kalıp kalmadığı sahada kolayca görülür.",
-        "Astar tamamen kuruduktan sonra alçı veya çimento sıva işlemine geçilir."
+        "Kalıp yağı, toz ve gevşek şerbeti temizledikten sonra kovayı iyice karıştırıp rulo ile tek kat geçin.",
+        "Kırmızımsı pembe kontrol rengi sayesinde sahada astarlanmamış kör nokta kalıp kalmadığını gözle doğrulayın.",
+        "24 saat tam kuruma dolduktan sonra alçı veya çimento esaslı sıva uygulamasına geçin."
       ],
       "relatedIds": [
         "513-saydam-yuzey-astari",
@@ -2775,10 +2775,10 @@
       "name": "TEK 515 Silikonlu Kaplama Astarı",
       "deptId": "tekPrimersPanel",
       "badge": "Mantolama & Grenli Astar",
-      "tag": "Isı yalıtım levhası, mineral kaplama ve grenli dış cepheler için mikro kanallı astar",
+      "tag": "Mantolama sıvası, mineral ve grenli kaplamalar altında kaymayı önleyen mikro dolgulu dış astar",
       "seoTitle": "TEK 515 Silikonlu Kaplama Astarı (20 kg) | İzmir Pervan",
-      "seoDescription": "TEK 515 Silikonlu Dış Cephe Kaplama Astar ısı yalıtım sıvası, mineral sıva ve grenli kaplamalar öncesi aderans sağlayan dış astar (20 kg). Balçova ve Urla'da.",
-      "summary": "Isı yalıtım (mantolama) sistemleri, mineral sıvalar ve grenli kaplamalar öncesi yüksek tutunma sağlarken mikro kanallı yapısıyla su buharının dışarı atılmasına izin veren silikonlu kaplama astarı.",
+      "seoDescription": "TEK 515 Silikonlu Kaplama Astarı (20 kg). Mantolama fileli sıvası ve grenli kaplamalar için mikro dolgulu tutunma astarı, 65-100 m².",
+      "summary": "Mikro dolgulu silikonlu akrilik yapısı mantolama fileli sıvası üzerinde mekanik diş açarak grenli ve mineral kaplamaların kaymasını önler. Buhar geçirgen formülüyle ısı yalıtım katmanında nem hapsetmeden mercan rulo ve mala çalışmasını kolaylaştırır.",
       "sizes": [
         "20 kg"
       ],
@@ -2796,12 +2796,12 @@
         "color": "Mat Beyaz (isteğe göre son kat tonuna yakın)",
         "curing": "Kuruma 4 - 6 saat, kaplama uygulaması 12 - 24 saat sonra",
         "standard": "TEK Boya Kod 515 / Mantolama ve grenli kaplama astarı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kullanım öncesi iyice karıştırılır; %5 - %10 su ile inceltilerek rulo ile homojen tek kat sürülür.",
-        "Grenli veya mineral kaplamanın kaymasını önleyerek mala ve mercan rulo çalışmasını kolaylaştırır.",
-        "Isı yalıtım sıvasının en az 7 gün kürlenmesi beklenmelidir."
+        "Dolguların eşit dağılması için kovayı iyice karıştırın, %5 - %10 su ekleyerek rulo ile tek kat sürün.",
+        "Grenli ve mineral kaplama sırasında malanın ve mercan rulonun yüzeyde tutunmasını kolaylaştırır.",
+        "Yeni mantolama fileli sıvasının en az 7 gün kürlenmesini bekleyin."
       ],
       "relatedIds": [
         "205-silikonlu-grenli-dis-cephe",
@@ -2817,10 +2817,10 @@
       "name": "TEK 517 Zirve Üniversal İç ve Dış Astar",
       "deptId": "tekPrimersPanel",
       "badge": "İç & Dış Astar",
-      "tag": "İç ve dış cephede tek ürünle yüksek kapatıcılık sunan silikonlu Zirve astar",
+      "tag": "Hem iç hem dış cephede tek kovayla emicilik dengeleyen silikonlu 3,5 - 20 kg Zirve üniversal astar",
       "seoTitle": "TEK 517 Zirve Üniversal İç ve Dış Astar (20 kg) | İzmir",
-      "seoDescription": "TEK 517 Zirve Üniversal İç ve Dış Cephe Astarı silikon katkılı, yüksek kapatıcılıklı mat iç-dış astar (3,5 kg, 10 kg, 20 kg). Balçova ve Urla'da stokta.",
-      "summary": "Hem iç hem dış cephelerde kullanılabilen silikon katkılı yapısıyla şantiye ve tadilatlarda tek astar stoğuyla yüksek örtücülük ve boya tasarrufu sağlayan Zirve üniversal astar.",
+      "seoDescription": "TEK 517 Zirve Üniversal İç ve Dış Astar (3,5 - 20 kg). Silikonlu mat beyaz çift yönlü şantiye astarı; 20 kg kovada 100-140 m².",
+      "summary": "Aynı projede hem iç hem dış duvar astarlaması gereken şantiyelerde tek stokla yüksek örtücülük sağlayan silikonlu Zirve astardır. Balkon, merdiven boşluğu ve bahçe duvarı gibi geçiş alanlarında ayrı kova açma zahmetini ortadan kaldırır.",
       "sizes": [
         "3,5 kg",
         "10 kg",
@@ -2840,12 +2840,12 @@
         "color": "Mat Beyaz",
         "curing": "Dokunma 1 - 2 saat, son kat boya 4 - 6 saat sonra",
         "standard": "TEK Boya Kod 517 / Zirve Proje Serisi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%10 - %15 temiz su ile inceltilerek rulo veya fırça ile tek kat uygulanır.",
-        "İç cephede TEK 110/111, dış cephede TEK 209/210 serileriyle tam uyumludur.",
-        "Yüzey kuru ve tozdan arındırılmış olmalıdır."
+        "Fırça veya ruloyla tek kat sürmek için kovayı %10 - %15 temiz su ile açın.",
+        "İç mekanda TEK 110 ve 111, dış cephede TEK 209 ve 210 Zirve serileriyle doğrudan eşleşir.",
+        "Yüzeyin kuru, sağlam ve tozdan tamamen temizlenmiş olmasını kontrol edin."
       ],
       "relatedIds": [
         "110-zirve-silikonlu-plastik",
@@ -2861,10 +2861,10 @@
       "name": "TEK 304 Sentetik Astar Boya",
       "deptId": "tekPrimersPanel",
       "badge": "Ahşap & Sentetik Astar",
-      "tag": "Ahşap ve sıva yüzeylerde yağlı boya öncesi fırça izi bırakmayan mat sentetik astar",
+      "tag": "Ahşap doğrama, MDF ve sıvalı duvarlarda sentetik yağlı boya altına dolgu sağlayan mat alkid astar",
       "seoTitle": "TEK 304 Sentetik Astar Boya Ahşap İçin | İzmir Pervan",
-      "seoDescription": "TEK 304 Astar Boya ahşap kapı, doğrama ve duvarlarda sentetik boya öncesi sarfiyatı azaltan mat alkid astar (0,75 L, 2,5 L, 12,5 L). Balçova ve Urla'da.",
-      "summary": "Ahşap doğrama, MDF, panel kapı ve sıvalı yüzeylerde sentetik yağlı boya öncesinde yüzeyi doldurup son kat tüketimini azaltan, akma ve fırça izi yapmayan mat sentetik astar boya.",
+      "seoDescription": "TEK 304 Sentetik Astar Boya (0,75 L, 2,5 L, 12,5 L). Ahşap kapı, MDF ve duvarlarda 11-14 m²/L verimli kurşunsuz mat sentetik astar.",
+      "summary": "Ham ahşap kapı, MDF doğrama ve sıvalı yüzeylerde gözenekleri doldurup sentetik yağlı boyanın fırça izsiz yayılmasını sağlar. Çıplak demirde 303 Antipas tercih edilirken, ahşap ve alçı yüzeylerde zımparaya uygun dolgun zemin verir.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -2884,12 +2884,12 @@
         "color": "Mat Beyaz",
         "curing": "Dokunma 2 - 3 saat, zımpara ve son kat 12 - 16 saat sonra",
         "standard": "TEK Boya Kod 304 / Kurşunsuz sentetik astar",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "%5 - %10 sentetik tinerle inceltilerek fırça veya rulo ile tek-çift kat uygulanır.",
-        "Kuruma sonrası hafif ince zımpara yapılıp tozu alınınca son kat boyada yüksek düzgünlük elde edilir.",
-        "Çıplak demir yüzeylerde bunun yerine pas önleyici TEK 303 Antipas kullanılmalıdır."
+        "Tek veya çift kat uygulamada %5 - %10 sentetik tinerle açarak fırça ya da rulo ile sürün.",
+        "Astar kuruduktan 12 - 16 saat sonra ince zımparayla pürüzleri yoklayıp tozunu alın.",
+        "Demir ve çelik yüzeylerde ahşap astarı yerine korozyon önleyici TEK 303 Antipas seçin."
       ],
       "relatedIds": [
         "302-super-luks-sentetik-yagli-boya",
@@ -2905,10 +2905,10 @@
       "name": "TEK 309 Joker Çok Yüzeyli Astar",
       "deptId": "tekPrimersPanel",
       "badge": "Çok Yüzeyli Astar",
-      "tag": "Alüminyum, galvaniz, sert PVC, seramik, cam ve metale tutunan özel sentetik astar",
+      "tag": "Alüminyum, galvaniz, sert PVC, cam ve seramiğe tek kutuda tutunan özel çok yüzeyli sentetik astar",
       "seoTitle": "TEK 309 Joker Astar Alüminyum PVC Metal | İzmir Pervan",
-      "seoDescription": "TEK 309 Joker Astar alüminyum, çinko, PVC, seramik, cam, ahşap ve demir için korozyon önleyici çok yüzeyli mat astar (0,75 - 2,5 L). Balçova ve Urla'da.",
-      "summary": "Boya tutmayan alüminyum, çinko-galvaniz, sert PVC, cam, seramik, ahşap ve demir yüzeylerin tamamında tek kutuyla sağlam aderans ve korozyon koruması oluşturan özel alkid joker astar.",
+      "seoDescription": "TEK 309 Joker Çok Yüzeyli Astar (0,75 L, 2,5 L). Alüminyum, galvaniz, PVC, seramik ve camda boya tutunması sağlayan alkid astar.",
+      "summary": "Standart astarların soyulduğu alüminyum, çinko-galvaniz, sert PVC, seramik ve cam yüzeylerde yüksek aderans ve korozyon koruması kurar. Yağmur oluğu, PVC doğrama ve karışık malzemeli yenilemelerde tek kutuyla güvenilir tutunma tabanı sağlar.",
       "sizes": [
         "0,75 L",
         "2,5 L"
@@ -2927,12 +2927,12 @@
         "color": "Mat Beyaz / Açık Gri",
         "curing": "Dokunma 2 - 3 saat, son kat boya 16 - 24 saat sonra",
         "standard": "TEK Boya Kod 309 / Çok yüzeyli aderans astarı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Alüminyum, galvaniz ve PVC yüzeylerdeki yağ ve kalıp ayırıcılar mutlaka tinerle silinip temizlenmelidir.",
-        "İnce ve homojen tek kat uygulanır; kuruduktan sonra sentetik veya uygun son kat boyaya geçilir.",
-        "Fırça izi ve akma yapmadan zorlu zeminlerde boyanın soyulmasını önler."
+        "Alüminyum, galvaniz ve PVC üzerindeki üretim yağı ve kalıp ayırıcıları tinerli bezle iyice silin.",
+        "İnce ve kesintisiz tek kat sürün; 16 - 24 saat kuruduktan sonra seçilen son kat boyaya geçin.",
+        "Akma ve fırça izi bırakmadan kaygan yüzeylerde son kat boyanın soyulmasını keser."
       ],
       "relatedIds": [
         "304-astar-boya",
@@ -2948,10 +2948,10 @@
       "name": "TEK 703 Yol Çizgi Boyası",
       "deptId": "tekIndustrialSpecialPanel",
       "badge": "Klor Kauçuk Trafik",
-      "tag": "Araç trafiğine ve aşınmaya dayanıklı, hızlı kuruyan yol ve otopark çizgi boyası",
+      "tag": "Asfalt ve beton otoparklarda 30-45 dakikada trafiğe açılan aşınma dirençli trafik çizgi boyası",
       "seoTitle": "TEK 703 Yol Çizgi Boyası Otopark (15 L) | İzmir Pervan",
-      "seoDescription": "TEK 703 Yol Çizgi Boyası otopark, site yolu, bordür ve asfalt çizgileri için aşınmaya dayanıklı hızlı kuruyan trafik boyası (0,75 - 15 L). Balçova ve Urla'da.",
-      "summary": "Asfalt ve beton yollarda lastik aşınmasına, yakıt-yağ temaslarına ve dış hava koşullarına karşı yüksek dayanım sunan, hızlı kuruyarak trafiğe kısa sürede açılan yol çizgi boyası.",
+      "seoDescription": "TEK 703 Yol Çizgi Boyası (0,75 L, 2,5 L, 15 L). Otopark, asfalt ve bordür çizgileri; 15 L ile 12 cm şeritte 280-380 metre çizgi.",
+      "summary": "Lastik aşınmasına, yakıt-yağ damlalarına ve açık hava şartlarına dayanıklı solvent bazlı mat trafik boyasıdır. 30 - 45 dakikada araç trafiğine açıldığı için faal AVM, site ve fabrika otoparklarında uzun süreli şerit kapatma gerektirmez.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -2971,12 +2971,12 @@
         "color": "Trafik Beyazı, Trafik Sarısı, Kırmızı, Siyah, Mavi",
         "curing": "Dokunma 15 - 20 dk, trafiğe açılma 30 - 45 dk",
         "standard": "TEK Boya Kod 703 / Karayolu ve otopark trafik serisi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Asfalt ve beton zemin kuru, yağsız ve süpürülmüş olmalıdır; maskeleme bandı ile şerit hattı belirlenir.",
-        "Fırça, rulo veya yol çizgi makinesiyle uygulanır; gerektiğinde %5 - %10 uygun tinerle inceltilir.",
-        "Gece görünürlüğü istenen sahalarda yaş boya üzerine cam küreciği serpilebilir."
+        "Asfalt ve beton zemini süpürüp yağdan arındırdıktan sonra maskeleme bandıyla şerit sınırlarını çekin.",
+        "Fırça, rulo veya yol çizgi makinesiyle uygulayın; gerekirse %5 - %10 uygun tinerle inceltin.",
+        "Gece reflektif görünürlük istenen site ve fabrika yollarında yaş boyanın üzerine hemen cam küreciği serpin."
       ],
       "relatedIds": [
         "akrilik-yol-cizgi-boyasi",
@@ -2992,10 +2992,10 @@
       "name": "TEK 704 Akrilik Yol Çizgi Boyası",
       "deptId": "tekIndustrialSpecialPanel",
       "badge": "Akrilik Trafik Boyası",
-      "tag": "UV güneşinde sararmayan, çok hızlı kuruyan solvent bazlı akrilik yol çizgi boyası",
+      "tag": "Yoğun güneşte sararmayan, 30 dakikada trafiğe açılan hızlı kuruyan solvent akrilik yol çizgi boyası",
       "seoTitle": "TEK 704 Akrilik Yol Çizgi Boyası (15 L) | İzmir Pervan",
-      "seoDescription": "TEK 704 Akrilik Yol Çizgi Boyası asfalt ve beton otoparklarda UV güneşinde sararmayan, hızlı kuruyan akrilik trafik boyası (0,75 - 15 L). Balçova ve Urla'da.",
-      "summary": "Akrilik reçine esaslı yapısıyla İzmir güneşinde sararmayan, asfalt ve beton zemine güçlü tutunan ve çok hızlı kuruyarak otopark-yol işaretlemelerini kısa sürede trafiğe açan akrilik yol çizgi boyası.",
+      "seoDescription": "TEK 704 Akrilik Yol Çizgi Boyası (0,75 - 15 L). UV güneşinde sararmayan, 30 dk'da trafiğe açılan akrilik otopark ve asfalt boyası.",
+      "summary": "Akrilik reçine yapısıyla açık otopark güneşinde sararmaz ve asfalt üzerinde bitüm kusmasını sınırlar. Klor kauçuk 703'e göre daha yüksek UV sararma direnci ve 30 dakikalık hızlı açılma süresiyle açık asfalt şeritlerinde öne çıkar.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -3015,12 +3015,12 @@
         "color": "Beyaz, Sarı, Mavi, Kırmızı, Siyah",
         "curing": "Dokunma 10 - 15 dk, trafiğe açılma 30 dk",
         "standard": "TEK Boya Kod 704 / Akrilik yol çizgi standardı",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kuru ve tozdan arındırılmış asfalt veya beton zemine tek dolgun kat veya iki ince kat uygulanır.",
-        "Hızlı kuruduğu için rulo ve tabanca uygulaması kesintisiz yürütülmelidir.",
-        "Yağışlı havalarda ve ıslak zeminlerde uygulama yapılmamalıdır."
+        "Kuru ve süpürülmüş asfalt veya betona tek dolgun kat ya da iki ince kat halinde uygulayın.",
+        "Çok hızlı kuruduğu için şerit çekimini kesintiye uğratmadan seri biçimde yürütün.",
+        "Islak zeminde ve yağmur beklentisi olan havalarda uygulamaya başlamayın."
       ],
       "relatedIds": [
         "703-yol-cizgi-boyasi",
@@ -3036,10 +3036,10 @@
       "name": "TEK 701 Endüstriyel Astar",
       "deptId": "tekIndustrialSpecialPanel",
       "badge": "Hızlı Kuruyan Astar",
-      "tag": "Kısa yağlı alkid reçineli, hızlı kuruyan antikorozif endüstriyel metal astarı",
+      "tag": "Kısa yağlı alkid reçinesiyle 20-30 dakikada kuruyan 12 L antikorozif rapid endüstriyel metal astarı",
       "seoTitle": "TEK 701 Endüstriyel Rapid Metal Astarı (12 L) | İzmir",
-      "seoDescription": "TEK 701 Endüstriyel Astar çelik konstrüksiyon, makine ve sanayi ekipmanları için hızlı kuruyan antikorozif metal astarı (12 L). Balçova ve Urla'da.",
-      "summary": "Kısa yağlı alkid reçinesi sayesinde çok hızlı kuruyan, sanayi makineleri, tarım aletleri ve çelik konstrüksiyonlarda korozyona karşı güçlü zemin oluşturan yarı parlak endüstriyel astar.",
+      "seoDescription": "TEK 701 Endüstriyel Astar (12 L). Makine, römork ve çelik konstrüksiyonlar için 20-30 dk kuruyan rapid metal astarı; 110-140 m².",
+      "summary": "Kısa yağlı alkid reçinesi sayesinde 20 - 30 dakikada dokunma kuruluğuna gelir, 2 - 4 saatte son kata hazır olur. Klasik 303 Antipas'a göre çok daha hızlı kuruduğundan seri makine, römork ve çelik konstrüksiyon atölyelerinde iş akışını hızlandırır.",
       "sizes": [
         "12 L"
       ],
@@ -3057,12 +3057,12 @@
         "color": "Gri, Kırmızı Oksit",
         "curing": "Dokunma 20 - 30 dk, son kat boya 2 - 4 saat sonra",
         "standard": "TEK Boya Kod 701 / Rapid endüstriyel seri",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Metal yüzey yağ, pas ve tufalden temizlendikten sonra %15 - %20 endüstriyel (rapid) tinerle tabanca veya rulo ile uygulanır.",
-        "Hızlı kuruma özelliği sayesinde aynı gün içinde TEK 702 Endüstriyel Son Kat atılabilir.",
-        "Sentetik tiner yerine hızlı kuruyan rapid/endüstriyel tiner kullanılması önerilir."
+        "Çelikteki yağ, pas ve tufali temizledikten sonra %15 - %20 endüstriyel rapid tinerle tabanca veya ruloyla atın.",
+        "Hızlı kuruması sayesinde aynı gün içinde üzerine TEK 702 Endüstriyel Son Kat geçebilirsiniz.",
+        "Kuruma hızını bozmamak için sentetik tiner yerine rapid endüstriyel tiner kullanın."
       ],
       "relatedIds": [
         "702-endustriyel-son-kat-boya",
@@ -3078,10 +3078,10 @@
       "name": "TEK 702 Endüstriyel Son Kat Boya",
       "deptId": "tekIndustrialSpecialPanel",
       "badge": "Endüstriyel Son Kat",
-      "tag": "Hava kurumalı, UV dayanımlı ve hızlı kuruyan parlak endüstriyel son kat boya",
+      "tag": "Çelik konstrüksiyon, makine ve seri atölye imalatları için hızlı kuruyan 17 L parlak rapid son kat",
       "seoTitle": "TEK 702 Endüstriyel Son Kat Boya (17 L) | İzmir Pervan",
-      "seoDescription": "TEK 702 Endüstriyel Son Kat Boya makine, çelik yapı ve atölye imalatları için hızlı kuruyan parlak kısa yağ alkid son kat (17 L). Balçova ve Urla'da.",
-      "summary": "Kısa yağlı alkid reçinesiyle hızlı hava kuruması, yüksek örtücülük, esneklik ve UV direnci sunan, çelik konstrüksiyon ve endüstriyel ekipmanlara özel parlak son kat boya.",
+      "seoDescription": "TEK 702 Endüstriyel Son Kat Boya (17 L). 20-30 dakikada dokunma kuruluğu veren parlak kısa yağ alkid boya; iki katta 85-110 m².",
+      "summary": "Kısa yağlı alkid formülüyle atölye ortamında 20 - 30 dakikada toz tutmaz hale gelir, 24 saatte tam sertleşir. TEK 701 Endüstriyel Astar ile birlikte kullanıldığında aynı gün sevk edilecek makine ve ağır çelik imalatlarda zaman kazandırır.",
       "sizes": [
         "17 L"
       ],
@@ -3099,12 +3099,12 @@
         "color": "TEK Boya endüstriyel ve RAL kartela renkleri",
         "curing": "Dokunma 20 - 30 dk, tam sertleşme 24 saat",
         "standard": "TEK Boya Kod 702 / Rapid endüstriyel son kat",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "TEK 701 Endüstriyel Astar üzerine %15 - %20 rapid tinerle inceltilerek iki çapraz kat tabanca ile uygulanır.",
-        "Hızlı kuruması toz tutma süresini kısaltır ve atölye alan verimliliğini artırır.",
-        "Yüksek kat kalınlığında akma yapmaması için iki ince kat tercih edilmelidir."
+        "TEK 701 Endüstriyel Astar üzerine %15 - %20 rapid tinerle açarak tabancayla iki çapraz kat atın.",
+        "Kısa toz tutma süresi atölyede boyanan parçaların temiz kalmasını ve hızlı sevk edilmesini sağlar.",
+        "Dikey profillerde akma yapmaması için tek kalın kat yerine iki ince kat uygulayın."
       ],
       "relatedIds": [
         "701-endustriyel-astar",
@@ -3120,10 +3120,10 @@
       "name": "TEK 601 Alüminyum Yaldız Boya",
       "deptId": "tekIndustrialSpecialPanel",
       "badge": "Alüminyum Metalik",
-      "tag": "Işık ve ısı yansıtıcı alüminyum metalik pastalı hızlı kuruyan son kat boya",
+      "tag": "Çelik yapı, boru ve tanklarda ışık ve ısı yansıtan hızlı kuruyan alüminyum metalik yaldız boya",
       "seoTitle": "TEK 601 Alüminyum Yaldız Boya | İzmir Pervan",
-      "seoDescription": "TEK 601 Alüminyum Yaldız Boya metal eşya, çelik yapı, boru ve tanklar için parlak metalik ve ışık yansıtıcı yaldız boya (0,75 - 15 L). Balçova ve Urla'da.",
-      "summary": "Tek bileşenli hidrokarbon reçine ve alüminyum metalik pasta içeriğiyle çelik yapılar, borular, LPG tankları ve metal eşyalarda yüksek ışık yansıtma ile hızlı kuruma sağlayan metalik yaldız boya.",
+      "seoDescription": "TEK 601 Alüminyum Yaldız Boya (0,75 L, 2,5 L, 15 L). Çelik yapı, boru ve LPG tankları için hızlı kuruyan parlak alüminyum metalik boya.",
+      "summary": "Hidrokarbon reçine ve alüminyum metalik pasta yapısıyla boru hatları, çelik depolar ve tanklarda güneş ışığını yansıtan parlak gümüş film kurar. 30 - 45 dakikada dokunma kuruluğuna gelerek harici boru ve LPG tankı bakımını hızlandırır.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -3143,12 +3143,12 @@
         "color": "Parlak Alüminyum Gümüş",
         "curing": "Dokunma 30 - 45 dk, tam kuruma 6 - 8 saat",
         "standard": "TEK Boya Kod 601 / Metalik yaldız serisi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Metalik pigmentlerin eşit dağılması için uygulama öncesi ve sırasında kutu sıkça karıştırılmalıdır.",
-        "Yağ ve pastan temizlenmiş kuru metal yüzeye fırça veya tabanca ile ince iki kat uygulanır.",
-        "Hızlı kuruyan yapısıyla kısa sürede montaj ve kullanıma hazır hale gelir."
+        "Alüminyum pastasının homojen dağılması için uygulama öncesinde ve çalışma sırasında kutuyu aralıklarla karıştırın.",
+        "Yağ ve pastan arındırılmış kuru metale fırça veya tabanca ile iki ince kat sürün.",
+        "6 - 8 saatlik hızlı kuruması sayesinde parçalar kısa sürede montaja alınabilir."
       ],
       "relatedIds": [
         "602-bakir-yaldiz-boya",
@@ -3164,10 +3164,10 @@
       "name": "TEK 602 Bakır Yaldız Boya",
       "deptId": "tekIndustrialSpecialPanel",
       "badge": "Bakır Metalik",
-      "tag": "Ferforje ve metal yüzeylere parlak bakır görünümü veren hızlı kuruyan yaldız boya",
+      "tag": "Ferforje motifleri ve dekoratif metallerde hızlı kuruyan canlı metalik bakır son kat yaldız boya",
       "seoTitle": "TEK 602 Bakır Yaldız Boya (0,75 L / 2,5 L) | İzmir",
-      "seoDescription": "TEK 602 Bakır Yaldız Boya ferforje, dekoratif demir ve madeni eşyalar için metalik bakır parlaklığında hızlı kuruyan son kat (0,75 - 15 L). Balçova ve Urla'da.",
-      "summary": "Hidrokarbon reçine ve metalik bakır pigmentiyle ferforje süslemeler, metal kapılar ve dekoratif eşyalarda canlı bakır ışıltısı, hızlı kuruma ve yüksek örtücülük sunan yaldız boya.",
+      "seoDescription": "TEK 602 Bakır Yaldız Boya (0,75 L, 2,5 L, 15 L). Ferforje kapı, korkuluk ve madeni eşyalar için hızlı kuruyan metalik bakır boya, 12-16 m²/L.",
+      "summary": "Metalik bakır pigmentleri ve hidrokarbon bağlayıcısıyla ferforje süslemeler, aydınlatma direkleri ve metal kapılarda canlı bakır parlaklığı verir. Siyah mat boyalı demirler üzerinde kuru fırça eskitme patinası oluşturmaya da uygundur.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -3187,12 +3187,12 @@
         "color": "Metalik Bakır",
         "curing": "Dokunma 30 - 45 dk, tam kuruma 6 - 8 saat",
         "standard": "TEK Boya Kod 602 / Metalik yaldız serisi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Uygulama öncesi metalik pasta homojenleşene kadar iyice karıştırılmalıdır.",
-        "Siyah mat boyalı ferforje üzerinde kuru fırça tekniğiyle eskitme bakır patinası verilebilir.",
-        "Temiz, kuru ve yağsız yüzeye ince katlar halinde sürülür."
+        "Metalik bakır pigmentleri tamamen dağılana kadar kutuyu dibinden iyice karıştırın.",
+        "Mat siyah boyalı ferforjelerde kuru fırça tekniğiyle eskitme bakır patinası verebilirsiniz.",
+        "Kuru, temiz ve yağsız yüzeye iki ince kat halinde sürün."
       ],
       "relatedIds": [
         "603-bronz-yaldiz-boya",
@@ -3208,10 +3208,10 @@
       "name": "TEK 603 Bronz Yaldız Boya",
       "deptId": "tekIndustrialSpecialPanel",
       "badge": "Bronz Metalik",
-      "tag": "Metal, ferforje ve dekoratif yüzeylerde klasik bronz ışıltısı veren yaldız boya",
+      "tag": "Bahçe kapısı, aydınlatma direği ve ferforjelerde UV dirençli sıcak bronz parlaklığı veren yaldız boya",
       "seoTitle": "TEK 603 Bronz Yaldız Boya | İzmir Pervan Yapı",
-      "seoDescription": "TEK 603 Bronz Yaldız Boya ferforje, bahçe aydınlatması ve metal eşyalar için UV dirençli metalik bronz son kat boya (0,75 L, 2,5 L, 15 L). Balçova ve Urla'da.",
-      "summary": "Metalik bronz pigmentleri ve hidrokarbon bağlayıcısıyla ferforje kapı, bahçe direği ve metal aksamlarda klasik sıcak bronz parlaklığı ve UV dayanımı sağlayan hızlı kuruyan son kat boya.",
+      "seoDescription": "TEK 603 Bronz Yaldız Boya (0,75 L, 2,5 L, 15 L). Ferforje, bahçe feneri ve metal aksamlar için UV dirençli hızlı kuruyan bronz son kat.",
+      "summary": "Hidrokarbon bağlayıcılı metalik bronz pastası villa giriş kapıları, bahçe fenerleri ve demir motiflerde sıcak bronz parlaklığı oluşturur. Hızlı kuruyan UV dirençli metalik yapısıyla açık hava ferforje detaylarında rengini korur.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -3231,12 +3231,12 @@
         "color": "Metalik Bronz",
         "curing": "Dokunma 30 - 45 dk, tam kuruma 6 - 8 saat",
         "standard": "TEK Boya Kod 603 / Metalik yaldız serisi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kullanım öncesi iyice karıştırılıp fırça veya tabanca ile iki ince kat uygulanır.",
-        "Dış mekanda uzun pas koruması için çıplak demire önce TEK 303 Antipas atılmalıdır.",
-        "Metalik parlaklığı korumak için gereğinden fazla inceltilmemelidir."
+        "Kutu dibindeki bronz pigmentleri iyice karıştırıp fırça veya tabanca ile iki ince kat uygulayın.",
+        "Dış mekanda uzun pas koruması için çıplak demir üzerine önce TEK 303 Antipas çekin.",
+        "Metalik parlaklık etkisini zayıflatmamak için gereğinden fazla tiner eklemeyin."
       ],
       "relatedIds": [
         "604-altin-yaldiz-boya",
@@ -3252,10 +3252,10 @@
       "name": "TEK 604 Altın Yaldız Boya",
       "deptId": "tekIndustrialSpecialPanel",
       "badge": "Altın Metalik",
-      "tag": "Ferforje motifleri ve dekoratif yüzeyler için canlı altın parlaklığında yaldız boya",
+      "tag": "Ferforje mızrak uçları ve mimari metal detaylarda canlı altın parlaklığı veren hızlı yaldız boya",
       "seoTitle": "TEK 604 Altın Yaldız Boya (0,75 L / 2,5 L) | İzmir",
-      "seoDescription": "TEK 604 Altın Yaldız Boya ferforje mızrak uçları, süsleme ve metal eşyalar için parlak altın metalik hızlı kuruyan boya (0,75 - 15 L). Balçova ve Urla'da.",
-      "summary": "Canlı altın metalik pastası ve hidrokarbon reçinesiyle ferforje süslemeler, cami-mimari metal detaylar ve dekoratif objelerde yüksek parlaklık ve örtücülük sunan hızlı kuruyan altın yaldız boya.",
+      "seoDescription": "TEK 604 Altın Yaldız Boya (0,75 L, 2,5 L, 15 L). Ferforje süsleme, rozet ve mimari detaylar için parlak metalik altın boya, 12-16 m²/L.",
+      "summary": "Canlı altın metalik pastası ve hızlı kuruyan hidrokarbon reçinesiyle ferforje mızrak uçları, rozetler ve dekoratif kabartmalarda yüksek örtücülük verir. İnce uçlu fırçayla tek veya iki pasoda belirgin altın parlaklığı yakalanır.",
       "sizes": [
         "0,75 L",
         "2,5 L",
@@ -3275,12 +3275,12 @@
         "color": "Parlak Metalik Altın",
         "curing": "Dokunma 30 - 45 dk, tam kuruma 6 - 8 saat",
         "standard": "TEK Boya Kod 604 / Metalik yaldız serisi",
-        "logistics": "Balçova ve Urla mağaza ile depolarımızdan stoktan aynı gün teslim, İzmir ve Yarımada şantiye sevkiyatı"
+        "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kutu tabanındaki metalik pigmentler tamamen dağılana kadar karıştırılarak uygulanır.",
-        "İnce fırça ile ferforje detaylarına tek-çift katta yüksek kapatıcılık sağlar.",
-        "Temiz ve yağsız yüzeye sürülmeli, kullanım sonrası kapak sıkıca kapatılmalıdır."
+        "Kutu tabanındaki altın pigmentler homojenleşene kadar karıştırarak uygulamaya başlayın.",
+        "İnce uçlu fırçayla ferforje motiflerine tek veya iki ince katta yüksek kapatıcılık alırsınız.",
+        "Yağsız ve kuru yüzeye sürün; solvent kaybını önlemek için iş bitiminde kapağı sıkıca kapatın."
       ],
       "relatedIds": [
         "603-bronz-yaldiz-boya",
