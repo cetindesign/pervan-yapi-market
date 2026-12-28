@@ -415,12 +415,55 @@ const TR_B_END = "(?![A-Za-zçğıöşüÇĞİÖŞÜ])";
 const EDITORIAL_FORBIDDEN_RULES = [
   ["em/en-dash", /[—–]/],
   ["broken mail-merge join", /yüzey[a-zçğıöşü]*\s+yüzey|üzeri[a-zçğıöşü]*\s+yüzey|verim\/sarfiyat değeriyle geliştirilmiştir|renk hazırlama desteği sunar\./iu],
-  ["duplicate consecutive word", new RegExp(`${TR_B_START}(?!tekrar\\s+tekrar|zaman\\s+zaman|yavaş\\s+yavaş|ince\\s+ince)([a-zçğıöşü]{4,})\\s+\\1${TR_B_END}`, "iu")],
+  ["duplicate consecutive word", new RegExp(`${TR_B_START}(?!tekrar[ \\t]+tekrar|zaman[ \\t]+zaman|yavaş[ \\t]+yavaş|ince[ \\t]+ince)([a-zçğıöşü]{4,})[ \\t]+\\1${TR_B_END}`, "iu")],
   ["AI armor/shield cliché (kalkan/zırh)", new RegExp(`${TR_B_START}(?:(?<!Su\\s)kalkan|zırh)[a-zçğıöşü]*${TR_B_END}`, "iu")],
-  ["AI hype cliché (sıfır risk/amiral/kusursuz/mükemmel/üstün/efsanevi)", new RegExp(`${TR_B_START}(?:sıfır\\s+risk[a-zçğıöşü]*|amiral|kusursuz|mükemmel|eşsiz|benzersiz|efsanevi|üstün|şıp\\s+diye)${TR_B_END}`, "iu")],
+  ["AI hype cliché (sıfır risk/amiral/kusursuz/mükemmel/üstün/bütüncül/yeni nesil/vazgeçilmez/devrim)", new RegExp(`${TR_B_START}(?:sıfır\\s+risk[a-zçğıöşü]*|amiral|kusursuz[a-zçğıöşü]*|mükemmel[a-zçğıöşü]*|eşsiz[a-zçğıöşü]*|benzersiz[a-zçğıöşü]*|efsanevi|üstün(?!(?:de|deki|e|den|ü)${TR_B_END})[a-zçğıöşü]*|şıp\\s+diye|bütüncül[a-zçğıöşü]*|sarılaşmaz|tarihe\\s+göm[a-zçğıöşü]*|göz\\s+alıcı|üst\\s+sınıf|yeni\\s+nesil|fark\\s+yarat[a-zçğıöşü]*|çözüm\\s+ortağ[a-zçğıöşü]*|kesintisiz\\s+deneyim|maksimum\\s+verimlilik|vazgeçilmez[a-zçğıöşü]*|devrim[a-zçğıöşü]*)${TR_B_END}`, "iu")],
+  ["AI contrast template (sadece/yalnızca ... değil)", new RegExp(`${TR_B_START}(?:sadece|yalnızca)${TR_B_END}[^.!?\\n]{0,90}${TR_B_START}değil${TR_B_END}`, "iu")],
+  ["AI contrast template (-ten/-dan fazlası)", new RegExp(`(?:ten|tan|den|dan)\\s+fazlası[a-zçğıöşü]*${TR_B_END}`, "iu")],
   ["internal audit jargon (doğrulanmış)", new RegExp(`${TR_B_START}doğrulanmış${TR_B_END}`, "iu")],
   ["AI studio/fear/clone template", new RegExp(`${TR_B_START}stüdyo[a-zçğıöşü]*${TR_B_END}|geri\\s+döner\\.|tek\\s+stoktan\\s+çıkar|tek\\s+sevkiyatta`, "iu")]
 ];
+
+function normalizeEditorialWords(str) {
+  return String(str || "")
+    .toLocaleLowerCase("tr-TR")
+    .replace(/[^\p{L}\p{N}\s]/gu, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .split(" ")
+    .filter(Boolean);
+}
+
+function checkEditorialTextRules(text, pathLabel, errors) {
+  const normalized = String(text || "").replace(/İ/g, "i");
+  for (const [ruleName, re] of EDITORIAL_FORBIDDEN_RULES) {
+    const hit = normalized.match(re);
+    if (hit) {
+      errors.push(`[editorial:${pathLabel}] Forbidden ${ruleName} ("${hit[0]}") in: "${text.slice(0, 96)}"`);
+    }
+  }
+}
+
+function assertPageMainEditorialClean(label, html, errors) {
+  const m = html.match(/<main\b[\s\S]*?<\/main>/i);
+  if (!m) return;
+  const cleaned = m[0]
+    .replace(/<!--[\s\S]*?-->/g, " ")
+    .replace(/<script\b[\s\S]*?<\/script>/gi, "\n")
+    .replace(/<style\b[\s\S]*?<\/style>/gi, "\n")
+    .replace(/<svg\b[\s\S]*?<\/svg>/gi, "\n")
+    .replace(/<\/?(?:p|div|li|ul|ol|h[1-6]|section|article|header|footer|aside|nav|table|thead|tbody|tr|td|th|dl|dt|dd|blockquote|figcaption|figure|details|summary|button|a|span|label|option|br|hr)\b[^>]*>/gi, "\n")
+    .replace(/<[^>]+>/g, "")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/&mdash;|&#8212;/gi, "—")
+    .replace(/&ndash;|&#8211;/gi, "–");
+  const decoded = decodeHtmlEntities(cleaned);
+  for (const rawLine of decoded.split("\n")) {
+    const line = rawLine.replace(/[ \t]+/g, " ").trim();
+    if (!line) continue;
+    checkEditorialTextRules(line, `html:${label}`, errors);
+  }
+}
 
 function readImageDimensions(buf) {
   if (buf.length >= 24 && buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47) {
@@ -640,15 +683,17 @@ function assertSeoStandards(allPages, options = {}) {
       if (hubEmptyMain) {
         errors.push(`[seo:empty-tag:${label}] Empty <${hubEmptyMain[1]}> tag in <main>: "${hubEmptyMain[0]}"`);
       }
+      assertPageMainEditorialClean(label, html, errors);
     }
     if (isRootEntityOnly) continue;
 
-    // 1d-2. Disallow empty semantic text tags inside <main> across all 710 generated pages
+    // 1d-2. Disallow empty semantic text tags and forbidden editorial patterns inside <main> across all 710 generated pages
     const pageMainPart = (html.match(/<main\b[\s\S]*?<\/main>/i) || [""])[0];
     const emptyMainTag = pageMainPart.match(/<(h[1-6]|p|li|dt|dd)\b[^>]*>\s*<\/\1>/i);
     if (emptyMainTag) {
       errors.push(`[seo:empty-tag:${label}] Empty <${emptyMainTag[1]}> tag in <main>: "${emptyMainTag[0]}"`);
     }
+    assertPageMainEditorialClean(label, html, errors);
 
     // 1e. Landing BreadcrumbList <-> visible <main> link parity
     if (label.startsWith("landing:")) {
@@ -826,14 +871,10 @@ function assertSeoStandards(allPages, options = {}) {
 }
 
 function assertEditorialClean(catalog, errors) {
+  const brandLabel = catalog.brand || "catalog";
   function walk(node, pathLabel) {
     if (typeof node === "string") {
-      for (const [ruleName, re] of EDITORIAL_FORBIDDEN_RULES) {
-        const hit = node.match(re);
-        if (hit) {
-          errors.push(`[editorial:${pathLabel}] Forbidden ${ruleName} ("${hit[0]}") in: "${node.slice(0, 96)}"`);
-        }
-      }
+      checkEditorialTextRules(node, pathLabel, errors);
       return;
     }
     if (Array.isArray(node)) {
@@ -847,7 +888,56 @@ function assertEditorialClean(catalog, errors) {
       }
     }
   }
-  walk(catalog, catalog.brand || "catalog");
+  walk(catalog, brandLabel);
+
+  // Per-brand structural anti-cloning gates: S1 5-gram <= 2, S2 3-gram <= 2, applicationNotes 5-gram <= 2
+  const s1Openers = new Map();
+  const s2Openers = new Map();
+  const noteOpeners = new Map();
+  for (const p of catalog.products || []) {
+    const sents = String(p.summary || "")
+      .split(/(?<=[.!?])\s+/)
+      .map((s) => s.trim())
+      .filter(Boolean);
+    const w1 = normalizeEditorialWords(sents[0] || "");
+    if (w1.length >= 5) {
+      const k1 = w1.slice(0, 5).join(" ");
+      if (!s1Openers.has(k1)) s1Openers.set(k1, []);
+      s1Openers.get(k1).push(p.id);
+    }
+    if (sents[1]) {
+      const w2 = normalizeEditorialWords(sents[1]);
+      if (w2.length >= 3) {
+        const k2 = w2.slice(0, 3).join(" ");
+        if (!s2Openers.has(k2)) s2Openers.set(k2, []);
+        s2Openers.get(k2).push(p.id);
+      }
+    }
+    for (const note of p.applicationNotes || []) {
+      const body = typeof note === "string" ? note : (note && note.body) || "";
+      const wn = normalizeEditorialWords(body);
+      if (wn.length >= 5) {
+        const kn = wn.slice(0, 5).join(" ");
+        if (!noteOpeners.has(kn)) noteOpeners.set(kn, []);
+        noteOpeners.get(kn).push(p.id);
+      }
+    }
+  }
+  for (const [ngram, ids] of s1Openers) {
+    if (ids.length > 2) {
+      errors.push(`[editorial:struct:${brandLabel}:s1-5gram] "${ngram}" repeated in ${ids.length} SKUs (max 2): ${ids.join(", ")}`);
+    }
+  }
+  for (const [ngram, ids] of s2Openers) {
+    if (ids.length > 2) {
+      errors.push(`[editorial:struct:${brandLabel}:s2-3gram] "${ngram}" repeated in ${ids.length} SKUs (max 2): ${ids.join(", ")}`);
+    }
+  }
+  for (const [ngram, ids] of noteOpeners) {
+    if (ids.length > 2) {
+      errors.push(`[editorial:struct:${brandLabel}:note-5gram] "${ngram}" repeated in ${ids.length} notes (max 2): ${ids.join(", ")}`);
+    }
+  }
 }
 
 function buildStoreEntities(catalog) {
