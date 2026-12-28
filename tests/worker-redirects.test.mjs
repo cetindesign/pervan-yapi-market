@@ -307,6 +307,7 @@ test("31. Brand landing URLs and /yetkili-bayilikler/ strip trailing slash in a 
     ["https://pervanyapi.com/fawori-boya/", "https://pervanyapi.com/fawori-boya"],
     ["https://pervanyapi.com/tek-boya/", "https://pervanyapi.com/tek-boya"],
     ["https://pervanyapi.com/formul-plastik-pprc/", "https://pervanyapi.com/formul-plastik-pprc"],
+    ["https://pervanyapi.com/gf-hakan-plastik/", "https://pervanyapi.com/gf-hakan-plastik"],
     ["http://www.pervanyapi.com/filli-boya-renxmatik/?utm_source=gsc", "https://pervanyapi.com/filli-boya-renxmatik?utm_source=gsc"],
     ["http://www.pervanyapi.com/yetkili-bayilikler/?utm_source=gsc", "https://pervanyapi.com/yetkili-bayilikler?utm_source=gsc"]
   ];
@@ -475,6 +476,24 @@ test("38. Formul Plastik active PDPs, catalog, guide, and legacy ?item= redirect
     ["https://pervanyapi.com/uygulama/formul-plastik/", "https://pervanyapi.com/uygulama/formul-plastik"],
     ["http://www.pervanyapi.com/formul-plastik-pprc.html?item=formul-pprc-cam-elyaf-pn25&utm_source=gsc", "https://pervanyapi.com/urun/formul-pprc-cam-elyaf-pn25?utm_source=gsc"],
     ["https://pervanyapi.com/formul-plastik-pprc?item=formul-kollektor-dolabi-ankastre", "https://pervanyapi.com/urun/formul-kollektor-dolabi-ankastre"]
+  ];
+  for (const [input, expected] of cases) {
+    assert.equal(getCanonicalRedirect(input), expected);
+    assert.equal(getCanonicalRedirect(expected.split("?")[0]), null);
+  }
+});
+
+test("39. GF Hakan Plastik active PDPs, catalog, guide, and ?item= redirect cleanly in 1 hop", () => {
+  const cases = [
+    ["https://pervanyapi.com/urun/gf-hakan-silenta-premium-boru.html", "https://pervanyapi.com/urun/gf-hakan-silenta-premium-boru"],
+    ["https://pervanyapi.com/urun/gf-hakan-koruge-boru-sn8/", "https://pervanyapi.com/urun/gf-hakan-koruge-boru-sn8"],
+    ["https://pervanyapi.com/urun/gf-hakan-pvc-u-derinkuyu-borusu.html", "https://pervanyapi.com/urun/gf-hakan-pvc-u-derinkuyu-borusu"],
+    ["https://pervanyapi.com/katalog/gf-hakan-plastik.html", "https://pervanyapi.com/katalog/gf-hakan-plastik"],
+    ["https://pervanyapi.com/katalog/gf-hakan-plastik/", "https://pervanyapi.com/katalog/gf-hakan-plastik"],
+    ["https://pervanyapi.com/uygulama/gf-hakan-plastik.html", "https://pervanyapi.com/uygulama/gf-hakan-plastik"],
+    ["https://pervanyapi.com/uygulama/gf-hakan-plastik/", "https://pervanyapi.com/uygulama/gf-hakan-plastik"],
+    ["http://www.pervanyapi.com/gf-hakan-plastik.html?item=gf-hakan-silenta-premium-boru&utm_source=gsc", "https://pervanyapi.com/urun/gf-hakan-silenta-premium-boru?utm_source=gsc"],
+    ["https://pervanyapi.com/gf-hakan-plastik?item=gf-hakan-koruge-boru-sn8", "https://pervanyapi.com/urun/gf-hakan-koruge-boru-sn8"]
   ];
   for (const [input, expected] of cases) {
     assert.equal(getCanonicalRedirect(input), expected);

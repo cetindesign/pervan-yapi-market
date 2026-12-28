@@ -1,5 +1,5 @@
 {
-  "generatedCount": 602,
+  "generatedCount": 638,
   "catalogs": [
     "/katalog/isonem",
     "/katalog/filli-boya",
@@ -10,7 +10,8 @@
     "/katalog/marshall",
     "/katalog/fawori",
     "/katalog/tek-boya",
-    "/katalog/formul-plastik"
+    "/katalog/formul-plastik",
+    "/katalog/gf-hakan-plastik"
   ],
   "guides": [
     "/uygulama/isonem",
@@ -22,7 +23,8 @@
     "/uygulama/marshall",
     "/uygulama/fawori",
     "/uygulama/tek-boya",
-    "/uygulama/formul-plastik"
+    "/uygulama/formul-plastik",
+    "/uygulama/gf-hakan-plastik"
   ],
   "slugs": {
     "isonem-sb": {
@@ -4840,6 +4842,294 @@
       "guidePage": "/uygulama/formul-plastik",
       "canonical": "/urun/formul-pe-rt-baglanti-rakoru",
       "title": "Formül PE-RT Boru Bağlantı & Eurokonus Rakoru | İzmir Pervan Yapı"
+    },
+    "gf-hakan-silenta-fr-boru": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-silenta-fr-boru",
+      "title": "GF Hakan Silenta FR Sessiz Boru 12 dB | İzmir Pervan Yapı"
+    },
+    "gf-hakan-silenta-premium-boru": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-silenta-premium-boru",
+      "title": "GF Hakan Silenta Premium Sessiz Boru 13 dB | İzmir Pervan"
+    },
+    "gf-hakan-silenta-3a-boru": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-silenta-3a-boru",
+      "title": "GF Hakan Silenta 3A Sessiz Boru 16 dB | İzmir Pervan Yapı"
+    },
+    "gf-hakan-silenta-extreme-boru": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-silenta-extreme-boru",
+      "title": "GF Hakan Silenta Extreme Halojensiz Boru | İzmir Pervan"
+    },
+    "gf-hakan-silenta-tek-catal-45": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-silenta-tek-catal-45",
+      "title": "GF Hakan Silenta 45° Akustik Tek Çatal | İzmir Pervan"
+    },
+    "gf-hakan-silenta-dirsek-87": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-silenta-dirsek-87",
+      "title": "GF Hakan Silenta 87,5° Akustik Dirsek | İzmir Pervan Yapı"
+    },
+    "gf-hakan-silenta-dirsek-45": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-silenta-dirsek-45",
+      "title": "GF Hakan Silenta 45° Akustik Açık Dirsek | İzmir Pervan"
+    },
+    "gf-hakan-silenta-temizleme-ve-kelepce": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-silenta-temizleme-ve-kelepce",
+      "title": "GF Hakan Silenta Revizyon ve Akustik Kelepçe | İzmir Pervan"
+    },
+    "gf-hakan-aquasystem-pprct-kompozit-boru": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-aquasystem-pprct-kompozit-boru",
+      "title": "GF Hakan Aquasystem PP-RCT Kompozit Boru | İzmir Pervan"
+    },
+    "gf-hakan-aquasystem-ppr-cam-elyaf-boru": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-aquasystem-ppr-cam-elyaf-boru",
+      "title": "GF Hakan Aquasystem PP-R Cam Elyaf Boru | İzmir Pervan"
+    },
+    "gf-hakan-aquasystem-ppr-duz-boru": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-aquasystem-ppr-duz-boru",
+      "title": "GF Hakan Aquasystem PP-R Düz Boru PN20 | İzmir Pervan"
+    },
+    "gf-hakan-aquasystem-ppr-folyolu-boru": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-aquasystem-ppr-folyolu-boru",
+      "title": "GF Hakan Aquasystem Folyolu PP-R Boru PN25 | İzmir Pervan"
+    },
+    "gf-hakan-aquasystem-dirsek-90": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-aquasystem-dirsek-90",
+      "title": "GF Hakan Aquasystem PP-R 90° ve 45° Dirsek | İzmir Pervan"
+    },
+    "gf-hakan-aquasystem-esit-te": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-aquasystem-esit-te",
+      "title": "GF Hakan Aquasystem PP-R Eşit & İnegal Te | İzmir Pervan"
+    },
+    "gf-hakan-aquasystem-pirinc-rakor": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-aquasystem-pirinc-rakor",
+      "title": "GF Hakan Aquasystem PP-R Pirinç Rakor | İzmir Pervan Yapı"
+    },
+    "gf-hakan-aquasystem-kuresel-vana": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-aquasystem-kuresel-vana",
+      "title": "GF Hakan Aquasystem PP-R Küresel Vana | İzmir Pervan Yapı"
+    },
+    "gf-hakan-ht-pp-atik-su-borusu": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-ht-pp-atik-su-borusu",
+      "title": "GF Hakan HT-PP Yüksek Sıcaklık Borusu | İzmir Pervan Yapı"
+    },
+    "gf-hakan-ht-pp-catal-ve-dirsek": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-ht-pp-catal-ve-dirsek",
+      "title": "GF Hakan HT-PP Çatal, Dirsek & Redüksiyon | İzmir Pervan"
+    },
+    "gf-hakan-pvc-u-atik-su-borusu": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-pvc-u-atik-su-borusu",
+      "title": "GF Hakan PVC-U Atık Su Borusu Tip 1 & 2 | İzmir Pervan"
+    },
+    "gf-hakan-pvc-u-catal-ve-dirsek": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-pvc-u-catal-ve-dirsek",
+      "title": "GF Hakan PVC-U Atık Su Çatal & Dirsek | İzmir Pervan Yapı"
+    },
+    "gf-hakan-pvc-yagmur-olugu": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-pvc-yagmur-olugu",
+      "title": "GF Hakan PVC Yağmur Oluğu ve İniş Borusu | İzmir Pervan"
+    },
+    "gf-hakan-pvc-yagmur-olugu-ek-parca": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-pvc-yagmur-olugu-ek-parca",
+      "title": "GF Hakan Yağmur Oluğu Ek Parçaları | İzmir Pervan Yapı"
+    },
+    "gf-hakan-koruge-boru-sn8": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-koruge-boru-sn8",
+      "title": "GF Hakan Koruge Boru SN8 Kanalizasyon | İzmir Pervan Yapı"
+    },
+    "gf-hakan-koruge-boru-sn4": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-koruge-boru-sn4",
+      "title": "GF Hakan Koruge Boru SN4 Yağmur & Gider | İzmir Pervan"
+    },
+    "gf-hakan-koruge-ek-parcalari": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-koruge-ek-parcalari",
+      "title": "GF Hakan Koruge Manşon, Çatal ve Dirsek | İzmir Pervan"
+    },
+    "gf-hakan-koruge-muayene-bacasi": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-koruge-muayene-bacasi",
+      "title": "GF Hakan Polietilen Koruge Muayene Bacası | İzmir Pervan"
+    },
+    "gf-hakan-drenaj-borusu-delikli": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-drenaj-borusu-delikli",
+      "title": "GF Hakan Delikli Temel Drenaj Borusu | İzmir Pervan Yapı"
+    },
+    "gf-hakan-pvc-u-kanalizasyon-sn4-sn8": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-pvc-u-kanalizasyon-sn4-sn8",
+      "title": "GF Hakan Turuncu PVC-U Kanalizasyon Borusu | İzmir Pervan"
+    },
+    "gf-hakan-pe100-icme-suyu-borusu": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-pe100-icme-suyu-borusu",
+      "title": "GF Hakan PE 100 İçme Suyu Borusu PN16 | İzmir Pervan Yapı"
+    },
+    "gf-hakan-pe100-ef-ek-parcalari": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-pe100-ef-ek-parcalari",
+      "title": "GF Hakan PE 100 Elektrofüzyon Ek Parçaları | İzmir Pervan"
+    },
+    "gf-hakan-pvc-u-basincli-temiz-su": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-pvc-u-basincli-temiz-su",
+      "title": "GF Hakan PVC-U Basınçlı Temiz Su Borusu | İzmir Pervan"
+    },
+    "gf-hakan-pvc-u-derinkuyu-borusu": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-pvc-u-derinkuyu-borusu",
+      "title": "GF Hakan PVC-U Derinkuyu Sondaj Borusu | İzmir Pervan"
+    },
+    "gf-hakan-pexa-oksijen-bariyerli-boru": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-pexa-oksijen-bariyerli-boru",
+      "title": "GF Hakan PE-Xa Oksijen Bariyerli Boru 16×2 | İzmir Pervan"
+    },
+    "gf-hakan-pert-yerden-isitma-borusu": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-pert-yerden-isitma-borusu",
+      "title": "GF Hakan PE-RT EVOH Yerden Isıtma Borusu | İzmir Pervan"
+    },
+    "gf-hakan-yerden-isitma-kollektoru": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-yerden-isitma-kollektoru",
+      "title": "GF Hakan Debili Yerden Isıtma Kollektörü | İzmir Pervan"
+    },
+    "gf-hakan-yerden-isitma-paneli": {
+      "brand": "GF Hakan Plastik",
+      "brandPage": "/gf-hakan-plastik",
+      "catalogPage": "/katalog/gf-hakan-plastik",
+      "guidePage": "/uygulama/gf-hakan-plastik",
+      "canonical": "/urun/gf-hakan-yerden-isitma-paneli",
+      "title": "GF Hakan Mantarlı EPS Yerden Isıtma Paneli | İzmir Pervan"
     }
   }
 }

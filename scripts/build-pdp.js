@@ -40,7 +40,8 @@ const DATA_FILES = [
   "data/marshall-products.json",
   "data/fawori-products.json",
   "data/tek-boya-products.json",
-  "data/formul-plastik-products.json"
+  "data/formul-plastik-products.json",
+  "data/gf-hakan-plastik-products.json"
 ];
 
 // Single source of truth for Yetkili Bayilikler nav & footer links across all generated and root HTML pages.
@@ -51,6 +52,7 @@ const DEALERS = [
   { href: "/fawori-boya", label: "Fawori Boya & Yalıtım" },
   { href: "/filli-boya-renxmatik", label: "Filli Boya & RenXMatik" },
   { href: "/formul-plastik-pprc", label: "Formül Plastik PPRC" },
+  { href: "/gf-hakan-plastik", label: "GF Hakan Plastik" },
   { href: "/isonem-yalitim", label: "İsonem Su Yalıtımı" },
   { href: "/kalekim-yapi-kimyasallari", label: "Kalekim Yapı Kimyasalları" },
   { href: "/marshall-boya", label: "Marshall Boya" },
@@ -1769,7 +1771,7 @@ function renderBrandLandingHtml(catalog, productMap) {
     balcovaImgRel,
     urlaImgRel
   ];
-  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.physics !== "stella" && sc.mosaic.physics !== "kalekim" && sc.mosaic.physics !== "cimentas" && sc.mosaic.physics !== "weber" && sc.mosaic.physics !== "marshall" && sc.mosaic.physics !== "fawori" && sc.mosaic.physics !== "tekboya" && sc.mosaic.physics !== "formul" && sc.mosaic.darkImage) {
+  if (sc.mosaic.physics !== "hydrophobic" && sc.mosaic.physics !== "renxmatik" && sc.mosaic.physics !== "stella" && sc.mosaic.physics !== "kalekim" && sc.mosaic.physics !== "cimentas" && sc.mosaic.physics !== "weber" && sc.mosaic.physics !== "marshall" && sc.mosaic.physics !== "fawori" && sc.mosaic.physics !== "tekboya" && sc.mosaic.physics !== "formul" && sc.mosaic.physics !== "hakan" && sc.mosaic.darkImage) {
     requiredAssets.push(sc.mosaic.darkImage.replace(/^\/+/, ""));
   }
   if (sc.mosaic.physics === "renxmatik") {
@@ -1849,6 +1851,15 @@ function renderBrandLandingHtml(catalog, productMap) {
       "assets/dk-formul-sys-vanalar.jpg",
       "assets/dk-formul-sys-pvc.jpg",
       "assets/dk-formul-sys-yerden-isitma.jpg"
+    );
+  }
+  if (sc.mosaic.physics === "hakan") {
+    requiredAssets.push(
+      "assets/dk-hakan-sys-silenta.jpg",
+      "assets/dk-hakan-sys-aquasystem.jpg",
+      "assets/dk-hakan-sys-htpp-oluk.jpg",
+      "assets/dk-hakan-sys-koruge.jpg",
+      "assets/dk-hakan-sys-yerden-isitma.jpg"
     );
   }
   if (sc.mosaic.colorDataFile) {
@@ -2220,7 +2231,9 @@ ${sheetPanelsHtml}
                   ? ` id="tek-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-tk-guide="${escapeHtml(catalog.guidePage || "/uygulama/tek-boya")}"`
                   : (mosaicPhysics === "formul"
                     ? ` id="formul-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-fm-guide="${escapeHtml(catalog.guidePage || "/uygulama/formul-plastik")}"`
-                    : ""))))))));
+                    : (mosaicPhysics === "hakan"
+                      ? ` id="hakan-studio" data-wa-phone="${escapeHtml(catalog.whatsappNumber)}" data-hk-guide="${escapeHtml(catalog.guidePage || "/uygulama/gf-hakan-plastik")}"`
+                      : "")))))))));
   const mosaicImgRel = sc.mosaic.darkImage ? sc.mosaic.darkImage.replace(/^\/+/, "") : "";
   const mosaicImgW = sc.mosaic.darkImageWidth || 896;
   const mosaicImgH = sc.mosaic.darkImageHeight || 1200;
@@ -3550,6 +3563,191 @@ ${fmPresetsHtml}
     </div>
    </div>
    <script type="application/json" id="fmStudioData">${fmDataJson}</script>`;
+  } else if (mosaicPhysics === "hakan") {
+    const hkScenarios = [
+      {
+        id: "silenta",
+        tabLabel: "Silenta Akustik",
+        badge: "FRAUNHOFER IBP / 12-18 dB(A)",
+        product: "GF Hakan Silenta Premium 13 dB & Akustik Ek Parçalar",
+        shortProduct: "Silenta Sessiz Seri",
+        note: "3 katmanlı mineral katkılı gövde, 45° akustik çatal, 2×45° sessiz taban dönüşü ve EPDM lastikli ses kelepçesiyle fısıltı altında şaft.",
+        measureLabel: "Hat",
+        measureUnit: "m",
+        presets: [25, 45, 90],
+        defaultMeasure: 45,
+        primaryName: "Silenta Premium Boru",
+        primaryRate: 0.35,
+        primaryUnitQty: 1,
+        primaryUnitLabel: "boy (3 m)",
+        secondaryName: "EPDM Akustik Kelepçe",
+        secondaryRate: 0.65,
+        secondaryUnitLabel: "adet",
+        specLine: "12-18 dB(A) @ 4 L/s / 95°C dayanım / Ø50 - Ø200 mm tam stok",
+        scene: "assets/dk-hakan-sys-silenta.jpg",
+        sceneAlt: "Mimari akustik şaftta açık mavi Silenta sessiz atık su borusu, 45 derece çatal ve EPDM lastikli kelepçeler",
+        guideHash: "silenta-akustik-kolon"
+      },
+      {
+        id: "aquasystem",
+        tabLabel: "Aquasystem PP-RCT",
+        badge: "TİP 4 PP-RCT / %20 YÜKSEK DEBİ",
+        product: "GF Hakan Aquasystem PP-RCT Cam Elyaf Kompozit & Pirinç",
+        shortProduct: "Aquasystem PP-RCT",
+        note: "Beta kristal yapılı PP-RCT cam elyaf boru, %75 düşük genleşme ve tıraşsız 260°C soket füzyon kaynağıyla yüksek akış kesiti.",
+        measureLabel: "Hat",
+        measureUnit: "m",
+        presets: [40, 80, 160],
+        defaultMeasure: 80,
+        primaryName: "PP-RCT Kompozit Boru",
+        primaryRate: 0.26,
+        primaryUnitQty: 1,
+        primaryUnitLabel: "boy (4 m)",
+        secondaryName: "90° Füzyon Dirsek",
+        secondaryRate: 0.3,
+        secondaryUnitLabel: "adet",
+        specLine: "4 m boy bağ paket / %20 geniş iç kesit / Ø20 - Ø160 mm stok",
+        scene: "assets/dk-hakan-sys-aquasystem.jpg",
+        sceneAlt: "Modern teknik hacimde mavi şeritli beyaz Aquasystem PP-RCT temiz su kollektör, pirinç rakor ve küresel vanalar",
+        guideHash: "aquasystem-pprct-hat"
+      },
+      {
+        id: "htpp-oluk",
+        tabLabel: "HT-PP & Oluk",
+        badge: "EN 607 UV OLUK / 95°C HT-PP",
+        product: "GF Hakan UV PVC Yağmur Oluğu & 95°C HT-PP Gider",
+        shortProduct: "UV Oluk & HT-PP",
+        note: "Ege sahil havasında paslanmayan UV PVC yarım daire çatı yağmur oluğu, EPDM contalı iniş hunisi ve 95°C dayanımlı HT-PP sıcak gider.",
+        measureLabel: "Saçak",
+        measureUnit: "m",
+        presets: [20, 40, 80],
+        defaultMeasure: 40,
+        primaryName: "150 mm PVC Yağmur Oluğu",
+        primaryRate: 0.28,
+        primaryUnitQty: 1,
+        primaryUnitLabel: "boy (4 m)",
+        secondaryName: "Askı Kelepçesi & Ek",
+        secondaryRate: 2.0,
+        secondaryUnitLabel: "parça",
+        specLine: "EN 607 UV katkılı 4 m boy / 50-60 cm askı aralığı / Ø75-Ø100 iniş",
+        scene: "assets/dk-hakan-sys-htpp-oluk.jpg",
+        sceneAlt: "Ege taş villa saçağında gri UV PVC yarım daire yağmur oluğu, iniş hunisi ve kelepçeli iniş borusu",
+        guideHash: "htpp-ve-yagmur-olugu"
+      },
+      {
+        id: "koruge-pe100",
+        tabLabel: "Koruge & PE 100",
+        badge: "TS EN 13476 SN8 / PE 100 PN16",
+        product: "GF Hakan SN8 Koruge, PE Rögar, Drenaj & PE 100 Şebeke",
+        shortProduct: "SN8 Koruge Altyapı",
+        note: "Araç yoluna dayanıklı SN8 çift cidarlı koruge, yeraltı suyu sızdırmayan PE muayene bacası, delikli temel drenajı ve PE 100 besleme.",
+        measureLabel: "Hat",
+        measureUnit: "m",
+        presets: [30, 60, 120],
+        defaultMeasure: 60,
+        primaryName: "SN8 Koruge Boru (6 m)",
+        primaryRate: 0.18,
+        primaryUnitQty: 1,
+        primaryUnitLabel: "boy (6 m)",
+        secondaryName: "Delikli Temel Drenaj",
+        secondaryRate: 1.0,
+        secondaryUnitLabel: "metre",
+        specLine: "SN8 (8 kN/m²) / Ø150 - Ø1000 mm / PE 100 & DIN 4925 Derinkuyu",
+        scene: "assets/dk-hakan-sys-koruge.jpg",
+        sceneAlt: "Villa parsel hendeğinde çakıl yataklı siyah SN8 koruge kanalizasyon borusu, mavi şeritli PE 100 ve sarı delikli drenaj borusu",
+        guideHash: "koruge-pe100-altyapi"
+      },
+      {
+        id: "pexa-isitma",
+        tabLabel: "PE-Xa Isıtma",
+        badge: "DIN 4726 / EVOH PE-Xa & PE-RT",
+        product: "GF Hakan EVOH PE-Xa 16×2,0 & Debi Ayarlı Kollektör",
+        shortProduct: "PE-Xa Yerden Isıtma",
+        note: "Peroksit çapraz bağlı hafızalı PE-Xa boru, siyah HIPS kaplı 30 dansite mantarlı EPS modül ve paslanmaz debimetreli kollektör seti.",
+        measureLabel: "Alan",
+        measureUnit: "m²",
+        presets: [80, 120, 200],
+        defaultMeasure: 120,
+        primaryName: "EVOH PE-Xa Kangal",
+        primaryRate: 6.8,
+        primaryUnitQty: 240,
+        primaryUnitLabel: "kangal (240 m)",
+        secondaryName: "HIPS Mantarlı Panel",
+        secondaryRate: 1.07,
+        secondaryUnitLabel: "m²",
+        specLine: "15 cm adım ~6,8 m/m² / 200-240-600 m kangal / 2-12 ağız kollektör",
+        scene: "assets/dk-hakan-sys-yerden-isitma.jpg",
+        sceneAlt: "Gün ışıklı villa zemininde siyah mantarlı EPS paneller üzerinde kırmızı EVOH PE-Xa yerden ısıtma devreleri ve paslanmaz kollektör",
+        guideHash: "yerden-isitma-pexa"
+      }
+    ];
+    const initHk = hkScenarios[0];
+    const initMeasure = initHk.defaultMeasure;
+    const initUnits = Math.max(1, Math.ceil((initMeasure * initHk.primaryRate) / initHk.primaryUnitQty));
+    const initSecQty = Math.max(1, Math.ceil(initMeasure * initHk.secondaryRate));
+    const initWaMsg = `Merhaba, ${initMeasure} ${initHk.measureUnit} ${initHk.tabLabel} hattı için ${initHk.primaryName} (tahmini ${initUnits} ${initHk.primaryUnitLabel}) ve ${initHk.secondaryName} (tahmini ${initSecQty} ${initHk.secondaryUnitLabel}) Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.`;
+    const initWaHref = `https://wa.me/${catalog.whatsappNumber}?text=${encodeURIComponent(initWaMsg)}`;
+    const initGuideHref = `${catalog.guidePage || "/uygulama/gf-hakan-plastik"}#${initHk.guideHash}`;
+    const hkScenesHtml = hkScenarios
+      .map((s, idx) => `    <img src="${escapeHtml(s.scene)}?v=1" alt="${idx === 0 ? escapeHtml(s.sceneAlt) : ""}" class="cm-scene${idx === 0 ? " is-visible" : ""}" data-hk-scene="${escapeHtml(s.id)}" width="1200" height="900" loading="lazy" decoding="async"${idx === 0 ? "" : ' aria-hidden="true"'} />`)
+      .join("\n");
+    const hkTabsHtml = hkScenarios
+      .map((s, idx) => `        <button type="button" class="rx-tab-btn${idx === 0 ? " is-active" : ""}" role="tab" aria-selected="${idx === 0 ? "true" : "false"}" data-hk-scen="${escapeHtml(s.id)}">${escapeHtml(s.tabLabel)}</button>`)
+      .join("\n");
+    const hkPresetsHtml = initHk.presets
+      .map((val, idx) => `        <button type="button" class="kk-area-btn${val === initMeasure ? " is-active" : ""}" data-hk-preset-idx="${idx}" data-hk-measure="${val}" aria-pressed="${val === initMeasure ? "true" : "false"}">${val} ${escapeHtml(initHk.measureUnit)}</button>`)
+      .join("\n");
+    const hkDataJson = JSON.stringify({ scenarios: hkScenarios }).replace(/<\/script>/gi, "<\\/script>");
+    mosaicDarkBodyHtml = `   <div class="rx-room cm-room" data-hk-room>
+${hkScenesHtml}
+    <div class="rx-room-bar">
+     <span class="rx-room-badge" data-hk-badge>${escapeHtml(initHk.badge)}</span>
+    </div>
+   </div>
+
+   <div class="rx-deck cm-deck">
+    <div class="rx-info-row">
+     <div class="rx-info-main">
+      <h2 class="rx-active-name" data-hk-name>${escapeHtml(initHk.product)}</h2>
+      <p class="rx-active-mood" data-hk-note>${escapeHtml(initHk.note)}</p>
+     </div>
+     <span class="rx-lrv-pill" data-hk-unit-pill title="Tahmini ana ürün miktarı">${initUnits} ${escapeHtml(initHk.primaryUnitLabel.toUpperCase())}</span>
+    </div>
+
+    <div class="rx-controls">
+     <div class="rx-tabs-bar">
+      <div class="rx-tabs" role="tablist" aria-label="GF Hakan Plastik tesisat ve altyapı senaryosu">
+${hkTabsHtml}
+      </div>
+     </div>
+
+     <div class="cm-spec-strip wb-spec-strip" data-hk-spec>
+      <span class="cm-spec-tag">Sistem Verisi:</span>
+      <span class="cm-spec-val">${escapeHtml(initHk.specLine)}</span>
+     </div>
+
+     <div class="kk-area-bar wb-area-bar">
+      <div class="kk-area-presets" role="group" aria-label="Tahmini hat metrajı veya alan">
+       <span class="kk-area-label" data-hk-measure-label>${escapeHtml(initHk.measureLabel)}</span>
+${hkPresetsHtml}
+      </div>
+      <div class="kk-area-summary" data-hk-summary>
+       <span><strong>${initUnits}</strong> ${escapeHtml(initHk.primaryUnitLabel)} ${escapeHtml(initHk.primaryName)}</span>
+       <span class="kk-summary-sep" aria-hidden="true">/</span>
+       <span><strong>${initSecQty} ${escapeHtml(initHk.secondaryUnitLabel)}</strong> ${escapeHtml(initHk.secondaryName)}</span>
+      </div>
+     </div>
+    </div>
+
+    <div class="rx-foot">
+     <div class="rx-action-row">
+      <a href="${escapeHtml(initGuideHref)}" class="rx-pin-btn kk-guide-btn" data-hk-guide-link>Hat Reçetesini Aç &rarr;</a>
+      <a href="${escapeHtml(initWaHref)}" class="rx-wa-btn" data-hk-wa target="_blank" rel="noopener">${waIcon}<span data-hk-wa-label>${escapeHtml(initHk.shortProduct)} (${initUnits} ${escapeHtml(initHk.primaryUnitLabel.split(" ")[0])}) stok sor &rarr;</span></a>
+     </div>
+     <p class="rx-foot-meta">Metraj değerleri saha ortalamasıdır; nihai parça listesi tesisat ve altyapı projesine göre belirlenir. 36 ürün Balçova ve Urla depolarımızda stokludur.</p>
+    </div>
+   </div>
+   <script type="application/json" id="hkStudioData">${hkDataJson}</script>`;
   } else {
     mosaicDarkBodyHtml = `   <h2 class="dk-mosaic-dark-title">${escapeHtml(sc.mosaic.darkTitle)}</h2>
    <div class="dk-mosaic-dark-media">
@@ -3597,7 +3795,7 @@ ${heroImgMobileRel
   ? `<link rel="preload" as="image" href="${escapeHtml(heroImgMobileRel)}" media="(max-width: 767px)" fetchpriority="high" />\n<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" media="(min-width: 768px)" fetchpriority="high" />`
   : `<link rel="preload" as="image" href="${escapeHtml(heroImgRel)}" fetchpriority="high" />`}
 ${heroLogoRel ? `<link rel="preload" as="image" href="${escapeHtml(heroLogoRel)}" fetchpriority="high" />\n` : ""}<link rel="stylesheet" href="css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.48.0" />
+<link rel="stylesheet" href="css/pervan-brand-landing.css?v=27.49.0" />
 
 <script type="application/ld+json">
 ${buildLandingJsonLd(catalog, featuredProducts)}
@@ -3816,7 +4014,7 @@ ${sheetDrawerHtml}
 ${renderFooter(catalog)}
 
 <script src="js/pervan.js?v=37.3.0" defer></script>
-<script src="js/pervan-brand-landing.js?v=20.14.0" defer></script>
+<script src="js/pervan-brand-landing.js?v=20.15.0" defer></script>
 </body>
 </html>
 `;
@@ -3917,7 +4115,7 @@ function renderBrandCatalogHtml(catalog) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.48.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.49.0" />
 
 <script type="application/ld+json">
 ${buildCatalogJsonLd(catalog)}
@@ -4005,7 +4203,7 @@ ${allCardsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.14.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.15.0" defer></script>
 </body>
 </html>
 `;
@@ -4344,7 +4542,7 @@ ${groupsHtml}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" />
 
 <link rel="stylesheet" href="../css/pervan.css?v=37.1.0" />
-<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.48.0" />
+<link rel="stylesheet" href="../css/pervan-brand-landing.css?v=27.49.0" />
 
 <script type="application/ld+json">
 ${buildGuideJsonLd(catalog, guideFaqs)}
@@ -4423,7 +4621,7 @@ ${guideFaqsHtml}
 ${renderFooter(catalog)}
 
 <script src="../js/pervan.js?v=37.3.0" defer></script>
-<script src="../js/pervan-brand-landing.js?v=20.14.0" defer></script>
+<script src="../js/pervan-brand-landing.js?v=20.15.0" defer></script>
 </body>
 </html>
 `;
@@ -4674,7 +4872,7 @@ function build() {
       }
     }
     const brandPhysics = catalog.landing && catalog.landing.showcase && catalog.landing.showcase.mosaic && catalog.landing.showcase.mosaic.physics;
-    const isNonM2Brand = brandPhysics === "cimentas" || brandPhysics === "formul";
+    const isNonM2Brand = brandPhysics === "cimentas" || brandPhysics === "formul" || brandPhysics === "hakan";
     for (const pg of brandPagesForGraph) {
       allSeoCheckPages.push({
         label: pg.label,

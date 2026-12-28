@@ -4016,6 +4016,153 @@
     syncOutputs();
   }
 
+  /* =================================================================
+     GF HAKAN PLASTİK HAT METRAJ & SİSTEM SEÇİCİ (#hakan-studio)
+     Silenta Akustik, Aquasystem PP-RCT, HT-PP & Oluk, Koruge & PE 100, PE-Xa
+     ================================================================= */
+  function initHakanStudio() {
+    var stage = document.querySelector('.dk-mosaic-dark[data-dk-physics="hakan"]');
+    if (!stage) return;
+
+    var dataEl = document.getElementById("hkStudioData");
+    if (!dataEl) return;
+    var payload = null;
+    try { payload = JSON.parse(dataEl.textContent || "{}"); } catch (e) { return; }
+    var scenarios = Array.isArray(payload.scenarios) ? payload.scenarios : [];
+    if (!scenarios.length) return;
+
+    var waPhone = stage.getAttribute("data-wa-phone") || "905323844497";
+    var guideBase = stage.getAttribute("data-hk-guide") || "/uygulama/gf-hakan-plastik";
+
+    var badgeEl = stage.querySelector("[data-hk-badge]");
+    var nameEl = stage.querySelector("[data-hk-name]");
+    var noteEl = stage.querySelector("[data-hk-note]");
+    var unitPillEl = stage.querySelector("[data-hk-unit-pill]");
+    var specEl = stage.querySelector("[data-hk-spec]");
+    var measureLabelEl = stage.querySelector("[data-hk-measure-label]");
+    var summaryEl = stage.querySelector("[data-hk-summary]");
+    var guideLinkEl = stage.querySelector("[data-hk-guide-link]");
+    var waBtn = stage.querySelector("[data-hk-wa]");
+    var waLabelEl = stage.querySelector("[data-hk-wa-label]");
+
+    var sceneImgs = stage.querySelectorAll("[data-hk-scene]");
+    var scenBtns = stage.querySelectorAll("[data-hk-scen]");
+    var presetBtns = stage.querySelectorAll("[data-hk-preset-idx]");
+
+    var activeScen = scenarios[0];
+    var activePresetIdx = 1;
+
+    function syncPresetsUI() {
+      var presets = activeScen.presets || [25, 45, 90];
+      if (activePresetIdx < 0 || activePresetIdx >= presets.length) activePresetIdx = 1;
+      if (measureLabelEl) measureLabelEl.textContent = activeScen.measureLabel || "Hat";
+      presetBtns.forEach(function (btn, idx) {
+        var val = presets[idx] || presets[0];
+        var on = idx === activePresetIdx;
+        btn.textContent = val + " " + (activeScen.measureUnit || "m");
+        btn.setAttribute("data-hk-measure", String(val));
+        btn.classList.toggle("is-active", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+
+    function syncOutputs() {
+      var presets = activeScen.presets || [25, 45, 90];
+      var activeMeasure = presets[activePresetIdx] || activeScen.defaultMeasure || 45;
+      var units = Math.max(1, Math.ceil((activeMeasure * activeScen.primaryRate) / activeScen.primaryUnitQty));
+      var secQty = Math.max(1, Math.ceil(activeMeasure * activeScen.secondaryRate));
+      var unitWord = String(activeScen.primaryUnitLabel || "adet").split(" ")[0];
+      var mUnit = activeScen.measureUnit || "m";
+
+      sceneImgs.forEach(function (img) {
+        var on = img.getAttribute("data-hk-scene") === activeScen.id;
+        img.classList.toggle("is-visible", on);
+        if (on) {
+          img.removeAttribute("aria-hidden");
+          img.setAttribute("alt", activeScen.sceneAlt || "");
+        } else {
+          img.setAttribute("aria-hidden", "true");
+          img.setAttribute("alt", "");
+        }
+      });
+
+      if (badgeEl) badgeEl.textContent = activeScen.badge;
+      if (nameEl) nameEl.textContent = activeScen.product;
+      if (noteEl) noteEl.textContent = activeScen.note;
+      if (unitPillEl) unitPillEl.textContent = units + " " + activeScen.primaryUnitLabel.toUpperCase();
+
+      if (specEl) {
+        specEl.innerHTML =
+          '<span class="cm-spec-tag">Sistem Verisi:</span>' +
+          '<span class="cm-spec-val">' + activeScen.specLine + "</span>";
+      }
+
+      if (summaryEl) {
+        summaryEl.innerHTML =
+          "<span><strong>" + units + "</strong> " + activeScen.primaryUnitLabel + " " + activeScen.primaryName + "</span>" +
+          '<span class="kk-summary-sep" aria-hidden="true">/</span>' +
+          "<span><strong>" + secQty + " " + activeScen.secondaryUnitLabel + "</strong> " + activeScen.secondaryName + "</span>";
+      }
+
+      if (guideLinkEl) {
+        guideLinkEl.setAttribute("href", guideBase + "#" + activeScen.guideHash);
+      }
+
+      if (waBtn) {
+        var msg = "Merhaba, " + activeMeasure + " " + mUnit + " " + activeScen.tabLabel + " hattı için " +
+          activeScen.primaryName + " (tahmini " + units + " " + activeScen.primaryUnitLabel + ") ve " +
+          activeScen.secondaryName + " (tahmini " + secQty + " " + activeScen.secondaryUnitLabel + ") " +
+          "Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.";
+        waBtn.setAttribute("href", "https://wa.me/" + waPhone + "?text=" + encodeURIComponent(msg));
+      }
+      if (waLabelEl) {
+        waLabelEl.textContent = activeScen.shortProduct + " (" + units + " " + unitWord + ") stok sor \u2192";
+      }
+    }
+
+    scenBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-hk-scen");
+        var found = scenarios.find(function (s) { return s.id === id; });
+        if (!found) return;
+        activeScen = found;
+        activePresetIdx = 1;
+        scenBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-selected", on ? "true" : "false");
+        });
+        syncPresetsUI();
+        syncOutputs();
+      });
+    });
+
+    presetBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var idx = parseInt(btn.getAttribute("data-hk-preset-idx"), 10);
+        if (!isFinite(idx)) return;
+        activePresetIdx = idx;
+        syncPresetsUI();
+        syncOutputs();
+      });
+    });
+
+    if ("IntersectionObserver" in window) {
+      var hkObs = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            document.body.classList.toggle("rx-in-view", entry.isIntersecting);
+          });
+        },
+        { threshold: 0.12 }
+      );
+      hkObs.observe(stage);
+    }
+
+    syncPresetsUI();
+    syncOutputs();
+  }
+
   initApplicationGuide();
   initHydrophobicStages();
   initRenxmatikStage();
@@ -4027,4 +4174,5 @@
   initFaworiStudio();
   initTekBoyaStudio();
   initFormulStudio();
+  initHakanStudio();
 })();
