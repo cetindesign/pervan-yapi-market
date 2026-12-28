@@ -40,7 +40,7 @@
     "logoWidth": 1012,
     "logoHeight": 279,
     "catalogSearchPlaceholder": "Sprey, RAL kodu veya teknik bakım ara (örn: Mat Siyah, RAL 7016, Carat 10 GU, Soba, Çinko, Balata)",
-    "catalogIntro": "Akçalı Sprey Boya'nın resmi 4 ürün ailesi Balçova mağazamız ile Urla ana depomuzda stokludur. 68 renk kartelalı 400 ml Akçalı düz, metalik, altın yaldız, floresan, oto jant, tampon, yüksek hararet soba, antipas astar ve vernikler; 10 standart RAL kodlu Vual akrilik serisi; parlaklık ölçülü Mat (10 GU), Yarı Parlak (45 GU) ve Parlak (75+ GU) MOTIP Carat Colours dekoratif spreyleri ile Akçalı Türkiye distribütörlüğündeki MOTIP teknik bakım, yağlama, çinko, pütür ve oto bakım spreyleri İzmir, Urla ve Çeşme şantiyelerine aynı gün teslim edilir.",
+    "catalogIntro": "Akçalı Sprey Boya'nın resmi 4 ürün ailesi Balçova mağazamız ile Urla ana depomuzda stokludur. 68 renk kartelalı 400 ml Akçalı düz, metalik, yaldız, floresan, oto jant, tampon, yüksek hararet soba, antipas astar ve vernikler tek reyonda yer alır. 10 standart RAL kodlu Vual akrilik serisi, parlaklık ölçülü Mat (10 GU) / Yarı Parlak (45 GU) / Parlak (75+ GU) MOTIP Carat Colours dekoratif spreyleri ve MOTIP teknik bakım, çinko, pütür, oto bakım gruplarını aynı gün teslim ediyoruz.",
     "heroImage": "assets/dk-akcali-hero-v1.jpg",
     "heroImageMobile": "assets/dk-akcali-hero-mobile-v1.jpg",
     "heroImageAlt": "Koyu grafit mimari atölyede renkli kapaklı aerosol sprey boya kutuları ve mat antrasit, parlak kırmızı, fırçalanmış altın yüzey numuneleri",
@@ -167,7 +167,7 @@
           "desc": "Her yüzeye aynı boyayı atmak yerine esnek oto tampon boyası, fren tozuna dayanıklı jant boyası, silikon esaslı yüksek hararet soba boyası ve Carat Plastic Primer aynı reyondadır."
         },
         {
-          "title": "Avrupa MOTIP Teknik ve Oto Bakım Güvencesi",
+          "title": "MOTIP Teknik ve Oto Bakım Spreyleri",
           "desc": "Demir doğrama için silikonsuz gaz altı kaynak ve çinko spreyinden servislerin balata/kontak temizleyici, PTFE beyaz gres ve pütür spreyine kadar tüm teknik aerosoller tek noktadadır."
         }
       ],
@@ -246,7 +246,7 @@
           "tdsSpec": "500 ml / 360° Yüksek Basınç",
           "sceneImage": "assets/dk-akcali-sys-motip-teknik.jpg",
           "sceneAlt": "Mekanik servis tezgahında yağdan arındırılmış metal fren aksamı ve MOTIP sprey kutuları",
-          "sceneCaption": "Fren balatası, disk ve boya öncesi metal yüzeylerdeki gres ve yağı saniyeler içinde kalıntısız çözer."
+          "sceneCaption": "Fren balatası, disk ve boya öncesi metal yüzeylerdeki gres ve yağı hızla ve kalıntısız çözer."
         }
       ],
       "dealerEyebrow": "YETKİLİ BAYİ",
@@ -585,10 +585,10 @@
       "deptId": "akcaliClassicPanel",
       "categoryLabel": "Akçalı Sprey Boya: Düz, Metalik, Floresan, Vernik & Soba",
       "badge": "Akçalı 68 Renk Serisi",
-      "tag": "Ahşap, metal, beton, sıva ve astarlı plastiklerde yüksek örtücülük ve canlı parlak yüzey veren kurşunsuz 400 ml solvent bazlı akrilik sprey boya",
+      "tag": "Ahşap, metal, beton ve astarlı plastikte tek katta 2,5 - 3 m² örten kurşunsuz 400 ml parlak akrilik sprey",
       "seoTitle": "Akçalı Parlak Düz Renk Sprey Boya 400 ml | İzmir Pervan",
-      "seoDescription": "Akçalı 400 ml parlak düz renk sprey boya. Parlak Beyaz, Siyah, Kırmızı, Sarı ve Mavi dahil 68 renk kartelası Balçova ve Urla stoklarında.",
-      "summary": "Ahşap, metal, beton ve mobilya yüzeylerinde fırça izi bırakmadan pürüzsüz parlak son kat oluşturan, tek katta 2,5 - 3 m² alan kaplayan kurşunsuz 400 ml sprey boyadır.",
+      "seoDescription": "Akçalı 400 ml parlak düz renk sprey boya (Parlak Beyaz, Siyah, Kırmızı, Sarı, Mavi ve 30+ ton). Kurşunsuz, 2,5 - 3 m² örtücülük.",
+      "summary": "Ahşap, metal, beton ve mobilya yüzeylerinde fırça izi bırakmadan canlı parlak film oluşturan 400 ml modifiye akrilik spreydir. Kurşunsuz ve ozon dostudur; tek katta 2,5 - 3 m² alan örter, 20 dakikada dokunma kuruluğuna gelir.",
       "sizes": [
         "400 ml Aerosol Kutu (Parlak Beyaz, Parlak Siyah, Kırmızı, Krom Sarı, Taksi Sarısı, Turuncu, Mavi, Yeşil, Bordo, Krem)"
       ],
@@ -608,8 +608,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Uygulama öncesi kutu içindeki karıştırma bilyesi ses verdikten sonra yaklaşık 2 dakika çalkalanmalı ve ilk püskürtme bir deneme kartonunda kontrol edilmelidir. Kalın tek kat yerine katlar arasında 20 - 25 dakika bekleyerek ince çapraz katlar atmak akmayı önler.",
-        "İşlem bittikten sonra kutuda boya kaldıysa kutuyu baş aşağı çevirip 2 - 3 saniye kısa püskürtme yaparak valf ve nozul temizlenmelidir; böylece sonraki kullanımlarda uç tıkanmaz."
+        "Karıştırma bilyesi ses verdikten sonra kutuyu 2 dakika çalkalayın ve ilk püskürtmeyi bir karton parçada deneyin; kalın tek kat yerine 20 - 25 dakika arayla 2 - 3 ince çapraz kat atın.",
+        "İş bitiminde kutuda boya kaldıysa baş aşağı çevirip 2 - 3 saniye kısa püskürtün; valf temizlendiği için sonraki kullanımda uç tıkanmaz."
       ],
       "relatedIds": [
         "akcali-sprey-duz-mat",
@@ -625,16 +625,16 @@
       "deptId": "akcaliClassicPanel",
       "categoryLabel": "Akçalı Sprey Boya: Düz, Metalik, Floresan, Vernik & Soba",
       "badge": "Mat Bitişli Düz Seri",
-      "tag": "Mat Beyaz, Mat Siyah, Antrasit, Bej, Krem ve pastel gri tonlarda ışığı yumuşak kıran, yansımasız dekoratif 400 ml sprey boya",
+      "tag": "Mat Beyaz, Mat Siyah, Antrasit, Bej ve pastel gri tonlarda yansımasız 400 ml kurşunsuz mat sprey boya",
       "seoTitle": "Akçalı Mat Düz Renk Sprey Boya 400 ml | İzmir Pervan",
-      "seoDescription": "Akçalı 400 ml mat düz renk sprey boya (Mat Siyah, Mat Beyaz, Antrasit, Bej, Gri). Mobilya, metal ve dekorasyon için Balçova ve Urla stokta.",
-      "summary": "Işığı yumuşak dağıtan mat yüzeyiyle mobilya, ferforje, aydınlatma armatürü ve mimari objelerde modern görünüm sunan 400 ml kurşunsuz sprey boyadır.",
+      "seoDescription": "Akçalı 400 ml mat düz renk sprey boya (Mat Siyah, Mat Beyaz, Antrasit, Bej, Gri, Mint). Yansımasız mobilya ve metal boyası.",
+      "summary": "Işığı yumuşak kıran yansımasız bitişiyle mobilya, ferforje, aydınlatma ve mimari objeleri fırça izi bırakmadan yeniler. 400 ml kurşunsuz formül tek katta 2,5 - 3 m² alan kaplar ve iç-dış mekanda kullanılır.",
       "sizes": [
         "400 ml Aerosol Kutu (Mat Beyaz, Mat Siyah, Antrasit, Açık Gri, Orta Gri, Bej, Krem, İnci Beyazı, Mint Yeşil, Yosun Yeşil)"
       ],
       "usageAreas": [
         "Mat siyah ve antrasit metal sehpa ayağı, masa lambası ve duvar rafı yenileme",
-        "Ahşap sandalye, çerçeve, saksı ve dekoratif objelerde yansımasız modern kaplama",
+        "Ahşap sandalye, çerçeve, saksı ve dekoratif objelerde yansımasız kaplama",
         "Balkon demirleri, radyatör boruları ve iç mekan metal detayları"
       ],
       "specs": {
@@ -648,8 +648,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Mat bitiş, yüzeydeki hafif pürüzleri parlak boyaya göre daha iyi gizler. Eski parlak boyalı veya vernikli yüzeylerde boyanın tutunması için 320 - 400 kum zımpara ile hafif matlaştırma yapılıp toz tamamen alınmalıdır.",
-        "Mat dokuyu korumak için son kat koruma gerekiyorsa üzerine parlak değil Akçalı Mat veya İpek Mat Şeffaf Vernik uygulanmalıdır."
+        "Mat film yüzeydeki hafif pürüzleri parlak boyaya göre daha iyi kapatır; eski parlak boyalı veya vernikli yüzeyleri 320 - 400 kum zımparayla matlaştırıp tozunu silin.",
+        "Üstüne çizilme koruması gerekiyorsa mat görünümü bozmamak için parlak değil Akçalı Mat veya İpek Mat Şeffaf Vernik atın."
       ],
       "relatedIds": [
         "akcali-sprey-duz-parlak",
@@ -665,10 +665,10 @@
       "deptId": "akcaliClassicPanel",
       "categoryLabel": "Akçalı Sprey Boya: Düz, Metalik, Floresan, Vernik & Soba",
       "badge": "12 Metalik Ton",
-      "tag": "Metalik Gri, Mavi, Siyah, Petrol, Jade, Yeşil, Viyolet ve Sarı tonlarında ince metalik pigmentli ışıltılı dekoratif 400 ml sprey boya",
+      "tag": "12 metalik kartela tonunda ince pigment dağılımlı 400 ml dekoratif akrilik sprey boya",
       "seoTitle": "Akçalı Metalik Renkler Sprey Boya 400 ml | İzmir Pervan",
-      "seoDescription": "Akçalı 400 ml metalik sprey boya (Metalik Gri, Siyah, Mavi, Petrol, Jade, Viyolet, Sarı). Hobi ve dekoratif metal görünüm İzmir stoklarında.",
-      "summary": "Homojen metalik pigment dağılımıyla metal, ahşap, seramik ve astarlı plastik objelere derinlikli metalik yansıma kazandıran 12 renkli 400 ml sprey boya serisidir.",
+      "seoDescription": "Akçalı 400 ml metalik sprey boya (Metalik Gri, Siyah, Mavi, Petrol, Jade, Viyolet, Sarı). 12 metalik ton tek reyonda hazır.",
+      "summary": "İnce metalik pigment dağılımıyla metal, ahşap, seramik ve astarlı plastik parçalara homojen metal yansıması verir. 12 renkli 400 ml kartela tek katta 2,5 - 3 m² örter, 24 saatte tam sertleşir.",
       "sizes": [
         "400 ml Aerosol Kutu (Metalik Gri, Siyah, Mavi, Açık Mavi, Petrol, Jade, Yeşil, Sarı, Pembe, Lila, Viyolet, Koyu Viyolet)"
       ],
@@ -688,8 +688,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Metalik pigmentler kutu dibinde yoğunlaşabildiği için uygulama öncesinde en az 2 dakika, katlar arasında ise 10 - 15 saniye tekrar çalkalamak metalik parıltının yüzeye eşit dağılmasını sağlar.",
-        "Metalik boya doğrudan pas önleyici astar görevi görmez; dış mekanda paslanabilecek demir yüzeylere önce Akçalı Antipas Astar uygulanmalıdır."
+        "Metalik pigmentler kutu dibinde çökelme eğilimindedir; başlamadan önce en az 2 dakika, katlar arasında da 10 - 15 saniye çalkalayarak parıltıyı eşit dağıtın.",
+        "Metalik son kat tek başına pas bariyeri kurmaz; dış mekandaki ham demir parçaları önce Akçalı Antipas Astar ile astarlayın."
       ],
       "relatedIds": [
         "akcali-sprey-altin-yaldiz-gumus",
@@ -705,10 +705,10 @@
       "deptId": "akcaliClassicPanel",
       "categoryLabel": "Akçalı Sprey Boya: Düz, Metalik, Floresan, Vernik & Soba",
       "badge": "Yaldız & Efekt Serisi",
-      "tag": "Ayna çerçevesi, kabartma süsleme, şamdan ve dekoratif objelerde parlak altın yaldız ve gümüş metal yansıması veren 400 ml efekt sprey boya",
+      "tag": "Çerçeve, kabartma süsleme ve dekoratif objelere canlı altın yaldız veya gümüş efekti veren 400 ml sprey",
       "seoTitle": "Akçalı Altın Yaldız ve Gümüş Sprey Boya | İzmir Pervan",
-      "seoDescription": "Akçalı 400 ml Altın Yaldız ve Gümüş sprey boya. Çerçeve, dekoratif obje, kabartma ve hobi uygulamaları için Balçova ve Urla stoklarında.",
-      "summary": "Yüksek yansıtıcılıklı metalik yaldız pigmentleriyle çerçeve, kabartma, vazo ve mobilya detaylarına canlı altın yaldız ve gümüş görünümü veren 400 ml efekt spreydir.",
+      "seoDescription": "Akçalı 400 ml Altın Yaldız (#D4B180) ve Gümüş (#DADADA) efekt sprey boya. Ayna çerçevesi, kabartma ve iç mekan dekorasyonu için.",
+      "summary": "Yüksek yansıtıcılıklı metalik yaldız pigmentleriyle oymalı çerçeve, kartonpiyer kabartma, şamdan ve mobilya detaylarına canlı altın veya gümüş metal görünümü verir. 15 - 20 dakikada dokunma kuruluğuna ulaşır.",
       "sizes": [
         "400 ml Altın Yaldız",
         "400 ml Gümüş"
@@ -729,8 +729,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yaldız efekt boyaları pürüzsüz ve astarlı zeminlerde en yüksek metalik parlaklığı verir. Az dokunulan dekoratif objeler için idealdir.",
-        "Üzerine standart solvent bazlı vernik uygulamak yaldızın ayna etkisini matlaştırıp grileştirebilir; vernik gerekiyorsa önce küçük bir deneme parçasında test edilmelidir."
+        "Yaldız efekt pigmentleri pürüzsüz ve astarlı zeminlerde en yüksek parlaklığı verir; sık sürtünmeyen iç mekan dekoratif objeler için uygundur.",
+        "Standart solvent bazlı vernikler yaldızın parlaklığını matlaştırıp grileştirebilir; vernik atacaksanız önce ufak bir deneme parçasında test edin."
       ],
       "relatedIds": [
         "carat-krom-altin-bakir-efekt",
@@ -746,10 +746,10 @@
       "deptId": "akcaliClassicPanel",
       "categoryLabel": "Akçalı Sprey Boya: Düz, Metalik, Floresan, Vernik & Soba",
       "badge": "7 Floresan Neon Renk",
-      "tag": "Yüksek görünürlüklü uyarı işaretleme, şantiye kodlama, bisiklet ve hobi projelerinde gün ışığında parlayan 7 renkli floresan sprey boya",
+      "tag": "Şantiye işaretleme, uyarı noktaları ve hobi işleri için gün ışığında yüksek görünürlüklü 7 renk floresan sprey",
       "seoTitle": "Akçalı Floresan Neon Sprey Boya 400 ml | İzmir Pervan",
-      "seoDescription": "Akçalı 400 ml floresan sprey boya (Sarı, Kırmızı, Koyu Kırmızı, Kavuniçi, Yeşil, Lila, Boncuk Mavi). Uyarı ve hobi için İzmir stokta.",
-      "summary": "Gün ışığında yüksek fark edilirlik sağlayan 7 canlı floresan neon tonuyla şantiye işaretleme, güvenlik vurgusu ve hobi projeleri için üretilen 400 ml sprey boyadır.",
+      "seoDescription": "Akçalı 400 ml floresan neon sprey boya (Sarı, Kavuniçi, Kırmızı, Koyu Kırmızı, Yeşil, Lila, Boncuk Mavi). Uyarı ve hobi işleri.",
+      "summary": "Gün ışığında uzaktan seçilen 7 canlı floresan neon tonuyla şantiye işaretleme, güvenlik vurgusu ve hobi projelerinde kullanılır. 400 ml kutu tek katta 2 - 2,5 m² alan kaplar.",
       "sizes": [
         "400 ml Aerosol Kutu (Floresan Sarı, Kavuniçi, Kırmızı, Koyu Kırmızı, Yeşil, Lila, Boncuk Mavi)"
       ],
@@ -769,8 +769,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Floresan pigmentler yarı şeffaf yapıda olduğu için doğrudan koyu renkli veya metal yüzeye atıldığında canlılığını kaybeder; tam neon parlaklık için mutlaka altına Akçalı Mat Beyaz astar katı uygulanmalıdır.",
-        "Dış mekanda yoğun güneş ışığı altında renk ömrünü uzatmak için kuruma sonrası şeffaf UV koruyucu vernik ile desteklenebilir."
+        "Floresan pigmentler yarı şeffaftır, doğrudan koyu veya ham metal yüzeye atıldığında matlaşır; canlı neon ton almak için altına bir kat Akçalı Mat Beyaz astar atın.",
+        "Açık havada yoğun güneş alan işaretlemelerde solmayı geciktirmek için kuruma sonrası şeffaf UV koruyucu vernik geçin."
       ],
       "relatedIds": [
         "akcali-sprey-duz-mat",
@@ -786,10 +786,10 @@
       "deptId": "akcaliClassicPanel",
       "categoryLabel": "Akçalı Sprey Boya: Düz, Metalik, Floresan, Vernik & Soba",
       "badge": "3 Parlaklık Seçeneği",
-      "tag": "Boyalı yüzeyleri ve ham ahşabı çizilmeye, neme ve dış hava koşullarına karşı koruyan Parlak, İpek Mat ve Mat şeffaf 400 ml sprey vernik",
+      "tag": "Boyalı yüzeyleri ve ham ahşabı çizilmeye ve neme karşı koruyan Parlak, İpek Mat ve Mat 400 ml şeffaf vernik",
       "seoTitle": "Akçalı Şeffaf Sprey Vernik Parlak & Mat | İzmir Pervan",
-      "seoDescription": "Akçalı 400 ml şeffaf koruyucu sprey vernik (Parlak, İpek Mat, Mat). Ahşap, hobi ve boyalı metal yüzey koruması Balçova ve Urla stokta.",
-      "summary": "Ahşap, metal, taş ve yeni boyanmış yüzeyler üzerinde sararmaya dirençli koruyucu film oluşturan Parlak, İpek Mat ve Mat seçenekli 400 ml şeffaf sprey verniktir.",
+      "seoDescription": "Akçalı 400 ml şeffaf koruyucu sprey vernik (Parlak, İpek Mat, Mat). Ahşap, hobi ve boyalı metal yüzeylerde koruyucu son kat.",
+      "summary": "Ahşap, metal, taş ve yeni boyanmış yüzeylerde sararmaya dirençli şeffaf koruma filmi kurar. Parlak, İpek Mat ve Mat bitiş seçenekleriyle alt katmanın parlaklığını bozmadan çizilme ve nem direnci ekler.",
       "sizes": [
         "400 ml Parlak Vernik",
         "400 ml İpek Mat Vernik",
@@ -811,8 +811,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yeni boyanmış yüzeylere vernik uygulanmadan önce alttaki boyanın etiketinde belirtilen yeniden boyama/kuruma süresinin tamamlandığından emin olunmalıdır.",
-        "Mat ve İpek Mat verniklerde matlaştırıcı ajan dibe çökebileceğinden kutu uygulama boyunca aralıklarla çalkalanmalıdır."
+        "Taze boyanmış yüzeylere vernik sıkmadan önce alttaki boyanın etiketindeki kuruma ve kat bekleme süresinin dolduğunu doğrulayın.",
+        "Mat ve İpek Mat verniklerdeki matlaştırıcı madde kutu dibine çöker; püskürtme boyunca kutuyu aralıklarla tekrar çalkalayın."
       ],
       "relatedIds": [
         "akcali-sprey-duz-parlak",
@@ -828,10 +828,10 @@
       "deptId": "akcaliClassicPanel",
       "categoryLabel": "Akçalı Sprey Boya: Düz, Metalik, Floresan, Vernik & Soba",
       "badge": "Pas & Tutunma Astarı",
-      "tag": "Ham demirde korozyonu kesen, emici ahşap ve sıva yüzeylerde boya tüketimini azaltıp son kat tutunmasını artıran 400 ml sprey astar",
+      "tag": "Ham demirde korozyonu kesen Kırmızı Oksit Antipas ve emici yüzeyleri doyuran Gri Yüzey Sprey Astarı (400 ml)",
       "seoTitle": "Akçalı Antipas ve Yüzey Sprey Astar 400 ml | İzmir Pervan",
-      "seoDescription": "Akçalı 400 ml antipas metal astarı ve genel yüzey hazırlık sprey astarı. Demir, ahşap ve beton öncesi yüksek tutunma için İzmir stoklarında.",
-      "summary": "Paslanmaya açık demir-çelik yüzeylerde korozyon bariyeri kuran, emici ahşap ve beton zeminlerde ise son kat sprey boyanın tutunmasını ve örtücülüğünü artıran 400 ml astardır.",
+      "seoDescription": "Akçalı 400 ml Kırmızı Oksit Antipas ve Gri Yüzey Sprey Astarı. Demir, MDF, ham ahşap ve beton öncesi tutunma ve pas önleme.",
+      "summary": "Kırmızı Oksit Antipas ham demir ve ferforjede paslanmayı keser, Gri Yüzey Astarı ise emici ahşap, MDF ve betonda boya tüketimini düşürür. 1 - 2 saatte zımpara ve son kata hazır hale gelir.",
       "sizes": [
         "400 ml Gri Yüzey Astarı",
         "400 ml Kırmızı Oksit Antipas Astar"
@@ -852,8 +852,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Gevşek kabarmış pas tabakası tel fırça veya zımparayla mekanik olarak temizlenmeden ve yüzey tinerle yağdan arındırılmadan astar uygulanmamalıdır.",
-        "Astar kuruduktan sonra 400 - 600 kum ince zımpara ile hafif yoklama yapılıp toz alınırsa son kat sprey boya fabrika pürüzsüzlüğüne ulaşır."
+        "Gevşek kabarmış pası tel fırça veya zımparayla temizleyip yüzeyi tinerle yağdan arındırmadan astar sıkmayın.",
+        "Astar kuruduktan sonra 400 - 600 kum ince zımparayla yoklama yapıp tozu alın; üstüne gelecek son kat düzgün ve eşit yayılır."
       ],
       "relatedIds": [
         "akcali-sprey-duz-parlak",
@@ -869,10 +869,10 @@
       "deptId": "akcaliClassicPanel",
       "categoryLabel": "Akçalı Sprey Boya: Düz, Metalik, Floresan, Vernik & Soba",
       "badge": "Yüksek Isı Soba Serisi",
-      "tag": "Soba, şömine, baca borusu, barbekü ve yüksek ısılı metal yüzeylerde kabarma ve dökülme yapmadan tutunan silikon esaslı 400 ml soba boyası",
+      "tag": "Döküm soba, şömine, baca ve barbekü dış yüzeylerinde kabarmadan tutunan 400 ml silikon yüksek hararet boyası",
       "seoTitle": "Akçalı Soba ve Yüksek Hararet Sprey Boyası | İzmir Pervan",
-      "seoDescription": "Akçalı 400 ml yüksek hararet soba ve baca sprey boyası (Siyah, Alüminyum, Emaye Kahve). Şömine, mangal ve baca için İzmir stoklarında.",
-      "summary": "Silikon reçine esaslı yüksek sıcaklık formülüyle döküm soba, şömine haznesi, baca borusu ve barbekü dış yüzeylerini yenileyen 400 ml yüksek hararet sprey boyasıdır.",
+      "seoDescription": "Akçalı 400 ml yüksek hararet soba ve baca sprey boyası (Siyah, Alüminyum, Emaye Kahve). Silikon esaslı, astarsız çıplak metale.",
+      "summary": "Silikon reçine esaslı yüksek sıcaklık boyası döküm soba, şömine çerçevesi, baca borusu ve barbekü gövdelerinde kabarma yapmadan tutunur. 1 saat hava kurumasının ardından ilk yakmada termal olarak sertleşir.",
       "sizes": [
         "400 ml Siyah Soba Boyası",
         "400 ml Alüminyum Soba Boyası",
@@ -886,7 +886,7 @@
       "specs": {
         "structure": "Yüksek Isı Dayanımlı Silikon Reçine Esaslı Aerosol",
         "packaging": "400 ml Aerosol Kutu",
-        "consumption": "Astasız Temiz Metale 2 İnce Kat (25 - 30 cm)",
+        "consumption": "Astarsız Temiz Metale 2 İnce Kat (25 - 30 cm)",
         "coverage": "Tek Katta Ortalama 2 - 2,5 m² / Kutu",
         "color": "Siyah, Alüminyum Gri ve Emaye Kahve",
         "curing": "Hava Kuruması 1 Saat; İlk Isınmada Termal Kürlenme",
@@ -894,8 +894,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yüksek hararet boyaları kesinlikle standart astar üzerine atılmamalıdır; standart astar yüksek ısıda yanıp üstteki soba boyasını kabartır. Yüzey tel fırça ile çıplak metale kadar temizlenip doğrudan uygulanmalıdır.",
-        "Uygulama mutlaka soğuk yüzeye yapılmalı ve tam kuruma sonrası ilk yakmada soba kademeli ısıtılarak filmin termal olarak sertleşmesi sağlanmalıdır."
+        "Yüksek hararet boyasının altına standart astar sürmeyin; normal astar yüksek ısıda yanarak üstteki soba boyasını kabartır. Yüzeyi tel fırçayla çıplak metale indirip doğrudan uygulayın.",
+        "Boyayı soğuk metale 2 ince kat atın; kuruduktan sonraki ilk yakmada sobayı kademeli ısıtarak silikon filmin termal kürlenmesini tamamlayın."
       ],
       "relatedIds": [
         "motip-isiya-dayanikli-boya",
@@ -911,10 +911,10 @@
       "deptId": "akcaliAutoPanel",
       "categoryLabel": "Akçalı ve MOTIP Oto Jant, Tampon ve Özel Efekt Spreyleri",
       "badge": "Oto Jant Serisi",
-      "tag": "Çelik ve alaşımlı araç jantlarında fren tozu, taş sıçraması ve yıkama kimyasallarına dirençli alüminyum, açık alüminyum ve bronz 400 ml jant boyası",
+      "tag": "Çelik ve alaşım jantlarda fren tozu ve yol aşınmasına dirençli 400 ml Alüminyum ve Bronz oto jant boyası",
       "seoTitle": "Akçalı Oto Jant Sprey Boyası 400 ml | İzmir Pervan Yapı",
-      "seoDescription": "Akçalı 400 ml oto jant sprey boyası (Oto Jant Gümüş, Açık Alüminyum, Alüminyum, Bronz Jant). Çizik jant yenileme için İzmir stoklarında.",
-      "summary": "Otomobil ve hafif ticari araçların çelik ve alaşımlı jantlarını fabrika alüminyum veya bronz tonunda yenileyen, fren tozuna ve dış hava koşullarına dirençli 400 ml jant boyasıdır.",
+      "seoDescription": "Akçalı 400 ml oto jant sprey boyası (Oto Jant Gümüş, Açık Alüminyum, Alüminyum, Bronz). 4 jant için ortalama 2 kutu.",
+      "summary": "Otomobil ve hafif ticari araçların çelik ve alaşımlı jantlarını alüminyum veya bronz tonunda yeniler. Fren tozu, yıkama kimyasalları ve taş sıçramasına dirençli akrilik filmi 24 saatte tam sertleşir.",
       "sizes": [
         "400 ml Oto Jant Boyası",
         "400 ml Açık Alüminyum",
@@ -937,8 +937,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Boyama öncesi janttaki balata tozu ve zift MOTIP Jant Temizleyici veya Fren Balata Temizleyici ile giderilmeli, çizik yerler zımparalanıp lastik yanağı maskelenmelidir.",
-        "Son kat parlaklık ve yüksek taş darbesi direnci için kuruma sonrası üzerine şeffaf akrilik vernik atılması jant ömrünü uzatır."
+        "Janttaki balata tozu ve zifti MOTIP Jant Temizleyici veya Fren Balata Temizleyici ile temizleyin, sürtme çiziklerini zımparalayın ve lastik yanağını maskeleyin.",
+        "Taş darbesine ve basınçlı yıkamaya karşı ek direnç için boya kuruduktan sonra şeffaf akrilik vernik geçin."
       ],
       "relatedIds": [
         "motip-akrilik-jant-boyasi",
@@ -954,10 +954,10 @@
       "deptId": "akcaliAutoPanel",
       "categoryLabel": "Akçalı ve MOTIP Oto Jant, Tampon ve Özel Efekt Spreyleri",
       "badge": "Esnek Plastik Tampon",
-      "tag": "Güneşten solmuş ve çizilmiş otomobil plastik tampon, çıta ve ayna kapaklarına doğrudan yüksek tutunmayla yenileme sağlayan 400 ml tampon boyası",
+      "tag": "Güneşten solmuş ve çizilmiş araç plastik tampon, çıta ve ayna kapakları için 6 renkli esnek 400 ml boya",
       "seoTitle": "Akçalı Oto Tampon Sprey Boyası 400 ml | İzmir Pervan",
-      "seoDescription": "Akçalı 400 ml oto tampon sprey boyası (Tampon Siyah, Füme, Koyu Gri, Açık Gri, Beyaz, Kırmızı). Plastik tampon yenileme İzmir stokta.",
-      "summary": "Otomobil plastik tampon, yan koruma çıtası ve ayna kapaklarında soyulma yapmadan tutunan, güneş solmasını gideren 6 renkli esnek 400 ml tampon sprey boyasıdır.",
+      "seoDescription": "Akçalı 400 ml esnek oto tampon sprey boyası (Siyah, Füme, Koyu Gri, Açık Gri, Beyaz, Kırmızı). UV dirençli plastik yenileme.",
+      "summary": "Plastik tampon, kapı çıtası ve ayna kapaklarında esnemeye uyum sağlayarak soyulmadan tutunan 6 renkli modifiye akrilik boyadır. Solmuş ve grileşmiş dış plastikleri 2 - 3 ince katla tek tona döndürür.",
       "sizes": [
         "400 ml Tampon Siyah",
         "400 ml Tampon Füme",
@@ -967,7 +967,7 @@
         "400 ml Tampon Kırmızı"
       ],
       "usageAreas": [
-        "Ege güneşinde matlaşıp grileşmiş siyah ve füme araç plastik tamponları",
+        "Güneşte matlaşıp grileşmiş siyah ve füme araç plastik tamponları",
         "Kapı yan çıtaları, çamurluk dodikleri, panjur ve dikiz ayna kapakları",
         "Motosiklet grenaj ve sert dış mekan plastik aksamları"
       ],
@@ -982,8 +982,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Plastik tampon üzerinde önceden sürülmüş silikonlu parlatıcı veya cila kalıntısı varsa boya yapışmaz; uygulama öncesi yüzey silikon temizleyici ile mutlaka yağdan arındırılmalıdır.",
-        "Zor tutunan ham PP/EPDM plastik tamponlarda uygulama öncesi ince bir kat Carat Plastik Yüzey Astarı (Plastic Primer) kullanılması soyulmayı tamamen önler."
+        "Tampon üzerinde daha önce sürülmüş silikonlu parlatıcı varsa boya tutmaz; boyamadan önce yüzeyi silikon temizleyiciyle iyice yağdan arındırın.",
+        "Kaygan ham PP/EPDM plastiklerde boya öncesi ince bir kat Carat Plastik Yüzey Astarı (Plastic Primer) atarak soyulma riskini ortadan kaldırın."
       ],
       "relatedIds": [
         "carat-plastik-metal-astar",
@@ -999,17 +999,17 @@
       "deptId": "akcaliAutoPanel",
       "categoryLabel": "Akçalı ve MOTIP Oto Jant, Tampon ve Özel Efekt Spreyleri",
       "badge": "MOTIP 500 ml Otomotiv",
-      "tag": "Avrupa MOTIP formülüyle yüksek taş darbesi, yol tuzu, benzin ve fren tozu direnci sunan hızlı kuruyan 500 ml profesyonel akrilik jant boyası",
+      "tag": "Yüksek taş darbesi, yol tuzu, benzin ve fren tozu direnci veren hızlı kuruyan 500 ml MOTIP akrilik jant boyası",
       "seoTitle": "MOTIP Üniversal Akrilik Jant Boyası 500 ml | İzmir Pervan",
-      "seoDescription": "MOTIP 500 ml üniversal akrilik oto jant sprey boyası. Yüksek örtücülük, hızlı kuruma ve çizilme direnciyle Balçova ve Urla stoklarında.",
-      "summary": "Akçalı Türkiye distribütörlüğündeki MOTIP otomotiv serisinin, yüksek yüzey sertliği, çizilme direnci ve benzin-kimyasal dayanımı sunan 500 ml hızlı kuruyan akrilik jant boyasıdır.",
+      "seoDescription": "MOTIP 500 ml üniversal akrilik jant boyası (Gümüş, Çelik Gri, Siyah, Beyaz, Altın). 2 saatte tam sertleşen yüksek dolumlu kutu.",
+      "summary": "Yüksek katı maddeli akrilik reçinesiyle çizilmeye, yol tuzuna ve benzin temasına dirençli sert jant kaplaması oluşturur. 500 ml büyük hacmiyle 5 - 10 dakikada toz tutmaz, 2 saatte tam sertleşir.",
       "sizes": [
         "500 ml Aerosol Kutu (Gümüş, Çelik Gri, Siyah, Beyaz, Altın)"
       ],
       "usageAreas": [
         "Otomobil ve ticari araçların boyalı/boyasız alaşım ve çelik jantları",
         "Jant kapakları ve yoğun yol aşınmasına maruz dış otomotiv parçaları",
-        "Hızlı kuruma ve yüksek yüzey sertliği gereken profesyonel servis onarımları"
+        "Hızlı kuruma ve yüksek yüzey sertliği gereken servis onarımları"
       ],
       "specs": {
         "structure": "Yüksek Katı Maddeli Hızlı Kuruyan Akrilik Reçine",
@@ -1022,8 +1022,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "500 ml yüksek dolum hacmiyle tek kutuda standart 400 ml kutulara göre daha geniş kaplama alanı verir; oto servislerde 4 jant yenileme setlerinde sık tercih edilir.",
-        "Metal üzerine doğrudan uygulama öncesinde hafif zımpara ve MOTIP Fren Balata Temizleyici ile yağ arındırma yapılmalıdır."
+        "500 ml dolum hacmi standart 400 ml kutulara göre daha geniş alan örter; servislerde 4 jantlık onarımlarda 1 - 2 kutu yeterlidir.",
+        "Boyasız metal yüzeyi hafif zımparayla pürüzlendirip MOTIP Fren Balata Temizleyici ile yağdan arındırdıktan sonra ince katlar halinde uygulayın."
       ],
       "relatedIds": [
         "akcali-sprey-oto-jant",
@@ -1039,10 +1039,10 @@
       "deptId": "akcaliAutoPanel",
       "categoryLabel": "Akçalı ve MOTIP Oto Jant, Tampon ve Özel Efekt Spreyleri",
       "badge": "MOTIP Özel Oto Efekt",
-      "tag": "Arka stop lambalarında ışık geçirgenliğini koruyan transparan stop boyası ile istendiğinde iz bırakmadan sökülebilen soyulabilir sıvı kaplama spreyi",
+      "tag": "Işık geçirgenliğini koruyan transparan stop lambası boyası ile iz bırakmadan sökülebilen 400 ml soyulabilir kaplama",
       "seoTitle": "MOTIP Transparan Stop ve Soyulabilir Boya | İzmir Pervan",
-      "seoDescription": "MOTIP 400 ml transparan stop boyası (siyah/kırmızı) ve soyulabilir jant-logo kaplama spreyi. Balçova mağazamız ve Urla depomuzda stokta.",
-      "summary": "Stop lambaları için ışık geçiren parlak transparan renklendirme spreyi ile jant, ayna ve amblemlerde istenildiğinde elle soyulabilen geçici elastik kaplama sprey grubudur.",
+      "seoDescription": "MOTIP 400 ml Transparan Stop Boyası (Siyah/Kırmızı) ve Soyulabilir Kaplama Sprey (Mat Siyah/Antrasit). Jant ve amblem için.",
+      "summary": "Transparan stop boyası arka lamba camlarında ışık geçişini kesmeden tonlama yapar; soyulabilir kaplama ise jant, ayna ve amblemlerde istendiğinde elle sökülebilen elastik film kurar. 2 saatte tam kurur.",
       "sizes": [
         "400 ml Transparan Stop Boyası (Siyah / Kırmızı)",
         "400 ml Soyulabilir Kaplama Sprey (Mat Siyah / Antrasit)"
@@ -1063,8 +1063,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Soyulabilir boyanın ileride tek parça halinde kolayca sökülebilmesi için ince 1 - 2 kat değil, katlar arasında 5 dakika bekleyerek mutlaka en az 4 - 5 kat uygulanması gerekir.",
-        "Transparan stop boyasında her kat koyuluğu artırır; lamba ışık geçirgenliğini koruyacak şekilde ince katlarla kontrollü ilerlenmelidir."
+        "Soyulabilir kaplamanın ileride tek parça halinde yırtılmadan sökülebilmesi için 1 - 2 ince kat değil, 5 dakika arayla en az 4 - 5 kat atın.",
+        "Transparan stop boyasında her ek kat tonu koyulaştırır; sinyal ve fren ışığının görünürlüğünü kaybetmemek için 1 - 2 ince katla kontrollü ilerleyin."
       ],
       "relatedIds": [
         "motip-akrilik-jant-boyasi",
@@ -1080,10 +1080,10 @@
       "deptId": "vualRalPanel",
       "categoryLabel": "Vual RAL Kodlu Akrilik Sprey Boya ve Astar Sistemi",
       "badge": "Standart RAL 9010 / 9005",
-      "tag": "Uluslararası RAL 9010 beyaz ve RAL 9005 siyah kodlarında mat veya parlak bitişle her projede birebir aynı tonu yakalayan 400 ml akrilik sprey",
+      "tag": "Uluslararası RAL 9010 beyaz ve RAL 9005 siyah kodlarında mat ve parlak seçenekli 400 ml akrilik sprey",
       "seoTitle": "Vual RAL 9010 Beyaz & RAL 9005 Siyah Sprey | İzmir Pervan",
-      "seoDescription": "Vual 400 ml RAL 9010 Mat/Parlak Beyaz ve RAL 9005 Mat/Parlak Siyah akrilik sprey boya. Mimari doğrama ve mobilya uyumu İzmir stokta.",
-      "summary": "RAL 9010 beyaz ve RAL 9005 siyah standart kodlarında hem mat hem parlak seçenek sunan, aylar sonraki ek uygulamalarda bile birebir aynı tonu garanti eden 400 ml akrilik spreydir.",
+      "seoDescription": "Vual 400 ml RAL 9010 Mat/Parlak Beyaz ve RAL 9005 Mat/Parlak Siyah akrilik sprey boya. Proje ve doğrama rötuşları için.",
+      "summary": "Standart RAL 9010 beyaz ve RAL 9005 siyah kodlarında hem mat hem parlak bitiş verir. Aylar sonra yapılacak ek parça ve lokal rötuşlarda aynı RAL kartela tonunu birebir yakalar.",
       "sizes": [
         "400 ml RAL 9010 Mat Beyaz",
         "400 ml RAL 9010 Parlak Beyaz",
@@ -1106,8 +1106,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Aynı RAL kodunun mat ve parlak versiyonları farklı ışık kırılımı nedeniyle yan yana konduğunda farklı ton algılanabilir; mevcut parçanın hem RAL kodunu hem parlaklık derecesini birlikte eşleştirin.",
-        "Farklı malzemeler (örneğin ahşap raf ve metal lamba) aynı tonda boyanırken ikisine de aynı renk astar uygulamak nihai renk farkını ortadan kaldırır."
+        "Aynı RAL kodunun mat ve parlak yüzeyleri ışığı farklı kırdığı için yan yana geldiğinde ayrı ton görünür; hem RAL kodunu hem parlaklık derecesini birlikte seçin.",
+        "Ahşap raf ile metal lamba gibi iki farklı malzemeyi aynı tonda boyarken ikisine de aynı renk astar atarak ton sapmasını engelleyin."
       ],
       "relatedIds": [
         "vual-ral-antrasit-gri",
@@ -1123,10 +1123,10 @@
       "deptId": "vualRalPanel",
       "categoryLabel": "Vual RAL Kodlu Akrilik Sprey Boya ve Astar Sistemi",
       "badge": "Mimari Doğrama RAL",
-      "tag": "Alüminyum doğrama, çelik kapı, elektrik panosu ve korkulukların standart mimari renkleri RAL 7016, RAL 7035 ve RAL 9006 için 400 ml sprey boya",
+      "tag": "Alüminyum doğrama, pergola ve elektrik panoları için RAL 7016 Antrasit, RAL 7035 Gri ve RAL 9006 sprey boya",
       "seoTitle": "Vual RAL 7016 Antrasit & RAL 7035 Gri Sprey | İzmir Pervan",
-      "seoDescription": "Vual 400 ml RAL 7016 Antrasit Gri, RAL 7035 Açık Gri ve RAL 9006 Alüminyum Gri sprey boya. Alüminyum doğrama rötuşu İzmir stoklarında.",
-      "summary": "Modern yapılarda en sık kullanılan RAL 7016 Antrasit, RAL 7035 Pano Grisi ve RAL 9006 Alüminyum Gri elektrostatik boyaların birebir rötuş ve boyama 400 ml akrilik spreyidir.",
+      "seoDescription": "Vual 400 ml RAL 7016 Antrasit Gri, RAL 7035 Pano Grisi ve RAL 9006 Alüminyum Gri sprey boya. Alüminyum doğrama çizik rötuşu.",
+      "summary": "Mimari cephelerde en sık kullanılan RAL 7016 Antrasit, RAL 7035 Pano Grisi ve RAL 9006 Alüminyum Gri elektrostatik boyaların birebir rötuş spreyidir. 400 ml kutu tek katta 2,5 - 3 m² alan örter.",
       "sizes": [
         "400 ml RAL 7016 Antrasit Gri",
         "400 ml RAL 7035 Gri",
@@ -1148,8 +1148,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Özellikle İzmir ve Urla villalarındaki antrasit (RAL 7016) alüminyum doğrama ve pergola montaj sonrası vida/çizik rötuşlarında şantiyelerin en hızlı çözümüdür.",
-        "Eloksallı veya toz boyalı kaygan alüminyumda rötuş yapılacak nokta ince zımpara ile hafif matlaştırılıp yağdan arındırıldığında tutunma kalıcı olur."
+        "Villa ve apartman şantiyelerinde RAL 7016 alüminyum doğrama ve pergola montajı sonrası oluşan vida ve çizik izlerini doğrudan aynı RAL kodunda kapatır.",
+        "Eloksallı veya toz boyalı kaygan alüminyumda rötuş noktasını ince zımparayla hafif matlaştırıp yağdan arındırın; boya kalkma yapmaz."
       ],
       "relatedIds": [
         "vual-ral-beyaz-siyah",
@@ -1165,10 +1165,10 @@
       "deptId": "vualRalPanel",
       "categoryLabel": "Vual RAL Kodlu Akrilik Sprey Boya ve Astar Sistemi",
       "badge": "Proje RAL Kartelası",
-      "tag": "Yangın hattı RAL 3020, güvenlik ve tabela RAL 5017/5010, peyzaj RAL 6005 ve uyarı RAL 1018 standart kodlarında 400 ml akrilik sprey boya",
+      "tag": "Yangın hattı RAL 3020, güvenlik RAL 5017/5010, çit RAL 6005 ve uyarı RAL 1018 kodlarında 400 ml akrilik sprey",
       "seoTitle": "Vual RAL 3020, 5017, 6005 & 1018 Sprey Boya | İzmir Pervan",
-      "seoDescription": "Vual 400 ml RAL 3020 Trafik Kırmızı, RAL 5017/5010 Mavi, RAL 6005 Yosun Yeşili ve RAL 1018 Sarı sprey boya Balçova ve Urla stoklarında.",
-      "summary": "Kurumsal kimlik, tesisat renk kodlaması, bahçe çiti ve proje mobilyaları için RAL 3020, RAL 5017, RAL 5010, RAL 6005 ve RAL 1018 kodlarında sunulan 400 ml akrilik spreydir.",
+      "seoDescription": "Vual 400 ml RAL 3020 Kırmızı, RAL 5017/5010 Mavi, RAL 6005 Yosun Yeşili ve RAL 1018 Sarı sprey boya. Tesisat ve çit kodlama.",
+      "summary": "Tesisat renk kodlaması, yangın hatları, bahçe panel çitleri ve kurumsal ekipmanlar için 5 canlı RAL Classic tonunu sunar. 25 - 30 cm mesafeden 2 - 3 ince katla tek katta 2,5 - 3 m² kapatır.",
       "sizes": [
         "400 ml RAL 3020 Trafik Kırmızı",
         "400 ml RAL 5017 Trafik Mavisi",
@@ -1192,8 +1192,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "RAL 1018 Sarı ve RAL 3020 Kırmızı gibi yüksek pigmentli canlı renklerde koyu zemin üzerine doğrudan boya atmak yerine beyaz/açık gri astar kullanmak kat sayısını azaltır ve gerçek RAL tonunu ortaya çıkarır.",
-        "Tüm Vual RAL renkleri tam kuruma sonrası (24 saat) gün ışığında basılı RAL kartelasıyla doğrudan karşılaştırılabilir."
+        "RAL 1018 Sarı ve RAL 3020 Kırmızı gibi yüksek pigmentli canlı renklerde koyu zemin üstüne doğrudan püskürtmek yerine beyaz veya açık gri astar atın; kat sayısı düşer, gerçek RAL tonu çıkar.",
+        "Gerçek ton kontrolünü 24 saatlik tam kuruma tamamlandıktan sonra gün ışığında basılı RAL kartelasıyla karşılaştırarak yapın."
       ],
       "relatedIds": [
         "vual-ral-beyaz-siyah",
@@ -1208,18 +1208,18 @@
       "name": "Vual RAL Sistem Uyumlu Astar ve Koruyucu Vernik (400 ml)",
       "deptId": "vualRalPanel",
       "categoryLabel": "Vual RAL Kodlu Akrilik Sprey Boya ve Astar Sistemi",
-      "badge": "RAL Yüzey Kilidi",
-      "tag": "Ahşap, metal, beton ve plastik parçaları tek RAL tonunda eşleştirirken aynı zemin emiciliğini ve dış mekan korumasını sağlayan astar ve vernik",
+      "badge": "RAL Astar & Vernik",
+      "tag": "Ahşap, metal ve betonu aynı RAL tonuna hazırlayan Vual yüzey astarı ve dış mekan şeffaf koruyucu verniği",
       "seoTitle": "Vual RAL Uyumlu Sprey Astar ve Vernik | İzmir Pervan Yapı",
-      "seoDescription": "Vual RAL sprey boya serisiyle tam uyumlu 400 ml yüzey astarı ve şeffaf koruyucu vernik. Farklı yüzeylerde ton birliği için İzmir stokta.",
-      "summary": "Vual RAL sprey boya uygulamalarında farklı malzemeler arası renk sapmasını önleyen tutunma astarı ve dış mekan dayanımını artıran şeffaf koruyucu vernik tamamlayıcı grubudur.",
+      "seoDescription": "Vual RAL uyumlu 400 ml Gri/Beyaz yüzey astarı ve Mat/Parlak şeffaf koruyucu sprey vernik. Farklı zeminlerde ton birliği sağlar.",
+      "summary": "Vual RAL sprey boya öncesi farklı malzemelerin emiciliğini eşitleyen tutunma astarı ve son katta dış hava direnci ekleyen şeffaf vernik grubudur. 2,5 - 3 m² tek kat örtücülükle sistemi tamamlar.",
       "sizes": [
         "400 ml Gri / Beyaz Yüzey Astarı",
         "400 ml Şeffaf Koruyucu Vernik (Mat / Parlak)"
       ],
       "usageAreas": [
         "Ahşap, metal ve plastik üçlüsünü aynı RAL kodunda boyamadan önce zemin eşitleme",
-        "Dış cephe alüminyum ve demir rötuşlarında UV ve hava direnci kilitleme",
+        "Dış cephe alüminyum ve demir rötuşlarında UV ve hava direncini artırma",
         "Gözenekli MDF kenarları ve ham ahşapta emicilik kontrolü"
       ],
       "specs": {
@@ -1233,8 +1233,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Aynı RAL boyasını ham ahşaba ve parlak metale astarsız attığınızda ahşap boyayı emip matlaşır, metal ise daha parlak kalır; ortak astar katı her iki parçada aynı görünümü verir.",
-        "PVC, cam ve eski vernikli yüzeylerde çözücü uyumu mutlaka görünmeyen bir kenarda test edildikten sonra tüm yüzeye geçilmelidir."
+        "Aynı RAL boyasını astarsız olarak hem ham ahşaba hem parlak metale attığınızda ahşap boyayı emip matlaşır, metal parlak kalır; ortak astar katı her iki yüzeyde eşit bitiş verir.",
+        "PVC, cam ve eski vernikli yüzeylerde çözücü uyumunu görünmeyen bir köşede test ettikten sonra tüm yüzeye geçin."
       ],
       "relatedIds": [
         "vual-ral-beyaz-siyah",
@@ -1250,10 +1250,10 @@
       "deptId": "caratDecorPanel",
       "categoryLabel": "Carat Colours Dekoratif Akrilik Sprey, Efekt, Astar & Vernik",
       "badge": "Mat 10 ± 2 GU / 60 dk",
-      "tag": "MOTIP Carat Colours serisinin 10 ± 2 GU ölçülü ipeksi mat parlaklığı, dikeyde akma direnci ve 60 dakikada tam kurumasıyla tasarım objeleri spreyi",
+      "tag": "10 ± 2 GU ölçülü mat parlaklık, dikeyde akma direnci ve 60 dakikada tam kuruma veren 400 ml MOTIP Carat sprey",
       "seoTitle": "Carat Colours Mat Sprey Boya 10 GU 400 ml | İzmir Pervan",
-      "seoDescription": "MOTIP Carat Colours 400 ml Mat (10 ± 2 GU) dekoratif akrilik sprey boya. 60 dk hızlı kuruma, akma direnciyle Balçova ve Urla stoklarında.",
-      "summary": "10 ± 2 GU kontrollü mat parlaklık değeri, dikey yüzeyde akmayı azaltan formülü ve 60 dakikada tam kuruma hızıyla dekoratif vazo, mobilya ve tasarım objeleri için akrilik spreydir.",
+      "seoDescription": "MOTIP Carat Colours 400 ml Mat (10 ± 2 GU) dekoratif akrilik sprey boya. 60 dakikada tam kurur, dikey yüzeyde akma yapmaz.",
+      "summary": "10 ± 2 GU ölçülü mat parlaklık değeriyle gün ışığı alan yüzeylerde yumuşak ve yansımasız bitiş verir. Dikey yüzeyde akma direnci yüksektir; 5 dakikada toz tutmaz, 60 dakikada tam kurur.",
       "sizes": [
         "400 ml Aerosol Kutu (RAL 9010 Mat Beyaz, RAL 9005 Mat Siyah, Antrasit, Toprak, Yeşil ve Pastel Tonlar)"
       ],
@@ -1273,8 +1273,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Standart spreylerde 24 saat süren tam kuruma Carat Colours formülünde uygun koşullarda yaklaşık 60 dakikada tamamlanır; bu sayede aynı gün içinde proje teslimi yapılır.",
-        "En temiz dekoratif sonuç için yüzey Carat Primer ile astarlanıp kuruma sonrası 600 kum ince zımparayla pürüzsüzleştirilmeli ve toz tamamen alınmalıdır."
+        "Standart spreylerde 24 saat süren tam kuruma Carat Colours serisinde 15 - 25°C ortamda yaklaşık 60 dakikada tamamlanır; aynı gün montaj ve teslimat yapabilirsiniz.",
+        "Düzgün dekoratif bitiş için yüzeyi Carat Primer ile astarlayın, kuruduktan sonra 600 kum ince zımparayla pürüzsüzleştirip tozunu tamamen alın."
       ],
       "relatedIds": [
         "carat-sprey-yari-parlak-45gu",
@@ -1290,10 +1290,10 @@
       "deptId": "caratDecorPanel",
       "categoryLabel": "Carat Colours Dekoratif Akrilik Sprey, Efekt, Astar & Vernik",
       "badge": "Yarı Parlak 45 ± 5 GU",
-      "tag": "45 ± 5 GU ipek yarı parlaklık derecesiyle yuvarlak objelerde ve mobilya kıvrımlarında dengeli ışık çizgisi oluşturan 400 ml dekoratif akrilik sprey",
+      "tag": "45 ± 5 GU saten yarı parlaklığı ve 60 dakikada tam kuruma hızıyla silinebilir 400 ml MOTIP Carat akrilik sprey",
       "seoTitle": "Carat Yarı Parlak Sprey Boya 45 GU 400 ml | İzmir Pervan",
-      "seoDescription": "MOTIP Carat Colours 400 ml Yarı Parlak (45 ± 5 GU) akrilik sprey boya. Silinebilir saten dekoratif bitiş için Balçova ve Urla stoklarında.",
-      "summary": "45 ± 5 GU yarı parlak saten derecesiyle hem kolay silinebilirlik hem dengeli ışık yansıması sunan, 60 dakikada kuruyan 400 ml MOTIP Carat Colours dekoratif sprey boyadır.",
+      "seoDescription": "MOTIP Carat Colours 400 ml Yarı Parlak (45 ± 5 GU) akrilik sprey boya. Silinebilir saten dekoratif bitiş ve 60 dk kuruma.",
+      "summary": "45 ± 5 GU yarı parlak saten derecesi yuvarlak mobilya kıvrımlarında dengeli ışık hattı verir ve kolay silinir. 1,25 - 1,75 m² teorik kaplama ve 60 dakikada tam kuruma hızıyla iç mekan işlerini hızlandırır.",
       "sizes": [
         "400 ml Aerosol Kutu (RAL Beyaz, Siyah, Gri, Krem, Yeşil ve Mavi Yarı Parlak Seçkisi)"
       ],
@@ -1313,8 +1313,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Dikey yüzeylerde akma eğilimini azaltan dengeli viskozitesi sayesinde tek geçişte kalın yüklemek yerine 3 ince çapraz geçişle homojen saten yüzey alınır.",
-        "Her yeni kattan önce kutuyu kısa süre tekrar çalkalamak 45 GU parlaklık dengesinin yüzey genelinde eşit kalmasını sağlar."
+        "Dengeli viskozitesi dikeyde akmayı azaltır; tek seferde kalın yüklemek yerine 3 ince çapraz geçişle eşit saten doku alın.",
+        "Her kat öncesi kutuyu kısa süre tekrar çalkalayarak 45 GU parlaklık dengesinin tüm objede aynı kalmasını sağlayın."
       ],
       "relatedIds": [
         "carat-sprey-mat-10gu",
@@ -1330,10 +1330,10 @@
       "deptId": "caratDecorPanel",
       "categoryLabel": "Carat Colours Dekoratif Akrilik Sprey, Efekt, Astar & Vernik",
       "badge": "Yüksek Parlak 75+ GU",
-      "tag": "75 GU üzeri ayna parlaklığıyla dekoratif objelerin ve lake görünümlü mobilya detaylarının hatlarını keskin biçimde vurgulayan 400 ml akrilik sprey",
+      "tag": "75 GU üzeri yüksek parlaklıkla lake pürüzsüzlüğü ve keskin yansıma veren 400 ml MOTIP Carat akrilik sprey",
       "seoTitle": "Carat Colours Parlak Sprey Boya 75+ GU | İzmir Pervan",
-      "seoDescription": "MOTIP Carat Colours 400 ml Parlak (75+ GU) yüksek parlak akrilik sprey boya. Lake görünümü ve keskin yansıma için Balçova ve Urla stokta.",
-      "summary": "75 GU üzeri yüksek parlaklık sınıfıyla lake pürüzsüzlüğü ve keskin yansıma üreten, 60 dakikada tam kuruyan 400 ml MOTIP Carat Colours parlak akrilik sprey boyadır.",
+      "seoDescription": "MOTIP Carat Colours 400 ml Parlak (75+ GU) yüksek parlak akrilik sprey boya. Lake görünümü ve 60 dakikada hızlı kuruma.",
+      "summary": "75 GU üzeri yüksek parlaklık derecesiyle mobilya, sehpa ve tasarım parçalarına lake pürüzsüzlüğü kazandırır. 5 dakikada toz tutmaz, 60 dakikada tam kurur; 1,25 - 1,75 m² teorik kaplama verir.",
       "sizes": [
         "400 ml Aerosol Kutu (RAL 9010 Parlak Beyaz, RAL 9016 Trafik Beyazı, RAL 3020 Kırmızı, RAL 1023 Sarı, RAL 5010 Mavi, RAL 6001 Yeşil)"
       ],
@@ -1353,8 +1353,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "75+ GU yüksek parlak yüzeyler alttaki en küçük zımpara çiziklerini veya toz tanelerini belli eder; bu yüzden uygulama öncesi 600 kum zımpara ve tozsuz ortam kritik önem taşır.",
-        "Uygulama sonunda kutuyu baş aşağı çevirip yaklaşık 5 saniye püskürterek valf temizlenmelidir."
+        "75+ GU yüksek parlak yüzey alttaki küçük zımpara izlerini ve toz tanelerini hemen gösterir; 600 kum zımpara ve tozsuz ortam hazırlığı yapın.",
+        "Uygulama bittiğinde kutuyu ters çevirip yaklaşık 5 saniye püskürterek valf ve memeyi temiz bırakın."
       ],
       "relatedIds": [
         "carat-sprey-mat-10gu",
@@ -1370,10 +1370,10 @@
       "deptId": "caratDecorPanel",
       "categoryLabel": "Carat Colours Dekoratif Akrilik Sprey, Efekt, Astar & Vernik",
       "badge": "Krom & Metalik Efekt",
-      "tag": "Ayna parlaklığında krom, sıcak altın, bakır ve bronz metal efektleriyle aydınlatma, heykelcik ve iç mekan objelerini dönüştüren 400 ml Carat sprey",
+      "tag": "Pürüzsüz astarlı yüzeylerde krom, altın, bakır ve bronz metal görünümü veren 400 ml MOTIP Carat efekt sprey",
       "seoTitle": "Carat Krom, Altın & Bakır Efekt Sprey | İzmir Pervan Yapı",
-      "seoDescription": "MOTIP Carat 400 ml Krom Efekt, Altın Efekt, Bakır Efekt, Bronz Altın ve Bronz Bakır sprey boya. Dekoratif metal efekti İzmir stoklarında.",
-      "summary": "Mikron inceliğindeki metalik pigmentleriyle pürüzsüz yüzeylerde çarpıcı krom, altın, bakır ve bronz metal efektleri oluşturan 400 ml MOTIP Carat efekt sprey serisidir.",
+      "seoDescription": "MOTIP Carat 400 ml Krom, Altın, Bakır, Bronz Altın ve Bronz Bakır efekt sprey boya. Aydınlatma ve iç mekan dekorasyonu için.",
+      "summary": "Mikron inceliğindeki metalik pigmentlerle pürüzsüz zeminlerde yüksek parlak krom, altın, bakır ve bronz efektleri üretir. İç mekan aydınlatma, vitrin ve dekoratif parçalarda 60 dakikada kurur.",
       "sizes": [
         "400 ml Krom Efekt",
         "400 ml Altın Efekt",
@@ -1397,8 +1397,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Krom ve bakır efektlerde ayna yansımasının ortaya çıkması için alt yüzey mutlaka cam gibi pürüzsüz (astarlı ve ince zımparalı) olmalıdır; pürüzlü ham ahşapta efekt grileşir.",
-        "Efekt boyalar sürtünmeye açık tutma kolları yerine az temas edilen dekoratif objelerde kullanılmalı ve üzerine solvent vernik atılmadan önce test edilmelidir."
+        "Ayna yansıması almak için alt zemin astarlı ve ince zımparayla cam gibi düz olmalıdır; gözenekli ham ahşapta metal efekt grileşir.",
+        "Efekt spreyler sürtünmeye açık kapı kolu yerine az dokunulan dekoratif objelere uygundur; üstüne solvent vernik atmadan önce küçük bir parçada yansıma testi yapın."
       ],
       "relatedIds": [
         "akcali-sprey-altin-yaldiz-gumus",
@@ -1414,10 +1414,10 @@
       "deptId": "caratDecorPanel",
       "categoryLabel": "Carat Colours Dekoratif Akrilik Sprey, Efekt, Astar & Vernik",
       "badge": "Plastic & Metal Primer",
-      "tag": "PVC, sert plastik, alüminyum, cam, taş ve ham ahşapta Carat akrilik boyaların soyulmadan tutunmasını sağlayan özel Plastik ve Metal Yüzey Astarı",
+      "tag": "PVC ve sert plastikte şeffaf Plastic Primer, metal ve camda açık gri Metal Primer 400 ml tutunma astarı",
       "seoTitle": "Carat Plastik ve Metal Yüzey Sprey Astarı | İzmir Pervan",
-      "seoDescription": "MOTIP Carat 400 ml Plastik Yüzey Astarı (Plastic Primer) ve Metal Yüzey Astarı. PVC, cam, alüminyum ve ahşap tutunması için İzmir stokta.",
-      "summary": "Boyanın zor tutunduğu sert plastik ve PVC yüzeyler için Carat Plastic Primer ile metal, alüminyum, cam, taş ve ahşap için Carat Metal Yüzey Astarı grubudur.",
+      "seoDescription": "MOTIP Carat 400 ml Plastik Yüzey Astarı (Şeffaf) ve Metal Yüzey Astarı (Açık Gri). PVC, alüminyum, cam ve ahşap tutunması.",
+      "summary": "Boyanın zor tutunduğu PVC ve sert plastikler için şeffaf Carat Plastic Primer ile alüminyum, çelik, cam ve ahşap için dolgulu Carat Metal Primer sunar. 1,5 - 2 m² kaplama alanıyla soyulma riskini keser.",
       "sizes": [
         "400 ml Carat Plastik Yüzey Astarı (Şeffaf)",
         "400 ml Carat Metal Yüzey Astarı (Açık Gri)"
@@ -1438,8 +1438,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Plastik yüzeylerde önce görünmeyen bir köşede çözücü uyumu test edilmeli, ardından 1 ince kat Carat Plastic Primer ve gerekirse renk eşitleme için Carat Primer uygulanmalıdır.",
-        "Metal Yüzey Astarı tam kuruduktan sonra 600 kum ince zımpara ile hafifçe düzeltildiğinde üstüne gelen Carat Mat/Parlak boyalar fabrika kalitesinde yayılır."
+        "Plastik objelerde önce görünmeyen bir kenarda çözücü uyumu deneyin; ardından 1 ince kat Carat Plastic Primer atıp 10 - 15 dakika sonra son kata geçin.",
+        "Metal Yüzey Astarı 60 dakikada kuruduktan sonra 600 kum zımparayla hafifçe yoklayın; üstüne gelen Carat son kat pürüzsüz ve eşit yayılır."
       ],
       "relatedIds": [
         "carat-sprey-mat-10gu",
@@ -1455,17 +1455,17 @@
       "deptId": "caratDecorPanel",
       "categoryLabel": "Carat Colours Dekoratif Akrilik Sprey, Efekt, Astar & Vernik",
       "badge": "Carat Son Kat Koruma",
-      "tag": "Carat Colours dekoratif boyalarının ve ahşap/metal objelerin çizilme, UV ve dış hava direncini artıran hızlı kuruyan 400 ml Mat ve Parlak şeffaf vernik",
+      "tag": "Carat Colours boyalarını ve ham ahşap/taş objeleri sararmadan koruyan 400 ml hızlı kuruyan Mat ve Parlak vernik",
       "seoTitle": "Carat Şeffaf Mat ve Parlak Sprey Vernik | İzmir Pervan",
-      "seoDescription": "MOTIP Carat 400 ml Şeffaf Mat ve Parlak koruyucu akrilik sprey vernik. Sararmayan hızlı kuruyan dekoratif son kat İzmir stoklarında.",
-      "summary": "Sararmaya dirençli saf akrilik reçinesiyle Carat boyalı yüzeyleri ve doğal ahşap/taş objeleri çizilme ve UV etkisinden koruyan 400 ml Mat ve Parlak şeffaf spreydir.",
+      "seoDescription": "MOTIP Carat 400 ml Şeffaf Mat ve Parlak saf akrilik sprey vernik. Sararmayan, çizilme ve UV dirençli dekoratif son kat.",
+      "summary": "Sararmaya dirençli saf akrilik reçinesiyle Carat boyalı yüzeylere, doğal ahşap ve taş objelere çizilme ve UV koruması ekler. Şeffaf Mat ve Şeffaf Parlak seçenekleriyle 60 dakikada tam kurur.",
       "sizes": [
         "400 ml Carat Mat Vernik",
         "400 ml Carat Parlak Vernik"
       ],
       "usageAreas": [
         "Carat Colours ile boyanmış sehpa, tepsi ve sık kullanılan dekoratif objeler",
-        "Doğal ahşap, kuru çiçek, taş ve metal sanat objelerinin şeffaf mühürlenmesi",
+        "Doğal ahşap, kuru çiçek, taş ve metal sanat objelerinin şeffaf korunması",
         "Parlak veya mat bitişi bozmadan ekstra silinebilirlik kazandırma"
       ],
       "specs": {
@@ -1479,8 +1479,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Carat Colours son kat boyası 30 - 60 dakika içinde kuruduktan sonra aynı sistemin Mat veya Parlak verniği ile koruma altına alınabilir.",
-        "Metalik krom/altın efekt spreylerinin üzerine doğrudan solvent vernik atmadan önce küçük bir numunede yansıma testi yapılmalıdır."
+        "Carat Colours son kat boya 30 - 60 dakikada kuruduktan sonra aynı sistemin Mat veya Parlak şeffaf verniğini 2 ince çapraz kat olarak geçin.",
+        "Krom ve altın efekt spreylerin üzerine vernik uygulamadan önce küçük bir deneme alanında yansıma kaybı olup olmadığını görün."
       ],
       "relatedIds": [
         "carat-sprey-mat-10gu",
@@ -1496,10 +1496,10 @@
       "deptId": "motipTechPanel",
       "categoryLabel": "MOTIP Teknik Bakım, Yağlama, Temizleyici ve Atölye Spreyleri",
       "badge": "MOTIP Hareket & Bakım",
-      "tag": "Paslanarak kaynamış cıvata, somun ve menteşelere kılcal nüfuzla girip bağlantıyı gevşeten pas sökücü ve nem itici çok amaçlı yağlayıcı 500 ml sprey",
+      "tag": "Paslanıp kaynamış cıvata ve somunları kılcal nüfuzla gevşeten Pas Sökücü ve nem itici Çok Amaçlı Yağlayıcı (500 ml)",
       "seoTitle": "MOTIP Pas Sökücü ve Çok Amaçlı Yağlayıcı | İzmir Pervan",
-      "seoDescription": "MOTIP 500 ml Pas Sökücü ve Çok Amaçlı Yağlayıcı teknik sprey. Sıkışmış cıvata, somun, kilit ve menteşe bakımı Balçova ve Urla stoklarında.",
-      "summary": "Yüksek kılcal nüfuz kabiliyetiyle paslanarak sıkışmış somun, cıvata ve mekanizmaları kırmadan gevşeten MOTIP Pas Sökücü ve çok amaçlı nem itici yağlayıcı teknik spreydir.",
+      "seoDescription": "MOTIP 500 ml Pas Sökücü ve Çok Amaçlı Yağlayıcı teknik sprey. Kaynamış cıvata, somun, flanş, kilit ve menteşe bakımı.",
+      "summary": "Düşük viskoziteli kılcal nüfuz yağı ve grafit/MoS2 desteğiyle paslanarak kaynamış cıvata, saplama ve menteşeleri kırmadan gevşetir. Çok amaçlı yağlayıcı ise metal yüzeyden nemi uzaklaştırıp ince koruyucu film bırakır.",
       "sizes": [
         "500 ml MOTIP Pas Sökücü",
         "500 ml MOTIP Çok Amaçlı Yağlayıcı"
@@ -1507,7 +1507,7 @@
       "usageAreas": [
         "Otomotiv servis, şantiye ve sanayide paslanmış cıvata, saplama ve flanş sökümü",
         "Gıcırdayan kapı menteşesi, kilit göbeği, kepenk rayı ve el aleti bakımı",
-        "Deniz nemine maruz Urla/Çeşme kıyı yapılarında metal eklem koruma"
+        "Nemli dış ortamlarda paslanmış metal eklem, menteşe ve kilit bakımı"
       ],
       "specs": {
         "structure": "Düşük Viskoziteli Penetrasyon Yağı + Korozyon İnhibitörü",
@@ -1520,8 +1520,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Ağır paslanmış cıvatalarda spreyi sıktıktan sonra hemen zorlamak yerine 5 - 10 dakika nüfuz etmesini beklemek ve hafif çekiç titreşimi vermek saplamanın kırılmasını önler.",
-        "Bağlantı sökülüp temizlendikten sonra uzun süreli koruma ve ağır yük yağlaması için MOTIP Beyaz Gres veya Sıvı Gres uygulanmalıdır."
+        "Ağır paslanmış cıvataya spreyi sıkar sıkmaz anahtarla abanmayın; 5 - 10 dakika nüfuz etmesini bekleyip hafif çekiç titreşimi vererek saplamayı kırmadan sökün.",
+        "Bağlantıyı söküp temizledikten sonra uzun süreli yük yağlaması için MOTIP Beyaz Gres veya Sıvı Gres uygulayın."
       ],
       "relatedIds": [
         "motip-beyaz-sivi-gres",
@@ -1537,10 +1537,10 @@
       "deptId": "motipTechPanel",
       "categoryLabel": "MOTIP Teknik Bakım, Yağlama, Temizleyici ve Atölye Spreyleri",
       "badge": "PTFE Gres & Zincir",
-      "tag": "Dişli, rulman, kapı menteşesi, garaj rayı ve motosiklet/makine zincirlerinde su yıkamasına dirençli uzun ömürlü yağlama sağlayan 500 ml gres spreyi",
+      "tag": "Dişli, garaj kapısı rayı, menteşe ve zincirlerde su yıkamasına dirençli 500 ml PTFE Beyaz Gres, Sıvı Gres ve Zincir Spreyi",
       "seoTitle": "MOTIP Beyaz Gres, Sıvı Gres & Zincir Spreyi | İzmir Pervan",
-      "seoDescription": "MOTIP 500 ml PTFE Beyaz Gres, Sıvı Gres ve Zincir Yağlayıcı sprey. Dişli, menteşe, kepenk ve zincir bakımı Balçova ve Urla stoklarında.",
-      "summary": "Püskürtme anında ince yağ gibi dar boşluklara işleyip saniyeler içinde akmayan koruyucu gres filmine dönüşen MOTIP Beyaz Gres, Sıvı Gres ve Zincir Yağlayıcı teknik serisidir.",
+      "seoDescription": "MOTIP 500 ml PTFE Beyaz Gres, Sıvı Gres ve Zincir Yağlayıcı sprey. Garaj rayı, rulman, menteşe ve zincirlerde akmayan yağlama.",
+      "summary": "Püskürtme anında ince yağ gibi dar toleranslı boşluklara işler, kısa sürede akmayan yapışkan gres filmine dönüşür. PTFE katkılı Beyaz Gres, Sıvı Gres ve sıçrama yapmayan Zincir Spreyi seçenekleriyle gelir.",
       "sizes": [
         "500 ml MOTIP Beyaz Gres (PTFE)",
         "500 ml MOTIP Sıvı Gres",
@@ -1557,13 +1557,13 @@
         "consumption": "Temizlenmiş Hareketli Parçaya İnce Eşit Tabaka",
         "coverage": "Yüksek Basınç Dayanımı, Su ve Tuz Püskürtmeye Dirençli",
         "color": "Beyaz (Görünür Kontrollü) / Şeffaf Kehribar",
-        "curing": "Saniyeler İçinde Akmayan Yapışkan Yağlama Filmi",
+        "curing": "Kısa Sürede Akmayan Yapışkan Yağlama Filmi",
         "standard": "MOTIP Endüstriyel Hareket & Yağlama Serisi",
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yeni gres sıkmadan önce mekanizmadaki eski kirli yağ ve kum karışımı MOTIP Fren Balata Temizleyici ile arındırılırsa aşınma yarı yarıya düşer.",
-        "Beyaz Gres püskürtüldüğü noktada görünür kaldığı için bakım kontrolünü kolaylaştırır; yüksek devirli zincirlerde sıçrama yapmayan Zincir Spreyi tercih edilmelidir."
+        "Taze gres sıkmadan önce dişli ve raylardaki eski kirli yağı ve kum kalıntısını MOTIP Fren Balata Temizleyici ile akıtın; aşınma belirgin biçimde azalır.",
+        "Beyaz Gres uygulandığı noktada gözle takip kolaylığı verir; yüksek devirli tahrik zincirlerinde ise savrulma yapmayan MOTIP Zincir Spreyi kullanın."
       ],
       "relatedIds": [
         "motip-pas-sokucu-sprey",
@@ -1579,10 +1579,10 @@
       "deptId": "motipTechPanel",
       "categoryLabel": "MOTIP Teknik Bakım, Yağlama, Temizleyici ve Atölye Spreyleri",
       "badge": "Plastik & Fitil Bakım",
-      "tag": "Plastik, kauçuk kapı fitili, PVC doğrama contası ve kayar mekanizmalarda yapışmayı, gıcırtıyı ve donmayı önleyen renksiz 500 ml silikon sprey",
+      "tag": "Kauçuk fitil, PVC pencere contası ve plastik kızaklarda gıcırtıyı ve donmayı önleyen renksiz 500 ml silikon sprey",
       "seoTitle": "MOTIP Silikon ve Kalıp Ayırıcı Sprey 500 ml | İzmir Pervan",
-      "seoDescription": "MOTIP 500 ml Silikon Sprey ve Silikon Kalıp Ayırıcı. Kapı fitili, PVC doğrama, plastik aksam ve kalıp bakımı Balçova ve Urla stoklarında.",
-      "summary": "Plastik ve kauçuk parçaları kuruyup çatlamaktan koruyan, su itici ve antistatik yapısıyla gıcırtıyı kesen 500 ml MOTIP Silikon Sprey ve kalıp ayırıcıdır.",
+      "seoDescription": "MOTIP 500 ml Silikon Sprey ve Kalıp Ayırıcı (-50°C / +200°C). PVC pencere contası, araç kapı fitili ve enjeksiyon kalıp bakımı.",
+      "summary": "Yüksek saflıkta su itici silikon yağı plastik ve kauçuk parçaların kuruyup çatlamasını önler, -50°C ile +200°C arasında kararlı kalır. Leke bırakmayan antistatik filmle gıcırtıyı keser ve kalıp ayırma sağlar.",
       "sizes": [
         "500 ml MOTIP Silikon Sprey",
         "500 ml MOTIP Silikon Kalıp Ayırıcı"
@@ -1603,8 +1603,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Silikon spreyler boya tutunmasını bozan son derece kaygan bir bariyer oluşturur; bu nedenle boya atölyelerinde boyanacak parçaların yakınında kesinlikle püskürtülmemelidir.",
-        "Kış aylarında araç kapı fitillerine ve yazın güneşte sertleşen PVC pencere contalarına yılda iki kez uygulanması lastik ömrünü uzatır."
+        "Silikon yağı boya tutunmasını bozan yüksek kayganlıkta bir tabaka bırakır; boya atölyelerinde boyanacak parçaların yakınında püskürtmeyin.",
+        "Kışın donmaya karşı araç kapı fitillerine, yazın sertleşmeye karşı PVC pencere contalarına yılda iki kez ince film halinde uygulayın."
       ],
       "relatedIds": [
         "motip-beyaz-sivi-gres",
@@ -1620,10 +1620,10 @@
       "deptId": "motipTechPanel",
       "categoryLabel": "MOTIP Teknik Bakım, Yağlama, Temizleyici ve Atölye Spreyleri",
       "badge": "Yüksek Basınçlı Temizleyici",
-      "tag": "Fren diskleri, kampana, debriyaj ve metal parçalardaki gres, yağ ve balata tozunu kalıntı bırakmadan anında çözen yüksek basınçlı 500 ml sprey",
+      "tag": "Fren diski, balata, debriyaj ve metal parçalardaki yağ ve gresi kalıntısız çözen 360° valfli 500 ml temizleyici",
       "seoTitle": "MOTIP Fren Balata & Motor Temizleyici 500 ml | İzmir Pervan",
-      "seoDescription": "MOTIP 500 ml Fren Balata Temizleyici ve Motor Temizleyici sprey. Kalıntısız yağ çözücü yüksek basınçlı temizlik Balçova ve Urla stokta.",
-      "summary": "Güçlü jet püskürtmesi ve yüksek çözücü gücüyle fren balatası, disk, debriyaj ve yağlı metal aksamlardaki kir ve gresi kalıntısız hızla uçurarak temizleyen 500 ml spreydir.",
+      "seoDescription": "MOTIP 500 ml 360° valfli Fren Balata Temizleyici ve Motor Temizleyici. Asetonsuz, iletken olmayan hızlı yağ çözücü sprey.",
+      "summary": "Yüksek basınçlı 360° jet püskürtmesiyle fren diski, kaliper, debriyaj ve yağlı makine parçalarındaki gres ve balata tozunu akıtarak söker. Asetonsuz ve hızlı buharlaşan yapısı geride yağlı kalıntı bırakmaz.",
       "sizes": [
         "500 ml MOTIP Fren Balata Temizleyici",
         "500 ml MOTIP Motor Temizleyici"
@@ -1639,13 +1639,13 @@
         "consumption": "Kirli Metal Parçaya Akıtma Yöntemiyle Doğrudan Püskürtme",
         "coverage": "Asetonsuz / İletken Olmayan Hızlı Buharlaşma",
         "color": "Renksiz Şeffaf",
-        "curing": "Saniyeler İçinde Tam Buharlaşma, Yağsız Kuru Yüzey",
+        "curing": "Hızlı Tam Buharlaşma, Yağsız Kuru Yüzey",
         "standard": "MOTIP Servis & Atölye Temizleyici Standardı",
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yüksek çözücü gücü nedeniyle kauçuk hortumlar, boyalı kaporta ve plastik parçalar üzerinde uzun süre bekletilmemeli, taşan damlalar hemen bezle silinmelidir.",
-        "Sprey boya veya yapıştırıcı uygulamasından önce yağlı metal yüzeyleri temizlemek için en hızlı hazırlık adımıdır."
+        "Güçlü solvent yapısı kauçuk hortum, plastik trim ve boyalı kaportaya zarar verebilir; bu parçalara taşan damlaları bekletmeden bezle silin.",
+        "Sprey boya, çinko sprey veya endüstriyel yapıştırıcı öncesi yağlı çıplak metalleri arındırmak için hızlı bir hazırlık katıdır."
       ],
       "relatedIds": [
         "motip-kontak-temizleyici",
@@ -1661,10 +1661,10 @@
       "deptId": "motipTechPanel",
       "categoryLabel": "MOTIP Teknik Bakım, Yağlama, Temizleyici ve Atölye Spreyleri",
       "badge": "Kalıntısız Elektronik",
-      "tag": "Elektrik panosu, soket, röle, sigorta kutusu ve sensör kontaklarındaki oksit ve yağı plastiklere zarar vermeden kalıntısız temizleyen 500 ml sprey",
+      "tag": "Elektrik panosu, röle, soket ve sensörlerdeki oksit ve yağı plastiklere zarar vermeden çözen 500 ml kontak spreyi",
       "seoTitle": "MOTIP Elektrik Kontak Temizleyici 500 ml | İzmir Pervan",
-      "seoDescription": "MOTIP 500 ml Elektrik Kontak Temizleyici sprey. Pano, soket, kart ve sensörlerde iletkenlik yenileyen kalıntısız temizlik İzmir stokta.",
-      "summary": "Elektrik ve elektronik bağlantılarda voltaj düşümü ve temassızlık yaratan kir, yağ ve oksit tabakasını iletken olmayan kalıntısız formülüyle temizleyen 500 ml spreydir.",
+      "seoDescription": "MOTIP 500 ml yağsız Elektrik Kontak Temizleyici sprey. Pano, şalter, klemens ve araç sensör soketleri için kalıntısız temizlik.",
+      "summary": "Elektrik ve elektronik bağlantılarda temassızlık ve voltaj düşümü yaratan yağ, kir ve hafif oksit filmini temizler. İletken olmayan, plastik dostu hassas solvent yapısı hızla buharlaşıp kuru yüzey bırakır.",
       "sizes": [
         "500 ml MOTIP Kontak Temizleyici (Yağsız / Kalıntısız)"
       ],
@@ -1677,15 +1677,15 @@
         "structure": "İletken Olmayan, Aşındırmayan Hassas Elektronik Solvent",
         "packaging": "500 ml İnce Pipetli Aerosol",
         "consumption": "Enerjisi Kesilmiş Bağlantıya Kısa Püskürtme",
-        "coverage": "Plastik ve İzolasyon Dostu, Sıfır Yağlı Kalıntı",
+        "coverage": "Plastik ve İzolasyon Dostu, Yağlı Kalıntı Bırakmaz",
         "color": "Renksiz Şeffaf",
-        "curing": "Saniyeler İçinde Tam Buharlaşma",
+        "curing": "Hızlı Tam Buharlaşma",
         "standard": "MOTIP Elektrik & Otomotiv Bakım Serisi",
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Uygulama öncesinde elektrik devresinin enerjisi mutlaka kesilmeli ve sprey tamamen buharlaşıp kuruduktan (en az 5 - 10 dakika) sonra sisteme tekrar enerji verilmelidir.",
-        "Fren balata temizleyici plastik elektronik soketleri eritebilir; elektrik bağlantılarında daima özel Kontak Temizleyici kullanılmalıdır."
+        "Püskürtmeden önce devrenin enerjisini kesin; solvent tamamen buharlaşıp soket içi kuruyana kadar en az 5 - 10 dakika bekleyip öyle enerji verin.",
+        "Fren balata temizleyici plastik elektronik soketleri eritebilir; pano ve soket bakımında yalnızca Kontak Temizleyici kullanın."
       ],
       "relatedIds": [
         "motip-fren-balata-temizleyici",
@@ -1701,10 +1701,10 @@
       "deptId": "motipTechPanel",
       "categoryLabel": "MOTIP Teknik Bakım, Yağlama, Temizleyici ve Atölye Spreyleri",
       "badge": "Katodik Galvaniz Koruma",
-      "tag": "Kaynak dikişi ve kesilmiş galvaniz çelikte katodik pas koruması sağlayan Çinko, parlak Alüminyum Çinko ve paslanmaz çelik görünümünde Inox sprey",
+      "tag": "Galvaniz kesim ve kaynak dikişlerinde DIN 50021 katodik pas koruması veren 400 ml Çinko, Alüminyum Çinko ve Inox",
       "seoTitle": "MOTIP Çinko, Alüminyum Çinko & Inox Sprey | İzmir Pervan",
-      "seoDescription": "MOTIP 400 ml Çinko Sprey, Alüminyum Çinko ve Paslanmaz Inox Sprey. Galvaniz kaynak tamiri ve kıyı korozyon koruması İzmir stoklarında.",
-      "summary": "Sıcak daldırma galvaniz kesim ve kaynak noktalarını soğuk galvanizleme ile paslanmadan koruyan MOTIP Çinko, Alüminyum Çinko ve Paslanmaz Inox sprey grubudur.",
+      "seoDescription": "MOTIP 400 ml Çinko, Alüminyum Çinko ve 316L Paslanmaz Inox sprey. DIN 50021 tuz testli soğuk galvaniz ve kaynak dikişi tamiri.",
+      "summary": "Sıcak daldırma galvaniz profillerin kesim ve kaynak noktalarına soğuk galvanizleme ile katodik pas koruması sağlar. Mat Çinko, parlak Alüminyum Çinko ve 316L Paslanmaz Inox seçenekleri punta kaynağına uygundur.",
       "sizes": [
         "400 ml MOTIP Çinko Sprey (Mat Galvaniz)",
         "400 ml MOTIP Alüminyum Çinko (Parlak Galvaniz)",
@@ -1712,7 +1712,7 @@
       ],
       "usageAreas": [
         "Çelik konstrüksiyon, güneş paneli sehpası ve galvaniz korkuluk kaynak dikiş tamiri",
-        "Urla ve Çeşme sahil ikliminde dış mekan metal ekipmanlarda katodik pas koruması",
+        "Kıyı ve açık alan dış mekan çelik ekipmanlarında DIN 50021 katodik pas koruması",
         "Paslanmaz çelik mutfak, tekne ve korkuluk parçalarının kaynak sonrası renk eşleştirme"
       ],
       "specs": {
@@ -1726,8 +1726,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yüksek metal tozu içeriği nedeniyle bilye serbest kaldıktan sonra kutu mutlaka en az 2 - 3 dakika kuvvetlice çalkalanmalı, uygulama sırasında valf tıkanmaması için ara ara tekrar çalkalanmalıdır.",
-        "Katodik korumanın çalışması için Çinko Sprey boyalı yüzeye değil doğrudan çıplak, yağsız çelik veya kaynak dikişine uygulanmalıdır."
+        "Metal tozu oranı yüksek olduğu için bilye serbest kaldıktan sonra kutuyu en az 2 - 3 dakika kuvvetlice çalkalayın; uygulama sırasında tıkanmayı önlemek için aralıklarla tekrar çalkalayın.",
+        "Katodik korumanın çalışması için boyalı yüzey üzerine değil doğrudan çıplak, yağsız çelik veya taşlanmış kaynak dikişine 2 ince kat sıkın."
       ],
       "relatedIds": [
         "akcali-sprey-astar-antipas",
@@ -1743,10 +1743,10 @@
       "deptId": "motipTechPanel",
       "categoryLabel": "MOTIP Teknik Bakım, Yağlama, Temizleyici ve Atölye Spreyleri",
       "badge": "Kaynak & Talaşlı İmalat",
-      "tag": "MIG/MAG kaynakta torç nozulu ve iş parçasına çapak yapışmasını önleyen silikonsuz gaz altı kaynak spreyi ile matkap-kılavuz ömrünü uzatan kesme yağı",
+      "tag": "MIG/MAG kaynakta çapak yapışmasını önleyen silikonsuz Gaz Altı Kaynak Spreyi ve takım ömrü uzatan Kesme Yağı",
       "seoTitle": "MOTIP Gaz Altı Kaynak ve Kesme Delme Spreyi | İzmir Pervan",
-      "seoDescription": "MOTIP 400 ml silikonsuz Gaz Altı Kaynak Spreyi ve Kesme-Delme Yağlama Spreyi. Demir doğrama ve atölyeler için Balçova ve Urla stokta.",
-      "summary": "Kaynak sonrası boyamayı bozmayan silikonsuz Gaz Altı Kaynak çapak önleyici sprey ile çelik/paslanmaz delme ve diş açmada takım ömrünü uzatan Kesme & Delme Yağlama spreyidir.",
+      "seoDescription": "MOTIP 400 ml silikonsuz Gaz Altı Kaynak Spreyi ve Kesme-Delme Yağlama Spreyi. Demir doğrama ve talaşlı imalat atölyeleri için.",
+      "summary": "Silikonsuz Gaz Altı Kaynak Spreyi torç nozulu ve iş parçasına kaynak çapağı yapışmasını keser, sonrası boyama ve galvanizlemeyi bozmaz. Kesme & Delme Yağlama Spreyi çelik ve paslanmazda matkap ve kılavuz yanmasını önler.",
       "sizes": [
         "400 ml MOTIP Gaz Altı Kaynak Spreyi (Silikonsuz)",
         "400 ml MOTIP Kesme & Delme Yağlama Spreyi"
@@ -1767,8 +1767,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Gaz Altı Kaynak Spreyi kesinlikle silikon içermez; böylece kaynak bittikten sonra parçayı MOTIP Çinko Sprey veya Akçalı/Vual boya ile boyarken boya krateri (balık gözü) oluşmaz.",
-        "Kesme & Delme Yağlama Spreyi özellikle paslanmaz çelikte matkap ucunun yanmasını engelleyerek temiz ve çapaksız delik açar."
+        "Kaynak spreyi silikon içermez; kaynak bitiminde parçayı MOTIP Çinko Sprey veya Akçalı/Vual boya ile boyarken yüzeyde krater (balık gözü) açılmaz.",
+        "Paslanmaz çelik delme ve diş açma işlemlerinde uca aralıklarla Kesme & Delme Spreyi sıkarak takım ısınmasını düşürün ve çapaksız kesim alın."
       ],
       "relatedIds": [
         "motip-cinko-inox-sprey",
@@ -1784,10 +1784,10 @@
       "deptId": "motipTechPanel",
       "categoryLabel": "MOTIP Teknik Bakım, Yağlama, Temizleyici ve Atölye Spreyleri",
       "badge": "Atölye & Montaj Grubu",
-      "tag": "Ahşap, taş ve metaldeki eski boyaları kabartarak söken Boya Sökücü, kumaş-sünger için Yapışkan Sprey ve tesisat testi için Gaz Kaçak Arama Spreyi",
+      "tag": "Dikeyde akmayan jel Boya Sökücü, sünger-kumaş için Yapışkan Sprey ve tesisat testi için Gaz Kaçak Arama Spreyi",
       "seoTitle": "MOTIP Boya Sökücü, Yapışkan & Kaçak Spreyi | İzmir Pervan",
-      "seoDescription": "MOTIP 400-500 ml Boya Sökücü Sprey, Yapışkan Sprey ve Gaz Kaçak Arama Spreyi. Tadilat, döşeme ve tesisat testi için İzmir stoklarında.",
-      "summary": "Eski boya katmanlarını kazımadan kabartan jel yapılı Boya Sökücü, geniş yüzey montajları için Yapışkan Sprey ve basınçlı hatlar için köpüklü Gaz Kaçak Arama sprey grubudur.",
+      "seoDescription": "MOTIP 400-500 ml Jel Boya Sökücü, Kontak Yapışkan Sprey ve köpüklü Gaz Kaçak Arama Spreyi. Tadilat ve tesisat kontrolü.",
+      "summary": "Dikeyde akmayan jel Boya Sökücü ahşap, taş ve metaldeki çok katlı boyaları 15 - 30 dakikada kabartır. Aynı atölye grubunda geniş yüzeyler için Yapışkan Sprey ve basınçlı hatlar için köpüklü Gaz Kaçak Arama Spreyi yer alır.",
       "sizes": [
         "500 ml MOTIP Boya Sökücü Sprey",
         "500 ml MOTIP Yapışkan Sprey",
@@ -1809,8 +1809,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Boya Sökücü Sprey plastik ve PVC yüzeylere zarar verebilir; ahşap, metal, taş ve beton üzerindeki eski kaplamalarda kullanılmalı ve eldiven-gözlük takılmalıdır.",
-        "Yapışkan Sprey ile kalıcı güçlü yapıştırma için her iki yüzeye ince püskürtüp 5 dakika bekledikten sonra parçaları kuvvetlice bastırın."
+        "Boya Sökücü sert plastik ve PVC yüzeyleri eritebilir; yalnızca ahşap, metal, taş ve beton üzerindeki eski boyalarda eldiven ve gözlük takarak kullanın.",
+        "Yapışkan Sprey ile kalıcı yapıştırma yaparken her iki yüzeye ince kat sıkın, 5 dakika açık süre bekleyip parçaları bastırarak birleştirin."
       ],
       "relatedIds": [
         "motip-fren-balata-temizleyici",
@@ -1826,10 +1826,10 @@
       "deptId": "motipCarCarePanel",
       "categoryLabel": "MOTIP Araç Altı Koruma, Kabin, Klima ve Dış Bakım Spreyleri",
       "badge": "Şasi & Taş Koruması",
-      "tag": "Araç çamurluk içi, marşpiyel ve şasi altında taş vuruntusu, pas ve yol sesini kesen boyanabilir Pütür Sprey ile kapı içi pas önleyici Boşluk Mumu",
+      "tag": "Şasi altı ve marşpiyelde taş darbesi ve sesi kesen boyanabilir Pütür ile kapalı boşluklar için 360° hortumlu Mum Sprey",
       "seoTitle": "MOTIP Araç Altı Pütür ve Mum Spreyi 500 ml | İzmir Pervan",
-      "seoDescription": "MOTIP 500 ml Araç Altı Pütür Spreyi (Siyah/Gri/Beyaz) ve Boşluk Koruma Mum Spreyi. Şasi, marşpiyel ve tekne pas koruması İzmir stokta.",
-      "summary": "Çamurluk içi, marşpiyel ve araç altında elastik taş darbesi ve ses yalıtım dokusu oluşturan Pütür Spreyi ile kapalı şasi boşluklarını paslanmadan koruyan Mum Sprey grubudur.",
+      "seoDescription": "MOTIP 500 ml Araç Altı Pütür Spreyi (Siyah/Gri) ve hortumlu Boşluk Koruma Mum Spreyi. Marşpiyel, çamurluk içi ve şasi koruması.",
+      "summary": "Sentetik kauçuk reçineli Pütür Sprey çamurluk içi ve marşpiyelde elastik taş darbesi ve yol sesi bariyeri oluşturur, 2 - 4 saatte kuruyup üzeri boyanabilir. 360° hortumlu Boşluk Mumu kapı ve eşik içlerini paslanmaya karşı kaplar.",
       "sizes": [
         "500 ml MOTIP Pütür Spreyi (Siyah / Gri)",
         "500 ml MOTIP Boşluk Koruma Mum Spreyi (Hortumlu)"
@@ -1837,7 +1837,7 @@
       "usageAreas": [
         "Otomobil, karavan ve ticari araç marşpiyel, çamurluk içi ve şasi altı koruması",
         "Kapı içi, eşik boşluğu ve bagaj kenarlarında içten paslanmayı kesen mumlama",
-        "Kıyı nemi ve çakıllı köy yollarında alt gövde korozyon ve ses yalıtımı"
+        "Nemli iklim ve çakıllı yollarda alt gövde pas ve ses yalıtımı"
       ],
       "specs": {
         "structure": "Elastik Sentetik Kauçuk/Reçine Pütür / Penetran Koruyucu Mum",
@@ -1850,8 +1850,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Uygulama öncesi şasi altındaki çamur, gevşek pas ve yağ tamamen temizlenip kurutulmalıdır; nemli pas üstüne pütür atmak korozyonu altta hapseder.",
-        "MOTIP Pütür Spreyi tam kuruduktan sonra istenirse üstüne araç renginde akrilik sprey boya uygulanabilir."
+        "Pütür sıkmadan önce şasi altındaki çamur, gevşek pas ve yağı tamamen arındırıp yüzeyi kurutun; nemli pas üstüne atılan pütür korozyonu altta yürütür.",
+        "Pütür filmi 2 - 4 saatte tam kuruduktan sonra gerekirse üstüne araç gövde renginde akrilik sprey boya uygulayabilirsiniz."
       ],
       "relatedIds": [
         "motip-cinko-inox-sprey",
@@ -1867,10 +1867,10 @@
       "deptId": "motipCarCarePanel",
       "categoryLabel": "MOTIP Araç Altı Koruma, Kabin, Klima ve Dış Bakım Spreyleri",
       "badge": "Egzoz, Kaliper & Barbekü",
-      "tag": "Egzoz susturucusu, motor bloğu, barbekü ve şömine dış yüzeylerinde yüksek sıcaklığa, yakıta ve hava şartlarına dayanıklı 400 ml MOTIP silikon boya",
+      "tag": "Egzoz, motor bloğu, barbekü ve soba dış yüzeyleri için 160°C termal kürlenmeli 400 ml MOTIP silikon boya",
       "seoTitle": "MOTIP Yüksek Isıya Dayanıklı Sprey Boya | İzmir Pervan",
-      "seoDescription": "MOTIP 400 ml yüksek ısıya dayanıklı sprey boya (Mat Siyah, Gümüş, Antrasit, Kırmızı). Egzoz, barbekü ve motor bloğu İzmir stokta.",
-      "summary": "Silikon reçine teknolojisiyle egzoz, motor aksamı, barbekü ve soba gibi yüksek sıcaklıklı metal yüzeylerde yanmadan ve soyulmadan koruma sağlayan 400 ml MOTIP boyadır.",
+      "seoDescription": "MOTIP 400 ml Yüksek Isıya Dayanıklı Sprey Boya (Mat Siyah, Gümüş, Antrasit, Kırmızı). Egzoz, motor bloğu ve barbekü koruması.",
+      "summary": "Silikon reçine formülüyle egzoz susturucusu, motor bloğu ve barbekü gövdelerinde yüksek sıcaklığa ve yakıt temasına dayanır. Astarsız çıplak metale 2 - 3 ince kat atılır ve 160°C'de 30 - 60 dakikada termal kürlenir.",
       "sizes": [
         "400 ml Mat Siyah",
         "400 ml Gümüş / Alüminyum",
@@ -1893,8 +1893,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kesinlikle standart astar kullanılmamalıdır; yüzey tel fırça ve yağ çözücüyle çıplak metale indirilip doğrudan soğuk yüzeye boyanmalıdır.",
-        "Boyanın çizilme ve benzin direncini kazanması için oda sıcaklığında kuruduktan sonra parçanın yaklaşık 160°C civarında 30 - 60 dakika ısıtılarak kürlenmesi gerekir."
+        "Altına normal astar sürmeyin; metali tel fırça ve yağ çözücüyle çıplak hale getirip soğuk yüzeye doğrudan 2 - 3 ince kat atın.",
+        "Filmin çizilme ve benzin direncini kazanması için 1 saat hava kurumasından sonra parçayı 160°C civarında 30 - 60 dakika ısıtarak kürleyin."
       ],
       "relatedIds": [
         "akcali-sprey-soba-yuksek-hararet",
@@ -1910,10 +1910,10 @@
       "deptId": "motipCarCarePanel",
       "categoryLabel": "MOTIP Araç Altı Koruma, Kabin, Klima ve Dış Bakım Spreyleri",
       "badge": "Kabin & Hava Hijyeni",
-      "tag": "Araç klima evaporatörü ve havalandırma kanallarındaki kötü kokuyu ve birikintiyi temizleyen köpüklü Klima Temizleyici ve tek basımlık Klima Bombası",
+      "tag": "Havalandırma kanallarını temizleyen 500 ml hortumlu köpük Klima Temizleyici ve 150 ml tek basımlık Koku Giderici",
       "seoTitle": "MOTIP Klima Temizleyici ve Koku Giderici | İzmir Pervan",
-      "seoDescription": "MOTIP Klima Temizleyici köpük sprey ve araç içi Klima Koku Giderici (klima bombası). Yaz bakımı ve kabin hijyeni İzmir stoklarında.",
-      "summary": "Araç havalandırma kanallarını uzun hortumuyla derinlemesine temizleyen köpüklü MOTIP Klima Temizleyici ile iç sirkülasyonda kötü kokuyu gideren Klima Koku Giderici grubudur.",
+      "seoDescription": "MOTIP 500 ml hortumlu köpük Klima Temizleyici ve 150 ml tek kullanımlık Klima Koku Giderici. Araç kabin ve evaporatör bakımı.",
+      "summary": "Uzatma hortumlu 500 ml köpük Klima Temizleyici evaporatör ve hava kanallarındaki birikintiyi temizler. 150 ml tek basımlık Klima Koku Giderici ise kapalı sirkülasyonda kabin içi kötü kokuları uzaklaştırır.",
       "sizes": [
         "500 ml MOTIP Klima Temizleyici (Uzatma Hortumlu Köpük)",
         "150 ml MOTIP Klima Koku Giderici (Tek Basımlık)"
@@ -1934,8 +1934,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "En kalıcı hijyen için eski polen filtresi söküldükten sonra köpüklü Klima Temizleyici kanal içine uygulanmalı, köpük sönüp tahliyeden aktıktan sonra yeni polen filtresi takılmalıdır.",
-        "150 ml Koku Giderici kullanılırken klima soğuk iç sirkülasyonda maksimum fan hızında çalıştırılır, tüm camlar kapatılır ve işlem bitiminde kabin iyice havalandırılır."
+        "Köpüklü Klima Temizleyici'yi eski polen filtresini söktükten sonra kanal içine uygulayın; köpük sönüp tahliyeden aktıktan sonra yeni polen filtresini takın.",
+        "150 ml Koku Giderici'yi kullanırken klimayı soğuk iç sirkülasyonda en yüksek fan kademesinde çalıştırıp camları kapatın; bitince kabini 15 - 30 dakika havalandırın."
       ],
       "relatedIds": [
         "motip-torpido-deri-tekstil",
@@ -1951,17 +1951,17 @@
       "deptId": "motipCarCarePanel",
       "categoryLabel": "MOTIP Araç Altı Koruma, Kabin, Klima ve Dış Bakım Spreyleri",
       "badge": "İç Mekan & Döşeme",
-      "tag": "Araç torpido plastiklerini tozdan ve UV güneşinden koruyan Torpido Spreyi, deri besleyici Deri Koruyucu ve leke itici Koltuk Tekstil Koruyucu",
+      "tag": "UV koruyucu Torpido Bakım Spreyi, besleyici Deri Koruyucu ve leke itici Koltuk Tekstil Koruyucu (500-600 ml)",
       "seoTitle": "MOTIP Torpido, Deri & Tekstil Koruyucu | İzmir Pervan",
-      "seoDescription": "MOTIP Torpido Temizleme ve Bakım Spreyi, Deri Koruyucu ve Koltuk Tekstil Koruyucu sprey. Araç iç bakımı Balçova ve Urla stoklarında.",
-      "summary": "Araç içi plastik torpidoyu antistatik koruyan Torpido Bakım Spreyi, deri döşemeyi yumuşatan Deri Koruyucu ve kumaş koltuklarda su-leke iticilik sağlayan Tekstil Koruyucu grubudur.",
+      "seoDescription": "MOTIP 600 ml Torpido Spreyi (Mat/Parlak), 500 ml Deri Koruyucu ve Tekstil Temizleyici & Koruyucu. Araç içi kabin bakımı.",
+      "summary": "Antistatik Torpido Bakım Spreyi konsol plastiklerini toz ve UV solmasına karşı korur. Deri Koruyucu koltuk ve döşemeyi yumuşak tutar, Tekstil Koruyucu ise kumaş yüzeylere su ve leke iticilik kazandırır.",
       "sizes": [
         "600 ml MOTIP Torpido Spreyi (Mat / Parlak)",
         "500 ml MOTIP Tekstil Temizleyici & Koruyucu",
         "500 ml MOTIP Deri Koruyucu"
       ],
       "usageAreas": [
-        "Ege yaz sıcağında güneşe maruz kalan araç torpido, kapı paneli ve konsolları",
+        "Yaz sıcağında güneşe maruz kalan araç torpido, kapı paneli ve konsolları",
         "Kumaş oto koltukları, paspas ve tavan döşemelerinde leke temizleme ve koruma",
         "Deri oto koltuğu, direksiyon ve ev/ofis deri mobilya bakımı"
       ],
@@ -1976,8 +1976,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Ön camda güneş yansıması yapmaması için torpido üst yüzeyinde parlak yerine mat bitişli Torpido Bakım Spreyi tercih edilmeli ve mikrofiber bezle eşit yayılmalıdır.",
-        "Direksiyon simidi ve pedallar kayganlık riski nedeniyle asla torpido parlatıcı ile silinmemelidir."
+        "Ön camda güneş parlaması yapmaması için torpido üstünde parlak yerine mat Torpido Bakım Spreyi seçin ve mikrofiber bezle eşit yayın.",
+        "Kayganlık tehlikesi nedeniyle direksiyon simidine, vites topuzuna ve pedallara torpido parlatıcı sürmeyin."
       ],
       "relatedIds": [
         "motip-klima-temizleyici",
@@ -1993,10 +1993,10 @@
       "deptId": "motipCarCarePanel",
       "categoryLabel": "MOTIP Araç Altı Koruma, Kabin, Klima ve Dış Bakım Spreyleri",
       "badge": "Tekerlek Bakım Grubu",
-      "tag": "İnatçı fren balata tozunu çözen Jant Temizleyici, lastik yanaklarını besleyen Lastik Parlatıcı ve yolda stepnesiz acil çözüm Lastik Tamir Köpüğü",
+      "tag": "Asitsiz Jant Temizleyici, lastik yanak koruyucu Lastik Parlatıcı ve acil 500 ml Lastik Tamir Köpüğü grubu",
       "seoTitle": "MOTIP Jant Temizleyici & Lastik Tamir Köpüğü | İzmir Pervan",
-      "seoDescription": "MOTIP 500 ml Jant Temizleyici, Lastik Parlatıcı ve acil Lastik Tamir Köpüğü. Araç tekerlek bakımı Balçova ve Urla stoklarında.",
-      "summary": "Alaşım ve çelik jantlardaki yanmış balata tozunu çözen Jant Temizleyici, çatlamayı önleyen Lastik Parlatıcı ve patlak lastiği geçici şişiren Lastik Tamir Köpüğü serisidir.",
+      "seoDescription": "MOTIP 500 ml Asitsiz Jant Temizleyici, Lastik Parlatıcı ve acil Lastik Tamir Köpüğü. Tekerlek temizliği ve acil yol desteği.",
+      "summary": "Asitsiz Jant Temizleyici alaşım ve çelik jantlardaki yanmış fren tozunu 1 - 2 dakikada çözer. Lastik Parlatıcı güneşte grileşen yanakları korur, lateks Lastik Tamir Köpüğü ise küçük taban patlaklarında lastiği geçici şişirir.",
       "sizes": [
         "500 ml MOTIP Jant Temizleyici",
         "500 ml MOTIP Lastik Parlatıcı",
@@ -2018,8 +2018,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Jant Temizleyici kesinlikle sıcak jantlara veya doğrudan kavurucu güneş altında uygulanmamalı, yüzeyde kurumasına izin verilmeden tazyikli suyla durulanmalıdır.",
-        "Lastik Tamir Köpüğü yanak yarılmalarında kullanılmaz; küçük taban deliklerinde acil durum çözümüdür ve ilk fırsatta lastikçiye gösterilmelidir."
+        "Asitsiz Jant Temizleyici'yi sıcak janta veya direkt güneş altında sıkmayın; 1 - 2 dakika bekleyip yüzeyde kurumasına izin vermeden tazyikli suyla durulayın.",
+        "Lastik Tamir Köpüğü yanak yarılmasında çalışmaz; küçük taban deliklerinde acil durum çözümüdür, şişirdikten sonra en yakın lastikçiye uğrayın."
       ],
       "relatedIds": [
         "akcali-sprey-oto-jant",
@@ -2035,10 +2035,10 @@
       "deptId": "motipCarCarePanel",
       "categoryLabel": "MOTIP Araç Altı Koruma, Kabin, Klima ve Dış Bakım Spreyleri",
       "badge": "Cam & Kaporta Bakım",
-      "tag": "Yağışlı sürüşte net görüş veren Yağmur Kaydırıcı ve Buğu Önleyici ile kaportada çizik giderme ve parlaklık sunan MOTIP Hızlı Cila & Pasta grubu",
+      "tag": "Hidrofobik Yağmur Kaydırıcı ve Buğu Önleyici ile kaporta parlatma ve çizik giderme için MOTIP Hızlı Cila & Pasta",
       "seoTitle": "MOTIP Yağmur Kaydırıcı, Buğu Önleyici & Cila | İzmir Pervan",
-      "seoDescription": "MOTIP Yağmur Kaydırıcı, Buğu Önleyici, Cam Temizleyici, Hızlı Cila ve Çizik Giderici Pasta. Oto dış bakım Balçova ve Urla stoklarında.",
-      "summary": "Sürüş güvenliği için hidrofobik Yağmur Kaydırıcı, Buğu Önleyici ve Cam Temizleyici ile araç kaportasını parlatan Hızlı Cila ve Çizik Giderici Pasta dış bakım grubudur.",
+      "seoDescription": "MOTIP Yağmur Kaydırıcı, Buğu Önleyici, Cam Temizleyici, Hızlı Cila ve Çizik Giderici Pasta. Oto cam ve kaporta dış bakımı.",
+      "summary": "Yağmur Kaydırıcı, Buğu Önleyici ve Cam Temizleyici yağışlı ve soğuk havalarda cam görüşünü netleştirir. Silikon-carnauba esaslı Hızlı Cila ve Çizik Giderici Pasta ise kaportada su boncuklanması ve kılcal çizik düzeltmesi verir.",
       "sizes": [
         "500 ml MOTIP Cam Temizleyici / Buğu Önleyici / Yağmur Kaydırıcı",
         "500 ml MOTIP Hızlı Cila & Çizik Giderici Pasta"
@@ -2059,8 +2059,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yağmur Kaydırıcı uygulamadan önce ön cam mutlaka Cam Temizleyici ile yağ ve sinek kalıntısından arındırılmalıdır; temiz cama sürüldüğünde silecek titreşimi yapmaz.",
-        "Hızlı Cila ve Pasta uygulamaları doğrudan güneş altında ısınmış kaporta yerine gölgede, serin yüzeyde yapılmalıdır."
+        "Yağmur Kaydırıcı sürmeden önce ön camı Cam Temizleyici ile yağ ve sinek kalıntısından arındırın; kirli cama sürülen kaplama silecek atlamasına yol açar.",
+        "Hızlı Cila ve Çizik Giderici Pasta'yı güneşte ısınmış kaportaya değil gölgede, serin yüzeye mikrofiber bezle uygulayın."
       ],
       "relatedIds": [
         "motip-jant-lastik-bakim",

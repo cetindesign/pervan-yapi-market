@@ -40,7 +40,7 @@
     "logoWidth": 1012,
     "logoHeight": 177,
     "catalogSearchPlaceholder": "Boru veya seri ara (örn: Silenta 13 dB, PP-RCT, HT-PP, SN8 koruge, PE 100, derinkuyu, PE-Xa)",
-    "catalogIntro": "GF Hakan Plastik'in (Georg Fischer) 36 resmi üstyapı ve altyapı boru ürünü Balçova mağazamız ile Urla ana depomuzda stokludur. Fraunhofer IBP testli 12-18 dB(A) Silenta FR, Silenta Premium, Silenta 3A ve halojensiz Silenta Extreme sessiz atık su sistemleri, beta kristal yapılı Aquasystem PP-RCT ve PP-R temiz su boruları, 95°C HT-PP, UV yağmur oluğu, SN8/SN4 çift cidarlı koruge kanalizasyon, PE muayene bacası, delikli temel drenaj, PE 100 içme suyu, derinkuyu sondaj boruları ile EVOH PE-Xa / PE-RT yerden ısıtma serileri İzmir, Urla ve Çeşme şantiyelerine stoktan sevk edilir.",
+    "catalogIntro": "GF Hakan Plastik'in (Georg Fischer) 36 üstyapı ve altyapı boru ürünü Balçova mağazamız ile Urla ana depomuzda stokludur. Fraunhofer IBP testli 12-18 dB(A) Silenta sessiz atık su boruları, beta kristal yapılı Aquasystem PP-RCT/PP-R temiz su hatları, 95°C HT-PP ve UV yağmur olukları tüm ek parçalarıyla hazırdır. SN8/SN4 koruge kanalizasyon, PE muayene bacası, delikli temel drenaj, PE 100 şebeke, derinkuyu sondaj ve EVOH PE-Xa/PE-RT yerden ısıtma gruplarını İzmir, Urla ve Çeşme şantiyelerine stoktan sevk ediyoruz.",
     "heroImage": "assets/dk-hakan-hero-v1.jpg",
     "heroImageMobile": "assets/dk-hakan-hero-mobile-v1.jpg",
     "heroImageAlt": "Koyu mimari brüt beton tesisat galerisinde açık mavi Silenta akustik atık su kolonu, 45 derece çatal ve mavi şeritli beyaz Aquasystem PP-RCT temiz su boruları",
@@ -167,7 +167,7 @@
           "desc": "Banyo şaftındaki Silenta ve Aquasystem'den bahçe altındaki SN8 koruge, PE muayene bacası, temel drenajı, PE 100 şebeke ve derinkuyu sondaj borusuna kadar tüm kalemler aynı depodadır."
         },
         {
-          "title": "Ege İklimi ve Kıyı Parsellerine Uygun Korozyon Direnci",
+          "title": "Kıyı Parsellerine Uygun Korozyon ve UV Direnci",
           "desc": "Urla ve Çeşme'nin tuzlu kıyı havasında paslanmayan EN 607 UV yağmur olukları, kireç tutmayan Aquasystem borular ve yüksek yeraltı suyunda sızdırmayan PE rögarlarla uzun ömür sağlanır."
         }
       ],
@@ -325,7 +325,7 @@
             "stepNum": "ALT",
             "role": "12 dB B-s1,d0 OTEL / HASTANE",
             "productId": "gf-hakan-silenta-fr-boru",
-            "note": "Yangın yönetmeliğinde B-s1,d0 alev geciktirme ve 12 dB(A) en üst akustik istenen şaftlarda Silenta FR.",
+            "note": "Yangın yönetmeliğinde B-s1,d0 alev geciktirme ve 12 dB(A) akustik sınıfı istenen şaftlarda Silenta FR.",
             "calcNote": "Yüksek akustik / yangın şartnamesi alternatifi"
           },
           {
@@ -380,7 +380,7 @@
             "stepNum": "4",
             "role": "PİRİNÇ GEÇİŞ & VANA",
             "productId": "gf-hakan-aquasystem-pirinc-rakor",
-            "note": "Armatür, kombi ve hidrofor bağlantıları için kanal kilitli CW617N pirinç geçiş rakoru ve dirsek.",
+            "note": "Armatür, kombi ve hidrofor bağlantıları için tırtıl kanallı CW617N pirinç geçiş rakoru ve dirsek.",
             "rateMin": 0.12,
             "rateMax": 0.18,
             "unit": "adet"
@@ -617,7 +617,7 @@
       },
       {
         "q": "Urla ve Çeşme sondaj kuyularında neden mavi PVC-U derinkuyu borusu tercih edilir?",
-        "a": "Ege kıyı bölgelerindeki yüksek mineral ve tuzluluk çelik kuyu muhafaza borularını kısa sürede paslandırıp çökertir. DIN 4925 GF Hakan mavi PVC-U derinkuyu boruları paslanmaz, trapez dişleriyle kaynak gerektirmeden hızla indirilir ve akifer katmanına göre 0,5-2,0 mm yarıklı filtreli veya kapalı seçeneklerle stokumuzda bulunur."
+        "a": "Urla ve Çeşme gibi kıyı bölgelerindeki yüksek mineral ve tuzluluk çelik kuyu muhafaza borularını kısa sürede paslandırıp çökertir. DIN 4925 GF Hakan mavi PVC-U derinkuyu boruları paslanmaz, trapez dişleriyle kaynak gerektirmeden hızla indirilir ve akifer katmanına göre 0,5-2,0 mm yarıklı filtreli veya kapalı seçeneklerle stokumuzda bulunur."
       },
       {
         "q": "GF Hakan Plastik üstyapı ve altyapı borularını İzmir, Urla ve Çeşme şantiyelerine nasıl sevk ediyorsunuz?",
@@ -632,10 +632,10 @@
       "deptId": "hakanSilentaPanel",
       "categoryLabel": "Silenta Sessiz Atık Su Boru ve Akustik Ek Parçaları",
       "badge": "12 dB(A) Akustik & Yangın",
-      "tag": "Fraunhofer IBP testinde 4 L/s akışta 12 dB(A) ses seviyesi ve B-s1,d0 alev geciktirici PVC-U formülüyle otel, hastane ve yüksek katlı yapı kolonu",
+      "tag": "Fraunhofer IBP 12 dB(A) akustik sınıfı ve EN 13501-1 B-s1,d0 alev geciktirici PVC-U düşey kolon borusu",
       "seoTitle": "GF Hakan Silenta FR Sessiz Boru 12 dB | İzmir Pervan Yapı",
-      "seoDescription": "GF Hakan Silenta FR 12 dB(A) alev geciktirici PVC-U sessiz atık su borusu. Otel, hastane ve rezidans şaftları için Balçova ve Urla stoklarında.",
-      "summary": "Mineral katkılı özel PVC-U bileşimiyle 4 L/s akışta 12 dB(A) ses yalıtımı ve EN 13501-1 B-s1,d0 alev geciktirici yangın performansı sunan akustik atık su borusudur.",
+      "seoDescription": "GF Hakan Silenta FR 12 dB(A) B-s1,d0 alev geciktirici PVC-U sessiz atık su borusu (Ø50-Ø200 mm). Otel, hastane ve rezidans şaftları için stoktan.",
+      "summary": "Mineral katkılı alev geciktirici PVC-U gövdesi 4 L/s akışta sesi 12 dB(A) seviyesinde tutar. EN 13501-1 B-s1,d0 yangın sınıfını karşılar; yüksek akustik ve yangın şartnamesi aranan otel, hastane ve rezidans şaftlarına uyar.",
       "sizes": [
         "Ø50 mm",
         "Ø75 mm",
@@ -647,7 +647,7 @@
       "usageAreas": [
         "Otel, hastane, rezidans ve kültür merkezlerinin yüksek akustik gereksinimli düşey kolonları",
         "Yangın yönetmeliğinde B-s1,d0 alev yürütmez tesisat şartı aranan kapalı şaftlar",
-        "Lüks villa ve çok katlı konutların yatak odası komşuluğundaki atık su inişleri"
+        "Villa ve çok katlı konutların yatak odası komşuluğundaki atık su inişleri"
       ],
       "specs": {
         "structure": "Mineral Takviyeli Alev Geciktirici PVC-U Kompozit",
@@ -660,8 +660,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yüksek özgül ağırlıklı mineral takviyeli duvar yapısı, suyun düşey kolondaki çarpma ve hava kaynaklı gürültüsünü doğrudan gövde içinde sönümler. Fraunhofer IBP laboratuvar testlerinde 4 L/s debide 12 dB(A) değerine inerek fısıltı eşiğinin altında çalışır.",
-        "DIN 4109 akustik performansının şantiyede korunması için borular mutlaka EPDM lastikli çiftli akustik kelepçe (sabit + kayar nokta) ile monte edilmeli ve düşeyden yataya geçişte tek 90° yerine iki adet 45° dirsek + 250 mm ara boru kullanılmalıdır."
+        "Yüksek özgül ağırlıklı mineral dolgulu et yapısı düşey kolondaki su çarpma ve hava kaynaklı sesi gövde içinde sönümler; Fraunhofer IBP testlerinde 4 L/s debide 12 dB(A) akustik yalıtım verir.",
+        "DIN 4109 sahadaki ses değerini korumak için boruyu EPDM lastikli çiftli akustik kelepçe (sabit + kayar nokta) ile sabitleyin; düşeyden yataya geçişte tek 90° yerine iki adet 45° dirsek ve 250 mm ara boru koyun."
       ],
       "relatedIds": [
         "gf-hakan-silenta-premium-boru",
@@ -677,10 +677,10 @@
       "deptId": "hakanSilentaPanel",
       "categoryLabel": "Silenta Sessiz Atık Su Boru ve Akustik Ek Parçaları",
       "badge": "13 dB(A) 3 Katmanlı PP",
-      "tag": "Üç katmanlı yüksek yoğunluklu mineral katkılı polipropilen yapısıyla 4 L/s debide 13 dB(A) ses seviyesi sağlayan ikonik mavi sessiz atık su borusu",
+      "tag": "Üç katmanlı mineral dolgulu PP yapısıyla 4 L/s debide 13 dB(A) sessizlik veren mavi atık su borusu",
       "seoTitle": "GF Hakan Silenta Premium Sessiz Boru 13 dB | İzmir Pervan",
-      "seoDescription": "GF Hakan Silenta Premium 13 dB(A) 3 katmanlı mineral katkılı PP sessiz atık su borusu. Ø50-Ø200 mm tüm çaplarıyla Balçova ve Urla depolarımızda.",
-      "summary": "Üç katmanlı mineral takviyeli polipropilen (PP) gövdesiyle 4 L/s akışta 13 dB(A) akustik performans ve 95°C kısa süreli sıcak su dayanımı sağlayan sessiz atık su borusudur.",
+      "seoDescription": "GF Hakan Silenta Premium 13 dB(A) 3 katmanlı PP-MD sessiz atık su borusu (Ø50-Ø200 mm). 95°C kısa süreli sıcak su direnciyle İzmir'de hazır.",
+      "summary": "Üç katmanlı mineral takviyeli polipropilen (PP-MD) gövdesi 4 L/s debide 13 dB(A) akustik sönümleme verir. Sürekli 90°C, kısa süreli 95°C sıcak su deşarjına ve -20°C şantiye soğuğundaki darbelere dayanır.",
       "sizes": [
         "Ø50 mm",
         "Ø75 mm",
@@ -705,8 +705,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Pürüzsüz beyaz iç katman tortu birikimini ve sürtünmeyi azaltır, yüksek yoğunluklu mineral dolgulu orta katman ses enerjisini yutar, darbe dayanımlı mavi dış katman ise şantiye ve -20°C soğuk hava darbelerine direnir.",
-        "Muf geçme montajında boru ucu tamamen oturtulduktan sonra 10 mm termal genleşme payı bırakılarak geri çekilmeli, döşeme geçişleri elastik ses yalıtım bandı ile izole edilmelidir."
+        "Beyaz pürüzsüz iç katman tortu tutmaz, mineral dolgulu orta katman titreşim sesini yutar, mavi dış katman ise -20°C soğukta bile darbelere direnir.",
+        "Muf geçmede boru ucunu dibe oturtup 10 mm termal genleşme payı bırakarak geri çekin; döşeme geçişlerini elastik ses bandıyla duvardan ayırın."
       ],
       "relatedIds": [
         "gf-hakan-silenta-3a-boru",
@@ -722,10 +722,10 @@
       "deptId": "hakanSilentaPanel",
       "categoryLabel": "Silenta Sessiz Atık Su Boru ve Akustik Ek Parçaları",
       "badge": "16 dB(A) 3 Katmanlı PP",
-      "tag": "Konut ve site projelerinde DIN 4109 akustik konforunu ulaşılabilir bütçeyle sunan 3 katmanlı mineral katkılı 16 dB(A) polipropilen sessiz atık su borusu",
+      "tag": "Konut ve site şaftlarında DIN 4109 akustik standardını ekonomik bütçeyle karşılayan 16 dB(A) 3 katmanlı PP boru",
       "seoTitle": "GF Hakan Silenta 3A Sessiz Boru 16 dB | İzmir Pervan Yapı",
-      "seoDescription": "GF Hakan Silenta 3A 16 dB(A) 3 katmanlı PP sessiz atık su borusu. Konut ve villa projeleri için Balçova mağazamız ve Urla depomuzda stokta.",
-      "summary": "Üç katmanlı polipropilen teknolojisiyle 4 L/s akışta 16 dB(A) akustik sönümleme sağlayan, konut ve toplu yapı projelerine yönelik sessiz atık su borusudur.",
+      "seoDescription": "GF Hakan Silenta 3A 16 dB(A) 3 katmanlı PP sessiz atık su borusu (Ø50-Ø200 mm). Apartman, site ve müstakil villalar için Balçova'da.",
+      "summary": "Üç katmanlı polipropilen yapısıyla 4 L/s akışta 16 dB(A) akustik değer veren konut ve toplu yapı sessiz gider borusudur. 95°C kısa süreli sıcak suya ve pH 2-12 deterjanlı evsel atıklara karşı formunu bozmaz.",
       "sizes": [
         "Ø50 mm",
         "Ø75 mm",
@@ -750,8 +750,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Standart PVC gider borularına kıyasla akış gürültüsünü belirgin biçimde düşürür; 95°C sıcaklığa ve deterjan-yağ bazlı evsel kimyasallara karşı deformasyon yapmadan uzun ömürlü çalışır.",
-        "Silenta serisinin tüm akustik çatal, dirsek, redüksiyon ve EPDM lastikli kelepçeleriyle tam uyumludur; yatay askı hatlarında 10×DN kuralına göre kelepçe aralığı korunmalıdır."
+        "Standart PVC boruların 28-35 dB(A) seviyesindeki akış gürültüsünü 16 dB(A) bandına çeker; deterjan ve yağlı evsel deşarjlarda şişme yapmaz.",
+        "Tüm Silenta akustik çatal, dirsek, redüksiyon ve EPDM kelepçelerle birebir geçer; yatay askı hatlarında kelepçe aralığını 10×DN kuralına göre kurun."
       ],
       "relatedIds": [
         "gf-hakan-silenta-premium-boru",
@@ -767,10 +767,10 @@
       "deptId": "hakanSilentaPanel",
       "categoryLabel": "Silenta Sessiz Atık Su Boru ve Akustik Ek Parçaları",
       "badge": "Halojensiz B-s1,d0",
-      "tag": "Halojensiz polipropilen formülüyle EN 13501-1 B-s1,d0 yangın sınıfını karşılayan ve 18 dB(A) ses yalıtımı sunan siyah akustik atık su borusu",
+      "tag": "Halojensiz PP bileşimiyle EN 13501-1 B-s1,d0 yangın sınıfını karşılayan 18 dB(A) siyah akustik boru",
       "seoTitle": "GF Hakan Silenta Extreme Halojensiz Boru | İzmir Pervan",
-      "seoDescription": "GF Hakan Silenta Extreme halojensiz B-s1,d0 yangın sınıfı 18 dB(A) sessiz boru. AVM, otopark, hastane ve yüksek yapılar için İzmir stoklarında.",
-      "summary": "Halojensiz polipropilen yapısıyla yangın anında zehirli gaz ve yoğun duman üretmeyen, EN 13501-1 B-s1,d0 belgeli 18 dB(A) sessiz atık su borusudur.",
+      "seoDescription": "GF Hakan Silenta Extreme halojensiz B-s1,d0 yangın sınıfı 18 dB(A) sessiz boru (Ø50-Ø160 mm). Hastane, AVM ve otopark tavanları için.",
+      "summary": "Halojensiz 3 katmanlı polipropilen gövdesi yangın anında zehirli halojen gazı salmaz ve yanma damlacığı (d0) oluşturmaz. EN 13501-1 B-s1,d0 yangın belgesiyle 18 dB(A) ses yalıtımını aynı hatta karşılar.",
       "sizes": [
         "Ø50 mm",
         "Ø75 mm",
@@ -781,7 +781,7 @@
       "usageAreas": [
         "Hastane, AVM, havalimanı ve okul gibi kamusal yapıların halojensiz atık su şaftları",
         "Kapalı otopark tavanı ve açıkta geçen yangın zonlu yatay gider hatları",
-        "B-s1,d0 yangın sınıfı ile birlikte akustik konfor istenen ticari kuleler"
+        "B-s1,d0 yangın şartnamesi ile birlikte akustik konfor istenen ticari kuleler"
       ],
       "specs": {
         "structure": "Halojensiz Alev Geciktirici 3 Katmanlı PP (B-s1,d0)",
@@ -794,8 +794,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Yangın sırasında halojen gazı salmaz ve yanma damlacığı (d0) oluşturmaz; yüksek katlı binalarda kat arası yangın durdurucu kelepçelerle birlikte tam yönetmelik uyumu sağlar.",
-        "UV stabilizeli siyah dış yüzeyi kapalı otopark tavanı gibi açıkta kalan tesisat güzergahlarında da mekanik koruma ve uzun servis ömrü verir."
+        "Kat geçişlerinde yangın durdurucu kelepçelerle birlikte uygulandığında yüksek yapılar için B-s1,d0 halojensiz tesisat şartnamesini doğrudan karşılar.",
+        "UV stabilizeli mat siyah dış yüzeyi kapalı otopark tavanı gibi açıkta giden hatlarda mekanik darbe ve çevresel etkilere dayanır."
       ],
       "relatedIds": [
         "gf-hakan-silenta-fr-boru",
@@ -811,10 +811,10 @@
       "deptId": "hakanSilentaPanel",
       "categoryLabel": "Silenta Sessiz Atık Su Boru ve Akustik Ek Parçaları",
       "badge": "Silenta Akustik Ek Parça",
-      "tag": "45° yumuşak giriş açısıyla ana düşey kolonda su çarpmasını ve türbülans sesini en aza indiren yüksek yoğunluklu mineral katkılı akustik tek çatal",
+      "tag": "45° yumuşak giriş açısıyla ana kolonda su çarpmasını ve türbülans sesini azaltan mineral katkılı akustik çatal",
       "seoTitle": "GF Hakan Silenta 45° Akustik Tek Çatal | İzmir Pervan",
-      "seoDescription": "GF Hakan Silenta 45° akustik tek çatal. Mineral katkılı PP gövde ve dudaklı contasıyla sessiz kat bağlantısı, Ø50-Ø200 mm İzmir stokta.",
-      "summary": "Yüksek yoğunluklu mineral katkılı polipropilen gövdesi ve 45° hidrodinamik giriş açısıyla kat branşmanlarını ana kolona sessizce bağlayan akustik tek çataldır.",
+      "seoDescription": "GF Hakan Silenta 45° akustik tek çatal (Ø50/50-Ø200/160 mm). Mineral katkılı PP gövde ve dudaklı contasıyla sessiz kat bağlantısı.",
+      "summary": "Mineral katkılı yoğun polipropilen gövdesi ve 45° giriş geometrisiyle kat branşmanlarını ana kolona çarpma yaratmadan bağlar. Fabrika çıkışlı dudaklı elastomer contasıyla 95°C sıcak suda koku sızdırmaz.",
       "sizes": [
         "Ø50/50 mm",
         "Ø75/50 mm",
@@ -841,8 +841,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "90° dik bağlantılar düşey kolonda karşı duvara su çarpmasına ve gürültü pikine yol açar; 45° çatal akışı kolona teğet yönlendirerek hem ses seviyesini hem tıkanma riskini düşürür.",
-        "Montaj öncesi muf yuvasındaki dudaklı contanın oturumu kontrol edilmeli ve boru ucu yalnızca su bazlı montaj kaydırıcısıyla (gres yağı kullanmadan) yerine sürülmelidir."
+        "90° dik girişler düşey kolonda karşı cidara su çarpması ve ani ses piki yaratır; 45° çatal akışı kolona teğet sokarak gürültüyü ve tıkanma riskini düşürür.",
+        "Montajdan önce muf içindeki dudaklı contanın yuvasına tam oturduğunu kontrol edin; boru ucunu gres yağı yerine yalnızca su bazlı kaydırıcıyla sürün."
       ],
       "relatedIds": [
         "gf-hakan-silenta-premium-boru",
@@ -858,10 +858,10 @@
       "deptId": "hakanSilentaPanel",
       "categoryLabel": "Silenta Sessiz Atık Su Boru ve Akustik Ek Parçaları",
       "badge": "Silenta Akustik Ek Parça",
-      "tag": "87,5° geometrisiyle yatay gider hatlarında kendiliğinden %2,5 akış eğimi oluşturan mineral takviyeli polipropilen akustik kapalı dirsek",
+      "tag": "87,5° gövde açısıyla yatay gider hatlarında kendiliğinden %2,5 akış eğimi veren mineral dolgulu akustik dirsek",
       "seoTitle": "GF Hakan Silenta 87,5° Akustik Dirsek | İzmir Pervan Yapı",
-      "seoDescription": "GF Hakan Silenta 87,5° akustik kapalı dirsek. Klozet ve yatay dönüşlerde %2,5 akış eğimi veren mineral katkılı PP dirsek, İzmir stokta.",
-      "summary": "87,5° açılı gövdesiyle yatay atık su hatlarında kendiliğinden akış eğimi sağlayan, mineral katkılı yüksek yoğunluklu polipropilen akustik kapalı dirsektir.",
+      "seoDescription": "GF Hakan Silenta 87,5° akustik kapalı dirsek (Ø50-Ø160 mm). Klozet çıkışları ve kat içi yatay dönüşlerde otomatik %2,5 eğim sağlar.",
+      "summary": "87,5° dönüş açısı sayesinde kat içi yatay gider hatlarına ek eğim aramadan %2,5 akış meyli kazandırır. Mineral takviyeli kalın duvarlı gövdesi klozet ve ıslak hacim dönüşlerinde sesi sönümler.",
       "sizes": [
         "Ø50 mm",
         "Ø75 mm",
@@ -885,8 +885,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kat içi branşmanlarda ve klozet çıkışlarında doğru akış eğimini otomatik verir; ancak ana düşey kolonun bodrum tavanında yataya döndüğü yüksek enerjili çarpma noktasında tek 87,5° yerine iki adet 45° açık dirsek kullanılması akustik şartname gereğidir.",
-        "Contalı muf yuvasında 10 mm uzama boşluğu bırakılarak boru eksenel zorlanmadan sabitlenmelidir."
+        "Klozet çıkışları ve kısa kat içi branşmanlarda doğru eğimi verir; ancak ana düşey kolonun bodrum tavanında yataya döndüğü çarpma noktasında tek 87,5° yerine iki adet 45° açık dirsek kullanın.",
+        "Boru ucunu contalı mufa tam oturttuktan sonra 10 mm genleşme boşluğu bırakıp ekseni zorlamadan kelepçeleyin."
       ],
       "relatedIds": [
         "gf-hakan-silenta-dirsek-45",
@@ -902,10 +902,10 @@
       "deptId": "hakanSilentaPanel",
       "categoryLabel": "Silenta Sessiz Atık Su Boru ve Akustik Ek Parçaları",
       "badge": "Silenta Akustik Ek Parça",
-      "tag": "Düşey kolondan yataya dönüşte 2×45° + 250 mm ara boru kuralıyla su çarpma darbesini ve desibel pikini kıran akustik açık dirsek",
+      "tag": "Düşey kolon tabanında 2×45° + 250 mm ara boru kuralıyla su çarpma darbesini kıran akustik açık dirsek",
       "seoTitle": "GF Hakan Silenta 45° Akustik Açık Dirsek | İzmir Pervan",
-      "seoDescription": "GF Hakan Silenta 45° akustik açık dirsek. Düşeyden yataya sessiz geçiş ve 45° çatal tamamlama için Ø50-Ø200 mm Balçova ve Urla stoklarında.",
-      "summary": "Ana düşey kolon tabanında 2×45° sessiz dönüş oluşturmak ve 45° çatal branşmanlarını yatay hatta hizalamak için üretilen mineral katkılı akustik açık dirsektir.",
+      "seoDescription": "GF Hakan Silenta 45° akustik açık dirsek (Ø50-Ø200 mm). Düşeyden yataya 2×45° sessiz kolon dönüşü ve çatal hizalama için Urla'da.",
+      "summary": "Ana düşey kolon tabanında 2×45° sessiz dönüş kurmak ve 45° çatal çıkışlarını yatay hatta hizalamak için üretilir. Mineral katkılı PP gövdesi düşen su sütununun oluşturduğu türbülans darbesini yumuşatır.",
       "sizes": [
         "Ø50 mm",
         "Ø75 mm",
@@ -930,8 +930,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Düşeyden yataya geçişte iki adet 45° dirsek arasına en az 250 mm düz Silenta boru parçası koyulması düşen su sütununun çarpma gürültüsünü belirgin şekilde azaltır ve köpüklenmeyi engeller.",
-        "45° tek çatal ile eşleştirildiğinde kat branşmanı ana kolona pürüzsüz bağlanır."
+        "Düşeyden yataya dönüşte iki adet 45° dirseğin arasına en az 250 mm düz Silenta ara borusu koyun; bu mesafe su darbesini ve köpüklenme gürültüsünü kırar.",
+        "45° tek çatalın yan çıkışıyla eşleştiğinde kat giderini ana kolona kademesiz ve sarsıntısız bağlar."
       ],
       "relatedIds": [
         "gf-hakan-silenta-tek-catal-45",
@@ -947,10 +947,10 @@
       "deptId": "hakanSilentaPanel",
       "categoryLabel": "Silenta Sessiz Atık Su Boru ve Akustik Ek Parçaları",
       "badge": "Bakım & Ses İzolasyonu",
-      "tag": "Kolon tıkanıklıklarına kırmadan müdahale sağlayan contalı vidalı revizyon parçası ile yapısal ses iletimini kesen EPDM lastikli akustik kelepçe",
+      "tag": "Tıkanıklığa kırmadan müdahale veren vidalı revizyon parçası ve yapısal sesi kesen EPDM akustik kelepçe",
       "seoTitle": "GF Hakan Silenta Revizyon ve Akustik Kelepçe | İzmir Pervan",
-      "seoDescription": "GF Hakan Silenta vidalı revizyon temizleme parçası ve DIN 4109 EPDM lastikli akustik ses kelepçesi. Ø50-Ø200 mm İzmir stoklarımızda.",
-      "summary": "Atık su kolonlarında tıkanıklığa kırmadan erişim sunan contalı revizyon parçası ile borudan duvara yapısal ses aktarımını kesen EPDM lastikli akustik kelepçe grubudur.",
+      "seoDescription": "GF Hakan Silenta vidalı revizyon parçası ve DIN 4109 EPDM lastikli akustik ses kelepçesi (Ø50-Ø200 mm). Balçova mağazamızda.",
+      "summary": "Contalı vidalı revizyon parçası düşey kolon ve bodrum hatlarında tıkanıklığa şaftı kırmadan erişim verir. EPDM lastikli akustik ses kelepçesi ise boru titreşiminin betonarme duvara geçmesini keser.",
       "sizes": [
         "Ø50 mm",
         "Ø75 mm",
@@ -975,8 +975,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Silenta borular standart çıplak metal kelepçe ile duvara bağlandığında yapısal ses doğrudan betona geçer ve laboratuvar desibel değeri kaybedilir. Her katta bir sabit (kılavuz) ve bir kayar EPDM lastikli akustik kelepçe seti kullanılmalıdır.",
-        "Revizyon parçası mutlaka düşey kolonun bodrum dönüşünden hemen önce ve servis kapağından rahatça ulaşılacak yükseklikte konumlandırılmalıdır."
+        "Silenta boruyu çıplak metal kelepçeyle duvara bağlamak titreşimi doğrudan betona taşır ve akustik sınıfı bozar; her katta bir sabit ve bir kayar EPDM lastikli kelepçe takın.",
+        "Vidalı revizyon parçasını kolonun bodrum dönüşünden hemen yukarıya, servis kapağından elle rahatça açılacak kotta yerleştirin."
       ],
       "relatedIds": [
         "gf-hakan-silenta-premium-boru",
@@ -991,11 +991,11 @@
       "name": "GF Hakan Aquasystem PP-RCT Cam Elyaf Kompozit Boru",
       "deptId": "hakanAquasystemPanel",
       "categoryLabel": "Aquasystem PP-RCT ve PP-R Temiz Su Boru Sistemleri",
-      "badge": "Yeni Nesil PP-RCT",
-      "tag": "Beta kristal yapılı yeni nesil PP-RCT hammaddesiyle klasik PP-R borulara göre %20 daha yüksek akış kesiti ve yüksek sıcaklık basınç direnci sunar",
+      "badge": "Tip 4 PP-RCT",
+      "tag": "Beta kristal yapılı Tip 4 PP-RCT hammaddesiyle klasik PP-R'ye göre %20 daha geniş akış kesiti veren kompozit boru",
       "seoTitle": "GF Hakan Aquasystem PP-RCT Kompozit Boru | İzmir Pervan",
-      "seoDescription": "GF Hakan Aquasystem PP-RCT cam elyaf kompozit temiz su ve ısıtma borusu. Tıraşsız soket füzyon, %20 yüksek debi, Ø20-Ø160 mm İzmir stokta.",
-      "summary": "Beta kristal yapılı PP-RCT hammaddesi ve cam elyaf takviyeli orta katmanıyla yüksek sıcaklık basınç direnci, %20 daha geniş iç kesit ve %75 düşük genleşme sağlayan tesisat borusudur.",
+      "seoDescription": "GF Hakan Aquasystem Tip 4 PP-RCT cam elyaf kompozit temiz su borusu (Ø20-Ø160 mm). Tıraşsız soket füzyon ve %20 fazla iç kesit.",
+      "summary": "Beta kristal yapılı Tip 4 PP-RCT gövde, 70°C üzerindeki sürekli sıcak su ve ısıtma hatlarında yüksek hidrostatik dayanım sağlar. Daha ince et kalınlığıyla aynı dış çapta %20 geniş iç kesit açar, orta katmandaki cam elyaf ile genleşmeyi %75 düşürür.",
       "sizes": [
         "Ø20 mm",
         "Ø25 mm",
@@ -1025,8 +1025,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "PP-RCT (Tip 4) moleküler kristal yapısı sayesinde 70°C üzerindeki sürekli sıcak su ve ısıtma devrelerinde klasik Tip 3 PP-R borulara göre daha ince et kalınlığıyla aynı basınç sınıfını sağlar; bu da pompa enerji tüketimini düşürür.",
-        "Tıraşlama gerektirmez; standart 260°C soket füzyon makinesi ve Aquasystem PP-R/PP-RCT ek parçalarıyla homojen tek parça kaynak yapılır."
+        "Daha geniş iç akış kesiti büyük şantiyelerde basınç kaybını ve hidrofor pompa tüketimini azaltır; 70°C / 10 bar şartında 50 yıl servis ömrü verir.",
+        "Folyo tıraşlama istemez; 260°C soket füzyon makinesiyle Aquasystem PP-R/PP-RCT ek parçalarına doğrudan kaynatın."
       ],
       "relatedIds": [
         "gf-hakan-aquasystem-ppr-cam-elyaf-boru",
@@ -1042,10 +1042,10 @@
       "deptId": "hakanAquasystemPanel",
       "categoryLabel": "Aquasystem PP-RCT ve PP-R Temiz Su Boru Sistemleri",
       "badge": "Tıraşsız Kompozit PP-R",
-      "tag": "Orta katmandaki cam elyaf takviyesiyle sıcak su ve kalorifer hatlarında sarkmayı önleyen, folyo tıraşlama gerektirmeyen PN20/PN25 PP-R boru",
+      "tag": "Orta katmandaki cam elyaf takviyesiyle sıcak suda sarkmayı önleyen, tıraşsız PN20/PN25 PP-R boru",
       "seoTitle": "GF Hakan Aquasystem PP-R Cam Elyaf Boru | İzmir Pervan",
-      "seoDescription": "GF Hakan Aquasystem cam elyaf takviyeli kompozit PP-R boru (PN20/PN25). Tıraşsız hızlı kaynak, düşük genleşme, Ø20-Ø160 mm İzmir stokta.",
-      "summary": "İç ve dış katmanı hijyenik Tip 3 PP-R, orta katmanı cam elyaf takviyeli kompozit yapısıyla termal uzamayı %75 azaltan tıraşsız sıcak-soğuk tesisat borusudur.",
+      "seoDescription": "GF Hakan Aquasystem cam elyaf takviyeli kompozit PP-R boru (PN20/PN25, Ø20-Ø110 mm). Tıraşsız hızlı füzyon ve düşük genleşme.",
+      "summary": "İç ve dış katmanı hijyenik Tip 3 PP-R, orta katmanı cam elyaf takviyeli kompozit boru termal uzamayı %75 azaltır. Alüminyum folyo tıraşlamadan 260°C soket füzyonla hızlı ve hatasız kaynatılır.",
       "sizes": [
         "Ø20 mm",
         "Ø25 mm",
@@ -1073,8 +1073,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Termal genleşme katsayısı 0,035 mm/mK seviyesine indiği için sıcak su kolonlarında kelepçe aralıkları genişler ve ısı değişiminde boru eğilmez.",
-        "Alüminyum folyo soyma işlemi olmadığı için eksik tıraşlamadan doğan kaynak hataları ortadan kalkar; tesisat 15 bar hidrostatik testle güvenle devreye alınır."
+        "Lineer uzama katsayısı 0,035 mm/mK seviyesine indiği için sıcak su kolonlarında kelepçe aralıkları açılır ve sıcaklık değişiminde hat eğilmez.",
+        "Tıraşlama adımı olmadığından eksik soyma kaynaklı kaçak riski ortadan kalkar; kaynak sonrası hattı 15 bar hidrostatik testle devreye alın."
       ],
       "relatedIds": [
         "gf-hakan-aquasystem-pprct-kompozit-boru",
@@ -1090,10 +1090,10 @@
       "deptId": "hakanAquasystemPanel",
       "categoryLabel": "Aquasystem PP-RCT ve PP-R Temiz Su Boru Sistemleri",
       "badge": "Hijyenik Temiz Su",
-      "tag": "Korozyon, pas ve kireç tutmayan hijyenik Tip 3 polipropilen hammaddeden üretilen PN20 / SDR 6 soğuk ve sıcak temiz su tesisat borusu",
+      "tag": "Pas ve kireç tutmayan hijyenik Tip 3 polipropilen PN20 / SDR 6 soğuk ve sıcak temiz su borusu",
       "seoTitle": "GF Hakan Aquasystem PP-R Düz Boru PN20 | İzmir Pervan",
-      "seoDescription": "GF Hakan Aquasystem PN20 standart düz PP-R temiz su borusu. Kireç tutmayan hijyenik Tip 3 gövde, Ø20-Ø110 mm Balçova ve Urla stoklarında.",
-      "summary": "İçme suyu hijyenine uygun Tip 3 PP-R hammaddeden PN20 / SDR 6 et kalınlığında üretilen, paslanmayan ve kireç tutmayan standart temiz su tesisat borusudur.",
+      "seoDescription": "GF Hakan Aquasystem PN20 SDR 6 standart düz PP-R temiz su borusu (Ø20-Ø110 mm, 4 m). Kireç tutmayan hijyenik Tip 3 gövde.",
+      "summary": "İçme suyu hijyenine uygun homojen Tip 3 PP-R hammaddeden PN20 / SDR 6 et kalınlığında ekstrüde edilir. Paslanmaz ve kireç tutmaz; 20°C / 20 bar işletme koşulunda 50 yıl servis ömrü sunar.",
       "sizes": [
         "Ø20 mm",
         "Ø25 mm",
@@ -1121,8 +1121,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Pürüzsüz iç yüzeyi sayesinde İzmir'in yüksek sertlikteki şebeke sularında kireç bağlamaz, zamanla iç çap daralması ve basınç kaybı yaşanmaz.",
-        "Sürekli 60°C üstü sıcak su kolonlarında veya uzun görünür şaftlarda uzamayı sınırlamak için Aquasystem cam elyaf veya PP-RCT kompozit seri tercih edilmelidir."
+        "Pürüzsüz iç yüzeyi sert şebeke sularında kireç biriktirmez; yıllar geçse de iç çap daralmaz ve musluk debisi düşmez.",
+        "Sürekli 60°C üstü sıcak su kolonlarında veya uzun görünür şaftlarda uzamayı sınırlamak için Aquasystem cam elyaf veya PP-RCT serisini seçin."
       ],
       "relatedIds": [
         "gf-hakan-aquasystem-ppr-cam-elyaf-boru",
@@ -1138,10 +1138,10 @@
       "deptId": "hakanAquasystemPanel",
       "categoryLabel": "Aquasystem PP-RCT ve PP-R Temiz Su Boru Sistemleri",
       "badge": "Oksijen Bariyerli PN25",
-      "tag": "Bütünleşik alüminyum folyo katmanıyla kapalı devre ısıtma hatlarında oksijen difüzyonunu kesen ve termal uzamayı minimuma indiren PN25 PP-R boru",
+      "tag": "Alüminyum folyo bariyer katmanıyla kapalı devre ısıtmada oksijen difüzyonunu kesen PN25 PP-R boru",
       "seoTitle": "GF Hakan Aquasystem Folyolu PP-R Boru PN25 | İzmir Pervan",
-      "seoDescription": "GF Hakan Aquasystem PN25 alüminyum folyolu PP-R ısıtma borusu. Oksijen bariyerli kapalı devre radyatör ve kazan hattı için İzmir stokta.",
-      "summary": "Alüminyum folyo bariyer katmanıyla kapalı devre kalorifer ve kazan hatlarında oksijen geçişini tamamen keserek çelik petek ve kombiyi korozyondan koruyan PN25 PP-R borudur.",
+      "seoDescription": "GF Hakan Aquasystem PN25 alüminyum folyolu PP-R ısıtma borusu (Ø20-Ø110 mm). DIN 4726 oksijen bariyerli kapalı devre radyatör hattı.",
+      "summary": "Bütünleşik alüminyum folyo katmanı kapalı devre radyatör ve kazan hatlarına oksijen girişini tamamen keser. Çelik petek ve kazan eşanjörünü korozyondan korurken termal uzamayı 0,03 mm/mK seviyesinde tutar.",
       "sizes": [
         "Ø20 mm",
         "Ø25 mm",
@@ -1164,13 +1164,13 @@
         "consumption": "Tıraşlama Aparatı ile Soyma + 260°C Soket Füzyon",
         "coverage": "PN25 / %100 Oksijen Difüzyon Bariyeri",
         "color": "Beyaz (Alüminyum Folyo Katmanlı), 4 Metre Boy",
-        "curing": "70°C / 10 Bar (50 Yıl), Maks. Kısa Süreli 95°C",
+        "curing": "70°C / 10 Bar (50 Yıl), Kısa Süreli 95°C",
         "standard": "DIN 8077 / 8078, DIN 4726 Oksijen Bariyeri",
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Soket füzyon kaynağı öncesi boru ucundaki dış plastik ve alüminyum folyo katmanı ilgili çapta keskin bıçaklı tıraşlama aparatı ile tamamen soyulmalıdır; alüminyum tabaka suya temas etmemelidir.",
-        "Lineer uzama katsayısı 0,03 mm/mK ile metal borulara yakındır; uzun radyatör kolonlarında düzgün eksenel hat sağlar."
+        "Soket füzyondan önce boru ucundaki dış plastik ve alüminyum folyo katmanını çapına uygun keskin tıraşlama aparatıyla tamamen soyun; alüminyum tabaka suya temas etmemelidir.",
+        "0,03 mm/mK lineer uzama katsayısı metal borulara yakındır; uzun radyatör kolonlarında düzgün eksenel hat verir."
       ],
       "relatedIds": [
         "gf-hakan-aquasystem-pprct-kompozit-boru",
@@ -1186,10 +1186,10 @@
       "deptId": "hakanAquasystemPanel",
       "categoryLabel": "Aquasystem PP-RCT ve PP-R Temiz Su Boru Sistemleri",
       "badge": "DIN 16962 Füzyon",
-      "tag": "Aquasystem PP-RCT ve PP-R borularla 260°C soket kaynağında tek parça birleşen, PN25 basınç sınıfında 90° ve 45° füzyon dirsek grubu",
+      "tag": "Aquasystem PP-RCT ve PP-R borularla 260°C soket kaynağında tek parça birleşen PN25 90° ve 45° dirsek",
       "seoTitle": "GF Hakan Aquasystem PP-R 90° ve 45° Dirsek | İzmir Pervan",
-      "seoDescription": "GF Hakan Aquasystem PN25 PP-R 90° ve 45° füzyon dirsek. Ø20-Ø110 mm tüm temiz su ve ısıtma çaplarıyla Balçova ve Urla depolarımızda.",
-      "summary": "Tip 3 PP-R hammaddeden PN25 et kalınlığında enjeksiyonla üretilen, Aquasystem borularla homojen füzyon kaynağı oluşturan 90° ve 45° yön değiştirme dirsekleridir.",
+      "seoDescription": "GF Hakan Aquasystem PN25 PP-R 90° ve 45° füzyon dirsek (Ø20-Ø110 mm). DIN 16962 enjeksiyon temiz su ve ısıtma yön dönüşleri.",
+      "summary": "Tip 3 PP-R hammaddeden PN25 et kalınlığında enjeksiyonla üretilen 90° ve 45° yön değiştirme dirsekleridir. Aquasystem PP-RCT ve PP-R borularla 260°C soket füzyonda sızdırmaz tek parça gövde oluşturur.",
       "sizes": [
         "Ø20 mm",
         "Ø25 mm",
@@ -1217,8 +1217,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kaynak esnasında dirsek ve boru paftadan çıkarıldıktan sonra döndürülmeden eksenel olarak işaretli derinliğe kadar itilmeli ve soğuma süresince sabit tutulmalıdır.",
-        "45° dirsekler özellikle Ø50 mm ve üzeri hidrofor ve ana kolon hatlarında hidrolik sürtünme kaybını azaltır."
+        "Isıtma sonrası dirsek ve boruyu paftadan çıkarır çıkarmaz döndürmeden eksenel olarak işaretli derinliğe itin; soğuma süresi bitene kadar hareket ettirmeyin.",
+        "Ø50 mm ve üzeri hidrofor ve ana kolon hatlarında hidrolik sürtünme kaybını azaltmak için 45° dirsek kullanın."
       ],
       "relatedIds": [
         "gf-hakan-aquasystem-esit-te",
@@ -1234,10 +1234,10 @@
       "deptId": "hakanAquasystemPanel",
       "categoryLabel": "Aquasystem PP-RCT ve PP-R Temiz Su Boru Sistemleri",
       "badge": "DIN 16962 Füzyon",
-      "tag": "Ana temiz su kolonundan katlara ve ıslak hacimlere eşit veya düşürülmüş çaplı branşman ayrımı yapan PN25 PP-R füzyon te grubu",
+      "tag": "Ana kolondan katlara ve ıslak hacimlere eşit veya düşürülmüş çaplı ayrım yapan PN25 PP-R füzyon te",
       "seoTitle": "GF Hakan Aquasystem PP-R Eşit & İnegal Te | İzmir Pervan",
-      "seoDescription": "GF Hakan Aquasystem PN25 PP-R eşit ve inegal (redüksiyonlu) te ek parçaları. Ø20-Ø110 mm tüm kombinasyonlarla İzmir stoklarında.",
-      "summary": "Temiz su ve ısıtma kolonlarından banyo, mutfak ve radyatör branşmanlarına basınç kayıpsız ayrım sağlayan PN25 enjeksiyon PP-R eşit ve inegal te grubudur.",
+      "seoDescription": "GF Hakan Aquasystem PN25 PP-R eşit ve inegal redüksiyonlu te (Ø20-Ø110 mm). Temiz su ve radyatör branşman ayrımları için.",
+      "summary": "Ana temiz su ve ısıtma kolonlarından banyo, mutfak ve radyatör hatlarına basınç kaybı yaratmadan branşman ayırır. Eşit ve inegal çap seçenekleriyle sıva altında ek parça kalabalığını azaltır.",
       "sizes": [
         "Ø20 mm",
         "Ø25 mm",
@@ -1267,8 +1267,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "İnegal te kullanımı ayrı redüksiyon ekleme sayısını yarıya indirir; böylece sıva altında kaynak noktası ve hata olasılığı azalır.",
-        "Boru uçlarındaki kaynak derinliği her üç ağızda da kalemle işaretlenerek aşırı itmeye bağlı iç çap daralması (çapak) önlenmelidir."
+        "İnegal te seçmek ayrı redüksiyon ekleme sayısını yarıya indirir; sıva altında kaynak noktası ve işçilik hatası azalır.",
+        "Üç ağızda da boru kaynak derinliğini kalemle işaretleyin; fazla itmeye bağlı iç çap daralması ve kaynak çapağı oluşmasını engelleyin."
       ],
       "relatedIds": [
         "gf-hakan-aquasystem-dirsek-90",
@@ -1284,10 +1284,10 @@
       "deptId": "hakanAquasystemPanel",
       "categoryLabel": "Aquasystem PP-RCT ve PP-R Temiz Su Boru Sistemleri",
       "badge": "Pirinç Metal Geçiş",
-      "tag": "Plastik PP-R / PP-RCT hattan armatür, batarya, kombi ve hidrofor metal dişlerine sızdırmaz geçiş sağlayan kanal kilitli pirinç rakor ve dirsek",
+      "tag": "PP-R ve PP-RCT hattan armatür, kombi ve hidrofor dişlerine geçen tırtıl kanallı CW617N pirinç rakor ve dirsek",
       "seoTitle": "GF Hakan Aquasystem PP-R Pirinç Rakor | İzmir Pervan Yapı",
-      "seoDescription": "GF Hakan Aquasystem PP-R iç ve dış dişli pirinç geçiş rakoru, dirsek ve oynar başlı rakor. Ø20×1/2\"-Ø63×2\" İzmir stoklarımızda.",
-      "summary": "Yüksek basınçlı enjeksiyonla PP-R gövdeye kilitlenmiş CW617N pirinç dişli yapısıyla batarya, kombi, sayaç ve hidrofor bağlantılarında tork altında dönmeyen metal geçiş grubudur.",
+      "seoDescription": "GF Hakan Aquasystem PP-R iç/dış dişli pirinç geçiş rakoru, dirsek ve oynar başlı rakor (Ø20×1/2\"-Ø63×2\"). Tork altında dönmez.",
+      "summary": "Yüksek basınçlı enjeksiyonla PP-R gövdeye sabitlenmiş CW617N (MS 58) pirinç dişli metal geçiş parçalarıdır. Batarya, kombi, sayaç ve hidrofor bağlantılarında anahtar torku altında gövde içinde dönme yapmaz.",
       "sizes": [
         "Ø20×1/2\"",
         "Ø20×3/4\"",
@@ -1314,8 +1314,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Altıgen anahtar ağızlı modellerde sıkma sırasında mutlaka ikinci anahtarla pirinç gövdeden karşı tork tutulmalı, plastik gövdeye boru anahtarı uygulanmamalıdır.",
-        "Pompa, kombi ve sayaç bağlantılarında servis kolaylığı için EPDM contalı oynar başlı rakor tercih edilmelidir."
+        "Altıgen anahtar ağızlı rakorları sıkarken pirinç gövdeden ikinci anahtarla karşı tork tutun; plastik gövdeye boru anahtarı vurmayın.",
+        "Kombi, hidrofor ve sayaç ağızlarında ilerideki bakım ve değişim kolaylığı için EPDM contalı oynar başlı rakor bağlayın."
       ],
       "relatedIds": [
         "gf-hakan-aquasystem-kuresel-vana",
@@ -1331,10 +1331,10 @@
       "deptId": "hakanAquasystemPanel",
       "categoryLabel": "Aquasystem PP-RCT ve PP-R Temiz Su Boru Sistemleri",
       "badge": "Tam Geçişli Vana",
-      "tag": "PTFE teflon yataklı krom kaplı pirinç küresiyle kireçli sularda sıkışmadan tam kesme sağlayan PP-R küresel ve gömme krom ankastre vana grubu",
+      "tag": "PTFE yataklı krom kaplı pirinç küresiyle kireçli sularda sıkışmayan PP-R küresel ve gömme ankastre vana",
       "seoTitle": "GF Hakan Aquasystem PP-R Küresel Vana | İzmir Pervan Yapı",
-      "seoDescription": "GF Hakan Aquasystem PP-R tam geçişli küresel vana ve gömme krom ankastre vana. Ø20-Ø75 mm Balçova mağazamız ve Urla depomuzda stokta.",
-      "summary": "Tam geçişli pirinç küre ve PTFE yatak yapısıyla basınç düşümü yaratmadan akışı kesen, doğrudan 260°C soket füzyonla bağlanan PP-R küresel ve ankastre vana grubudur.",
+      "seoDescription": "GF Hakan Aquasystem PP-R tam geçişli küresel vana ve gömme krom ankastre vana (Ø20-Ø75 mm). 260°C soket füzyonla doğrudan kaynar.",
+      "summary": "Tam geçişli krom kaplı pirinç küre ve PTFE yatak yapısı basınç düşümü yaratmadan çeyrek turda akışı keser. 260°C soket füzyonla doğrudan hatta kaynar; EPDM çift O-ring mil yapısıyla sızdırmaz çalışır.",
       "sizes": [
         "Ø20 mm",
         "Ø25 mm",
@@ -1360,8 +1360,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Küresel vana füzyon kaynağı yapılırken küre mutlaka tam açık konumda tutulmalı ve aşırı ısı ile PTFE yatak deforme edilmeden standart ısıtma süresi uygulanmalıdır.",
-        "Gömme krom ankastre vanalarda teleskopik boyun seramik ve sıva kalınlığına göre son montajda ayarlanır; salmastra kırmadan ön yüzden değiştirilebilir."
+        "Küresel vanayı kaynatırken küreyi tam açık konumda bırakın ve standart ısıtma süresini aşmayın; aşırı ısı PTFE yatağı bozabilir.",
+        "Gömme krom ankastre vananın teleskopik boynunu seramik bitiş kotuna göre ayarlayın; salmastra kırmadan ön yüzden değiştirilebilir."
       ],
       "relatedIds": [
         "gf-hakan-aquasystem-pirinc-rakor",
@@ -1377,10 +1377,10 @@
       "deptId": "hakanHtppPanel",
       "categoryLabel": "HT-PP Yüksek Sıcaklık, PVC-U Üstyapı ve Yağmur Oluğu",
       "badge": "95°C Yüksek Sıcaklık",
-      "tag": "DIN EN 1451 normunda 95°C sıcak su deşarjına, deterjan ve yağlı mutfak atıklarına dayanıklı, B1 alev yürütmez contalı polipropilen gider borusu",
+      "tag": "DIN EN 1451 normunda 95°C sıcak deşarja ve deterjanlı mutfak atıklarına dayanıklı B1 contalı PP gider borusu",
       "seoTitle": "GF Hakan HT-PP Yüksek Sıcaklık Borusu | İzmir Pervan Yapı",
-      "seoDescription": "GF Hakan HT-PP DIN EN 1451 yüksek sıcaklık dayanımlı (95°C) contalı polipropilen atık su borusu. Ø50-Ø160 mm Balçova ve Urla stoklarında.",
-      "summary": "95°C kısa süreli sıcak su deşarjına ve pH 2-12 agresif evsel/ticari kimyasallara dayanıklı, DIN EN 1451 normlu contalı yüksek sıcaklık polipropilen (HT-PP) atık su borusudur.",
+      "seoDescription": "GF Hakan HT-PP DIN EN 1451 yüksek sıcaklık dayanımlı (95°C) polipropilen atık su borusu (Ø50-Ø160 mm). Mutfak ve çamaşırhane gideri.",
+      "summary": "DIN EN 1451-1 standardındaki HT-PP gövde 90°C sürekli, 95°C kısa süreli sıcak su deşarjına ve pH 2-12 kimyasallara dayanır. B1 alev yürütmez yapısı ve -20°C darbe direnciyle ticari ve evsel sıcak giderlerde formunu korur.",
       "sizes": [
         "Ø50 mm",
         "Ø75 mm",
@@ -1404,8 +1404,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Standart PVC boruların 60°C üzerinde yumuşayıp ovalleştiği ticari mutfak ve çamaşırhane giderlerinde HT-PP borular 95°C'ye kadar formunu ve conta sızdırmazlığını korur.",
-        "Pürüzsüz iç yüzeyi yağ ve deterjan kalıntısı tutmaz; tüm HT-PP çatal, dirsek ve redüksiyonlarla birebir contalı geçme uyumludur."
+        "Standart PVC borular 60°C üzerinde yumuşayıp ovalleşirken HT-PP boru restoran, otel mutfağı ve çamaşırhane giderlerinde 95°C'ye kadar conta sızdırmazlığını korur.",
+        "Pürüzsüz RAL 7037 iç cidar yağ ve deterjan tortusu bağlamaz; tüm HT-PP çatal, dirsek ve redüksiyonlarla birebir contalı geçer."
       ],
       "relatedIds": [
         "gf-hakan-ht-pp-catal-ve-dirsek",
@@ -1421,10 +1421,10 @@
       "deptId": "hakanHtppPanel",
       "categoryLabel": "HT-PP Yüksek Sıcaklık, PVC-U Üstyapı ve Yağmur Oluğu",
       "badge": "DIN EN 1451 Ek Parça",
-      "tag": "Yüksek sıcaklık HT-PP atık su hatlarında sızdırmaz yön değiştirme ve branşman ayrımı sağlayan dudaklı contalı 45° çatal, dirsek ve redüksiyon grubu",
+      "tag": "Yüksek sıcaklıklı HT-PP gider hatlarında koku sızdırmaz yön dönüşü ve branşman sağlayan dudaklı contalı ek parça",
       "seoTitle": "GF Hakan HT-PP Çatal, Dirsek & Redüksiyon | İzmir Pervan",
-      "seoDescription": "GF Hakan HT-PP yüksek sıcaklık polipropilen 45° çatal, 87,5°/45° dirsek ve eksantrik redüksiyon. Ø50-Ø160 mm Balçova ve Urla stoklarında.",
-      "summary": "DIN EN 1451 HT-PP borularla tam uyumlu, 95°C sıcak su ve kimyasal deşarjlarda formunu koruyan dudaklı elastomer contalı 45° çatal, dirsek ve redüksiyon ek parçalarıdır.",
+      "seoDescription": "GF Hakan HT-PP yüksek sıcaklık 45° çatal, 87,5°/45° dirsek ve eksantrik redüksiyon (Ø50-Ø160 mm). DIN EN 1451 uyumlu tam seri.",
+      "summary": "DIN EN 1451 HT-PP borularla birebir eşleşen dudaklı elastomer contalı 45° çatal, dirsek ve redüksiyon grubudur. 95°C sıcak su ve yağlı ticari kimyasallarda gevşeme veya koku kaçağı yapmaz.",
       "sizes": [
         "Ø50 mm",
         "Ø75 mm",
@@ -1448,8 +1448,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Sıcak yağlı ticari mutfak hatlarında eksantrik redüksiyon mutlaka düz tabanı alta gelecek şekilde bağlanmalı, böylece birikinti ve koku oluşumu önlenmelidir.",
-        "Montajda yalnızca su bazlı kaydırıcı kullanılmalı, mineral gres conta lastiğine temas ettirilmemelidir."
+        "Yağlı ve sıcak mutfak hatlarında eksantrik redüksiyonu düz tabanı alta gelecek biçimde bağlayın; ters bağlanan redüksiyon tortu ve koku biriktirir.",
+        "Contalı muf geçmede yalnızca su bazlı kaydırıcı kullanın; mineral gres yağı EPDM contayı şişirip bozar."
       ],
       "relatedIds": [
         "gf-hakan-ht-pp-atik-su-borusu",
@@ -1465,10 +1465,10 @@
       "deptId": "hakanHtppPanel",
       "categoryLabel": "HT-PP Yüksek Sıcaklık, PVC-U Üstyapı ve Yağmur Oluğu",
       "badge": "TS EN 1329-1 Tip 1/2",
-      "tag": "TS EN 1329-1 standardında 3,2 mm ağır seri Tip 2 ve ekonomik Tip 1 seçenekleriyle üstyapı bina içi atık su ve yağmur inişleri için contalı PVC-U boru",
+      "tag": "TS EN 1329-1 normunda 3,2 mm ağır seri Tip 2 ve kat içi Tip 1 seçenekli contalı üstyapı PVC-U gider borusu",
       "seoTitle": "GF Hakan PVC-U Atık Su Borusu Tip 1 & 2 | İzmir Pervan",
-      "seoDescription": "GF Hakan TS EN 1329-1 contalı PVC-U üstyapı atık su borusu (3,2 mm Tip 2 ve Tip 1). Ø50-Ø200 mm çaplarıyla Balçova ve Urla depolarımızda.",
-      "summary": "TS EN 1329-1 normuna uygun, 3,2 mm kalın etli Tip 2 (B/BD) ve kat içi Tip 1 seçenekleriyle sunulan, kendinden dudaklı contalı üstyapı PVC-U atık su borusudur.",
+      "seoDescription": "GF Hakan TS EN 1329-1 contalı PVC-U üstyapı atık su borusu (3,2 mm Tip 2 ve Tip 1, Ø50-Ø200 mm). Konut ve iş yeri pis su kolonları.",
+      "summary": "TS EN 1329-1 (B/BD) standardında üretilen kendinden dudaklı contalı üstyapı PVC-U pis su borusudur. Ana kolonlar için 3,2 mm kalın etli Tip 2 ağır seri, kat içi kısa branşmanlar için ekonomik Tip 1 seçenekleriyle gelir.",
       "sizes": [
         "Ø50 mm",
         "Ø75 mm",
@@ -1493,8 +1493,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Ana düşey kolonlarda, bodrum tavan askılarında ve temel altı yatay çıkışlarda ezilme ve sarkmayı önlemek için mutlaka 3,2 mm et kalınlıklı Tip 2 ağır seri seçilmelidir.",
-        "Yüksek akustik hassasiyetli otel ve rezidans projelerinde aynı çap düzeniyle GF Hakan Silenta serisine doğrudan geçiş yapılabilir."
+        "Ana düşey kolonlarda, bodrum tavan askılarında ve temel çıkışına kadar olan yatay hatlarda ezilme ve sarkmayı önlemek için 3,2 mm et kalınlıklı Tip 2 ağır seriyi seçin.",
+        "Akustik şartname gelen otel ve rezidans şaftlarında aynı çap dizilimiyle GF Hakan Silenta serisine doğrudan geçiş yapabilirsiniz."
       ],
       "relatedIds": [
         "gf-hakan-pvc-u-catal-ve-dirsek",
@@ -1510,10 +1510,10 @@
       "deptId": "hakanHtppPanel",
       "categoryLabel": "HT-PP Yüksek Sıcaklık, PVC-U Üstyapı ve Yağmur Oluğu",
       "badge": "TS EN 1329-1 Ek Parça",
-      "tag": "GF Hakan üstyapı PVC-U atık su boruları için sızdırmaz dudaklı contalı 45° tek/çift çatal, 87,5°/45° dirsek, eksantrik redüksiyon ve revizyon seti",
+      "tag": "Üstyapı PVC-U pis su kolonları için fabrika takılı contalı 45° çatal, dirsek, redüksiyon ve revizyon grubu",
       "seoTitle": "GF Hakan PVC-U Atık Su Çatal & Dirsek | İzmir Pervan Yapı",
-      "seoDescription": "GF Hakan TS EN 1329-1 contalı PVC-U 45° çatal, 87,5°/45° dirsek, redüksiyon ve revizyon kapağı. Ø50-Ø200 mm Balçova ve Urla stokta.",
-      "summary": "Bina içi PVC-U atık su sistemlerinde koku ve su sızıntısını önleyen, dudaklı elastomer contalı 45° çatal, 87,5°/45° dirsek, eksantrik redüksiyon ve temizleme ek parçalarıdır.",
+      "seoDescription": "GF Hakan TS EN 1329-1 contalı PVC-U 45° çatal, 87,5°/45° dirsek, redüksiyon ve revizyon kapağı (Ø50-Ø200 mm). İzmir stoktan teslim.",
+      "summary": "TS EN 1329-1 üstyapı PVC-U borularla tam eşleşen dudaklı elastomer contalı çatal, dirsek, eksantrik redüksiyon ve revizyon setidir. 0,5 bar test dayanımıyla koku ve su sızıntısını önler, çürüme yapmaz.",
       "sizes": [
         "Ø50 mm",
         "Ø75 mm",
@@ -1538,8 +1538,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Tüm ek parçalar fabrika çıkışlı contasıyla gelir; kesilen boru uçlarına mutlaka 15° pah kırılarak conta dudağının yerinden sıyrılması engellenmelidir.",
-        "Yatay hatlarda en az %1,5 - %2 eğim korunarak katı partikül birikimi önlenmelidir."
+        "Ek parçalar fabrika takılı contayla gelir; şantiyede kestiğiniz boru ucuna 15° pah kırın, aksi halde keskin kenar conta dudağını yerinden sıyırır.",
+        "Yatay toplama hatlarında en az %1,5 - %2 eğim verin; düşük eğim katı tortu biriktirir."
       ],
       "relatedIds": [
         "gf-hakan-pvc-u-atik-su-borusu",
@@ -1555,19 +1555,19 @@
       "deptId": "hakanHtppPanel",
       "categoryLabel": "HT-PP Yüksek Sıcaklık, PVC-U Üstyapı ve Yağmur Oluğu",
       "badge": "EN 607 UV Yağmur Oluğu",
-      "tag": "Ege güneşine ve tuzlu sahil havasına karşı UV stabilizeli, paslanmayan yarım daire PVC çatı yağmur oluğu ve eşleşen dış cephe iniş borusu",
+      "tag": "TS EN 607 UV katkılı, paslanmayan 150 mm yarım daire PVC çatı yağmur oluğu ve Ø75-Ø100 mm iniş borusu",
       "seoTitle": "GF Hakan PVC Yağmur Oluğu ve İniş Borusu | İzmir Pervan",
-      "seoDescription": "GF Hakan EN 607 UV dayanımlı PVC çatı yağmur oluğu ve iniş borusu. Urla, Çeşme ve İzmir villaları için paslanmaz dere sistemi stokta.",
-      "summary": "EN 607 normunda yüksek UV katkılı PVC-U hammaddeden üretilen, İzmir ve Çeşme sahil ikliminde paslanmayan, solmayan yarım daire çatı yağmur oluğu ve iniş borusudur.",
+      "seoDescription": "GF Hakan TS EN 607 UV katkılı PVC çatı yağmur oluğu (150 mm, 4 m) ve Ø75-Ø100 mm iniş borusu. Paslanmaz contalı dere sistemi.",
+      "summary": "TS EN 607 normunda UV stabilizeli PVC-U hammaddeden üretilen yarım daire çatı oluğu ve iniş borusu serisidir. Urla ve Çeşme gibi kıyı yapılarında sac olukların aksine paslanmaz, güneş altında rengini ve formunu korur.",
       "sizes": [
         "150 mm Yarım Daire Oluk (4 m)",
         "Ø75 mm İniş Borusu (3 m)",
         "Ø100 mm İniş Borusu (3 m)"
       ],
       "usageAreas": [
-        "Ege sahil villaları, taş evler ve eğimli kiremit/kenet çatı saçakları",
+        "Taş ev, villa ve eğimli kiremit veya kenet çatı saçakları",
         "Teras, pergola, kış bahçesi ve sundurma yağmur suyu tahliyesi",
-        "Tuzlu deniz havasında sac olukların paslandığı kıyı yapıları"
+        "Tuzlu deniz havasında galvaniz sac olukların paslandığı kıyı binaları"
       ],
       "specs": {
         "structure": "Yüksek UV Katkılı Darbe Dayanımlı PVC-U",
@@ -1575,13 +1575,13 @@
         "consumption": "EPDM Contalı Geçme Klips (Yapıştırma Gerektirmez)",
         "coverage": "Yüksek Debili Yarım Daire Profil, -20°C / +60°C",
         "color": "Beyaz, Gri ve Kahverengi Mimari Seçenekler",
-        "curing": "UV Solma ve Kıyı Tuz Korozyonuna Tam Direnç",
+        "curing": "UV Solma ve Kıyı Tuz Korozyonuna Dirençli",
         "standard": "TS EN 607, TS EN 12200",
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Metal sac olukların aksine Urla ve Çeşme'deki tuzlu rüzgarlarda paslanmaz, lehim çatlağı yapmaz; contalı genleşme ek parçaları yaz sıcağında uzamayı sızdırmaz biçimde absorbe eder.",
-        "Saçak boyunca iniş hunisine doğru metrede 3-5 mm eğim verilmesi ve askı kelepçelerinin en fazla 50-60 cm aralıkla bağlanması sarkmayı önler."
+        "Lehim veya yapıştırıcı gerektirmez; EPDM contalı geçme klipsleri yaz sıcağındaki ısıl uzamayı sızdırmaz biçimde karşılar.",
+        "Saçak boyunca iniş hunisine doğru metrede 3-5 mm eğim verin; askı kelepçelerini en fazla 50-60 cm aralıkla bağlayarak dolu oluğun sarkmasını önleyin."
       ],
       "relatedIds": [
         "gf-hakan-pvc-yagmur-olugu-ek-parca",
@@ -1597,10 +1597,10 @@
       "deptId": "hakanHtppPanel",
       "categoryLabel": "HT-PP Yüksek Sıcaklık, PVC-U Üstyapı ve Yağmur Oluğu",
       "badge": "EN 607 Oluk Aksesuar",
-      "tag": "GF Hakan PVC yağmur oluklarıyla birebir uyumlu, contalı iniş hunisi, 90° iç/dış köşe, ekleme manşonu, sonlama kapağı ve saçak askı kelepçesi",
+      "tag": "GF Hakan 150 mm PVC olukla birebir uyumlu EPDM contalı iniş hunisi, 90° köşe, ekleme parçası ve askı kelepçesi",
       "seoTitle": "GF Hakan Yağmur Oluğu Ek Parçaları | İzmir Pervan Yapı",
-      "seoDescription": "GF Hakan PVC yağmur oluğu iniş hunisi, 90° köşe, ekleme parçası, kapak ve askı kelepçeleri. Çatı yağmur drenajı için İzmir stokta.",
-      "summary": "GF Hakan PVC yağmur oluğu sistemini yapıştırıcısız ve sızdırmaz tamamlayan UV dayanımlı iniş hunisi, 90° köşe dönüş, ekleme parçası, kapak ve kelepçe setidir.",
+      "seoDescription": "GF Hakan PVC yağmur oluğu iniş hunisi, 90° köşe, ekleme parçası, sonlama kapağı ve askı kelepçeleri (TS EN 607 / EN 1462).",
+      "summary": "150 mm yarım daire yağmur oluğunu ve Ø75/Ø100 mm iniş borularını yapıştırıcısız tamamlayan UV katkılı aksesuar grubudur. EPDM contalı ekleme yuvaları yaz-kış ısıl genleşmede sızdırmazlığını kaybetmez.",
       "sizes": [
         "150 mm İniş Hunisi",
         "90° İç/Dış Köşe",
@@ -1624,8 +1624,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Oluk birleşim noktalarında silikon yerine orijinal EPDM contalı ekleme parçası kullanılmalıdır; yazın güneş gören oluklar genleşirken silikon çatlar, EPDM conta ise sızdırmazlığını korur.",
-        "İniş borusu tabanına konulan 45° dirsek ve yaprak tutucu süzgeç, yağmur suyunu doğrudan parsel drenaj veya koruge hattına aktarır."
+        "Oluk birleşimlerinde silikon sürmek yerine EPDM contalı orijinal ekleme parçasını takın; yaz sıcağında oluk uzadıkça silikon çatlar, EPDM conta ise sızdırmaz kalır.",
+        "İniş borusu tabanına 45° dirsek ve yaprak süzgeci ekleyerek çatı suyunu doğrudan parsel drenaj veya koruge hattına yönlendirin."
       ],
       "relatedIds": [
         "gf-hakan-pvc-yagmur-olugu",
@@ -1641,10 +1641,10 @@
       "deptId": "hakanKorugePanel",
       "categoryLabel": "Koruge Altyapı Kanalizasyon, Muayene Bacası ve Drenaj",
       "badge": "SN8 Ağır Trafik Altyapı",
-      "tag": "TS EN 13476-3 standardında SN8 (8 kN/m²) halka rijitliğiyle ağır araç trafiği ve derin kazı yüküne dayanıklı, içi pürüzsüz çift cidarlı HDPE/PP koruge boru",
+      "tag": "TS EN 13476-3 SN8 (8 kN/m²) halka rijitliğiyle araç yolu ve derin hendeklere uygun çift cidarlı HDPE/PP koruge",
       "seoTitle": "GF Hakan Koruge Boru SN8 Kanalizasyon | İzmir Pervan Yapı",
-      "seoDescription": "GF Hakan TS EN 13476-3 SN8 çift cidarlı HDPE/PP koruge kanalizasyon borusu (Ø150-Ø1000 mm). Urla, Çeşme ve İzmir şantiyelerine stoktan sevk.",
-      "summary": "Kaburgalı siyah dış cidarı ve pürüzsüz açık renk iç cidarıyla SN8 (8 kN/m²) halka rijitliği sağlayan, araç yolu ve derin altyapı hendeklerine uygun çift cidarlı HDPE/PP koruge borudur.",
+      "seoDescription": "GF Hakan TS EN 13476-3 SN8 çift cidarlı HDPE/PP koruge kanalizasyon borusu (Ø150-Ø1000 mm, 6 m). Ağır trafik ve derin dolgu hattı.",
+      "summary": "Kaburgalı siyah dış cidar ve pürüzsüz açık renk iç cidar yapısıyla 8 kN/m² (SN8) halka rijitliği verir. Ağır vasıta geçen site yolları, otoparklar ve 3-6 m derin kazı hendeklerinde ezilmeden 50 yıl çalışır.",
       "sizes": [
         "Ø150 mm",
         "Ø200 mm",
@@ -1672,8 +1672,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Esnek boru prensibiyle toprak yükünü yanal yataklama dolgusuna aktarır; boru altına en az 10-15 cm elenmiş kırmataş/kum yataklama yapılmalı ve yan dolgular katmanlı sıkıştırılmalıdır.",
-        "Sarı veya açık renk pürüzsüz iç yüzey kamera (CCTV) ile hat içi kontrolü kolaylaştırır, düşük pürüzlülük katsayısı sayesinde tortu tutmadan yüksek akış hızı sağlar."
+        "Esnek boru prensibi toprak yükünü yan yataklamaya aktarır; boru altına en az 10-15 cm elenmiş kırmataş veya kum serin, yan dolguları katmanlı sıkıştırın.",
+        "Sarı veya açık renk pürüzsüz iç yüzey kamera (CCTV) kontrolünü kolaylaştırır ve düşük sürtünme katsayısıyla tortu birikimini azaltır."
       ],
       "relatedIds": [
         "gf-hakan-koruge-boru-sn4",
@@ -1689,10 +1689,10 @@
       "deptId": "hakanKorugePanel",
       "categoryLabel": "Koruge Altyapı Kanalizasyon, Muayene Bacası ve Drenaj",
       "badge": "SN4 Altyapı & Yağmur",
-      "tag": "Bahçe, yeşil alan ve hafif yüklü site içi yağmur suyu ile parsel kanalizasyon hatları için hafif, kolay döşenen SN4 çift cidarlı HDPE koruge boru",
+      "tag": "Bahçe, peyzaj ve araç trafiğine kapalı parsel yağmur suyu hatları için SN4 (4 kN/m²) çift cidarlı HDPE koruge",
       "seoTitle": "GF Hakan Koruge Boru SN4 Yağmur & Gider | İzmir Pervan",
-      "seoDescription": "GF Hakan TS EN 13476-3 SN4 çift cidarlı HDPE koruge kanalizasyon ve yağmur suyu borusu (Ø150-Ø600 mm). Urla ve İzmir depomuzda stokta.",
-      "summary": "SN4 (4 kN/m²) halka rijitliğine sahip, yeşil alan, bahçe ve hafif yüklü site parsellerinde yağmur suyu ve evsel kanalizasyon tahliyesi için kullanılan çift cidarlı HDPE koruge borudur.",
+      "seoDescription": "GF Hakan TS EN 13476-3 SN4 çift cidarlı HDPE koruge kanalizasyon ve yağmur suyu borusu (Ø150-Ø600 mm, 6 m). Peyzaj ve bahçe hattı.",
+      "summary": "SN4 (4 kN/m²) halka rijitliğine sahip hafif çift cidarlı HDPE koruge boru, araç yükü olmayan bahçe ve yeşil alan hatlarında hızlı döşenir. Contalı muf bağlantısı yeraltı suyu sızıntısını ve bitki kökü girişini keser.",
       "sizes": [
         "Ø150 mm",
         "Ø200 mm",
@@ -1718,8 +1718,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Beton büzlere göre çok daha hafif olduğu için dar villa parsellerinde iş makinesi gerektirmeden elle hızlı döşenir ve contalı muf birleşimiyle yeraltı suyu sızıntısını keser.",
-        "Üzerinden kamyon, beton mikseri veya yoğun araç trafiği geçecek yol geçişlerinde SN4 yerine mutlaka SN8 koruge sınıfı seçilmelidir."
+        "Beton büzlere göre çok hafif olduğu için dar villa parsellerinde vinç gerekmeden elle hizalanır ve tek seferde contalı bağlanır.",
+        "Üzerinden beton mikseri, kamyon veya otopark aracı geçecek kesimlerde SN4 yerine SN8 koruge sınıfına geçin."
       ],
       "relatedIds": [
         "gf-hakan-koruge-boru-sn8",
@@ -1735,10 +1735,10 @@
       "deptId": "hakanKorugePanel",
       "categoryLabel": "Koruge Altyapı Kanalizasyon, Muayene Bacası ve Drenaj",
       "badge": "SN8 Altyapı Ek Parça",
-      "tag": "Koruge kanalizasyon hatlarında kesilen boruları sızdırmaz birleştiren EPDM contalı manşon, 45° parsel bağlantı çatalı ve dirsek grubu",
+      "tag": "SN4 ve SN8 koruge borularda kesilen boyları ve parsel branşmanlarını bağlayan EPDM contalı manşon, çatal ve dirsek",
       "seoTitle": "GF Hakan Koruge Manşon, Çatal ve Dirsek | İzmir Pervan",
-      "seoDescription": "GF Hakan EPDM contalı koruge manşon, 45° çatal, dirsek ve redüksiyon ek parçaları (Ø150-Ø600 mm). Altyapı şantiyeleri için İzmir stokta.",
-      "summary": "SN4 ve SN8 çift cidarlı koruge borularla birebir uyumlu, EPDM contalı geçme koruge manşonu, 45° parsel çatalı, 45°/90° dirsek ve çap redüksiyonu ek parça grubudur.",
+      "seoDescription": "GF Hakan EPDM contalı koruge manşon, 45° parsel çatalı, dirsek ve redüksiyon (Ø150-Ø600 mm). TS EN 13476-3 uyumlu ek parçalar.",
+      "summary": "SN4 ve SN8 çift cidarlı koruge hatlarda kesilen boyları birleştiren ve yan parsel kollarını ana hatta sokan EPDM contalı ek parça grubudur. 0,5 bar iç/dış sızdırmazlık sağlar, zemin oturmalarına esnek uyum verir.",
       "sizes": [
         "Ø150 mm",
         "Ø200 mm",
@@ -1764,8 +1764,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "EPDM conta, koruge borunun ucundan birinci değil ikinci kaburga oluğuna yerleştirilmeli ve montaj kaydırıcısı sürülerek manşon/çatal içine eksenel olarak oturtulmalıdır.",
-        "Parsel ana hattına dik (90°) bağlantı yerine 45° çatal kullanılması akış hızını korur ve katı madde çökmesini engeller."
+        "EPDM ring contayı boru ucundaki birinci değil ikinci kaburga oluğuna takın; montaj kaydırıcısı sürerek manşon veya çatal içine eksenel itin.",
+        "Ana parsel hattına 90° dik giriş yerine 45° çatal bağlayın; dik giriş akış hızını düşürüp katı birikime yol açar."
       ],
       "relatedIds": [
         "gf-hakan-koruge-boru-sn8",
@@ -1781,10 +1781,10 @@
       "deptId": "hakanKorugePanel",
       "categoryLabel": "Koruge Altyapı Kanalizasyon, Muayene Bacası ve Drenaj",
       "badge": "Monoblok PE Rögar",
-      "tag": "Beton rögarlarda görülen sızıntı, çatlama ve ağır vinç maliyetini ortadan kaldıran, akış kanallı, %100 sızdırmaz polietilen muayene bacası",
+      "tag": "Beton rögarlardaki sızıntı ve vinç yükünü ortadan kaldıran TS EN 13598 sızdırmaz polietilen muayene bacası",
       "seoTitle": "GF Hakan Polietilen Koruge Muayene Bacası | İzmir Pervan",
-      "seoDescription": "GF Hakan TS EN 13598 sızdırmaz polietilen koruge muayene bacası (Ø400-Ø1000 mm). Villa ve site parsel rögarları için Urla ve İzmir stokta.",
-      "summary": "Taban akış kanalı, koruge gövde yükseltme borusu ve eksantrik konik boğazdan oluşan, yeraltı suyu sızdırmayan ve kolay kurulan polietilen muayene bacası (rögar) sistemidir.",
+      "seoDescription": "GF Hakan TS EN 13598 polietilen koruge muayene bacası (Ø400-Ø1000 mm). Yeraltı suyu sızdırmayan villa ve site parsel rögarı.",
+      "summary": "Akış kanallı HDPE taban, proje kotuna göre kesilebilen koruge gövde ve konik boğazdan oluşan monoblok polietilen rögardır. H2S kanalizasyon gazına ve deniz suyuna dayanır, ek yerlerinden yeraltı suyu sızdırmaz.",
       "sizes": [
         "Ø400 mm Parsel Bacası",
         "Ø600 mm Site Bacası",
@@ -1794,7 +1794,7 @@
       "usageAreas": [
         "Villa ve site parsellerinin kanalizasyon birleşim ve temizleme rögarları",
         "Yağmur suyu toplama, çökeltme ve yön değiştirme muayene bacaları",
-        "Yüksek yeraltı su seviyeli sahil parsellerinde (Urla, Çeşme, Güzelbahçe) sızdırmaz rögarlar"
+        "Yüksek yeraltı su seviyeli kıyı parsellerinde (Urla, Çeşme, Güzelbahçe) sızdırmaz rögarlar"
       ],
       "specs": {
         "structure": "Rotasyonel / Enjeksiyon HDPE Taban + Koruge Gövde",
@@ -1807,8 +1807,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Beton rögarlarda ek yerlerinden içeri sızan yeraltı suları fosseptik ve pompa yükünü katlar; monoblok PE muayene bacası EPDM contalı girişleriyle tam sızdırmazlık sağlar.",
-        "Araç geçişli alanlarda yükün doğrudan plastik gövdeye binmemesi için üst kapak altına yük dağıtım beton bileziği (boğaz halkası) yerleştirilmelidir."
+        "Beton rögarlarda derzlerden içeri dolan yeraltı suyu fosseptik ve pompa yükünü katlar; monoblok PE baca EPDM contalı girişlerle bu sızıntıyı keser.",
+        "Araç geçişli otopark ve yollarda trafik yükünün plastik gövdeye binmemesi için üst pik/kompozit kapak altına yük dağıtım beton bileziği yerleştirin."
       ],
       "relatedIds": [
         "gf-hakan-koruge-boru-sn8",
@@ -1824,10 +1824,10 @@
       "deptId": "hakanKorugePanel",
       "categoryLabel": "Koruge Altyapı Kanalizasyon, Muayene Bacası ve Drenaj",
       "badge": "Temel & Peyzaj Drenaj",
-      "tag": "Bina temellerini, istinat duvarlarını ve bahçe toprağını biriken yeraltı suyundan koruyan esnek, oluklu delikli (perfore) drenaj kangal borusu",
+      "tag": "Temel çevresi ve istinat duvarı arkasında hidrostatik suyu toplayan DIN 1187 oluklu delikli drenaj borusu",
       "seoTitle": "GF Hakan Delikli Temel Drenaj Borusu | İzmir Pervan Yapı",
-      "seoDescription": "GF Hakan DIN 1187 / TS 9128 delikli temel ve arazi drenaj borusu (Ø100, Ø125, Ø160, Ø200 mm). Geotekstil keçe ile birlikte İzmir stoklarında.",
-      "summary": "Oluklu profili üzerinde homojen su toplama yarıkları bulunan, temel çevresi, istinat duvarı arkası ve peyzaj sahalarında yeraltı suyunu uzaklaştıran delikli drenaj borusudur.",
+      "seoDescription": "GF Hakan DIN 1187 / TS 9128 delikli temel ve arazi drenaj borusu (Ø100-Ø200 mm). Bodrum temelleri, istinat duvarı ve peyzaj drenajı.",
+      "summary": "Oluklu gövde boyunca en az 40 cm²/m su toplama yarığına sahip esnek perfore drenaj borusudur. Bodrumlu bina temelleri, istinat duvarları ve tarım arazilerinde biriken yeraltı suyunu güvenle uzaklaştırır.",
       "sizes": [
         "Ø100 mm (50 m Kangal)",
         "Ø125 mm (50 m Kangal)",
@@ -1850,8 +1850,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Temel drenaj borusunun yarıkları ince toprak ve mille tıkanmaması için boru doğrudan toprağa gömülmemeli; çakıl/kırmataş (15-30 mm) yatağı içine yerleştirilip mıcır kütlesi geotekstil keçe ile sarılmalıdır.",
-        "Drenaj hattının en üst kotu temel radye üst kotunun altında kalmalı ve köşe dönüşlerine bakım için Ø400 mm muayene bacası eklenmelidir."
+        "Yarıkların ince mille tıkanmaması için boruyu doğrudan toprağa gömmeyin; 15-30 mm yıkanmış mıcır yatağı içine alıp mıcır kütlesini geotekstil keçe ile sarın.",
+        "Drenaj borusunun üst kotunu temel radye üst kotunun altında tutun ve yön değişen köşelere temizlik için Ø400 mm muayene bacası koyun."
       ],
       "relatedIds": [
         "gf-hakan-koruge-muayene-bacasi",
@@ -1867,10 +1867,10 @@
       "deptId": "hakanKorugePanel",
       "categoryLabel": "Koruge Altyapı Kanalizasyon, Muayene Bacası ve Drenaj",
       "badge": "TS EN 1401 SN4 / SN8",
-      "tag": "Bina temel çıkışı ile parsel rögarı arasında yüksek et kalınlıklı, sızdırmaz dudaklı contalı TS EN 1401-1 turuncu PVC-U toprak altı kanalizasyon borusu",
+      "tag": "Bina temel çıkışı ile parsel rögarı arasında kullanılan TS EN 1401-1 SN4/SN8 turuncu PVC-U kanalizasyon borusu",
       "seoTitle": "GF Hakan Turuncu PVC-U Kanalizasyon Borusu | İzmir Pervan",
-      "seoDescription": "GF Hakan TS EN 1401-1 SN4/SN8 turuncu PVC-U toprak altı kanalizasyon borusu (Ø110-Ø400 mm). Villa ve site altyapısı için İzmir stokta.",
-      "summary": "TS EN 1401-1 normunda SN4 ve SN8 rijitlik sınıflarında üretilen, bina temel çıkışından parsel rögarına kadar kullanılan yüksek et kalınlıklı turuncu PVC-U kanalizasyon borusudur.",
+      "seoDescription": "GF Hakan TS EN 1401-1 SN4/SN8 turuncu PVC-U toprak altı kanalizasyon borusu (Ø110-Ø400 mm, 3-6 m). Temel çıkışı ve parsel hattı.",
+      "summary": "TS EN 1401-1 normunda SN4 (SDR 41) ve SN8 (SDR 34) sınıflarında üretilen kalın etli turuncu toprak altı kanalizasyon borusudur. Bina temel çıkışındaki Ø110-Ø200 mm üstyapı kolonlarını ilk rögara sızdırmaz biçimde bağlar.",
       "sizes": [
         "Ø110 mm",
         "Ø125 mm",
@@ -1896,8 +1896,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Bina temelinden çıkan Ø110 ve Ø160 mm gri üstyapı boruları toprak altına girdikten sonra asla hafif gri boruyla devam ettirilmemeli, mutlaka turuncu TS EN 1401 SN4/SN8 kanalizasyon borusuna geçilmelidir.",
-        "Hendek tabanında sivri taş bırakılmamalı, boru etrafı elenmiş kum veya ince mıcırla yataklanarak noktasal toprak basıncı engellenmelidir."
+        "Temelden çıkan gri üstyapı PVC boruyu toprak altında devam ettirmeyin; bina dışına çıktığı noktada turuncu TS EN 1401 SN4/SN8 boruya geçin.",
+        "Hendek tabanındaki sivri taşları temizleyin ve boru etrafını elenmiş kum ya da ince mıcırla yataklayarak noktasal basıncı önleyin."
       ],
       "relatedIds": [
         "gf-hakan-koruge-boru-sn8",
@@ -1913,10 +1913,10 @@
       "deptId": "hakanPe100Panel",
       "categoryLabel": "PE 100 Şebeke, Basınçlı PVC-U ve Derinkuyu Sondaj",
       "badge": "TS EN 12201 PE 100",
-      "tag": "MRS 10 sınıfı yüksek yoğunluklu polietilenden üretilen, deprem ve zemin hareketlerine esnek, PN10/PN16/PN20 basınçlı içme suyu ve yangın hattı borusu",
+      "tag": "MRS 10 yüksek yoğunluklu polietilenden PN10/PN16/PN20 basınçlı içme suyu şebekesi ve yeraltı yangın borusu",
       "seoTitle": "GF Hakan PE 100 İçme Suyu Borusu PN16 | İzmir Pervan Yapı",
-      "seoDescription": "GF Hakan TS EN 12201-2 PE 100 içme suyu ve yangın şebeke borusu (PN10/PN16/PN20, Ø32-Ø630 mm). Urla, Çeşme ve İzmir şantiyelerine stoktan sevk.",
-      "summary": "TS EN 12201-2 standardında MRS 10 yüksek yoğunluklu polietilenden üretilen, korozyonsuz ve esnek yapısıyla içme suyu şebekeleri ile yeraltı yangın hatlarında kullanılan PE 100 borudur.",
+      "seoDescription": "GF Hakan TS EN 12201-2 PE 100 içme suyu ve yeraltı yangın hattı borusu (PN10/PN16/PN20, Ø32-Ø630 mm). Korozyonsuz esnek şebeke.",
+      "summary": "TS EN 12201-2 standardındaki MRS 10 polietilen gövde yüksek basınç altında korozyonsuz ve esnek çalışır. Siyah UV karbon siyahı katkısı ve 4 mavi şeridiyle içme suyu isale hatları ile yeraltı yangın ringlerinde 50 yıl ömür verir.",
       "sizes": [
         "Ø32 mm",
         "Ø40 mm",
@@ -1947,8 +1947,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "İzmir ve Ege deprem kuşağında rijit çelik veya pik borular zemin oturmasında kırılabilirken PE 100 boru yüksek uzama kabiliyeti sayesinde sızdırmazlığını korur.",
-        "Yeraltı yangın hidrant hatlarında genellikle PN16 (SDR 11) sınıfı ve elektrofüzyon ek parçalar şartname gereğidir; Ø63 mm'ye kadar hızlı bahçe/parsel hatlarında mekanik kaplin de uygulanabilir."
+        "Deprem kuşağındaki zemin oturmalarında rijit çelik ve pik borular kırılabilirken PE 100 boru yüksek uzama kabiliyetiyle sızdırmazlığını korur.",
+        "Yeraltı yangın hidrant hatlarında şartname gereği PN16 (SDR 11) ve elektrofüzyon ek parça seçin; Ø63 mm'ye kadar bahçe ve parsel hatlarında mekanik kaplin kullanabilirsiniz."
       ],
       "relatedIds": [
         "gf-hakan-pe100-ef-ek-parcalari",
@@ -1964,10 +1964,10 @@
       "deptId": "hakanPe100Panel",
       "categoryLabel": "PE 100 Şebeke, Basınçlı PVC-U ve Derinkuyu Sondaj",
       "badge": "EF & Alın Kaynak",
-      "tag": "Barkodlu direnç teliyle PE 100 şebeke ve yangın borularını sıfır sızıntıyla birleştiren PN16 elektrofüzyon manşon, dirsek, te ve servis semeri",
+      "tag": "Barkodlu bakır rezistans teliyle PE 100 boruları sızdırmaz birleştiren PN16 elektrofüzyon manşon, dirsek, te ve semer",
       "seoTitle": "GF Hakan PE 100 Elektrofüzyon Ek Parçaları | İzmir Pervan",
-      "seoDescription": "GF Hakan TS EN 12201-3 PE 100 elektrofüzyon (EF) manşon, dirsek, te, redüksiyon ve servis semeri. PN16 şebeke ve yangın hatları İzmir stokta.",
-      "summary": "Entegre ısıtma rezistansı ve 4 mm pirinç terminalleriyle PE 100 boruları moleküler düzeyde birleştiren PN16 elektrofüzyon (EF) manşon, dirsek, te ve alın kaynak ek parçalarıdır.",
+      "seoDescription": "GF Hakan TS EN 12201-3 PE 100 elektrofüzyon (EF) manşon, dirsek, te ve servis semeri (Ø32-Ø315 mm). PN16 su ve 10 bar gaz uyumlu.",
+      "summary": "Gömülü bakır ısıtma teli ve 4 mm pirinç terminalleriyle PE 100 boruları moleküler düzeyde birleştirir. Barkodlu otomatik kaynak ve indikatör pimleriyle içme suyu şebekesi ve yangın hatlarında PN16 sızdırmazlık sağlar.",
       "sizes": [
         "Ø32 mm",
         "Ø40 mm",
@@ -1998,8 +1998,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Elektrofüzyon kaynağı öncesinde PE 100 boru ucundaki oksit tabakası mutlaka döner raspalama (scraper) aletiyle 0,2-0,4 mm kazınmalı, izopropil alkollü mendille temizlenmeli ve kaynak süresince boru kelepçeyle sabitlenmelidir.",
-        "Kaynak sonrasında indikatör pimlerinin yükseldiği gözle kontrol edilmeli ve barkodda belirtilen soğuma süresi dolmadan hat hareket ettirilmemeli veya basınç testine alınmamalıdır."
+        "Kaynak öncesi boru ucundaki oksit tabakasını döner raspalama (scraper) aletiyle 0,2-0,4 mm kazıyın, izopropil alkollü mendille silin ve boruyu kaynak kelepçesine sabitleyin.",
+        "Kaynak bittiğinde indikatör pimlerinin yükseldiğini kontrol edin; barkodda yazan soğuma süresi dolmadan boruyu oynatmayın ve basınç testine almayın."
       ],
       "relatedIds": [
         "gf-hakan-pe100-icme-suyu-borusu",
@@ -2015,10 +2015,10 @@
       "deptId": "hakanPe100Panel",
       "categoryLabel": "PE 100 Şebeke, Basınçlı PVC-U ve Derinkuyu Sondaj",
       "badge": "TS EN 1452 PN10/PN16",
-      "tag": "Kaynak makinesi gerektirmeden entegre muf ve elastomer contayla hızlı döşenen TS EN ISO 1452 basınçlı temiz su şebeke ve tarımsal sulama borusu",
+      "tag": "Kaynak makinesi gerektirmeden entegre EPDM contalı mufla döşenen TS EN ISO 1452 PN10/PN16 temiz su borusu",
       "seoTitle": "GF Hakan PVC-U Basınçlı Temiz Su Borusu | İzmir Pervan",
-      "seoDescription": "GF Hakan TS EN ISO 1452 PN10/PN16 contalı PVC-U basınçlı içme suyu ve tarımsal sulama borusu (Ø63-Ø400 mm). Urla ve İzmir depomuzda stokta.",
-      "summary": "TS EN ISO 1452-2 standardında PN10 ve PN16 basınç sınıflarında üretilen, elektrik veya kaynak makinesi gerektirmeden contalı muf ile hızlı kurulan basınçlı PVC-U şebeke borusudur.",
+      "seoDescription": "GF Hakan TS EN ISO 1452-2 PN10/PN16 contalı PVC-U basınçlı temiz su ve tarımsal sulama borusu (Ø63-Ø400 mm, 6 m).",
+      "summary": "TS EN ISO 1452-2 standardında PN10 ve PN16 basınç sınıflarında üretilen contalı basınçlı PVC-U şebeke borusudur. Elektrik veya kaynak makinesi aramadan entegre muf geçmeyle kırsal sulama ve isale hatlarında hızlı kurulur.",
       "sizes": [
         "Ø63 mm",
         "Ø75 mm",
@@ -2046,8 +2046,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Muf geçmeli basınçlı hatlarda su koçu ve iç basınç itmesini karşılamak için tüm dirsek, te ve hat sonu kör tapalarına mutlaka beton tespit bloğu (mesnet) dökülmelidir.",
-        "Güneş ışığına doğrudan açık bırakılmamalı, en az 80-100 cm toprak örtüsü altında ince kum yataklamayla döşenmelidir."
+        "Muf geçmeli basınçlı hatlarda su koçu ve iç basınç itmesini karşılamak için her dirsek, te ve kör tapa arkasına beton tespit bloğu (mesnet) dökün.",
+        "Boruyu doğrudan güneşte bırakmayın; en az 80-100 cm toprak örtüsü altında ince kum yataklamasıyla gömün."
       ],
       "relatedIds": [
         "gf-hakan-pe100-icme-suyu-borusu",
@@ -2063,10 +2063,10 @@
       "deptId": "hakanPe100Panel",
       "categoryLabel": "PE 100 Şebeke, Basınçlı PVC-U ve Derinkuyu Sondaj",
       "badge": "DIN 4925 Derinkuyu",
-      "tag": "Urla, Çeşme ve Ege sondaj kuyularında paslanmadan uzun yıllar çalışan, trapez dişli kalın etli kapalı ve 0,5-2,0 mm filtreli mavi PVC-U derinkuyu borusu",
+      "tag": "Urla ve Çeşme sondaj kuyularında paslanmadan çalışan DIN 4925 trapez dişli kapalı ve 0,5-2,0 mm filtreli mavi boru",
       "seoTitle": "GF Hakan PVC-U Derinkuyu Sondaj Borusu | İzmir Pervan",
-      "seoDescription": "GF Hakan DIN 4925 mavi trapez dişli PVC-U derinkuyu sondaj borusu (filtreli ve kapalı, Ø110-Ø280 mm). Urla ve Çeşme sondajları için stokta.",
-      "summary": "DIN 4925 standardına göre yüksek çekme ve dış ezilme dayanımlı mavi PVC-U hammaddeden üretilen, trapez dişli kapalı ve ince yarıklı filtreli su kuyusu sondaj borusudur.",
+      "seoDescription": "GF Hakan DIN 4925 mavi trapez dişli PVC-U derinkuyu sondaj borusu (filtreli/kapalı, Ø110-Ø280 mm, 3 m). 100-300 m kuyu derinliğine.",
+      "summary": "DIN 4925 standardına göre yüksek çekme ve dış ezilme dayanımlı mavi PVC-U hammaddeden üretilen sondaj muhafaza borusudur. Trapez dişleriyle kaynak gerektirmeden hızla indirilir, paslanmaz ve kuyu suyuna ağır metal salmaz.",
       "sizes": [
         "Ø110 mm (3 m)",
         "Ø125 mm (3 m)",
@@ -2085,7 +2085,7 @@
       "specs": {
         "structure": "Yüksek Yoğunluklu Sert PVC-U (Kapalı ve Filtreli)",
         "packaging": "Ø110 mm - Ø280 mm (3 Metre Boy, Trapez Dişli)",
-        "consumption": "Kendinden Muflu / Sıfır Çıkıntılı Trapez Diş Bağlantı",
+        "consumption": "Kendinden Muflu, Çıkıntısız Trapez Diş Bağlantı",
         "coverage": "100 - 300 m Kuyu Derinliği Dayanımı (Et Kalınlığına Göre)",
         "color": "Koyu Sondaj Mavisi (0,5 / 0,75 / 1,0 / 1,5 / 2,0 mm Yarık)",
         "curing": "Paslanmaz, Kuyu Suyuna Ağır Metal Salmaz, 50 Yıl Ömür",
@@ -2093,8 +2093,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Filtreli borular yalnızca su veren akifer tabakasına indirilmeli, üst killerin ve yüzey sularının sızmaması için üst katmanlarda kapalı (düz) derinkuyu borusu kullanılmalıdır.",
-        "Filtre yarık genişliği (0,5-2,0 mm) kuyu zemin kumunun dane çapına göre seçilmeli ve kuyu cidarı ile boru arasına yıkanmış yuvarlak çakıl zarflaması yapılmalıdır."
+        "Yarıklı filtreli boruları yalnızca su veren akifer zonuna indirin; üstteki kil ve kirli yüzey sularını kesmek için üst kısımlarda kapalı (düz) boru kullanın.",
+        "0,5-2,0 mm filtre yarık genişliğini kuyu kumunun dane çapına göre seçin ve boru ile kuyu cidarı arasına yıkanmış yuvarlak çakıl zarflaması yapın."
       ],
       "relatedIds": [
         "gf-hakan-pvc-u-basincli-temiz-su",
@@ -2110,10 +2110,10 @@
       "deptId": "hakanHeatingPanel",
       "categoryLabel": "PE-Xa ve PE-RT EVOH Yerden Isıtma Sistemleri",
       "badge": "DIN 4726 PE-Xa EVOH",
-      "tag": "Peroksit çapraz bağlı yüksek esneklikli PE-Xa çekirdeği ve EVOH oksijen bariyeriyle soğuk şantiyede kolay bükülen 16×2,0 mm yerden ısıtma kangalı",
+      "tag": "Peroksit çapraz bağlı hafızalı PE-Xa çekirdeği ve DIN 4726 EVOH bariyeriyle 16×2,0 mm yerden ısıtma kangalı",
       "seoTitle": "GF Hakan PE-Xa Oksijen Bariyerli Boru 16×2 | İzmir Pervan",
-      "seoDescription": "GF Hakan DIN 4726 EVOH oksijen bariyerli 16×2,0 mm PE-Xa yerden ısıtma borusu. Isı pompası ve kombi sistemleri için Balçova ve Urla stokta.",
-      "summary": "Peroksit çapraz bağlı (PE-Xa) yüksek hafızalı polietilen gövdesi ve DIN 4726 EVOH oksijen bariyeriyle ısı pompası ve kombi sistemlerini korozyondan koruyan 16×2,0 mm yerden ısıtma borusudur.",
+      "seoDescription": "GF Hakan DIN 4726 EVOH oksijen bariyerli 16×2,0 mm PE-Xa yerden ısıtma borusu (200-600 m kangal). Isı pompası ve kombi hatları.",
+      "summary": "Peroksit çapraz bağlı (PE-Xa) gövdesi soğuk şantiye havasında bile kırılmadan dar yarıçapla bükülür. DIN 4726 EVOH oksijen bariyeri kapalı devre ısı pompası ve yoğuşmalı kombi eşanjörlerini çamurlaşma ve paslanmadan korur.",
       "sizes": [
         "16×2,0 mm (200 m Kangal)",
         "16×2,0 mm (240 m Kangal)",
@@ -2131,13 +2131,13 @@
         "consumption": "15 cm Adımda Ortalama 6,5 - 7,0 metre/m²",
         "coverage": "100 m² Net Alan ≈ 650 - 700 metre Boru",
         "color": "Kırmızı (EVOH Katmanlı), Koruyucu Şrink Kangal",
-        "curing": "Sürekli 70°C / 6 Bar, Maks. 95°C (50 Yıl Ömür)",
+        "curing": "Sürekli 70°C / 6 Bar, Kısa Süreli 95°C (50 Yıl Ömür)",
         "standard": "DIN 16892, EN ISO 15875, DIN 4726",
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "PE-Xa'nın moleküler hafıza (memory effect) özelliği sayesinde montaj sırasında yanlışlıkla katlanan boru, sıcak hava tabancasıyla ısıtıldığında hasar almadan orijinal dairesel formuna döner.",
-        "Devre boyları hidrolik dengenin bozulmaması için 16×2,0 mm çapta 80-100 metreyi aşmamalı ve şap dökümü öncesi hat 6 bar su basıncı altında test edilmelidir."
+        "Moleküler hafıza (memory effect) özelliği sayesinde döşeme sırasında kazayla katlanan boruyu sıcak hava tabancasıyla ısıtarak ek parça atmadan eski yuvarlak formuna döndürebilirsiniz.",
+        "Hidrolik denge için 16×2,0 mm çapta tek devreyi 80-100 metrenin altında tutun ve şap dökmeden önce hattı 6 bar su basıncıyla test edin."
       ],
       "relatedIds": [
         "gf-hakan-pert-yerden-isitma-borusu",
@@ -2153,10 +2153,10 @@
       "deptId": "hakanHeatingPanel",
       "categoryLabel": "PE-Xa ve PE-RT EVOH Yerden Isıtma Sistemleri",
       "badge": "5 Katmanlı PE-RT EVOH",
-      "tag": "EVOH oksijen bariyerini koruyucu dış PE-RT katmanının içine hapseden 5 katmanlı yapısıyla şap altında çizilmeye dayanıklı 16×2,0 mm PE-RT boru",
+      "tag": "EVOH oksijen bariyerini iki PE-RT katmanı arasında koruyan 5 katmanlı Tip II 16×2,0 mm yerden ısıtma borusu",
       "seoTitle": "GF Hakan PE-RT EVOH Yerden Isıtma Borusu | İzmir Pervan",
-      "seoDescription": "GF Hakan 5 katmanlı Tip II EVOH oksijen bariyerli 16×2,0 mm PE-RT yerden ısıtma borusu. Balçova mağazamız ve Urla depomuzda stoktan teslim.",
-      "summary": "EVOH oksijen bariyerinin iki PE-RT katmanı arasında korunduğu 5 katmanlı Tip II yapısıyla şantiye çizilmelerine dayanıklı 16×2,0 mm yerden ısıtma borusudur.",
+      "seoDescription": "GF Hakan 5 katmanlı Tip II EVOH oksijen bariyerli 16×2,0 mm PE-RT yerden ısıtma borusu (160-600 m kangal). EN ISO 22391 / DIN 4726.",
+      "summary": "EVOH oksijen bariyerini dış yüzey yerine iki Tip II PE-RT katmanının ortasında saklayan 5 katmanlı yerden ısıtma borusudur. Şap dökümü ve şantiye trafiğindeki sürtünmelerde bariyer çizilmez, DIN 4726 koruması bozulmaz.",
       "sizes": [
         "16×2,0 mm (160 m Kangal)",
         "16×2,0 mm (240 m Kangal)",
@@ -2178,8 +2178,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "EVOH bariyer katmanı boru yüzeyinde değil orta tabakada bulunduğu için şap küreği veya panel kenarlarına sürtünmeyle çizilmez; kombi ve kollektörde çamurlaşmayı uzun yıllar engeller.",
-        "Salyangoz (spiral) döşeme düzeni odanın her noktasında homojen yüzey sıcaklığı verir; döşeme sonrası borular en az 4-5 cm şap altında kalmalıdır."
+        "Orta katmanda korunan EVOH bariyer şap küreğine veya panel kenarlarına sürtündüğünde soyulmaz; kombi ve kollektörde çamurlaşmayı engeller.",
+        "Odanın her köşesinde eşit zemin sıcaklığı almak için salyangoz (spiral) döşeme düzeni kurun ve boru üstünde en az 4-5 cm şap kalınlığı bırakın."
       ],
       "relatedIds": [
         "gf-hakan-pexa-oksijen-bariyerli-boru",
@@ -2195,10 +2195,10 @@
       "deptId": "hakanHeatingPanel",
       "categoryLabel": "PE-Xa ve PE-RT EVOH Yerden Isıtma Sistemleri",
       "badge": "Debimetreli Kollektör",
-      "tag": "Her oda devresinin su debisini ayrı ayarlayan debimetreli paslanmaz/pirinç kollektör seti, termostatik aktüatör uyumlu vana ve 16×2,0 Eurokonus",
+      "tag": "Gidişte debimetre, dönüşte oda termostatı aktüatör vanası bulunan 2-12 ağızlı kollektör ve 16×2,0 Eurokonus",
       "seoTitle": "GF Hakan Debili Yerden Isıtma Kollektörü | İzmir Pervan",
-      "seoDescription": "GF Hakan 2-12 ağızlı debi ayarlı yerden ısıtma kollektörü ve 16×2,0 mm Eurokonus rakor seti. Balçova ve Urla depolarımızda stokta.",
-      "summary": "Gidiş barasında hassas debi göstergeleri, dönüş barasında oda termostatı aktüatör uyumlu kontrol vanaları bulunan 2-12 ağızlı yerden ısıtma kollektörü ve Eurokonus setidir.",
+      "seoDescription": "GF Hakan 2-12 ağızlı debi ayarlı yerden ısıtma kollektörü ve 3/4\" Eurokonus rakor seti. EN 1264-4 paslanmaz ve pirinç bara.",
+      "summary": "Gidiş barasında 0-5 L/dk hassas debimetreler, dönüş barasında oda termostatı aktüatörüne hazır kontrol vanaları bulunan 2-12 ağızlı dağıtım kollektörüdür. 3/4\" Eurokonus rakorlarla 16×2,0 mm boruları o-ring sızdırmaz bağlar.",
       "sizes": [
         "4 Ağız",
         "5 Ağız",
@@ -2220,13 +2220,13 @@
         "consumption": "Her ~12-15 m² Isıtma Alanı İçin 1 Ağız (Devre)",
         "coverage": "100 m² Daire İçin 7-8 Ağız + 14-16 Adet Eurokonus",
         "color": "Fırçalanmış Paslanmaz / Sarı Pirinç, Kutu Set",
-        "curing": "Maks. 80°C / 10 Bar, 0-5 L/dk Debi Ayar Aralığı",
+        "curing": "80°C / 10 Bar Çalışma Sınırı, 0-5 L/dk Debi Ayarı",
         "standard": "EN 1264-4, 3/4\" Eurokonus Standart Bağlantı",
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Banyo gibi kısa devreler ile büyük salon gibi uzun devreler arasında suyun kısa yoldan dönmesini engellemek için her devrenin debisi metre boyuna göre debimetreden ayarlanmalıdır.",
-        "16×2,0 mm PE-Xa ve PE-RT borular 3/4\" Eurokonus pirinç sıkma rakoru ile kesiksiz ve o-ring sızdırmaz olarak kollektöre bağlanır."
+        "Kısa banyo devreleri ile uzun salon devreleri arasında suyun kısa yoldan dönmesini engellemek için devre boyuna göre her ağzın debisini debimetreden ayarlayın.",
+        "16×2,0 mm PE-Xa ve PE-RT boruları 3/4\" Eurokonus pirinç sıkma rakoruyla kesiksiz ve o-ring sızdırmaz olarak kollektöre bağlayın."
       ],
       "relatedIds": [
         "gf-hakan-pexa-oksijen-bariyerli-boru",
@@ -2242,10 +2242,10 @@
       "deptId": "hakanHeatingPanel",
       "categoryLabel": "PE-Xa ve PE-RT EVOH Yerden Isıtma Sistemleri",
       "badge": "30 Dansite HIPS EPS",
-      "tag": "Üst yüzeyi vakumlu sert HIPS film kaplı 30 dansite mantarlı EPS izolasyon paneli ve şap genleşmesini karşılayan polietilen kenar izolasyon bandı",
+      "tag": "Vakumlu siyah HIPS film kaplı 30 dansite mantarlı EPS yerden ısıtma paneli ve şap kenar izolasyon bandı",
       "seoTitle": "GF Hakan Mantarlı EPS Yerden Isıtma Paneli | İzmir Pervan",
-      "seoDescription": "GF Hakan HIPS kaplı 30 dansite mantar başlıklı EPS yerden ısıtma izolasyon paneli ve kenar bandı. Balçova ve Urla depolarımızda stokta.",
-      "summary": "Alt döşemeye ısı kaybını kesen, HIPS koruyucu film kaplı 30 dansite mantar başlıklı geçmeli EPS yerden ısıtma paneli ve şap genleşmesini sönümleyen kenar bandıdır.",
+      "seoDescription": "GF Hakan HIPS kaplı 30 dansite mantar başlıklı EPS yerden ısıtma paneli (EN 13163) ve 8×150 mm kenar izolasyon bandı.",
+      "summary": "Alt döşemeye ısı kaçışını kesen 30 dansite EPS taban ile vakumlu sert siyah HIPS kaplamalı mantar başlıklı geçmeli paneldir. 5 cm katlarıyla boru adımı kurmayı kolaylaştırır, kenar bandıyla şap genleşmesini karşılar.",
       "sizes": [
         "28-30 Dansite HIPS Kaplı Panel (0,84 - 0,96 m²/plaka)",
         "Kenar İzolasyon Bandı (8×150 mm, 25-50 m Rulo)"
@@ -2266,8 +2266,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Siyah sert HIPS film kaplaması hem boruyu mantarlar arasına kilitler hem de şap suyunun EPS gözeneklerine sızmasını önler; montajda işçinin basmasıyla mantarlar ezilmez.",
-        "Paneller serilmeden önce tüm oda duvar çevrelerine kenar izolasyon bandı çekilmelidir; kenar bandı eksik bırakıldığında ısınan şap duvar sıvasını çatlatır."
+        "Sert HIPS üst kaplama boruyu mantarlar arasında sabit tutar ve ıslak şap suyunun EPS gözeneklerine sızmasını engeller; döşeme sırasında işçinin basmasıyla mantarlar ezilmez.",
+        "Panelleri sermeden önce tüm duvar dipleri ve kolon etraflarına 8×150 mm kenar izolasyon bandını dönün; bantsız dökülen şap ısındığında duvar sıvasını çatlatır."
       ],
       "relatedIds": [
         "gf-hakan-pexa-oksijen-bariyerli-boru",

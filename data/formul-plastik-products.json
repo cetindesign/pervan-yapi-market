@@ -40,7 +40,7 @@
     "logoWidth": 1000,
     "logoHeight": 285,
     "catalogSearchPlaceholder": "Boru, çap veya parça ara (örn: PN25 kompozit, 90 dirsek, MS 58 rakor, PVC 110, PE-RT)",
-    "catalogIntro": "Formül Plastik ve Metal San. A.Ş.'nin 47 resmi sıhhi tesisat, atık su ve yerden ısıtma ürünü Balçova mağazamız ile Urla ana depomuzda stokludur. Tıraşlama gerektirmeyen PN20 ve PN25 cam elyaf takviyeli kompozit PPRC borular, DIN 16962 füzyon ek parçaları, CW617N / MS 58 pirinç geçiş rakorları ve 150 mm çiftli batarya şablonları, tam geçişli küresel ve gizli krom ankastre vanalar, 3,2 mm ağır seri Tip 2 contalı PVC atık su kolonları ile 5 katmanlı EVOH oksijen bariyerli PE-RT yerden ısıtma sistemleri İzmir, Urla ve Çeşme şantiyelerine aynı gün sevk edilir.",
+    "catalogIntro": "Formül Plastik ve Metal San. A.Ş.'nin 47 sıhhi tesisat, atık su ve yerden ısıtma ürünü Balçova mağazamız ile Urla ana depomuzda stokludur. Tıraşlama gerektirmeyen PN20 ve PN25 cam elyaf takviyeli kompozit PPRC borular, DIN 16962 füzyon ek parçaları, MS 58 pirinç geçiş rakorları ve 150 mm batarya şablonları tüm çaplarda bulunur. Tam geçişli küresel ve gizli krom ankastre vanalar, 3,2 mm ağır seri Tip 2 contalı PVC atık su kolonları ve 5 katmanlı EVOH PE-RT yerden ısıtma sistemleri şantiyelere aynı gün sevk edilir.",
     "heroImage": "assets/dk-formul-hero-v1.jpg",
     "heroImageMobile": "assets/dk-formul-hero-mobile-v1.jpg",
     "heroImageAlt": "Koyu mimari brüt beton teknik tesisat odasında beyaz cam elyaf PPRC borular, pirinç kollektör rakorları ve saten krom vanalar",
@@ -49,7 +49,7 @@
     "lead": "Balçova ve Urla depolarımızda PN20/PN25 cam elyaf PPRC boru, MS 58 pirinç geçiş, ankastre vana, Tip 2 PVC gider ve EVOH PE-RT yerden ısıtma stoğu.",
     "whatsappText": "Merhaba, Formül Plastik PPRC boru, MS 58 pirinç ek parça, PVC atık su veya PE-RT yerden ısıtma için Balçova / Urla güncel stok ve fiyat bilgisi almak istiyorum.",
     "statementTitle": "Temiz su kolonundan yerden ısıtmaya 47 kalem tek marka tesisat stoğu.",
-    "statementBody": "DIN 8077/8078 cam elyaf takviyeli PPRC borular, dönmeye karşı kilitli MS 58 pirinç rakorlar, 3,2 mm ağır seri Tip 2 PVC atık su kolonları ve DIN 4726 5 katmanlı EVOH PE-RT yerden ısıtma sistemleri Balçova ve Urla depolarımızda tam çap aralığında hazırdır.",
+    "statementBody": "DIN 8077/8078 cam elyaf takviyeli PPRC borular, dönmeye dirençli MS 58 pirinç rakorlar, 3,2 mm ağır seri Tip 2 PVC atık su kolonları ve DIN 4726 5 katmanlı EVOH PE-RT yerden ısıtma sistemleri Balçova ve Urla depolarımızda tam çap aralığında hazırdır.",
     "statementStats": [
       {
         "value": "47 Ürün",
@@ -120,7 +120,7 @@
           {
             "tone": "ice",
             "title": "MS 58 Pirinç Geçişler & 150 mm Şablon",
-            "body": "Kanal kilitli CW617N pirinç enjeksiyonu anahtar torkunda dönme yapmaz. Galvaniz sac 150 mm çiftli batarya şablonu sıva ve seramik öncesi aksı kilitler."
+            "body": "Tırtıl kanallı CW617N pirinç enjeksiyonu anahtar torkunda dönme yapmaz. Galvaniz sac 150 mm çiftli batarya şablonu sıva ve seramik öncesi aksı sabitler."
           },
           {
             "tone": "slate",
@@ -210,7 +210,7 @@
           "tdsSpec": "MS 58 Pirinç / Ø20 - Ø25×1/2\"",
           "sceneImage": "assets/dk-formul-sys-pirinc.jpg",
           "sceneAlt": "Sıva altı duvar nişinde 150 mm galvaniz çiftli batarya şablonu ve MS 58 pirinç geçişler",
-          "sceneCaption": "Galvaniz sac şasi ve MS 58 pirinç iç dişli dirseklerle sıva öncesi 150 mm batarya aksını milimetrik kilitler."
+          "sceneCaption": "Galvaniz sac şasi ve MS 58 pirinç iç dişli dirseklerle sıva öncesi 150 mm batarya aksını milimetrik sabitler."
         },
         {
           "productId": "formul-pprc-kuresel-vana",
@@ -265,7 +265,7 @@
       },
       {
         "value": "MS 58 Pirinç",
-        "label": "Kanal Kilitli Metal Geçiş"
+        "label": "Tırtıl Kanallı Metal Geçiş"
       },
       {
         "value": "Balçova & Urla",
@@ -353,7 +353,7 @@
             "stepNum": "1",
             "role": "DUŞ / BANYO ŞABLONU",
             "productId": "formul-metal-ciftli-batarya-baglantisi",
-            "note": "Banyo ve duş bataryasında 150 mm aks mesafesini sıva öncesi kilitleyen galvaniz şasili çiftli şablon.",
+            "note": "Banyo ve duş bataryasında 150 mm aks mesafesini sıva öncesi sabitleyen galvaniz şasili çiftli şablon.",
             "rateMin": 0.05,
             "rateMax": 0.08,
             "unit": "adet"
@@ -637,10 +637,10 @@
       "deptId": "formulPprcPipePanel",
       "categoryLabel": "PPRC Cam Elyaf Kompozit, Düz ve Folyolu Borular",
       "badge": "Cam Elyaf Kompozit Grubu",
-      "tag": "Orta katmanındaki özel cam elyaf takviyeli PPRC kompozit yapısı sayesinde standart borulara göre %75 daha az termal genleşme gösterir",
+      "tag": "Tıraşlama gerektirmeyen, %75 düşük genleşmeli PN20 / SDR 7.4 cam elyaf kompozit PPRC boru",
       "seoTitle": "Formül Cam Elyaf Kompozit Boru PN20 | İzmir Pervan Yapı",
-      "seoDescription": "Orta katmanındaki özel cam elyaf takviyeli PPRC kompozit yapısı sayesinde standart borulara göre %75 daha az termal genleşme gösterir.",
-      "summary": "Orta katmanındaki özel cam elyaf takviyeli PPRC kompozit yapısı sayesinde standart borulara göre %75 daha az termal genleşme gösterir. Sıcak su ve kalorifer hatlarında sarkma yapmaz, tıraşlama gerektirmeden direkt füzyon kaynağı yapılır.",
+      "seoDescription": "Formül PN20 SDR 7.4 cam elyaf takviyeli kompozit PPRC boru (Ø20-Ø110 mm, 4 m). Folyo tıraşlama istemez, %75 az genleşir; sıcak-soğuk tesisatlar için.",
+      "summary": "Orta katmanındaki cam elyaf takviyesi sayesinde lineer genleşme katsayısını 0.15'ten 0.035 mm/mK'ye indirir. Sıcak su ve kalorifer hatlarında sarkma yapmaz; folyo tıraşlamadan 260°C soket füzyonla doğrudan kaynatılır.",
       "sizes": [
         "Ø20 mm (1/2\")",
         "Ø25 mm (3/4\")",
@@ -653,10 +653,9 @@
         "Ø110 mm (4\")"
       ],
       "usageAreas": [
-        "Orta katmanındaki özel cam elyaf takviyeli PPRC kompozit yapısı sayesinde standart borulara göre %75 daha az termal genleşme gösterir.",
-        "Konut, villa ve ticari binaların sıcak ve soğuk içme suyu kolonları",
-        "Kazan dairesi, hidrofor çıkışı ve merkezi ısıtma dağıtım hatları",
-        "Banyo, mutfak ve ıslak hacim sıva altı/sıva üstü temiz su tesisatları"
+        "Daire içi sıcak ve soğuk temiz su sıva altı dağıtım hatları",
+        "Kombi ve merkezi kalorifer kat içi ısıtma besleme boruları",
+        "Kelepçe aralığının geniş tutulmak istendiği sıva üstü tesisat şaftları"
       ],
       "specs": {
         "structure": "Tip-3 PPRC + Cam Elyaf Kompozit Orta Katman",
@@ -669,9 +668,9 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Formül Cam Elyaf Takviyeli Kompozit Boru, Tip-3 (PPRC) polipropilen rastgele kopolimer hammaddesinden üretilir. İç ve dış katman hijyenik PPRC, orta katman ise cam elyaf ile güçlendirilmiş kompozit yapıdadır. Genleşme katsayısı standart borularda 0.15 mm/mK iken, bu boruda 0.035 mm/mK seviyesine indirgenmiştir. Sıcak su hatlarında kelepçe aralıkları genişletilebilir ve şık tesisat görüntüsü korunur.",
-        "Boru uçlarında folyo soyma / tıraşlama işlemi gerektirmez. 260°C soket füzyon kaynak paftası ile standart PPRC ek parçalarına direkt kaynatılır. Tıraşlama hatalarından kaynaklanan su kaçakları tamamen engellenir, montaj hızı 3 katına çıkar.",
-        "DIN 8077/8078 ve DVGW normlarına göre test edilmiştir. 20°C soğuk su koşullarında 20 bar, 70°C merkezi ısıtma koşullarında 10 bar sürekli işletme basıncında 50 yıl kesintisiz ömre sahiptir. Kısa süreli tepe sıcaklığı 95°C'dir. Kireç ve tortu tutmaz, pH 2-12 aralığındaki agresif sulara tam dirençlidir."
+        "Tip-3 PPRC iç ve dış katman hijyenik içme suyu taşır; cam elyaf orta katman 70°C sıcak suda sarkmayı önler.",
+        "Uç tıraşlama aparatı gerektirmez; boruyu dik kesip 260°C ± 5°C paftada standart PPRC ek parçasına doğrudan kaynatın.",
+        "DIN 8077/8078 ve TS EN ISO 15874-2 normunda 20°C/20 bar ve 70°C/10 bar çalışma şartında 50 yıl servis ömrü verir; pH 2-12 sulara dayanır."
       ],
       "relatedIds": [
         "formul-pprc-cam-elyaf-pn25",
@@ -687,10 +686,10 @@
       "deptId": "formulPprcPipePanel",
       "categoryLabel": "PPRC Cam Elyaf Kompozit, Düz ve Folyolu Borular",
       "badge": "Yüksek Basınç Kompozit Grubu",
-      "tag": "Ağır hizmet ve yüksek katlı binaların ana kolon ve kazan dairesi hatları için geliştirilmiş kalın etli (SDR 6) PN25 kompozit boru",
+      "tag": "Yüksek katlı ana kolonlar ve kazan dairesi için kalın etli (SDR 6) PN25 cam elyaf PPRC boru",
       "seoTitle": "Formül Cam Elyaf Kompozit Boru PN25 | İzmir Pervan Yapı",
-      "seoDescription": "Ağır hizmet ve yüksek katlı binaların ana kolon ve kazan dairesi hatları için geliştirilmiş kalın etli (SDR 6) PN25 kompozit boru.",
-      "summary": "Ağır hizmet ve yüksek katlı binaların ana kolon ve kazan dairesi hatları için geliştirilmiş kalın etli (SDR 6) PN25 kompozit boru. Hidrofor darbelerine ve yüksek sıcaklık dalgalanmalarına maksimum direnç gösterir.",
+      "seoDescription": "Formül PN25 SDR 6 kalın etli cam elyaf kompozit PPRC boru (Ø20-Ø110 mm, 4 m). Hidroforlu yüksek katlı ana kolonlar ve kazan daireleri için İzmir'de.",
+      "summary": "SDR 6 kalın etli gövdesiyle 20°C'de 25 bar, 70°C'de 12.5 bar sürekli çalışma basıncını taşır. Hidrofor darbeleri ve yüksek sıcaklık farkı gören ana kolonlarda 0.035 mm/mK düşük genleşmeyle şaftta eğilmeden durur.",
       "sizes": [
         "Ø20 mm (1/2\")",
         "Ø25 mm (3/4\")",
@@ -703,10 +702,9 @@
         "Ø110 mm (4\")"
       ],
       "usageAreas": [
-        "Ağır hizmet ve yüksek katlı binaların ana kolon ve kazan dairesi hatları için geliştirilmiş kalın etli (SDR 6) PN25 kompozit boru.",
-        "Konut, villa ve ticari binaların sıcak ve soğuk içme suyu kolonları",
-        "Kazan dairesi, hidrofor çıkışı ve merkezi ısıtma dağıtım hatları",
-        "Banyo, mutfak ve ıslak hacim sıva altı/sıva üstü temiz su tesisatları"
+        "Hidroforlu çok katlı bina, otel ve site temiz su ana kolonları",
+        "Kazan dairesi, boyler çıkışı ve merkezi ısıtma ana besleme hatları",
+        "Yüksek basınç ve basınç darbesi görülen ticari mekanik şaftlar"
       ],
       "specs": {
         "structure": "Tip-3 PPRC + Cam Elyaf Kompozit Orta Katman",
@@ -719,9 +717,9 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "SDR 6 et kalınlığı sınıfında üretilen Formül PN25 Cam Elyaf Kompozit boru, 25 bar nominal işletme basıncına dayanıklıdır. Hidroforlu siteler, oteller, ticari binalar ve kazan dairelerinin ana besleme hatları için en güvenilir çözümdür.",
-        "260°C füzyon kaynağı ile monolitik gövde oluşturur. Termal genleşme katsayısı 0.035 mm/mK olup kolon şaftlarında kelepçelerin gevşemesini ve borunun esnemesini engeller.",
-        "SKZ (Almanya) ve TSE onaylıdır. Ağır korozyon ortamlarında paslanmaz, metalik iyon salınımı yapmaz, içme suyu uygunluk belgesine sahiptir."
+        "SDR 6 et kalınlığı PN20 serisine göre daha yüksek basınç güvenliği verir; hidrofor çıkış hatlarında doğrudan bu seriyi seçin.",
+        "Folyo soyma gerektirmez; 260°C soket füzyon kaynağıyla ek parçayla tek parça gövde oluşturur.",
+        "SKZ ve TSE belgeli, içme suyuna uygun hammaddedir; paslanmaz ve metal iyonu salmaz."
       ],
       "relatedIds": [
         "formul-pprc-standart-duz-pn20",
@@ -737,10 +735,10 @@
       "deptId": "formulPprcPipePanel",
       "categoryLabel": "PPRC Cam Elyaf Kompozit, Düz ve Folyolu Borular",
       "badge": "PPRC Tesisat Grubu",
-      "tag": "Klasik sıcak ve soğuk sıhhi tesisat hatları için saf Tip-3 PPRC hammaddeden üretilmiş, yüksek et kalınlığına sahip PN20 tesisat borusu",
+      "tag": "Sıva altı temiz su hatları için saf Tip-3 hammaddeli PN20 / SDR 6 standart düz PPRC boru",
       "seoTitle": "Formül Standart Düz PPRC Tesisat Borusu | İzmir Pervan Yapı",
-      "seoDescription": "Klasik sıcak ve soğuk sıhhi tesisat hatları için saf Tip-3 PPRC hammaddeden üretilmiş, yüksek et kalınlığına sahip PN20 tesisat borusu.",
-      "summary": "Klasik sıcak ve soğuk sıhhi tesisat hatları için saf Tip-3 PPRC hammaddeden üretilmiş, yüksek et kalınlığına sahip PN20 tesisat borusu. Sıva altı banyo ve mutfak dağıtımlarında 50 yıl korozyonsuz kullanım sağlar.",
+      "seoDescription": "Formül PN20 SDR 6 standart düz PPRC boru (Ø20-Ø110 mm, 4 m). Geri dönüştürülmüş malzeme içermez, kireç ve pas tutmayan içme suyu borusu.",
+      "summary": "Saf Tip-3 polipropilen rastgele kopolimer hammaddeden PN20 / SDR 6 sınıfında üretilen standart temiz su borusudur. Suya tat, renk ve koku bırakmaz; 20°C'de 20 bar basınçta 50 yıl korozyonsuz çalışır.",
       "sizes": [
         "Ø20 mm (1/2\")",
         "Ø25 mm (3/4\")",
@@ -753,10 +751,9 @@
         "Ø110 mm"
       ],
       "usageAreas": [
-        "Klasik sıcak ve soğuk sıhhi tesisat hatları için saf Tip-3 PPRC hammaddeden üretilmiş, yüksek et kalınlığına sahip PN20 tesisat borusu.",
-        "Konut, villa ve ticari binaların sıcak ve soğuk içme suyu kolonları",
-        "Kazan dairesi, hidrofor çıkışı ve merkezi ısıtma dağıtım hatları",
-        "Banyo, mutfak ve ıslak hacim sıva altı/sıva üstü temiz su tesisatları"
+        "Konut ve ofis banyo-mutfak soğuk temiz su sıva altı dağıtımları",
+        "Su deposu, hidrofor besleme ve bahçe temiz su hatları",
+        "Kireçli şebeke sularında kesit daralması istenmeyen içme suyu kolonları"
       ],
       "specs": {
         "structure": "Saf Tip-3 PPRC Polipropilen Kopolimer",
@@ -769,9 +766,9 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Pervan güvencesiyle sunulan Formül PN20 Düz Borular, hiçbir geri dönüştürülmüş plastik içermeyen %100 orijinal Hyosung ve Borealis hammadde ile ekstrüde edilir. Suya koku, renk ve tat bırakmaz.",
-        "PPRC boru makası ile 90° dik açıyla kesilir. Pafta ısısı 260°C'ye ulaştığında ısıtılıp eksenel olarak birleştirilir. Soğuma süresi tamamlandıktan sonra monolitik basınca dayanır.",
-        "20°C'de 20 bar işletme basıncına ve 50 yıl nominal servis ömrüne sahiptir. Esnek polimer yapısı su koçu darbelerini sönümler."
+        "Geri dönüştürülmüş plastik katılmadan orijinal Hyosung ve Borealis Tip-3 hammaddeden ekstrüde edilir.",
+        "Boruyu makasla 90° dik kesip 260°C paftada eksenel kaynatın; soğuma süresi dolmadan ekseni zorlamayın.",
+        "Sürekli yüksek sıcaklıklı uzun kolonlarda uzamayı sınırlamak için cam elyaf kompozit PN20/PN25 serisine geçin."
       ],
       "relatedIds": [
         "formul-pprc-standart-duz-pn16",
@@ -787,10 +784,10 @@
       "deptId": "formulPprcPipePanel",
       "categoryLabel": "PPRC Cam Elyaf Kompozit, Düz ve Folyolu Borular",
       "badge": "Soğuk Su Grubu",
-      "tag": "Bina içi soğuk su dağıtım hatları, bahçe sulama ve kuyu suyu tesisatları için optimize edilmiş, hafif ve ekonomik PN16 PPRC boru",
+      "tag": "Soğuk su dağıtımı, bahçe sulama ve kuyu suyu için ekonomik PN16 / SDR 7.4 PPRC boru",
       "seoTitle": "Formül Soğuk Su PPRC Tesisat Borusu | İzmir Pervan Yapı",
-      "seoDescription": "Bina içi soğuk su dağıtım hatları, bahçe sulama ve kuyu suyu tesisatları için optimize edilmiş, hafif ve ekonomik PN16 PPRC boru.",
-      "summary": "Bina içi soğuk su dağıtım hatları, bahçe sulama ve kuyu suyu tesisatları için optimize edilmiş, hafif ve ekonomik PN16 PPRC boru.",
+      "seoDescription": "Formül PN16 SDR 7.4 soğuk su PPRC boru (Ø20-Ø63 mm, 4 m). Geniş iç çaplı, kireç tutmayan bahçe sulama ve bina içi soğuk su hattı borusu.",
+      "summary": "20°C'de 16 bar işletme basıncına göre üretilmiş SDR 7.4 soğuk su tesisat borusudur. Daha geniş iç çapı sayesinde sürtünme kaybını düşürür, kuyu suyu ve bahçe hatlarında ekonomik yüksek debi verir.",
       "sizes": [
         "Ø20 mm (1/2\")",
         "Ø25 mm (3/4\")",
@@ -800,10 +797,9 @@
         "Ø63 mm (2\")"
       ],
       "usageAreas": [
-        "Bina içi soğuk su dağıtım hatları, bahçe sulama ve kuyu suyu tesisatları için optimize edilmiş, hafif ve ekonomik PN16 PPRC boru.",
-        "Konut, villa ve ticari binaların sıcak ve soğuk içme suyu kolonları",
-        "Kazan dairesi, hidrofor çıkışı ve merkezi ısıtma dağıtım hatları",
-        "Banyo, mutfak ve ıslak hacim sıva altı/sıva üstü temiz su tesisatları"
+        "Bina içi yalnızca soğuk su taşıyan daire dağıtım branşmanları",
+        "Villa bahçe sulama, kuyu suyu ve depo besleme hatları",
+        "Hafif basınçlı ticari ve tarımsal temiz su iletim hatları"
       ],
       "specs": {
         "structure": "Saf Tip-3 PPRC Polipropilen Kopolimer",
@@ -816,9 +812,9 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "PN16 sınıfı, 20°C'de 16 bar basınca kadar soğuk su dağıtım hatlarında yüksek hidrolik debi ve ekonomik maliyet sunar.",
-        "Geniş iç çapı sayesinde sürtünme kayıplarını minimuma indirir, yüksek su debisi sağlar.",
-        "Kireçli ve sert şebeke sularında iç cidarında tortu birikmez, daralma yapmaz."
+        "Soğuk su için yüksek hidrolik debi ve düşük maliyet sunar; sıcak su veya kalorifer hatlarında kullanmayın.",
+        "Pürüzsüz iç cidarı sert ve kireçli sularda tortu biriktirmez, yıllar içinde kesit daralmaz.",
+        "Güneş altında açıkta bırakılacak bahçe hatlarını UV'den korumak için toprak altına alın veya kılıflayın."
       ],
       "relatedIds": [
         "formul-pprc-folyolu-deliksiz-pn25",
@@ -834,10 +830,10 @@
       "deptId": "formulPprcPipePanel",
       "categoryLabel": "PPRC Cam Elyaf Kompozit, Düz ve Folyolu Borular",
       "badge": "Alüminyum Folyolu Grubu",
-      "tag": "Isıtma sistemlerinde oksijen difüzyonunu sıfıra indiren ve radyatör peteklerinin korozyonunu önleyen, alüminyum folyo kaplamalı yüksek sıcaklık PN25 borusu",
+      "tag": "Kapalı devre ısıtma hatlarında oksijen geçişini kesen DIN 4726 alüminyum folyolu PN25 boru",
       "seoTitle": "Formül Alüminyum Folyolu Düz Tesisat Borusu | İzmir Pervan Yapı",
-      "seoDescription": "Isıtma sistemlerinde oksijen difüzyonunu sıfıra indiren ve radyatör peteklerinin korozyonunu önleyen, alüminyum folyo kaplamalı yüksek sıcaklık PN25 borusu.",
-      "summary": "Isıtma sistemlerinde oksijen difüzyonunu sıfıra indiren ve radyatör peteklerinin korozyonunu önleyen, alüminyum folyo kaplamalı yüksek sıcaklık PN25 borusu.",
+      "seoDescription": "Formül PN25 deliksiz alüminyum folyolu PPRC boru (Ø20-Ø63 mm, 4 m). DIN 4726 oksijen bariyeriyle çelik petek ve kombi eşanjörünü korur.",
+      "summary": "DIN 4726 standardındaki deliksiz alüminyum folyo katmanıyla oksijenin tesisat suyuna geçişini keser. Kapalı devre radyatör ve kombi hatlarında çelik petek ile eşanjör korozyonunu önler, boyuna uzamayı sınırlar.",
       "sizes": [
         "Ø20 mm",
         "Ø25 mm",
@@ -847,9 +843,9 @@
         "Ø63 mm"
       ],
       "usageAreas": [
-        "Konut, villa ve ticari binaların sıcak ve soğuk içme suyu kolonları",
-        "Kazan dairesi, hidrofor çıkışı ve merkezi ısıtma dağıtım hatları",
-        "Banyo, mutfak ve ıslak hacim sıva altı/sıva üstü temiz su tesisatları"
+        "Çelik panel radyatörlü kapalı devre kombi ve kazan ısıtma hatları",
+        "90°C sıcaklığa çıkan merkezi ısıtma kolonları ve sirkülasyon devreleri",
+        "Oksijen korozyonu riski yüksek eşanjör ve boyler bağlantıları"
       ],
       "specs": {
         "structure": "Tip-3 PPRC + Deliksiz Alüminyum Folyo",
@@ -862,9 +858,9 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "DIN 4726 standardına uygun alüminyum folyo tabakası, havadaki oksijenin boru çeperinden suya geçmesini %100 engeller. Bu sayede kombi eşanjörü ve çelik panel radyatörler paslanmaz.",
-        "Kaynak işlemi öncesinde Formül özel kalibre tıraşlama aparatı ile boru ucundaki folyo tabakası soyulur ve 260°C'de füzyon kaynağı yapılır.",
-        "Alüminyum tabaka borunun sıcaklık etkisiyle boyuna uzamasını kontrol altında tutar."
+        "Kaynak öncesinde boru ucundaki alüminyum folyoyu uygun çaptaki Formül tıraşlama aparatıyla tamamen soyun.",
+        "Folyo tabakası kaynak ağzında açıkta kalırsa suyla temas edip korozyon yapar; temiz tıraşlama sonrası 260°C füzyon yapın.",
+        "90°C ısıtma devresinde 10 bar basınçta 50 yıl çalışma şartına göre DIN 8077/8078 normunda üretilir."
       ],
       "relatedIds": [
         "formul-pprc-folyolu-delikli-pn25",
@@ -880,10 +876,10 @@
       "deptId": "formulPprcPipePanel",
       "categoryLabel": "PPRC Cam Elyaf Kompozit, Düz ve Folyolu Borular",
       "badge": "Perfore Folyolu Grubu",
-      "tag": "Mikro delikli (perfore) alüminyum folyo katmanı sayesinde katmanlar arasında gaz sıkışması ve kabarmayı önleyen, yüksek mukavemetli kalorifer ve sıcak su borusu",
+      "tag": "Katman arası gaz sıkışmasını ve kabarmayı önleyen perfore alüminyum folyolu PN25 boru",
       "seoTitle": "Formül Alüminyum Folyolu Delikli Boru | İzmir Pervan Yapı",
-      "seoDescription": "Mikro delikli (perfore) alüminyum folyo katmanı sayesinde katmanlar arasında gaz sıkışması ve kabarmayı önleyen, yüksek mukavemetli kalorifer ve sıcak su.",
-      "summary": "Mikro delikli (perfore) alüminyum folyo katmanı sayesinde katmanlar arasında gaz sıkışması ve kabarmayı önleyen, yüksek mukavemetli kalorifer ve sıcak su borusu.",
+      "seoDescription": "Formül PN25 delikli (perfore) alüminyum folyolu PPRC boru (Ø20-Ø63 mm, 4 m). Sıcak su, kombi ve güneş enerjisi çıkışlarında kabarma yapmaz.",
+      "summary": "Mikro delikli (perfore) alüminyum folyo yapısı sayesinde PPRC katmanları birbirine doğrudan bağlanır. Aşırı ısı değişimi gören kombi, boyler ve güneş enerjisi çıkışlarında dış katmanda kabarcık oluşturmaz.",
       "sizes": [
         "Ø20 mm",
         "Ø25 mm",
@@ -893,9 +889,9 @@
         "Ø63 mm"
       ],
       "usageAreas": [
-        "Konut, villa ve ticari binaların sıcak ve soğuk içme suyu kolonları",
-        "Kazan dairesi, hidrofor çıkışı ve merkezi ısıtma dağıtım hatları",
-        "Banyo, mutfak ve ıslak hacim sıva altı/sıva üstü temiz su tesisatları"
+        "Güneş enerjisi kolektör inişleri ve yüksek ısı dalgalanmalı sıcak su hatları",
+        "Kombi ve boyler sıcak su çıkış bağlantıları",
+        "Düşük genleşme istenen sıcak su ve kalorifer dağıtım kolonları"
       ],
       "specs": {
         "structure": "Tip-3 PPRC + Perfore Alüminyum Folyo",
@@ -908,9 +904,9 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Mikro delikli alüminyum yapısı, polimer katmanlar arasındaki yapışma mukavemetini maksimum seviyeye çıkarır ve aşırı ısı değişimlerinde kabarcık oluşumunu engeller.",
-        "Kombi, boyler ve güneş enerjisi çıkışlarında yüksek güvenilirlikle kullanılır.",
-        "TSE ve ISO 9001 kalite belgeleriyle sertifikalandırılmıştır."
+        "Perfore yapı katmanlar arasındaki yapışma mukavemetini artırarak yüksek sıcaklık şoklarında kabarma riskini keser.",
+        "Kaynak öncesinde uçtaki folyo tabakası tıraşlama aparatıyla temizlenip 260°C soket füzyon yapılır.",
+        "Tam oksijen bariyeri şartnamesi olan kapalı devre çelik radyatör hatlarında deliksiz folyolu seriyi seçin."
       ],
       "relatedIds": [
         "formul-pprc-cam-elyaf-pn20",
@@ -926,10 +922,10 @@
       "deptId": "formulFittingsPanel",
       "categoryLabel": "PPRC Füzyon Dirsek, Te, Manşon ve Redüksiyonlar",
       "badge": "PPRC Dirsek Grubu",
-      "tag": "Tesisat dönüşlerinde sürtünme kaybını en aza indiren hidrolik iç kavise sahip, yüksek et kalınlıklı 90° soket kaynak dirseği",
+      "tag": "DIN 16962 normunda düşük basınç kayıplı, kalın etli PN25 90° PPRC füzyon dirsek",
       "seoTitle": "Formül PPRC 90° Füzyon Dirsek | İzmir Pervan Yapı",
-      "seoDescription": "Tesisat dönüşlerinde sürtünme kaybını en aza indiren hidrolik iç kavise sahip, yüksek et kalınlıklı 90° soket kaynak dirseği.",
-      "summary": "Tesisat dönüşlerinde sürtünme kaybını en aza indiren hidrolik iç kavise sahip, yüksek et kalınlıklı 90° soket kaynak dirseği.",
+      "seoDescription": "Formül PPRC 90° füzyon dirsek (Ø20-Ø110 mm, PN25). DIN 16962 mikron toleranslı soket yuvası ve akıcı iç kavisiyle temiz su ve kalorifer dönüşleri.",
+      "summary": "DIN 16962 ve TS EN ISO 15874-3 normunda PN25 basınç sınıfında enjeksiyonla üretilen 90° soket füzyon dirseğidir. Yumuşatılmış iç kavisi akışta girdap ve debi düşüşünü azaltır.",
       "sizes": [
         "Ø20 mm",
         "Ø25 mm",
@@ -942,10 +938,9 @@
         "Ø110 mm"
       ],
       "usageAreas": [
-        "Tesisat dönüşlerinde sürtünme kaybını en aza indiren hidrolik iç kavise sahip, yüksek et kalınlıklı 90° soket kaynak dirseği.",
-        "PPRC temiz su ve kalorifer hatlarında 260°C soket füzyon dönüşleri ve hat ayrımları",
-        "Şaft, kiriş ve çapraz boru geçişlerinde daralmasız tesisat bağlantıları",
-        "Hidrofor, sayaç ve flanşlı mekanik tesisat geçişleri"
+        "Temiz su ana kolonları ve daire içi hatların 90° köşe dönüşleri",
+        "Kazan dairesi ve hidrofor tesisatlarında dik yön değişimleri",
+        "PN16, PN20 ve PN25 düz veya cam elyaf PPRC boru birleştirmeleri"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Enjeksiyon Füzyon Gövde",
@@ -958,9 +953,9 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Formül 90° dirseklerin iç cidar yarıçapı hidrodinamik simülasyonlarla optimize edilmiştir. Akışta girdap ve debi düşüşü yapmaz.",
-        "DIN 16962 standardında tam mikron toleranslı soket yuvaları, kaynağın tam derinlikte oturmasını ve iç çapa taşma yapmamasını garanti eder.",
-        "Boru hattından daha yüksek et kalınlığı ile PN25 çalışma sınıfında üretilmiştir."
+        "Hassas soket yuvaları boru ucunun doğru derinlikte oturmasını sağlar; kaynak sırasında parçayı eksenel itin, döndürmeyin.",
+        "Dirsek et kalınlığı boru cidarından yüksek tutularak köşe noktasındaki basınç gerilmeleri karşılanır.",
+        "Ø20 mm daire hattından Ø110 mm ana kolona kadar tüm 9 çap depoda bulunur."
       ],
       "relatedIds": [
         "formul-pprc-dirsek-45",
@@ -976,10 +971,10 @@
       "deptId": "formulFittingsPanel",
       "categoryLabel": "PPRC Füzyon Dirsek, Te, Manşon ve Redüksiyonlar",
       "badge": "PPRC Dirsek Grubu",
-      "tag": "Tesisat şaftlarında ve tavan geçişlerinde yumuşak hat dönüşleri sağlayarak su koçu darbesini engelleyen 45° açılı füzyon dirsek",
+      "tag": "Şaft ve tavan geçişlerinde su koçunu ve basınç kaybını azaltan 45° PPRC füzyon dirsek",
       "seoTitle": "Formül PPRC 45° Füzyon Dirsek | İzmir Pervan Yapı",
-      "seoDescription": "Tesisat şaftlarında ve tavan geçişlerinde yumuşak hat dönüşleri sağlayarak su koçu darbesini engelleyen 45° açılı füzyon dirsek.",
-      "summary": "Tesisat şaftlarında ve tavan geçişlerinde yumuşak hat dönüşleri sağlayarak su koçu darbesini engelleyen 45° açılı füzyon dirsek.",
+      "seoDescription": "Formül PPRC 45° füzyon dirsek (Ø20-Ø75 mm, PN25). Ana kolon ve tavan geçişlerinde yumuşak yön değiştirme, düşük sürtünme kaybı; Balçova ve Urla'da.",
+      "summary": "45 derecelik açık açısıyla tesisat şaftlarında ve tavan geçişlerinde su hızını düşürmeden yumuşak dönüş verir. PN25 gövde dayanımıyla pompa yükünü ve su koçu darbesini azaltır.",
       "sizes": [
         "Ø20 mm",
         "Ø25 mm",
@@ -990,10 +985,9 @@
         "Ø75 mm"
       ],
       "usageAreas": [
-        "Tesisat şaftlarında ve tavan geçişlerinde yumuşak hat dönüşleri sağlayarak su koçu darbesini engelleyen 45° açılı füzyon dirsek.",
-        "PPRC temiz su ve kalorifer hatlarında 260°C soket füzyon dönüşleri ve hat ayrımları",
-        "Şaft, kiriş ve çapraz boru geçişlerinde daralmasız tesisat bağlantıları",
-        "Hidrofor, sayaç ve flanşlı mekanik tesisat geçişleri"
+        "Hidrofor ve ana kolon hatlarında basınç kaybı istenmeyen yön değişimleri",
+        "Kiriş kaçıklığı ve şaft ofset geçişlerinde çift 45° kademeli dönüşler",
+        "Merkezi ısıtma tavan dağıtım hatlarının açılı branşmanları"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Enjeksiyon Füzyon Gövde",
@@ -1006,9 +1000,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "45 derecelik açılı dönüşler su hızını korur ve pompa yükünü hafifletir.",
-        "260°C'de saniyeler içinde kaynaklanarak monolitik birleşim sağlar.",
-        "TSE ve EN ISO 15874-3 onaylıdır."
+        "Ø40 mm ve üzeri yüksek debili kolonlarda iki adet 45° dirsek kullanmak tek 90° dirseğe göre pompa direncini belirgin düşürür.",
+        "260°C soket füzyon paftasında standart ısıtma süresiyle kaynatılır; soğuma tamamlanana kadar ekseni sabit tutun."
       ],
       "relatedIds": [
         "formul-pprc-esit-te",
@@ -1024,10 +1017,10 @@
       "deptId": "formulFittingsPanel",
       "categoryLabel": "PPRC Füzyon Dirsek, Te, Manşon ve Redüksiyonlar",
       "badge": "PPRC Te Grubu",
-      "tag": "Ana boru hattından aynı çapta hat ayrımı yapmak için kullanılan, yüksek basınca dayanıklı monolitik üç kollu eşit te parçası",
+      "tag": "Ana PPRC hattan aynı çapta branşman ayrımı yapan PN25 üç kollu eşit füzyon te",
       "seoTitle": "Formül PPRC Eşit Te | İzmir Pervan Yapı",
-      "seoDescription": "Ana boru hattından aynı çapta hat ayrımı yapmak için kullanılan, yüksek basınca dayanıklı monolitik üç kollu eşit te parçası.",
-      "summary": "Ana boru hattından aynı çapta hat ayrımı yapmak için kullanılan, yüksek basınca dayanıklı monolitik üç kollu eşit te parçası.",
+      "seoDescription": "Formül PPRC eşit te (Ø20-Ø110 mm, PN25). DIN 16962 normunda üç kollu eşit çap branşman ayrımı, kireç ve korozyona dayanıklı Tip-3 PPRC gövde.",
+      "summary": "Aynı çaptaki boru hattından üçüncü kola basınç kaybı yaratmadan ayrım almak için PN25 sınıfında üretilen eşit füzyon tedir. Üç koldan gelen gerilmeleri takviyeli gövdesinde dengeler.",
       "sizes": [
         "Ø20 mm",
         "Ø25 mm",
@@ -1040,10 +1033,9 @@
         "Ø110 mm"
       ],
       "usageAreas": [
-        "Ana boru hattından aynı çapta hat ayrımı yapmak için kullanılan, yüksek basınca dayanıklı monolitik üç kollu eşit te parçası.",
-        "PPRC temiz su ve kalorifer hatlarında 260°C soket füzyon dönüşleri ve hat ayrımları",
-        "Şaft, kiriş ve çapraz boru geçişlerinde daralmasız tesisat bağlantıları",
-        "Hidrofor, sayaç ve flanşlı mekanik tesisat geçişleri"
+        "Daire içi sıcak-soğuk tesisatta banyo ve mutfak kollarının ayrılması",
+        "Ana kolondan eşit çaplı kat dağıtım ve kollektör bağlantıları",
+        "Hidrofor ve depo girişlerinde paralel hat birleştirmeleri"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Enjeksiyon Füzyon Gövde",
@@ -1056,9 +1048,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Üç yönden gelen gerilimleri homojen dağıtan et kalınlığı takviyesi bulunur.",
-        "Tüm ağızlar hassas kalibreli soket ölçüsündedir.",
-        "Asit, baz ve kireçli sulara karşı korozyonsuz yapı."
+        "Her üç ağız da kalibreli soket ölçüsündedir; kaynak derinliğini boru ucuna işaretleyip aşırı itme kaynaklı iç çapağı önleyin.",
+        "Asit, baz ve kireçli şebeke sularından etkilenmez; Ø20'den Ø110 mm'ye 9 çapta stokludur."
       ],
       "relatedIds": [
         "formul-pprc-inegal-te",
@@ -1074,10 +1065,10 @@
       "deptId": "formulFittingsPanel",
       "categoryLabel": "PPRC Füzyon Dirsek, Te, Manşon ve Redüksiyonlar",
       "badge": "PPRC Te Grubu",
-      "tag": "Ana kolon hattından daha küçük çaptaki kat veya daire branşmanlarını redüksiyon parçası kullanmadan tek gövdede ayıran inegal te parçası",
+      "tag": "Ana kolondan küçük çaplı branşmanı ek redüksiyonsuz ayıran PN25 inegal PPRC te",
       "seoTitle": "Formül PPRC İnegal Te | İzmir Pervan Yapı",
-      "seoDescription": "Ana kolon hattından daha küçük çaptaki kat veya daire branşmanlarını redüksiyon parçası kullanmadan tek gövdede ayıran inegal te parçası.",
-      "summary": "Ana kolon hattından daha küçük çaptaki kat veya daire branşmanlarını redüksiyon parçası kullanmadan tek gövdede ayıran inegal te parçası.",
+      "seoDescription": "Formül PPRC inegal (redüksiyonlu) te (Ø25×20×25 - Ø63×32×63 mm, PN25). Ek redüksiyon ve kaynak olmadan ana kolondan daire branşmanı ayırır.",
+      "summary": "Ana kolon hattından daha küçük çaptaki kat veya cihaz branşmanını ayrı redüksiyon parçası takmadan tek gövdede ayırır. Sıva altında kaynak sayısını azaltarak işçiliği hızlandırır ve hata olasılığını düşürür.",
       "sizes": [
         "Ø25×20×25 mm",
         "Ø32×20×32 mm",
@@ -1088,10 +1079,9 @@
         "Ø63×32×63 mm"
       ],
       "usageAreas": [
-        "Ana kolon hattından daha küçük çaptaki kat veya daire branşmanlarını redüksiyon parçası kullanmadan tek gövdede ayıran inegal te parçası.",
-        "PPRC temiz su ve kalorifer hatlarında 260°C soket füzyon dönüşleri ve hat ayrımları",
-        "Şaft, kiriş ve çapraz boru geçişlerinde daralmasız tesisat bağlantıları",
-        "Hidrofor, sayaç ve flanşlı mekanik tesisat geçişleri"
+        "Ø32-Ø63 mm ana kolonlardan Ø20-Ø32 mm daire giriş branşmanı alma",
+        "Ø25 mm kat dağıtım hattından Ø20 mm batarya ve rezervuar kolu ayırma",
+        "Merkezi ısıtmada ana beslemeden radyatör iniş kollarına çap düşürme"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Enjeksiyon Füzyon Gövde",
@@ -1104,9 +1094,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Ayrı bir redüksiyon manşonu ve ek kaynak ihtiyacını ortadan kaldırarak montaj süresini yarı yarıya azaltır.",
-        "Daralan çıkış ağzında hidrolik türbülansı engelleyen konik geçiş geometrisi mevcuttur.",
-        "TSE ve uluslararası DVGW standartlarına tam uyumludur."
+        "Daralan orta çıkış ağzındaki konik geçiş türbülansı azaltır ve basınç dengesini korur.",
+        "Ayrı redüksiyon manşonu gerektirmediği için sıva altı dar nişlerde yer kazandırır; Ø25×20'den Ø63×32 mm'ye 7 ölçüde mevcuttur."
       ],
       "relatedIds": [
         "formul-pprc-manson",
@@ -1122,10 +1111,10 @@
       "deptId": "formulFittingsPanel",
       "categoryLabel": "PPRC Füzyon Dirsek, Te, Manşon ve Redüksiyonlar",
       "badge": "PPRC Manşon Grubu",
-      "tag": "İki PPRC boruyu düz hat doğrultusunda eksenel olarak birleştiren, iç dayama faturalı füzyon manşonu",
+      "tag": "İki PPRC boruyu düz eksende ekleyen iç dayama faturalı PN25 füzyon manşon",
       "seoTitle": "Formül PPRC Düz Manşon | İzmir Pervan Yapı",
-      "seoDescription": "İki PPRC boruyu düz hat doğrultusunda eksenel olarak birleştiren, iç dayama faturalı füzyon manşonu. Balçova ve Urla Pervan stoklarında.",
-      "summary": "İki PPRC boruyu düz hat doğrultusunda eksenel olarak birleştiren, iç dayama faturalı füzyon manşonu.",
+      "seoDescription": "Formül PPRC düz manşon (Ø20-Ø110 mm, PN25). İç stoper fatura çizgisiyle boruyu fazla itmeyi önler, 4 m boruları eksenel ekler.",
+      "summary": "4 metrelik PPRC boru boylarını düz doğrultuda tek parça eklemek için üretilen PN25 füzyon manşonudur. İç orta fatura çizgisi boru uçlarının gereğinden fazla itilip iç kesiti daraltmasını engeller.",
       "sizes": [
         "Ø20 mm",
         "Ø25 mm",
@@ -1138,10 +1127,9 @@
         "Ø110 mm"
       ],
       "usageAreas": [
-        "İki PPRC boruyu düz hat doğrultusunda eksenel olarak birleştiren, iç dayama faturalı füzyon manşonu.",
-        "PPRC temiz su ve kalorifer hatlarında 260°C soket füzyon dönüşleri ve hat ayrımları",
-        "Şaft, kiriş ve çapraz boru geçişlerinde daralmasız tesisat bağlantıları",
-        "Hidrofor, sayaç ve flanşlı mekanik tesisat geçişleri"
+        "4 metrelik PPRC kolon ve kat borularının düz hat uzatmaları",
+        "Hasarlı boru kesiminin onarım ve parça ekleme bağlantıları",
+        "Cam elyaf kompozit ve düz PPRC boruların doğrusal birleştirmeleri"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Enjeksiyon Füzyon Gövde",
@@ -1154,9 +1142,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Boru uçlarının fazla itilmesini ve iç çapın daralmasını engelleyen hassas iç stoper fatura çizgisine sahiptir.",
-        "Boru ile aynı polimer yoğunluğunda hammadde kullanıldığı için kaynak bölgesinde gerilme yığılması olmaz.",
-        "TS EN ISO 15874-3 ve DIN 16962."
+        "İç stoper faturasına kadar eksenel itme yapıldığında kaynak dikişi boru iç çapına taşmaz.",
+        "Boruyla aynı Tip-3 PPRC yoğunluğuna sahip olduğu için ısıl genleşmede kaynak noktasında gerilme birikmez."
       ],
       "relatedIds": [
         "formul-pprc-reduksiyon",
@@ -1172,10 +1159,10 @@
       "deptId": "formulFittingsPanel",
       "categoryLabel": "PPRC Füzyon Dirsek, Te, Manşon ve Redüksiyonlar",
       "badge": "PPRC Redüksiyon Grubu",
-      "tag": "Farklı çaptaki iki PPRC borunun birbirine geçişini sağlayan iç/dış konik füzyon redüksiyon parçası",
+      "tag": "Farklı çaptaki iki PPRC boruyu konik geçişle bağlayan PN25 füzyon redüksiyon",
       "seoTitle": "Formül PPRC Redüksiyon | İzmir Pervan Yapı",
-      "seoDescription": "Farklı çaptaki iki PPRC borunun birbirine geçişini sağlayan iç/dış konik füzyon redüksiyon parçası. Balçova ve Urla Pervan stoklarında.",
-      "summary": "Farklı çaptaki iki PPRC borunun birbirine geçişini sağlayan iç/dış konik füzyon redüksiyon parçası.",
+      "seoDescription": "Formül PPRC füzyon redüksiyon (Ø25/20 - Ø110/90 mm, PN25). İç/dış konik yapısıyla çap düşürmede basınç kaybını ve türbülansı azaltır.",
+      "summary": "Büyük çaplı ana hattan daha küçük çaplı dağıtım borusuna geçiş yapan PN25 kalın cidarlı füzyon redüksiyonudur. Yumuşak konik iç geçişi sayesinde çap daralmasında ses ve türbülans yapmaz.",
       "sizes": [
         "Ø25/20 mm",
         "Ø32/20 mm",
@@ -1189,10 +1176,9 @@
         "Ø110/90 mm"
       ],
       "usageAreas": [
-        "Farklı çaptaki iki PPRC borunun birbirine geçişini sağlayan iç/dış konik füzyon redüksiyon parçası.",
-        "PPRC temiz su ve kalorifer hatlarında 260°C soket füzyon dönüşleri ve hat ayrımları",
-        "Şaft, kiriş ve çapraz boru geçişlerinde daralmasız tesisat bağlantıları",
-        "Hidrofor, sayaç ve flanşlı mekanik tesisat geçişleri"
+        "Ana kolon ve hidrofor çıkışlarından daire çapına kademeli geçişler",
+        "Büyük çaplı vana, sayaç veya kollektör ağızlarının daraltılması",
+        "Ø25/20 mm'den Ø110/90 mm'ye mekanik oda ve konut çap dönüşümleri"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Enjeksiyon Füzyon Gövde",
@@ -1205,9 +1191,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "İç yapısındaki yumuşak konik açı su akışında basınç kaybını ve türbülansı en aza indirir.",
-        "Ø25/20 mm'den Ø110/90 mm'ye kadar tüm endüstriyel ve konut ölçüleri mevcuttur.",
-        "PN25 yüksek basınç standartlarında kalın cidarlıdır."
+        "Erkek/dişi geçmeli yapısıyla doğrudan ek parça ağzına veya boru ucuna 260°C soket füzyonla birleşir.",
+        "10 farklı çap kombinasyonuyla hem konut hem büyük kazan dairesi hatlarına uyar."
       ],
       "relatedIds": [
         "formul-pprc-kavis",
@@ -1223,20 +1208,19 @@
       "deptId": "formulFittingsPanel",
       "categoryLabel": "PPRC Füzyon Dirsek, Te, Manşon ve Redüksiyonlar",
       "badge": "PPRC Kavis Grubu",
-      "tag": "Tesisat montajında kolon ve kiriş çıkıntılarını aşmak için kullanılan hazır kavisli PPRC boru parçası",
+      "tag": "Kolon ve kiriş çıkıntılarını boruyu ısıtmadan dönen hazır kalıplı PPRC kavis parçası",
       "seoTitle": "Formül PPRC Kavisli Boru / Geçme Parçası | İzmir Pervan Yapı",
-      "seoDescription": "Tesisat montajında kolon ve kiriş çıkıntılarını aşmak için kullanılan hazır kavisli PPRC boru parçası. Balçova ve Urla Pervan stoklarında.",
-      "summary": "Tesisat montajında kolon ve kiriş çıkıntılarını aşmak için kullanılan hazır kavisli PPRC boru parçası.",
+      "seoDescription": "Formül PPRC hazır kavisli boru geçme parçası (Ø20, Ø25, Ø32 mm). Pürmüzle bükmeden kolon ve kiriş çıkıntılarını orijinal et kalınlığıyla aşar.",
+      "summary": "Şantiyede boruyu pürmüzle ısıtıp bükme hatasını ortadan kaldıran fabrikasyon kalıplı PPRC kavis parçasıdır. Kolon ve kiriş çıkıntılarında boru et kalınlığını inceltmeden 20 bar dayanımını korur.",
       "sizes": [
         "Ø20 mm",
         "Ø25 mm",
         "Ø32 mm"
       ],
       "usageAreas": [
-        "Tesisat montajında kolon ve kiriş çıkıntılarını aşmak için kullanılan hazır kavisli PPRC boru parçası.",
-        "PPRC temiz su ve kalorifer hatlarında 260°C soket füzyon dönüşleri ve hat ayrımları",
-        "Şaft, kiriş ve çapraz boru geçişlerinde daralmasız tesisat bağlantıları",
-        "Hidrofor, sayaç ve flanşlı mekanik tesisat geçişleri"
+        "Sıva altı duvar köşeleri ve betonarme kolon çıkıntı geçişleri",
+        "Dar şaftlarda kiriş etrafından dolaşan sıcak-soğuk boru hatları",
+        "Pürmüzsüz ve daralmasız Ø20-Ø32 mm temiz su dönüşleri"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Enjeksiyon Füzyon Gövde",
@@ -1249,9 +1233,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Şantiyede borunun pürmüzle ısıtılıp bükülmesi boru cidarını zayıflatır ve çatlatır. Formül fabrikasyon kalıplı kavis parçası orijinal mukavemetini korur.",
-        "Duvar köşeleri ve kolon dönüşlerinde sıva altı derinliğini koruyarak pürüzsüz hat çeker.",
-        "Orijinal hammadde ve hijyen sertifikalıdır."
+        "Sahada ateşle bükülen borularda dış cidar incelir ve gerilme çatlağı oluşur; fabrikasyon kavis bu riski keser.",
+        "Sıva derinliğini koruyarak duvar kabarması yapmadan köşe dönüşünü temiz çıkarır."
       ],
       "relatedIds": [
         "formul-pprc-kopru",
@@ -1267,20 +1250,19 @@
       "deptId": "formulFittingsPanel",
       "categoryLabel": "PPRC Füzyon Dirsek, Te, Manşon ve Redüksiyonlar",
       "badge": "PPRC Köprü Grubu",
-      "tag": "Sıcak ve soğuk su borularının aynı düzlemde birbiri üzerinden çakışmadan geçmesini sağlayan entegre kavisli köprü geçiş elemanı",
+      "tag": "Sıcak ve soğuk PPRC boruların aynı düzlemde çakışmadan geçmesini sağlayan köprü parçası",
       "seoTitle": "Formül PPRC Köprü Geçiş Parçası | İzmir Pervan Yapı",
-      "seoDescription": "Sıcak ve soğuk su borularının aynı düzlemde birbiri üzerinden çakışmadan geçmesini sağlayan entegre kavisli köprü geçiş elemanı.",
-      "summary": "Sıcak ve soğuk su borularının aynı düzlemde birbiri üzerinden çakışmadan geçmesini sağlayan entegre kavisli köprü geçiş elemanı.",
+      "seoDescription": "Formül PPRC kavisli köprü geçiş parçası (Ø20, Ø25, Ø32 mm, PN25). Entegre manşon yuvasıyla çapraz geçen boruları sıva altında temas etmeden aşar.",
+      "summary": "Aynı duvar veya şap düzleminde birbirini kesen sıcak ve soğuk su borularını temas ettirmeden üzerinden geçiren PN25 köprü parçasıdır. Entegre soket uçlarıyla ayrı manşon gerektirmez.",
       "sizes": [
         "Ø20 mm",
         "Ø25 mm",
         "Ø32 mm"
       ],
       "usageAreas": [
-        "Sıcak ve soğuk su borularının aynı düzlemde birbiri üzerinden çakışmadan geçmesini sağlayan entegre kavisli köprü geçiş elemanı.",
-        "PPRC temiz su ve kalorifer hatlarında 260°C soket füzyon dönüşleri ve hat ayrımları",
-        "Şaft, kiriş ve çapraz boru geçişlerinde daralmasız tesisat bağlantıları",
-        "Hidrofor, sayaç ve flanşlı mekanik tesisat geçişleri"
+        "Banyo ve mutfak duvarlarında çapraz geçen sıcak-soğuk boru çakışmaları",
+        "Zemin şapı altında kesişen temiz su ve kalorifer hatları",
+        "Sıva kalınlığını artırmadan boru atlatma gereken tadilat işleri"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Enjeksiyon Füzyon Gövde",
@@ -1293,9 +1275,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Tesisat güzergahında iki borunun birbirini kesmesi gereken durumlarda alttaki boruya temas etmeden üzerinden aşar.",
-        "Uçlarında entegre füzyon manşon yuvaları bulunduğu için ekstra manşon kaynağı gerektirmez.",
-        "Kavis bölgesinde et kalınlığı güçlendirilmiştir."
+        "Kavis bölgesinde et kalınlığı güçlendirilmiştir; alttaki boruya baskı yapmadan üstten geçer.",
+        "Uçlarındaki hazır füzyon manşon yuvaları doğrudan boru ucuna 260°C'de kaynatılır."
       ],
       "relatedIds": [
         "formul-pprc-kapama-basligi",
@@ -1311,10 +1292,10 @@
       "deptId": "formulFittingsPanel",
       "categoryLabel": "PPRC Füzyon Dirsek, Te, Manşon ve Redüksiyonlar",
       "badge": "PPRC Tapa Grubu",
-      "tag": "Tesisat hatlarının sonlandırılması veya test aşamasında hatların kapatılması için kullanılan monolitik füzyon kaynak kör tapası",
+      "tag": "Hat sonlandırma ve 15-20 bar basınç testi için PN25 PPRC füzyon kör tapa",
       "seoTitle": "Formül PPRC Füzyon Kapama Başlığı | İzmir Pervan Yapı",
-      "seoDescription": "Tesisat hatlarının sonlandırılması veya test aşamasında hatların kapatılması için kullanılan monolitik füzyon kaynak kör tapası.",
-      "summary": "Tesisat hatlarının sonlandırılması veya test aşamasında hatların kapatılması için kullanılan monolitik füzyon kaynak kör tapası.",
+      "seoDescription": "Formül PPRC füzyon kapama başlığı / kör tapa (Ø20-Ø110 mm, PN25). Hat sonlandırma ve 15-20 bar hidrostatik tesisat testleri için stokta.",
+      "summary": "Tesisat hatlarını kalıcı sonlandırmak veya sıva öncesi 15-20 bar hidrostatik basınç testi almak için kullanılan PN25 soket füzyon kör tapasıdır. Boru ucunu kaynakla tek parça kapatır.",
       "sizes": [
         "Ø20 mm",
         "Ø25 mm",
@@ -1326,10 +1307,9 @@
         "Ø110 mm"
       ],
       "usageAreas": [
-        "Tesisat hatlarının sonlandırılması veya test aşamasında hatların kapatılması için kullanılan monolitik füzyon kaynak kör tapası.",
-        "PPRC temiz su ve kalorifer hatlarında 260°C soket füzyon dönüşleri ve hat ayrımları",
-        "Şaft, kiriş ve çapraz boru geçişlerinde daralmasız tesisat bağlantıları",
-        "Hidrofor, sayaç ve flanşlı mekanik tesisat geçişleri"
+        "Gelecekte uzatılacak tesisat kollarının kalıcı sızdırmaz sonlandırılması",
+        "Sıva ve şap öncesi 15-20 bar hidrostatik basınç testi tapalaması",
+        "İptal edilen eski PPRC kolon veya branşman uçlarının kapatılması"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Enjeksiyon Füzyon Gövde",
@@ -1342,9 +1322,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kör tapa füzyon kaynağı ile boru ucunu kalıcı olarak kapatır, hiçbir sızıntı riski bırakmaz.",
-        "Tesisat hidrostatik basınç testlerinde (15-20 Bar) yüksek güvenlik sağlar.",
-        "Tüm DIN standartlarına tam uyumludur."
+        "Dişli test tapalarının aksine 260°C füzyonla kaynatıldığı için yüksek test basıncında atma veya damlama yapmaz.",
+        "DIN 16962 ve TS EN ISO 15874-3 normunda Ø20'den Ø110 mm'ye 8 çapta hazırdır."
       ],
       "relatedIds": [
         "formul-pprc-flans-adaptoru",
@@ -1360,10 +1339,10 @@
       "deptId": "formulFittingsPanel",
       "categoryLabel": "PPRC Füzyon Dirsek, Te, Manşon ve Redüksiyonlar",
       "badge": "PPRC Flanş Grubu",
-      "tag": "Büyük çaplı PPRC boruların döküm veya çelik flanşlı vanalara, sayaçlara ve hidrofor kolektörlerine bağlanmasını sağlayan faturalı flanş adaptörü",
+      "tag": "Büyük çaplı PPRC boruları flanşlı vana, sayaç ve hidrofora bağlayan faturalı yaka",
       "seoTitle": "Formül PPRC Flanş Adaptörü | İzmir Pervan Yapı",
-      "seoDescription": "Büyük çaplı PPRC boruların döküm veya çelik flanşlı vanalara, sayaçlara ve hidrofor kolektörlerine bağlanmasını sağlayan faturalı flanş adaptörü.",
-      "summary": "Büyük çaplı PPRC boruların döküm veya çelik flanşlı vanalara, sayaçlara ve hidrofor kolektörlerine bağlanmasını sağlayan faturalı flanş adaptörü.",
+      "seoDescription": "Formül PPRC flanş adaptörü / yaka (Ø40 DN32 - Ø110 DN100, PN25). Çelik flanş halkası ve EPDM conta ile kelebek vana ve hidrofor bağlantısı.",
+      "summary": "Ø40'tan Ø110 mm'ye büyük çaplı PPRC boruları döküm veya çelik flanşlı vanalara, ana sayaçlara ve hidrofor kollektörlerine bağlayan PN25 flanş yakasıdır. EPDM conta yüzeyiyle sızdırmaz sıkma sağlar.",
       "sizes": [
         "Ø40 mm (DN32)",
         "Ø50 mm (DN40)",
@@ -1373,9 +1352,9 @@
         "Ø110 mm (DN100)"
       ],
       "usageAreas": [
-        "PPRC temiz su ve kalorifer hatlarında 260°C soket füzyon dönüşleri ve hat ayrımları",
-        "Şaft, kiriş ve çapraz boru geçişlerinde daralmasız tesisat bağlantıları",
-        "Hidrofor, sayaç ve flanşlı mekanik tesisat geçişleri"
+        "Kazan ve hidrofor dairesinde kelebek vana ve çekvalf bağlantıları",
+        "Büyük çaplı ana su sayacı ve mekanik kollektör geçişleri",
+        "Endüstriyel tesislerde sökülüp takılabilir PPRC-çelik hat birleşimleri"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Enjeksiyon Füzyon Gövde",
@@ -1388,9 +1367,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Çelik flanş halkası ile birlikte kelebek vana, çekvalf veya sayaç bağlantılarında tam sızdırmazlık sağlar.",
-        "EPDM conta yatağı ile tam sızdırmaz yüzey teması kurar.",
-        "Endüstriyel tesisler ve yüksek basınçlı mekanik hatlar için sertifikalıdır."
+        "Kaynak yapmadan önce çelik flanş halkasını boru üzerine geçirmeyi unutmayın; yaka kaynatıldıktan sonra halka takılamaz.",
+        "Cıvataları çapraz sırayla eşit torkta sıkarak EPDM contanın yüzeyde dengeli ezilmesini sağlayın."
       ],
       "relatedIds": [
         "formul-pprc-dirsek-90",
@@ -1406,10 +1384,10 @@
       "deptId": "formulBrassPanel",
       "categoryLabel": "MS 58 Pirinç Geçiş Rakorları ve Batarya Şablonları",
       "badge": "Pirinç Metal Geçiş Grubu",
-      "tag": "PPRC boruyu dişli çelik borulara, vanalara veya metal armatürlere bağlayan, yüksek tork dirençli MS 58 pirinç gövdeli iç dişli geçiş rakoru",
+      "tag": "PPRC hattan metal vana ve armatüre geçen tırtıl kanallı MS 58 pirinç iç dişli rakor",
       "seoTitle": "Formül PPRC İç Dişli Rakor | İzmir Pervan Yapı",
-      "seoDescription": "PPRC boruyu dişli çelik borulara, vanalara veya metal armatürlere bağlayan, yüksek tork dirençli MS 58 pirinç gövdeli iç dişli geçiş rakoru.",
-      "summary": "PPRC boruyu dişli çelik borulara, vanalara veya metal armatürlere bağlayan, yüksek tork dirençli MS 58 pirinç gövdeli iç dişli geçiş rakoru.",
+      "seoDescription": "Formül PPRC MS 58 pirinç iç dişli geçiş rakoru (Ø20×1/2\" - Ø63×2\", PN25). CW617N pirinç kovan tork altında dönmez; DIN 2999 CNC diş.",
+      "summary": "PPRC boruyu dış dişli metal vana, nipel, çelik boru ve armatürlere bağlayan CW617N / MS 58 pirinç iç dişli rakordur. Dış yüzeyindeki tırtıl kanallar yüksek enjeksiyonla PPRC gövdeye gömüldüğü için anahtar torkunda dönmez.",
       "sizes": [
         "Ø20×1/2\" İç Diş",
         "Ø20×3/4\" İç Diş",
@@ -1421,10 +1399,9 @@
         "Ø63×2\" İç Diş"
       ],
       "usageAreas": [
-        "PPRC boruyu dişli çelik borulara, vanalara veya metal armatürlere bağlayan, yüksek tork dirençli MS 58 pirinç gövdeli iç dişli geçiş rakoru.",
-        "PPRC borudan metal vana, armatür, kombi ve hidrofor dişli bağlantılarına geçiş",
-        "Banyo ve duş bataryalarında sıva altı 150 mm sabit aks ve tekli taharet çıkışları",
-        "Su sayacı, pompa ve boyler gibi sökülüp takılabilir mekanik cihaz montajları"
+        "PPRC hattan dış dişli metal küresel vana ve çekvalfe geçiş",
+        "Kombi, hidrofor ve su sayacı çıkış bağlantıları",
+        "Bina içi çelik borudan PPRC tesisata tadilat dönüşümleri"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Gövde + MS 58 (CW617N) Pirinç İnsert",
@@ -1437,9 +1414,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Pirinç parça PPRC gövdeye yüksek tonajlı enjeksiyonla gömülürken dışındaki özel tırtıl kanalları sayesinde anahtar torku altında dönme veya sıyrılma yapmaz.",
-        "Çinko aşınmasına (Dezincification) dirençli CW617N / MS 58 pirinç hammadde kullanılmıştır. Çatlama ve metal yorulması yapmaz.",
-        "ISO 7-1 / DIN 2999 konik ve paralel diş standartlarında hassas CNC işlenmiştir."
+        "Çinko aşınmasına (dezincification) dirençli CW617N / MS 58 pirinç kullanılır; zamanla metal yorulması ve çatlama yapmaz.",
+        "DIN 2999 / ISO 7-1 CNC diş yapısına teflon bant veya keteni aşırı kalın sarmayın; fazla dolgu pirinç kovanı zorlar."
       ],
       "relatedIds": [
         "formul-metal-dis-disli-rakor",
@@ -1455,10 +1431,10 @@
       "deptId": "formulBrassPanel",
       "categoryLabel": "MS 58 Pirinç Geçiş Rakorları ve Batarya Şablonları",
       "badge": "Pirinç Metal Geçiş Grubu",
-      "tag": "Metal armatürler, sayaçlar ve pirinç vanaların doğrudan bağlantısı için kullanılan, altıgen anahtar ağızlı dış dişli pirinç geçiş rakoru",
+      "tag": "Altıgen anahtar ağızlı, MS 58 pirinç kovanlı PPRC dış dişli geçiş rakoru",
       "seoTitle": "Formül PPRC Dış Dişli Rakor | İzmir Pervan Yapı",
-      "seoDescription": "Metal armatürler, sayaçlar ve pirinç vanaların doğrudan bağlantısı için kullanılan, altıgen anahtar ağızlı dış dişli pirinç geçiş rakoru.",
-      "summary": "Metal armatürler, sayaçlar ve pirinç vanaların doğrudan bağlantısı için kullanılan, altıgen anahtar ağızlı dış dişli pirinç geçiş rakoru.",
+      "seoDescription": "Formül PPRC MS 58 pirinç dış dişli rakor (Ø20×1/2\" - Ø63×2\", PN25). Altıgen anahtar ağzıyla kolay sıkılır, vana ve kollektör geçişleri için.",
+      "summary": "İç dişli metal vanalar, kollektörler ve sayaç bağlantıları için altıgen anahtar ağızlı CW617N / MS 58 pirinç dış dişli rakordur. CNC işlenmiş temiz diş adımı teflon veya keten sarımında diş atlamaz.",
       "sizes": [
         "Ø20×1/2\" Dış Diş",
         "Ø20×3/4\" Dış Diş",
@@ -1470,10 +1446,9 @@
         "Ø63×2\" Dış Diş"
       ],
       "usageAreas": [
-        "Metal armatürler, sayaçlar ve pirinç vanaların doğrudan bağlantısı için kullanılan, altıgen anahtar ağızlı dış dişli pirinç geçiş rakoru.",
-        "PPRC borudan metal vana, armatür, kombi ve hidrofor dişli bağlantılarına geçiş",
-        "Banyo ve duş bataryalarında sıva altı 150 mm sabit aks ve tekli taharet çıkışları",
-        "Su sayacı, pompa ve boyler gibi sökülüp takılabilir mekanik cihaz montajları"
+        "İç dişli pirinç vana, pislik tutucu ve kollektör ana girişleri",
+        "Hidrofor ve pompa iç dişli ağızlarına PPRC boru bağlantısı",
+        "Ø20×1/2\"'den Ø63×2\"'ye kadar metal-plastik hat geçişleri"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Gövde + MS 58 (CW617N) Pirinç İnsert",
@@ -1486,9 +1461,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Montaj sırasında boru anahtarı veya açık ağızlı anahtarın tam oturması için pirinç gövde üzerinde altıgen tutuş alanı tasarlanmıştır.",
-        "CNC tezgahlarda hassas diş adımı ile çekilmiştir, teflon bant veya keten sarımında diş atlamaz.",
-        "İçme suyu hijyen onayına ve TSE belgesine sahiptir."
+        "Montajda açık ağızlı anahtarı pirinç üzerindeki altıgen bölüme oturtun; plastik PPRC gövdeyi boru anahtarıyla kavramayın.",
+        "İçme suyuna uygun pirinç alaşımıyla TS EN ISO 15874-3 ve DIN 2999 normlarını karşılar."
       ],
       "relatedIds": [
         "formul-metal-ic-disli-dirsek",
@@ -1504,10 +1478,10 @@
       "deptId": "formulBrassPanel",
       "categoryLabel": "MS 58 Pirinç Geçiş Rakorları ve Batarya Şablonları",
       "badge": "Pirinç Metal Dirsek Grubu",
-      "tag": "Musluk, lavabo bataryası ve duş ara musluklarının sıva altı köşe bağlantısında kullanılan 90° iç dişli pirinç dirsek",
+      "tag": "Musluk ve batarya sıva altı köşe çıkışları için MS 58 pirinç 90° iç dişli dirsek",
       "seoTitle": "Formül PPRC İç Dişli Dirsek | İzmir Pervan Yapı",
-      "seoDescription": "Musluk, lavabo bataryası ve duş ara musluklarının sıva altı köşe bağlantısında kullanılan 90° iç dişli pirinç dirsek. Balçova ve Urla Pervan stoklarında.",
-      "summary": "Musluk, lavabo bataryası ve duş ara musluklarının sıva altı köşe bağlantısında kullanılan 90° iç dişli pirinç dirsek.",
+      "seoDescription": "Formül PPRC MS 58 pirinç 90° iç dişli dirsek (Ø20×1/2\" - Ø32×1\", PN25). Lavabo, eviye ve çamaşır makinesi sıva altı musluk çıkışları için.",
+      "summary": "Lavabo ara musluğu, eviye, çamaşır ve bulaşık makinesi sıva altı köşe çıkışları için 90° MS 58 pirinç iç dişli dirsektir. Kalın pirinç kovanı uzatma nipeli sıkılırken gövdenin yarılmasını önler.",
       "sizes": [
         "Ø20×1/2\" İç Diş",
         "Ø25×1/2\" İç Diş",
@@ -1515,10 +1489,9 @@
         "Ø32×1\" İç Diş"
       ],
       "usageAreas": [
-        "Musluk, lavabo bataryası ve duş ara musluklarının sıva altı köşe bağlantısında kullanılan 90° iç dişli pirinç dirsek.",
-        "PPRC borudan metal vana, armatür, kombi ve hidrofor dişli bağlantılarına geçiş",
-        "Banyo ve duş bataryalarında sıva altı 150 mm sabit aks ve tekli taharet çıkışları",
-        "Su sayacı, pompa ve boyler gibi sökülüp takılabilir mekanik cihaz montajları"
+        "Lavabo ve mutfak eviyesi sıva altı 1/2\" ara musluk çıkışları",
+        "Çamaşır ve bulaşık makinesi köşe su besleme ağızları",
+        "Klozet rezervuarı ve duş ara bağlantıları"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Gövde + MS 58 (CW617N) Pirinç İnsert",
@@ -1531,9 +1504,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Musluk ve batarya montajında duvar içi rijit duruş sağlar, torklama sırasında çatlama yapmaz.",
-        "Pirinç kovan et kalınlığı yüksek tutularak uzatma nipellerinin aşırı sıkılmasında gövdenin yarılması önlenmiştir.",
-        "Kurşun salınımı sınır değerlerin altındadır (RoHS ve REACH uyumlu)."
+        "Sıva öncesi dirsek eksenini teraziye alıp harçla sabitleyin; seramik sonrası rozet ve musluk eğri durmaz.",
+        "RoHS ve REACH uyumlu CW617N pirinç kovan kurşun salınımı sınır değerlerinin altındadır."
       ],
       "relatedIds": [
         "formul-metal-dis-disli-dirsek",
@@ -1549,20 +1521,19 @@
       "deptId": "formulBrassPanel",
       "categoryLabel": "MS 58 Pirinç Geçiş Rakorları ve Batarya Şablonları",
       "badge": "Pirinç Metal Dirsek Grubu",
-      "tag": "Kombi altı bağlantıları, radyatör girişleri ve vanaların 90° açılı dış dişli montajı için üretilmiş pirinç dirsek",
+      "tag": "Kombi altı, radyatör ve vana köşe bağlantısı için MS 58 pirinç 90° dış dişli dirsek",
       "seoTitle": "Formül PPRC Dış Dişli Dirsek | İzmir Pervan Yapı",
-      "seoDescription": "Kombi altı bağlantıları, radyatör girişleri ve vanaların 90° açılı dış dişli montajı için üretilmiş pirinç dirsek. Balçova ve Urla Pervan stoklarında.",
-      "summary": "Kombi altı bağlantıları, radyatör girişleri ve vanaların 90° açılı dış dişli montajı için üretilmiş pirinç dirsek.",
+      "seoDescription": "Formül PPRC MS 58 pirinç 90° dış dişli dirsek (Ø20×1/2\", Ø25×3/4\", Ø32×1\"). Dar alanlarda ekstra nipelsiz kombi ve vana montajı sağlar.",
+      "summary": "Kombi altı bağlantı setleri, radyatör girişleri ve iç dişli vanalarda ekstra nipel kullanmadan 90° dönüş sağlayan MS 58 pirinç dış dişli dirsektir. 95°C tepe sıcaklığına ve 25 bar basınca dayanır.",
       "sizes": [
         "Ø20×1/2\" Dış Diş",
         "Ø25×3/4\" Dış Diş",
         "Ø32×1\" Dış Diş"
       ],
       "usageAreas": [
-        "Kombi altı bağlantıları, radyatör girişleri ve vanaların 90° açılı dış dişli montajı için üretilmiş pirinç dirsek.",
-        "PPRC borudan metal vana, armatür, kombi ve hidrofor dişli bağlantılarına geçiş",
-        "Banyo ve duş bataryalarında sıva altı 150 mm sabit aks ve tekli taharet çıkışları",
-        "Su sayacı, pompa ve boyler gibi sökülüp takılabilir mekanik cihaz montajları"
+        "Kombi altı sıcak-soğuk su ve kalorifer gidiş-dönüş bağlantıları",
+        "Dar nişlerde iç dişli vana veya fleks hortum köşe bağlantıları",
+        "Radyatör ve boyler yan giriş hatları"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Gövde + MS 58 (CW617N) Pirinç İnsert",
@@ -1575,9 +1546,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Dar alanlarda ekstra nipel kullanmadan doğrudan vana bağlantısı yapılmasını sağlar.",
-        "Kombi sıcak su ve kalorifer gidiş-dönüş hatlarında 95°C tepe sıcaklığına dayanır.",
-        "DIN 2999 ve TSE uyumlu."
+        "Ekstra nipel bağlantısını kaldırdığı için dar kombi altlarında sızıntı noktası sayısını azaltır.",
+        "Diş montajında karşı torku pirinç gövdeden tutarak plastik kaynağı zorlamayın."
       ],
       "relatedIds": [
         "formul-metal-ic-disli-te",
@@ -1593,10 +1563,10 @@
       "deptId": "formulBrassPanel",
       "categoryLabel": "MS 58 Pirinç Geçiş Rakorları ve Batarya Şablonları",
       "badge": "Pirinç Metal Te Grubu",
-      "tag": "PPRC hat üzerinden basınç göstergesi (manometre), sensör, tahliye musluğu veya ara bağlantı almak için kullanılan pirinç dişli te parçası",
+      "tag": "PPRC hattan manometre, sensör veya musluk çıkışı alan MS 58 pirinç iç dişli te",
       "seoTitle": "Formül PPRC İç Dişli Te | İzmir Pervan Yapı",
-      "seoDescription": "PPRC hat üzerinden basınç göstergesi (manometre), sensör, tahliye musluğu veya ara bağlantı almak için kullanılan pirinç dişli te parçası.",
-      "summary": "PPRC hat üzerinden basınç göstergesi (manometre), sensör, tahliye musluğu veya ara bağlantı almak için kullanılan pirinç dişli te parçası.",
+      "seoDescription": "Formül PPRC MS 58 pirinç iç dişli te (Ø20×1/2\"×20 - Ø32×1\"×32, PN25). Hat kesmeden manometre, purjör, sensör ve tahliye musluğu bağlar.",
+      "summary": "Ana PPRC boru hattını bozmadan orta koldan dişli metal çıkış veren MS 58 pirinç iç dişli tedir. Basınç göstergesi (manometre), sıcaklık sensörü, purjör veya tahliye musluğu doğrudan takılır.",
       "sizes": [
         "Ø20×1/2\"×20 mm",
         "Ø25×1/2\"×25 mm",
@@ -1604,10 +1574,9 @@
         "Ø32×1\"×32 mm"
       ],
       "usageAreas": [
-        "PPRC hat üzerinden basınç göstergesi (manometre), sensör, tahliye musluğu veya ara bağlantı almak için kullanılan pirinç dişli te parçası.",
-        "PPRC borudan metal vana, armatür, kombi ve hidrofor dişli bağlantılarına geçiş",
-        "Banyo ve duş bataryalarında sıva altı 150 mm sabit aks ve tekli taharet çıkışları",
-        "Su sayacı, pompa ve boyler gibi sökülüp takılabilir mekanik cihaz montajları"
+        "Hidrofor ve kazan hatlarında manometre ile basınç şalteri montajı",
+        "Sıcak su sirkülasyon hatlarında hava purjörü ve sensör yuvası",
+        "Düz geçen PPRC hattan ara tahliye musluğu veya dış dişli branşman alma"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Gövde + MS 58 (CW617N) Pirinç İnsert",
@@ -1620,9 +1589,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Tesisat hattını kesintiye uğratmadan orta koldan dişli metal vana veya sensör montajına olanak tanır.",
-        "Yüksek enjeksiyon basıncıyla preslenmiş sızdırmaz pirinç kovan.",
-        "TSE ve ISO kalite güvencesi."
+        "Yüksek enjeksiyon basıncıyla sabitlenen pirinç kovan cihaz montajında dönme ve terleme yapmaz.",
+        "Orta dişe takılacak manometre veya musluk için DIN 2999 uyumlu PTFE bant kullanın."
       ],
       "relatedIds": [
         "formul-metal-dis-disli-te",
@@ -1638,19 +1606,18 @@
       "deptId": "formulBrassPanel",
       "categoryLabel": "MS 58 Pirinç Geçiş Rakorları ve Batarya Şablonları",
       "badge": "Pirinç Metal Te Grubu",
-      "tag": "PPRC boru hattından dış dişli metal vana veya esnek fleks bağlantısı almak için tasarlanmış pirinç dişli te parçası",
+      "tag": "PPRC hattan dış dişli vana veya fleks bağlantısı alan MS 58 pirinç dış dişli te",
       "seoTitle": "Formül PPRC Dış Dişli Te | İzmir Pervan Yapı",
-      "seoDescription": "PPRC boru hattından dış dişli metal vana veya esnek fleks bağlantısı almak için tasarlanmış pirinç dişli te parçası. Balçova ve Urla Pervan stoklarında.",
-      "summary": "PPRC boru hattından dış dişli metal vana veya esnek fleks bağlantısı almak için tasarlanmış pirinç dişli te parçası.",
+      "seoDescription": "Formül PPRC MS 58 pirinç dış dişli te (Ø20×1/2\"×20 ve Ø25×3/4\"×25, PN25). Kazan dairesi, su saati ve rakorlu fleks bağlantıları için.",
+      "summary": "PPRC boru hattının orta kolundan doğrudan dış dişli metal çıkış sunan MS 58 pirinç tedir. İç dişli metal vana, sayaç rakoru veya örgülü fleks hortum ekstra nipel olmadan doğrudan bağlanır.",
       "sizes": [
         "Ø20×1/2\"×20 mm",
         "Ø25×3/4\"×25 mm"
       ],
       "usageAreas": [
-        "PPRC boru hattından dış dişli metal vana veya esnek fleks bağlantısı almak için tasarlanmış pirinç dişli te parçası.",
-        "PPRC borudan metal vana, armatür, kombi ve hidrofor dişli bağlantılarına geçiş",
-        "Banyo ve duş bataryalarında sıva altı 150 mm sabit aks ve tekli taharet çıkışları",
-        "Su sayacı, pompa ve boyler gibi sökülüp takılabilir mekanik cihaz montajları"
+        "Su sayacı ve kazan dairesinde rakorlu metal vana bağlantıları",
+        "Düz hattan iç dişli fleks hortum veya batarya beslemesi alma",
+        "Ø20×1/2\" ve Ø25×3/4\" çaplarda ek parçasız dişli branşmanlar"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Gövde + MS 58 (CW617N) Pirinç İnsert",
@@ -1663,9 +1630,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kazan dairesi ve su saati girişlerinde doğrudan rekorlu bağlantı imkanı sağlar.",
-        "Pürüzsüz diş açımı sayesinde contalı bağlantılarda sıfır sızıntı.",
-        "İçme suyu sertifikalıdır."
+        "Temiz çekilmiş CNC diş ucu contalı fleks somunlarının yüzeyine tam oturur, conta kesmez.",
+        "İçme suyu sertifikalı TS EN ISO 15874-3 ve DIN 2999 uyumludur."
       ],
       "relatedIds": [
         "formul-metal-oynar-basli-rakor-ic",
@@ -1681,10 +1647,10 @@
       "deptId": "formulBrassPanel",
       "categoryLabel": "MS 58 Pirinç Geçiş Rakorları ve Batarya Şablonları",
       "badge": "Oynar Başlı Rakor Grubu",
-      "tag": "Pompa, su sayacı ve boyler bağlantılarında boruyu döndürmeden kolay sökülüp takılmayı sağlayan contalı oynar başlı iç dişli rakor",
+      "tag": "Pompa, sayaç ve boyleri boru kesmeden sökmeye yarayan EPDM contalı iç dişli oynar rakor",
       "seoTitle": "Formül PPRC Oynar Başlıklı İç Dişli Rakor | İzmir Pervan Yapı",
-      "seoDescription": "Pompa, su sayacı ve boyler bağlantılarında boruyu döndürmeden kolay sökülüp takılmayı sağlayan contalı oynar başlı iç dişli rakor.",
-      "summary": "Pompa, su sayacı ve boyler bağlantılarında boruyu döndürmeden kolay sökülüp takılmayı sağlayan contalı oynar başlı iç dişli rakor.",
+      "seoDescription": "Formül PPRC oynar başlıklı iç dişli pirinç rakor (Ø20×1/2\" - Ø63×2\"). EPDM contalı somunuyla pompa, kombi ve sayacı boru kesmeden söker.",
+      "summary": "Pompa, kombi, su sayacı ve boyler gibi bakım gerektiren cihazları boruyu kesmeden yalnızca somun gevşeterek ayırmaya yarayan oynar başlı iç dişli rakordur. Faturalı EPDM conta baskısıyla ketensiz sızdırmazlık verir.",
       "sizes": [
         "Ø20×1/2\"",
         "Ø25×3/4\"",
@@ -1694,10 +1660,9 @@
         "Ø63×2\""
       ],
       "usageAreas": [
-        "Pompa, su sayacı ve boyler bağlantılarında boruyu döndürmeden kolay sökülüp takılmayı sağlayan contalı oynar başlı iç dişli rakor.",
-        "PPRC borudan metal vana, armatür, kombi ve hidrofor dişli bağlantılarına geçiş",
-        "Banyo ve duş bataryalarında sıva altı 150 mm sabit aks ve tekli taharet çıkışları",
-        "Su sayacı, pompa ve boyler gibi sökülüp takılabilir mekanik cihaz montajları"
+        "Hidrofor, sirkülasyon pompası ve su sayacı sökülebilir bağlantıları",
+        "Kombi, termosifon ve boyler giriş-çıkış servis noktaları",
+        "Filtre ve su arıtma cihazlarının boru çevirmeden montajı"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Gövde + MS 58 (CW617N) Pirinç İnsert",
@@ -1710,9 +1675,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Pompa, filtre veya sayaç gibi periyodik bakım gerektiren cihazların tesisattan boruyu kesmeden sadece somun gevşetilerek sökülmesini sağlar.",
-        "Keten veya teflona ihtiyaç duymadan, faturalı EPDM conta baskısıyla %100 su sızdırmazlığı sunar.",
-        "Ağır hizmet tipi pirinç somun yüksek torkta çatlamaz."
+        "Somun serbest döndüğü için kaynaklı sabit PPRC boruyu çevirmeden cihaz bağlantısı yapılır.",
+        "Sıkma öncesi EPDM contanın yuvaya düz oturduğunu kontrol edin; teflon veya keten gerekmez."
       ],
       "relatedIds": [
         "formul-metal-oynar-basli-rakor-dis",
@@ -1728,10 +1692,10 @@
       "deptId": "formulBrassPanel",
       "categoryLabel": "MS 58 Pirinç Geçiş Rakorları ve Batarya Şablonları",
       "badge": "Oynar Başlı Rakor Grubu",
-      "tag": "Kolektör girişleri ve hidrofor çıkışlarında boruyu çevirmeden pratik montaj sağlayan dış dişli oynar başlı pirinç rakor",
+      "tag": "Kollektör ve hidrofor bağlantısında boru çevirmeden takılan dış dişli oynar pirinç rakor",
       "seoTitle": "Formül PPRC Oynar Başlıklı Dış Dişli Rakor | İzmir Pervan Yapı",
-      "seoDescription": "Kolektör girişleri ve hidrofor çıkışlarında boruyu çevirmeden pratik montaj sağlayan dış dişli oynar başlı pirinç rakor. Balçova ve Urla Pervan stoklarında.",
-      "summary": "Kolektör girişleri ve hidrofor çıkışlarında boruyu çevirmeden pratik montaj sağlayan dış dişli oynar başlı pirinç rakor.",
+      "seoDescription": "Formül PPRC oynar başlıklı dış dişli pirinç rakor (Ø20×1/2\" - Ø50×1 1/2\"). Kollektör girişi ve hidroforda EPDM contalı kolay demontaj sağlar.",
+      "summary": "Kollektör ana girişleri, iç dişli pompa ağızları ve vana gruplarında boru eksenini bozmadan montaj ve demontaj sağlayan dış dişli oynar başlı rakordur. EPDM contalı pirinç faturasıyla 25 bar basınca dayanır.",
       "sizes": [
         "Ø20×1/2\"",
         "Ø25×3/4\"",
@@ -1740,10 +1704,9 @@
         "Ø50×1 1/2\""
       ],
       "usageAreas": [
-        "Kolektör girişleri ve hidrofor çıkışlarında boruyu çevirmeden pratik montaj sağlayan dış dişli oynar başlı pirinç rakor.",
-        "PPRC borudan metal vana, armatür, kombi ve hidrofor dişli bağlantılarına geçiş",
-        "Banyo ve duş bataryalarında sıva altı 150 mm sabit aks ve tekli taharet çıkışları",
-        "Su sayacı, pompa ve boyler gibi sökülüp takılabilir mekanik cihaz montajları"
+        "Yerden ısıtma ve temiz su kollektörlerinin ana besleme girişleri",
+        "İç dişli hidrofor ve sirkülasyon pompası çıkış bağlantıları",
+        "Bakım sırasında hızlı ayrılması gereken mekanik oda hatları"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Gövde + MS 58 (CW617N) Pirinç İnsert",
@@ -1756,9 +1719,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kollektör ve vana gruplarına boru eksenini bozmadan bağlanır.",
-        "Yüksek kaliteli EPDM conta ve pirinç baskı faturası.",
-        "DIN ve TSE onaylı."
+        "Önce dış dişli pirinç ucu teflon veya ketenle cihaza sıkın, ardından kaynaklı boru tarafını EPDM contalı somunla birleştirin.",
+        "Servis sırasında yalnızca somunu açarak boruyu kesmeden cihazı hattan ayırabilirsiniz."
       ],
       "relatedIds": [
         "formul-metal-ciftli-batarya-baglantisi",
@@ -1774,18 +1736,18 @@
       "deptId": "formulBrassPanel",
       "categoryLabel": "MS 58 Pirinç Geçiş Rakorları ve Batarya Şablonları",
       "badge": "Batarya Şablonu Grubu",
-      "tag": "Banyo ve duş bataryalarının duvara montajında 150 mm standart aks mesafesini ve terazi eksenini milimetrik sabitleyen galvaniz sac gövdeli çiftli batarya şablonu",
+      "tag": "Banyo ve duş bataryasında 150 mm aksı sıva öncesi sabitleyen galvaniz şasili çiftli şablon",
       "seoTitle": "Formül PPRC Çiftli Batarya Bağlantı Şablonu | İzmir Pervan Yapı",
-      "seoDescription": "Banyo ve duş bataryalarının duvara montajında 150 mm standart aks mesafesini ve terazi eksenini milimetrik sabitleyen galvaniz sac gövdeli çiftli batarya.",
-      "summary": "Banyo ve duş bataryalarının duvara montajında 150 mm standart aks mesafesini ve terazi eksenini milimetrik sabitleyen galvaniz sac gövdeli çiftli batarya şablonu.",
+      "seoDescription": "Formül PPRC 150 mm çiftli batarya bağlantı şablonu (Ø20×1/2\" ve Ø25×1/2\"). Galvaniz sac şasi ve MS 58 pirinç dirsekle aks kaymasını önler.",
+      "summary": "Banyo ve duş bataryalarında standart 150 mm aks mesafesini ve su terazisi hizasını sıva öncesinde rijit sabitleyen galvaniz şasili çiftli şablondur. İki adet 1/2\" MS 58 pirinç iç dişli dirseği tek gövdede taşır.",
       "sizes": [
         "Ø20×1/2\" - 150 mm Aks Aralığı",
         "Ø25×1/2\" - 150 mm Aks Aralığı"
       ],
       "usageAreas": [
-        "PPRC borudan metal vana, armatür, kombi ve hidrofor dişli bağlantılarına geçiş",
-        "Banyo ve duş bataryalarında sıva altı 150 mm sabit aks ve tekli taharet çıkışları",
-        "Su sayacı, pompa ve boyler gibi sökülüp takılabilir mekanik cihaz montajları"
+        "Duş ve küvet bataryalarının sıva altı 150 mm standart aks montajı",
+        "Alçıpan bölme ve tuğla duvarlarda terazili batarya çıkışı sabitleme",
+        "Otel, toplu konut ve villa banyolarında hızlı seri armatür hazırlığı"
       ],
       "specs": {
         "structure": "Galvaniz Sac Şasi + Tip-3 PPRC + MS 58 Pirinç",
@@ -1798,9 +1760,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Ayrı dirseklerle yapılan montajlarda sıva ve seramik uygulamasında dirseklerin eğilmesi ve 150 mm aksın kaçması batarya montajını imkansız kılar. Formül rijit şablon sacı aksı ve teraziyi milimetrik olarak kilitler.",
-        "Sac şasi üzerindeki çoklu vida kanalları sayesinde tuğla veya alçıpan duvara dübel ve vida ile rijit şekilde tutturulur.",
-        "1/2\" iç dişli pirinç kovanlar batarya eksantriklerine tam uyumludur."
+        "Ayrı dirseklerle yapılan montajda sıva ve seramik sırasında aks kaçabilir; galvaniz sac şasi 150 mm aralığı ve derinliği sabit tutar.",
+        "Şasi üzerindeki çoklu vida kanallarından dübel ve vidayla duvara rijit bağlayın; 1/2\" pirinç kovanlar batarya eksantriklerine tam uyar."
       ],
       "relatedIds": [
         "formul-metal-tekli-batarya-baglantisi",
@@ -1816,18 +1777,18 @@
       "deptId": "formulBrassPanel",
       "categoryLabel": "MS 58 Pirinç Geçiş Rakorları ve Batarya Şablonları",
       "badge": "Batarya Bağlantı Grubu",
-      "tag": "Tekli musluk, taharet musluğu ve çamaşır makinesi musluk çıkışlarının duvara sağlam vidalanmasını sağlayan montaj kulaklı PPRC pirinç dirsek",
+      "tag": "Taharet ve tekli musluk çıkışını 3 vidayla duvara sabitleyen kulaklı pirinç PPRC dirsek",
       "seoTitle": "Formül PPRC Tekli Taharet & Batarya Bağlantısı | İzmir Pervan",
-      "seoDescription": "Tekli musluk, taharet musluğu ve çamaşır makinesi musluk çıkışlarının duvara sağlam vidalanmasını sağlayan montaj kulaklı PPRC pirinç dirsek.",
-      "summary": "Tekli musluk, taharet musluğu ve çamaşır makinesi musluk çıkışlarının duvara sağlam vidalanmasını sağlayan montaj kulaklı PPRC pirinç dirsek.",
+      "seoDescription": "Formül PPRC kulaklı tekli taharet ve batarya bağlantısı (Ø20×1/2\" ve Ø25×1/2\"). 3 vida kulağıyla tuğla ve alçıpanda musluk esnemesini keser.",
+      "summary": "Taharet musluğu, çamaşır makinesi musluğu ve tekli armatür çıkışlarını duvara vidalayarak sabitleyen 3 kulaklı MS 58 pirinç dirsektir. Musluk açıp kapamada sıva altı borunun oynamasını ve derz çatlamasını önler.",
       "sizes": [
         "Ø20×1/2\" İç Diş (Kulaklı)",
         "Ø25×1/2\" İç Diş (Kulaklı)"
       ],
       "usageAreas": [
-        "PPRC borudan metal vana, armatür, kombi ve hidrofor dişli bağlantılarına geçiş",
-        "Banyo ve duş bataryalarında sıva altı 150 mm sabit aks ve tekli taharet çıkışları",
-        "Su sayacı, pompa ve boyler gibi sökülüp takılabilir mekanik cihaz montajları"
+        "Klozet yanı taharet musluğu ve rezervuar çıkışları",
+        "Alçıpan bölme duvarlarda sabitlenmesi gereken tekli musluk ağızları",
+        "Bahçe, balkon ve çamaşır makinesi sık kullanılan musluk bağlantıları"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Gövde + MS 58 (CW617N) Pirinç İnsert",
@@ -1840,9 +1801,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "3 adet vida montaj kulağı sayesinde sıva altı tuğlaya vidalanarak musluğun açılıp kapanmasında esnemeyi sıfırlar.",
-        "Derin 1/2\" iç diş yapısı uzatma nipelleri için idealdir.",
-        "TSE onaylı Formül orijinal üretimi."
+        "3 vida kulağından tuğla veya alçıpan profiline sabitleyin; yalnızca harçla tutturulan dirsekler zamanla gevşer.",
+        "Derin 1/2\" MS 58 pirinç iç diş yapısı seramik sonrası uzatma nipeli montajına rahat uyum verir."
       ],
       "relatedIds": [
         "formul-metal-ic-disli-rakor",
@@ -1858,10 +1818,10 @@
       "deptId": "formulValvesPanel",
       "categoryLabel": "Küresel Vanalar, Gizli Krom Ankastre ve Radyatör Grubu",
       "badge": "Küresel Vana Grubu",
-      "tag": "Sıcak ve soğuk su hatlarında tam akış kesme sağlayan, teflon (PTFE) yataklı pirinç küreli, korozyon yapmayan PPRC gövdeli küresel vana",
+      "tag": "PTFE yataklı pirinç küresiyle debi daraltmayan PN25 tam geçişli PPRC küresel vana",
       "seoTitle": "Formül PPRC Tam Geçişli Küresel Vana | İzmir Pervan Yapı",
-      "seoDescription": "Sıcak ve soğuk su hatlarında tam akış kesme sağlayan, teflon (PTFE) yataklı pirinç küreli, korozyon yapmayan PPRC gövdeli küresel vana.",
-      "summary": "Sıcak ve soğuk su hatlarında tam akış kesme sağlayan, teflon (PTFE) yataklı pirinç küreli, korozyon yapmayan PPRC gövdeli küresel vana.",
+      "seoDescription": "Formül PPRC tam geçişli küresel vana (Ø20-Ø75 mm, DIN EN 13828 PN25). PTFE yataklı pirinç küresiyle kireçli sularda sıkışmadan tam kesme verir.",
+      "summary": "DIN EN 13828 normunda tam geçişli pirinç küre ve PTFE (teflon) yataklı PPRC gövdeli kesme vanasıdır. Küre iç çapı boru çapıyla eşit olduğu için açık konumda basınç düşüşü yapmaz, kireçli sularda sıkışmaz.",
       "sizes": [
         "Ø20 mm (1/2\")",
         "Ø25 mm (3/4\")",
@@ -1872,10 +1832,9 @@
         "Ø75 mm (2 1/2\")"
       ],
       "usageAreas": [
-        "Sıcak ve soğuk su hatlarında tam akış kesme sağlayan, teflon (PTFE) yataklı pirinç küreli, korozyon yapmayan PPRC gövdeli küresel vana.",
-        "Daire girişi, hidrofor, sayaç ve ana kolon kesme noktaları",
-        "Banyo ve ıslak hacimlerde seramik hizasına gömülü ankastre akış kontrolü",
-        "Panel radyatör giriş-çıkış dengelemesi ve şebeke kum/tortu filtrasyonu"
+        "Daire girişi, su sayacı çıkışı ve ana kolon kesme noktaları",
+        "Hidrofor, su deposu ve kazan dairesi hat izolasyonları",
+        "Ø20 mm'den Ø75 mm'ye sıcak-soğuk temiz su hatları"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Gövde + MS 58 Pirinç Mekanizma",
@@ -1888,9 +1847,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Küre iç deliği boru iç çapıyla birebir aynıdır. Vana açık konumdayken hiçbir basınç düşüşü veya debi daralması oluşturmaz.",
-        "Kireçli ve sert şebeke sularında pirinç küre teflon yuva üzerinde kayar. Yıllar geçse dahi sıkışma veya kilitlenme yapmaz.",
-        "%100 fabrikasyon hidrostatik ve pnömatik sızdırmazlık testinden geçirilmiştir."
+        "260°C soket füzyon kaynağı sırasında vanayı mutlaka tam açık konumda tutun; aşırı ısıtma PTFE yatağa zarar verir.",
+        "Teflon yatak üzerinde dönen krom kaplı küre sert şebeke sularında yıllar sonra bile çeyrek turla rahat açılıp kapanır."
       ],
       "relatedIds": [
         "formul-pprc-krom-gizli-ankastre-vana",
@@ -1906,20 +1864,19 @@
       "deptId": "formulValvesPanel",
       "categoryLabel": "Küresel Vanalar, Gizli Krom Ankastre ve Radyatör Grubu",
       "badge": "Ankastre Vana Grubu",
-      "tag": "Banyo ve ıslak hacimlerde sıva altına gömülen, estetik krom kaplama metal açma-kapama volanı ve rozetine sahip şık ankastre vana",
+      "tag": "Teleskopik boyunlu ve ön yüzden değişen salmastralı gömme krom ankastre PPRC vana",
       "seoTitle": "Formül PPRC Gizli Krom Ankastre Banyo Vanası | İzmir Pervan Yapı",
-      "seoDescription": "Banyo ve ıslak hacimlerde sıva altına gömülen, estetik krom kaplama metal açma-kapama volanı ve rozetine sahip şık ankastre vana.",
-      "summary": "Banyo ve ıslak hacimlerde sıva altına gömülen, estetik krom kaplama metal açma-kapama volanı ve rozetine sahip şık ankastre vana.",
+      "seoDescription": "Formül PPRC gizli krom ankastre banyo vanası (Ø20, Ø25, Ø32 mm, PN25). Teleskopik rozeti seramik kalınlığına uyar, salmastra kırmadan değişir.",
+      "summary": "Banyo ve ıslak hacimlerde sıva altına gömülerek yalnızca elektro-krom metal volanı ve rozeti görünür kalan ankastre kesme vanasıdır. Teleskopik boynu sıva ve seramik kalınlığına göre ayarlanır.",
       "sizes": [
         "Ø20 mm (1/2\")",
         "Ø25 mm (3/4\")",
         "Ø32 mm (1\")"
       ],
       "usageAreas": [
-        "Banyo ve ıslak hacimlerde sıva altına gömülen, estetik krom kaplama metal açma-kapama volanı ve rozetine sahip şık ankastre vana.",
-        "Daire girişi, hidrofor, sayaç ve ana kolon kesme noktaları",
-        "Banyo ve ıslak hacimlerde seramik hizasına gömülü ankastre akış kontrolü",
-        "Panel radyatör giriş-çıkış dengelemesi ve şebeke kum/tortu filtrasyonu"
+        "Banyo ve tuvalet ıslak hacim sıva altı ana kesme vanaları",
+        "Duş, gömme rezervuar ve çamaşır odası gizli hat kontrolleri",
+        "Krom armatürlerle uyumlu görünüm istenen konut ve otel banyoları"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Gövde + Elektro-Krom Metal Volan",
@@ -1932,9 +1889,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Teleskopik uzatma boynu sayesinde sıva ve fayans kalınlığı farklılıklarına tam uyum sağlar. Duvar yüzeyiyle düzgün sıfır bitiş oluşturur.",
-        "Gerektiğinde iç salmastra mekanizması duvar seramiği kırılmadan volan sökülerek ön yüzden kolayca değiştirilebilir.",
-        "Tuzlu hava ve banyo nemine karşı korozyon yapmayan elektro-krom kaplama."
+        "İç salmastra mekanizması bakım gerektirdiğinde seramik kırılmadan yalnızca krom volan sökülerek ön yüzden yenilenir.",
+        "Elektro-krom metal volan ve rozet banyo nemine karşı paslanmadan uzun süre formunu korur."
       ],
       "relatedIds": [
         "formul-pprc-kelebek-sapli-kuresel-vana",
@@ -1950,20 +1906,19 @@
       "deptId": "formulValvesPanel",
       "categoryLabel": "Küresel Vanalar, Gizli Krom Ankastre ve Radyatör Grubu",
       "badge": "Küresel Vana Grubu",
-      "tag": "Kollektör dolapları, lavabo altları ve dar montaj alanlarında açma-kapama kolaylığı sağlayan ergonomik kelebek kollu küresel vana",
+      "tag": "Kollektör dolabı ve lavabo altı dar alanlar için kelebek kollu PN25 PPRC küresel vana",
       "seoTitle": "Formül PPRC Kelebek Kollu Küresel Vana | İzmir Pervan Yapı",
-      "seoDescription": "Kollektör dolapları, lavabo altları ve dar montaj alanlarında açma-kapama kolaylığı sağlayan ergonomik kelebek kollu küresel vana.",
-      "summary": "Kollektör dolapları, lavabo altları ve dar montaj alanlarında açma-kapama kolaylığı sağlayan ergonomik kelebek kollu küresel vana.",
+      "seoDescription": "Formül PPRC kelebek kollu küresel vana (Ø20, Ø25, Ø32 mm, DIN EN 13828 PN25). Dar kollektör dolapları ve tesisat nişlerinde rahat çeyrek tur kesme.",
+      "summary": "Uzun kolun duvara veya yan boruya çarpacağı dar nişler için kısa kelebek kollu PPRC küresel vanadır. Krom kaplı masif pirinç küre ve çift EPDM o-ring mil sızdırmazlığıyla 25 bar basınca dayanır.",
       "sizes": [
         "Ø20 mm (1/2\")",
         "Ø25 mm (3/4\")",
         "Ø32 mm (1\")"
       ],
       "usageAreas": [
-        "Kollektör dolapları, lavabo altları ve dar montaj alanlarında açma-kapama kolaylığı sağlayan ergonomik kelebek kollu küresel vana.",
-        "Daire girişi, hidrofor, sayaç ve ana kolon kesme noktaları",
-        "Banyo ve ıslak hacimlerde seramik hizasına gömülü ankastre akış kontrolü",
-        "Panel radyatör giriş-çıkış dengelemesi ve şebeke kum/tortu filtrasyonu"
+        "Ankastre kollektör dolapları ve dar tesisat şaftları",
+        "Lavabo altı, kombi altı ve tezgah altı sınırlı montaj alanları",
+        "Yan yana sık dizilmiş kat dağıtım ve sayaç kolları"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Gövde + MS 58 Pirinç Mekanizma",
@@ -1976,9 +1931,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Uzun kolun duvara veya komşu boruya çarpabileceği dar alanlarda 90° kelebek dönüşü ile rahatça kontrol edilir.",
-        "Krom kaplı masif pirinç küre ve çift EPDM o-ring sızdırmazlık.",
-        "TSE ve CE belgeli."
+        "90° kelebek kol dönüşü dar dolap içinde tek elle hızlı açma-kapama imkanı verir.",
+        "Kaynak esnasında vanayı açık konumda tutun; gövdeyi aşırı ısıtmadan boruyu eksenel kaynatın."
       ],
       "relatedIds": [
         "formul-pprc-radyator-vanasi-kose",
@@ -1994,19 +1948,18 @@
       "deptId": "formulValvesPanel",
       "categoryLabel": "Küresel Vanalar, Gizli Krom Ankastre ve Radyatör Grubu",
       "badge": "Radyatör Vanası Grubu",
-      "tag": "Radyatör peteklerinin alt/üst köşe bağlantısı için PPRC boruya doğrudan füzyon kaynağı yapılan, 1/2\" rakorlu pirinç mekanizmalı köşe vana",
+      "tag": "Duvardan çıkan kalorifer borusunu peteğe rakorlu bağlayan PN16 köşe PPRC radyatör vanası",
       "seoTitle": "Formül PPRC Köşe Radyatör Vanası | İzmir Pervan Yapı",
-      "seoDescription": "Radyatör peteklerinin alt/üst köşe bağlantısı için PPRC boruya doğrudan füzyon kaynağı yapılan, 1/2\" rakorlu pirinç mekanizmalı köşe vana.",
-      "summary": "Radyatör peteklerinin alt/üst köşe bağlantısı için PPRC boruya doğrudan füzyon kaynağı yapılan, 1/2\" rakorlu pirinç mekanizmalı köşe vana.",
+      "seoDescription": "Formül PPRC köşe radyatör vanası (Ø20×1/2\" ve Ø25×1/2\", TS 579 PN16). Duvardan çıkan boruya direkt kaynar, o-ringli 1/2\" rakorla peteğe bağlanır.",
+      "summary": "Duvardan çıkan PPRC kalorifer borusuna doğrudan kaynatılan, 1/2\" o-ringli konik pirinç rakorlu köşe radyatör vanasıdır. Ekstra metal geçiş adaptörü gerektirmez; 120°C sıcak su ve 16 bar dayanımlıdır.",
       "sizes": [
         "Ø20×1/2\" Köşe",
         "Ø25×1/2\" Köşe"
       ],
       "usageAreas": [
-        "Radyatör peteklerinin alt/üst köşe bağlantısı için PPRC boruya doğrudan füzyon kaynağı yapılan, 1/2\" rakorlu pirinç mekanizmalı köşe vana.",
-        "Daire girişi, hidrofor, sayaç ve ana kolon kesme noktaları",
-        "Banyo ve ıslak hacimlerde seramik hizasına gömülü ankastre akış kontrolü",
-        "Panel radyatör giriş-çıkış dengelemesi ve şebeke kum/tortu filtrasyonu"
+        "Duvardan çıkan panel ve alüminyum radyatör gidiş-dönüş bağlantıları",
+        "Havlupan ve banyo radyatörü köşe vana montajları",
+        "Kombi ve merkezi kalorifer kat devreleri"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Gövde + MS 58 Pirinç Mekanizma",
@@ -2019,9 +1972,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "PPRC boruya direkt füzyonla bağlandığı için duvardan çıkan boruda ekstra metal adaptör gerektirmez.",
-        "Radyatör bağlantısında keten sarımına gerek kalmadan o-ringli konik pirinç rekoru ile tam sızdırmazlık sağlar.",
-        "Kazan ve kombi sıcak sularında deforme olmaz."
+        "1/2\" konik pirinç rakor üzerindeki o-ring sayesinde petek tarafında keten veya teflon sarmadan sızdırmaz bağlantı kurulur.",
+        "TS 579 ve DIN EN 215 normuna uygundur; yüksek sıcaklıktaki kazan ve kombi sularında gövde deforme olmaz."
       ],
       "relatedIds": [
         "formul-pprc-radyator-vanasi-duz",
@@ -2037,19 +1989,18 @@
       "deptId": "formulValvesPanel",
       "categoryLabel": "Küresel Vanalar, Gizli Krom Ankastre ve Radyatör Grubu",
       "badge": "Radyatör Vanası Grubu",
-      "tag": "Zeminden veya süpürgelikten gelen kalorifer borularının radyatöre düz doğrultuda bağlanması için üretilmiş düz tip PPRC radyatör vanası",
+      "tag": "Zeminden veya süpürgelikten gelen kalorifer hattı için düz tip PPRC radyatör vanası",
       "seoTitle": "Formül PPRC Düz Radyatör Vanası | İzmir Pervan Yapı",
-      "seoDescription": "Zeminden veya süpürgelikten gelen kalorifer borularının radyatöre düz doğrultuda bağlanması için üretilmiş düz tip PPRC radyatör vanası.",
-      "summary": "Zeminden veya süpürgelikten gelen kalorifer borularının radyatöre düz doğrultuda bağlanması için üretilmiş düz tip PPRC radyatör vanası.",
+      "seoDescription": "Formül PPRC düz radyatör vanası (Ø20×1/2\" ve Ø25×1/2\", TS 579 PN16). Zeminden ve süpürgelikten gelen kalorifer borularını düz eksende bağlar.",
+      "summary": "Şap içinden veya süpürgelik hattından gelen kalorifer borularını radyatöre düz eksende bağlayan PN16 PPRC radyatör vanasıdır. Volan mili üzerinden radyatör debisi kısılarak oda sıcaklığı dengelenir.",
       "sizes": [
         "Ø20×1/2\" Düz",
         "Ø25×1/2\" Düz"
       ],
       "usageAreas": [
-        "Zeminden veya süpürgelikten gelen kalorifer borularının radyatöre düz doğrultuda bağlanması için üretilmiş düz tip PPRC radyatör vanası.",
-        "Daire girişi, hidrofor, sayaç ve ana kolon kesme noktaları",
-        "Banyo ve ıslak hacimlerde seramik hizasına gömülü ankastre akış kontrolü",
-        "Panel radyatör giriş-çıkış dengelemesi ve şebeke kum/tortu filtrasyonu"
+        "Süpürgelik üstü sıva üstü yürüyen kalorifer borularının petek bağlantıları",
+        "Zeminden dik yükselen boruların alt girişli radyatör ve havlupan montajları",
+        "Mevcut kalorifer tadilatlarında düz hatlı vana yenilemeleri"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Gövde + MS 58 Pirinç Mekanizma",
@@ -2062,9 +2013,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Süpürgelik veya şap içinden yükselen boruların peteğe düz eksende montajı için idealdir.",
-        "Volan mili üzerinden radyatör su debisi hassas olarak kısılarak oda ısısı dengelenir.",
-        "TSE ve EN standartlarına tam uygundur."
+        "Radyatör tarafındaki 1/2\" pirinç rakor o-ringli olduğu için petek sökümünde boruyu kesmeden ayrılır.",
+        "120°C sıcak su ve 16 bar işletme şartına göre TS 579 ve DIN EN 215 normunda üretilir."
       ],
       "relatedIds": [
         "formul-pprc-cekvalf",
@@ -2080,10 +2030,10 @@
       "deptId": "formulValvesPanel",
       "categoryLabel": "Küresel Vanalar, Gizli Krom Ankastre ve Radyatör Grubu",
       "badge": "Çekvalf Grubu",
-      "tag": "Suyun sadece tek bir yönde akmasına izin veren, hidrofor geri basmalarını ve su sayacı geri dönüşlerini önleyen paslanmaz yaylı PPRC çekvalf",
+      "tag": "Hidrofor geri basması ve sayaç dönüşünü kesen AISI 304 paslanmaz yaylı PPRC çekvalf",
       "seoTitle": "Formül PPRC Yaylı Çekvalf | İzmir Pervan Yapı",
-      "seoDescription": "Suyun sadece tek bir yönde akmasına izin veren, hidrofor geri basmalarını ve su sayacı geri dönüşlerini önleyen paslanmaz yaylı PPRC çekvalf.",
-      "summary": "Suyun sadece tek bir yönde akmasına izin veren, hidrofor geri basmalarını ve su sayacı geri dönüşlerini önleyen paslanmaz yaylı PPRC çekvalf.",
+      "seoDescription": "Formül PPRC paslanmaz yaylı çekvalf (Ø20-Ø63 mm, PN25). Hidrofor çıkışı ve su sayacı arkasında tek yönlü akış sağlar, geri basmayı durdurur.",
+      "summary": "Suyun yalnızca tek yönde akmasına izin veren AISI 304 paslanmaz yaylı ve NBR contalı PPRC çekvalftir. Şebeke basıncı düştüğünde bina suyunun geri kaçmasını ve hidrofor hattının boşalmasını önler.",
       "sizes": [
         "Ø20 mm (1/2\")",
         "Ø25 mm (3/4\")",
@@ -2093,9 +2043,9 @@
         "Ø63 mm (2\")"
       ],
       "usageAreas": [
-        "Daire girişi, hidrofor, sayaç ve ana kolon kesme noktaları",
-        "Banyo ve ıslak hacimlerde seramik hizasına gömülü ankastre akış kontrolü",
-        "Panel radyatör giriş-çıkış dengelemesi ve şebeke kum/tortu filtrasyonu"
+        "Hidrofor ve su pompası çıkışlarında geri basınç koruması",
+        "Daire ve bina su sayacı arkasında sayaç geri dönüşünü önleme",
+        "Güneş enerjisi, boyler ve sıcak-soğuk karışım riskli hatlar"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Gövde + AISI 304 Paslanmaz Yay",
@@ -2108,9 +2058,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Şebeke basıncı düştüğünde bina içindeki suyun şebekeye geri kaçmasını veya hidrofor hattının boşalmasını engeller.",
-        "İç mekanizmasında AISI 304 paslanmaz çelik yay ve sızdırmaz NBR elastomer conta kullanılmıştır.",
-        "Gövde üzerindeki akış yönü oku doğrultusunda füzyon kaynağı yapılmalıdır."
+        "Kaynatmadan önce gövde üzerindeki akış yönü okunu mutlaka kontrol edin; ters takılan çekvalf hattı tamamen kapatır.",
+        "AISI 304 paslanmaz yay ve NBR elastomer conta kireçli sularda korozyona karşı uzun süre sızdırmaz çalışır."
       ],
       "relatedIds": [
         "formul-pprc-pislik-tutucu",
@@ -2126,10 +2075,10 @@
       "deptId": "formulValvesPanel",
       "categoryLabel": "Küresel Vanalar, Gizli Krom Ankastre ve Radyatör Grubu",
       "badge": "Filtre Grubu",
-      "tag": "Şebekeden gelen kum, pas ve tortuları tutarak sayaç, batarya ve kombi eşanjörünü koruyan, temizlenebilir paslanmaz çelik filtreli Y tipi PPRC pislik tutucu",
+      "tag": "Kombi ve bataryayı kum ve tortudan koruyan temizlenebilir AISI 304 Y tipi PPRC filtre",
       "seoTitle": "Formül PPRC Filtre & Pislik Tutucu | İzmir Pervan Yapı",
-      "seoDescription": "Şebekeden gelen kum, pas ve tortuları tutarak sayaç, batarya ve kombi eşanjörünü koruyan, temizlenebilir paslanmaz çelik filtreli Y tipi PPRC pislik tutucu.",
-      "summary": "Şebekeden gelen kum, pas ve tortuları tutarak sayaç, batarya ve kombi eşanjörünü koruyan, temizlenebilir paslanmaz çelik filtreli Y tipi PPRC pislik tutucu.",
+      "seoDescription": "Formül PPRC Y tipi filtre / pislik tutucu (Ø20-Ø50 mm, PN25). Vidalı pirinç kapak ve yıkanabilir AISI 304 paslanmaz süzgeçle tortuyu tutar.",
+      "summary": "Şebekeden gelen kum, pas ve tesisat çapağını tutan AISI 304 paslanmaz süzgeçli Y tipi PPRC pislik tutucudur. Vidalı pirinç alt kapağı açılarak filtre kartuşu boru sökülmeden temizlenip geri takılır.",
       "sizes": [
         "Ø20 mm (1/2\")",
         "Ø25 mm (3/4\")",
@@ -2138,9 +2087,9 @@
         "Ø50 mm (1 1/2\")"
       ],
       "usageAreas": [
-        "Daire girişi, hidrofor, sayaç ve ana kolon kesme noktaları",
-        "Banyo ve ıslak hacimlerde seramik hizasına gömülü ankastre akış kontrolü",
-        "Panel radyatör giriş-çıkış dengelemesi ve şebeke kum/tortu filtrasyonu"
+        "Daire ana girişi ve su sayacı sonrasında tesisat koruması",
+        "Kombi, termosifon ve çamaşır/bulaşık makinesi giriş hatları",
+        "Termostatik duş bataryaları ve seramik kartuşlu armatür hatları"
       ],
       "specs": {
         "structure": "Tip-3 PPRC Gövde + AISI 304 Paslanmaz Filtre",
@@ -2153,9 +2102,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kombi, termosifon, çamaşır/bulaşık makinesi ve termostatik bataryaların seramik kartuşlarını kum ve çapak aşınmasından korur.",
-        "Pirinç alt kapağı anahtarla açılarak paslanmaz çelik filtre kartuşu kolayca çıkarılıp yıkanabilir.",
-        "Yüksek basınçlı PN25 kalın gövde yapısı."
+        "Gövde üzerindeki akış yönü okuna uygun ve temizleme kapağı aşağı bakacak biçimde monte edin ki tortu haznede toplansın.",
+        "Yeni tesisat devreye alındıktan ilk hafta sonunda pirinç kapağı açıp paslanmaz süzgeci yıkamanız debiyi korur."
       ],
       "relatedIds": [
         "formul-pprc-kuresel-vana",
@@ -2171,10 +2119,10 @@
       "deptId": "formulPvcDrainPanel",
       "categoryLabel": "Contalı Tip 2 ve Tip 1 PVC Atık Su Boru ve Ek Parçaları",
       "badge": "PVC Ağır Seri Grubu",
-      "tag": "Bina içi ana düşey atık su kolonları ve zemin altı yatay hatlar için üretilmiş, 3.2 mm et kalınlığında, contalı sessiz ve mukavim PVC atık su borusu",
+      "tag": "3,2 mm ağır seri et kalınlıklı, dudaklı contalı TS EN 1329-1 Tip 2 PVC atık su borusu",
       "seoTitle": "Formül Contalı PVC Atık Su Borusu Tip 2 | İzmir Pervan",
-      "seoDescription": "Bina içi ana düşey atık su kolonları ve zemin altı yatay hatlar için üretilmiş, 3.2 mm et kalınlığında, contalı sessiz ve mukavim PVC atık su borusu.",
-      "summary": "Bina içi ana düşey atık su kolonları ve zemin altı yatay hatlar için üretilmiş, 3.2 mm et kalınlığında, contalı sessiz ve mukavim PVC atık su borusu.",
+      "seoDescription": "Formül Tip 2 ağır seri 3,2 mm contalı PVC atık su borusu (Ø50-Ø200 mm, 15-300 cm). Düşey ana kolonlar ve zemin altı yatay giderler için.",
+      "summary": "TS EN 1329-1 Tip 2 sınıfında 3,2 mm kalın etli ve dudaklı elastomer contalı uPVC atık su borusudur. Düşey kolonlarda akış sesini düşürür, toprak yüküne ve 95°C kısa süreli sıcak evsel deşarjlara dayanır.",
       "sizes": [
         "Ø50 mm (150-3000 mm)",
         "Ø75 mm (150-3000 mm)",
@@ -2184,9 +2132,9 @@
         "Ø200 mm (150-3000 mm)"
       ],
       "usageAreas": [
-        "Bina içi ana düşey pis su kolonları ve bodrum tavan yatay toplama hatları",
-        "Banyo, klozet, lavabo, mutfak ve yer süzgeci kat içi gider bağlantıları",
-        "Kolon tabanı ve ana hatlarda tıkanıklık müdahalesi için revizyon noktaları"
+        "Apartman ve villaların ana düşey pis su şaft kolonları",
+        "Bodrum tavanı askılı yatay toplama hatları ve zemin altı çıkışlar",
+        "Ø50'den Ø200 mm'ye yüksek dayanım gereken ticari bina giderleri"
       ],
       "specs": {
         "structure": "uPVC Atık Su Gövdesi + Dudaklı Elastomer Conta",
@@ -2199,9 +2147,9 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "3.2 mm yüksek et kalınlığı sayesinde düşey kolon şaftlarında suyun iniş sesini sönümler ve bina içi akustik konfor sağlar. Zemin oturmalarına ve toprak yüküne dayanıklıdır.",
-        "Formül fabrikasyon muf yuvasına yerleştirilen özel dudaklı conta, boru eksenel hareket etse bile su ve atık koku gazlarının sızmasını %100 engeller.",
-        "Sıcak çamaşır/bulaşık makinesi deterjanlı sularına, asidik ve bazik evsel atıklara karşı pürüzsüz iç yüzeyiyle tıkanma yapmaz."
+        "Fabrikasyon muf yuvasındaki dudaklı conta borunun termal uzamasında dahi su ve kanalizasyon kokusunu geçirmez.",
+        "Montajda yalnızca su bazlı kaydırıcı veya sıvı sabun kullanın; gres yağı contayı şişirir. Uç oturduktan sonra 10 mm uzama payı bırakın.",
+        "Pürüzsüz iç yüzeyi deterjan, yağ ve evsel asit-baz atıklarında tortu tutmadan akışını korur."
       ],
       "relatedIds": [
         "formul-pvc-atik-su-borusu-tip1",
@@ -2217,20 +2165,19 @@
       "deptId": "formulPvcDrainPanel",
       "categoryLabel": "Contalı Tip 2 ve Tip 1 PVC Atık Su Boru ve Ek Parçaları",
       "badge": "PVC Hafif Seri Grubu",
-      "tag": "Kat içi lavabo, süzgeç ve banyo yatay bağlantılarında kullanılan hafif ve ekonomik contalı PVC atık su borusu",
+      "tag": "Kat içi lavabo, banyo ve yer süzgeci bağlantıları için Tip 1 hafif seri contalı PVC boru",
       "seoTitle": "Formül Contalı PVC Atık Su Borusu Tip 1 | İzmir Pervan",
-      "seoDescription": "Kat içi lavabo, süzgeç ve banyo yatay bağlantılarında kullanılan hafif ve ekonomik contalı PVC atık su borusu. Balçova ve Urla Pervan stoklarında.",
-      "summary": "Kat içi lavabo, süzgeç ve banyo yatay bağlantılarında kullanılan hafif ve ekonomik contalı PVC atık su borusu.",
+      "seoDescription": "Formül Tip 1 hafif seri contalı PVC atık su borusu (Ø50, Ø75, Ø110 mm, 15-300 cm). Kat içi kısa lavabo, eviye ve süzgeç giderleri için ekonomik.",
+      "summary": "Kat içi kısa yatay bağlantılar için üretilmiş TS EN 1329-1 Tip 1 hafif seri contalı PVC atık su borusudur. Hafif yapısı sayesinde lavabo, duş ve yer süzgecinden ana kolona hızlı ve ekonomik montaj verir.",
       "sizes": [
         "Ø50 mm (150-3000 mm)",
         "Ø75 mm (150-3000 mm)",
         "Ø110 mm (150-3000 mm)"
       ],
       "usageAreas": [
-        "Kat içi lavabo, süzgeç ve banyo yatay bağlantılarında kullanılan hafif ve ekonomik contalı PVC atık su borusu.",
-        "Bina içi ana düşey pis su kolonları ve bodrum tavan yatay toplama hatları",
-        "Banyo, klozet, lavabo, mutfak ve yer süzgeci kat içi gider bağlantıları",
-        "Kolon tabanı ve ana hatlarda tıkanıklık müdahalesi için revizyon noktaları"
+        "Banyo içinde lavabo, duş teknesi ve yer süzgeci kısa branşmanları",
+        "Mutfak eviyesi ile bulaşık makinesi kat içi gider bağlantıları",
+        "Yük altında kalmayan şap içi kısa Ø50-Ø110 mm evsel atık su kolları"
       ],
       "specs": {
         "structure": "uPVC Atık Su Gövdesi + Dudaklı Elastomer Conta",
@@ -2243,9 +2190,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Lavabo ve banyo giderlerinin kat içi ana şafta taşınmasında hafifliği ve kolay kesilebilirliği ile montaj hızını artırır.",
-        "Yağ ve sabun artıklarının yüzeye tutunmasını önler.",
-        "TSE onaylı güvenilir hammadde."
+        "Ana düşey şaft kolonlarında, bodrum tavan askılarında ve toprak altında Tip 1 değil 3,2 mm Tip 2 ağır seri kullanın.",
+        "Kesilen boru ucuna mutlaka 15° pah kırın; pahsız kesim muf içindeki contayı yuvasından itebilir."
       ],
       "relatedIds": [
         "formul-pvc-tek-catal-45",
@@ -2261,10 +2207,10 @@
       "deptId": "formulPvcDrainPanel",
       "categoryLabel": "Contalı Tip 2 ve Tip 1 PVC Atık Su Boru ve Ek Parçaları",
       "badge": "PVC Ek Parça Grubu",
-      "tag": "Düşey veya yatay atık su hattına 45 derecelik açıyla yan branşman bağlamak için kullanılan sızdırmaz contalı PVC tek çatal",
+      "tag": "Ana atık su kolonuna 45° akış açısıyla yan branşman bağlayan contalı PVC tek çatal",
       "seoTitle": "Formül PVC 45° Tek Çatal | İzmir Pervan Yapı",
-      "seoDescription": "Düşey veya yatay atık su hattına 45 derecelik açıyla yan branşman bağlamak için kullanılan sızdırmaz contalı PVC tek çatal.",
-      "summary": "Düşey veya yatay atık su hattına 45 derecelik açıyla yan branşman bağlamak için kullanılan sızdırmaz contalı PVC tek çatal.",
+      "seoDescription": "Formül PVC 45° contalı tek çatal (Ø50/50 - Ø160/160 mm, TS EN 1329-1). Düşey ve yatay atık su hatlarına geri tepmesiz yan giriş bağlantısı.",
+      "summary": "Düşey kolonlara ve yatay toplama hatlarına 45 derece açıyla yan branşman bağlayan dudaklı contalı PVC tek çataldır. Suyu akış yönünde kolona kattığı için karşı duvara çarpma, ses ve geri tepme yapmaz.",
       "sizes": [
         "Ø50/50 mm 45°",
         "Ø75/50 mm 45°",
@@ -2276,10 +2222,9 @@
         "Ø160/160 mm 45°"
       ],
       "usageAreas": [
-        "Düşey veya yatay atık su hattına 45 derecelik açıyla yan branşman bağlamak için kullanılan sızdırmaz contalı PVC tek çatal.",
-        "Bina içi ana düşey pis su kolonları ve bodrum tavan yatay toplama hatları",
-        "Banyo, klozet, lavabo, mutfak ve yer süzgeci kat içi gider bağlantıları",
-        "Kolon tabanı ve ana hatlarda tıkanıklık müdahalesi için revizyon noktaları"
+        "Kat içi klozet, lavabo ve mutfak giderlerinin düşey kolona bağlanması",
+        "Bodrum yatay toplama hattına ikinci kolon veya süzgeç girişi alma",
+        "Ø50/50 mm'den Ø160/160 mm'ye eşit ve inegal atık su birleştirmeleri"
       ],
       "specs": {
         "structure": "uPVC Atık Su Gövdesi + Dudaklı Elastomer Conta",
@@ -2292,9 +2237,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Düşey kolona kat bağlantısı yapılırken suyun karşı duvara çarpıp geri tepmesini engelleyen 45 derece akış geometrisi.",
-        "Ø50 mm süzgeç bağlantısından Ø160 mm ana boru girişine kadar tüm ölçüler mevcuttur.",
-        "TSE ve DIN 19531."
+        "90° T yerine 45° çatal kullanmak katı atıkların ana hatta takılmasını ve üst kattan düşen suyun yan kola tepmesini önler.",
+        "8 farklı çap kombinasyonuyla TS EN 1329-1 ve DIN 19531 borularla contalı sızdırmaz oturur."
       ],
       "relatedIds": [
         "formul-pvc-cift-catal-45",
@@ -2310,20 +2254,19 @@
       "deptId": "formulPvcDrainPanel",
       "categoryLabel": "Contalı Tip 2 ve Tip 1 PVC Atık Su Boru ve Ek Parçaları",
       "badge": "PVC Ek Parça Grubu",
-      "tag": "Ana atık su kolonuna sağdan ve soldan iki ayrı daire veya banyo giderinin aynı seviyede bağlanmasını sağlayan 45° çift çatal",
+      "tag": "İki ayrı banyo veya daire giderini aynı kotta ana kolona bağlayan 45° PVC çift çatal",
       "seoTitle": "Formül PVC 45° Çift Çatal | İzmir Pervan Yapı",
-      "seoDescription": "Ana atık su kolonuna sağdan ve soldan iki ayrı daire veya banyo giderinin aynı seviyede bağlanmasını sağlayan 45° çift çatal.",
-      "summary": "Ana atık su kolonuna sağdan ve soldan iki ayrı daire veya banyo giderinin aynı seviyede bağlanmasını sağlayan 45° çift çatal.",
+      "seoDescription": "Formül PVC 45° contalı çift çatal (Ø110/50/50, Ø110/75/75, Ø110/110/110 mm). Simetrik iki daire veya banyo giderini tek kolonda toplar.",
+      "summary": "Ana düşey atık su kolonuna sağ ve sol iki ayrı daire veya banyo hattını aynı kotta 45° açıyla bağlayan contalı PVC çift çataldır. İç akış yönlendirmesi karşılıklı iki giderin birbirine su basmasını önler.",
       "sizes": [
         "Ø110/50/50 mm 45°",
         "Ø110/75/75 mm 45°",
         "Ø110/110/110 mm 45°"
       ],
       "usageAreas": [
-        "Ana atık su kolonuna sağdan ve soldan iki ayrı daire veya banyo giderinin aynı seviyede bağlanmasını sağlayan 45° çift çatal.",
-        "Bina içi ana düşey pis su kolonları ve bodrum tavan yatay toplama hatları",
-        "Banyo, klozet, lavabo, mutfak ve yer süzgeci kat içi gider bağlantıları",
-        "Kolon tabanı ve ana hatlarda tıkanıklık müdahalesi için revizyon noktaları"
+        "Sırt sırta banyolu iki dairenin tek ortak şaft kolonuna bağlanması",
+        "Aynı kattaki çift klozet veya çift banyo giderinin simetrik toplanması",
+        "Şaft içinde kot kaybı istemeyen dar kat geçişleri"
       ],
       "specs": {
         "structure": "uPVC Atık Su Gövdesi + Dudaklı Elastomer Conta",
@@ -2336,9 +2279,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Tek katta iki dairenin simetrik banyo giderlerini tek bir ana şaft kolonuna bağlayarak yer tasarrufu sağlar.",
-        "İç deflektör yapısı sayesinde her iki daireden aynı anda gelen atık suyun birbiri içine geri basması önlenir.",
-        "TSE sertifikalı orijinal Formül üretimi."
+        "İki ayrı tek çatalı üst üste koymaya göre şaft yüksekliğinden tasarruf eder ve simetrik akış dengesi kurar.",
+        "Montaj öncesi üç muf yuvasındaki dudaklı contaların tam oturduğunu kontrol edip kaydırıcıyla geçirin."
       ],
       "relatedIds": [
         "formul-pvc-dirsek-87",
@@ -2354,10 +2296,10 @@
       "deptId": "formulPvcDrainPanel",
       "categoryLabel": "Contalı Tip 2 ve Tip 1 PVC Atık Su Boru ve Ek Parçaları",
       "badge": "PVC Dirsek Grubu",
-      "tag": "Klozet, tuvalet taşı ve dikey kolon inişlerinde 90 dereceye yakın dik açılı dönüş sağlayan sızdırmaz contalı PVC kapalı dirsek",
+      "tag": "Yatay gidere kendiliğinden %2,5 akış eğimi veren 87,5° contalı PVC kapalı dirsek",
       "seoTitle": "Formül PVC 87.5° Kapalı Dirsek | İzmir Pervan Yapı",
-      "seoDescription": "Klozet, tuvalet taşı ve dikey kolon inişlerinde 90 dereceye yakın dik açılı dönüş sağlayan sızdırmaz contalı PVC kapalı dirsek.",
-      "summary": "Klozet, tuvalet taşı ve dikey kolon inişlerinde 90 dereceye yakın dik açılı dönüş sağlayan sızdırmaz contalı PVC kapalı dirsek.",
+      "seoDescription": "Formül PVC 87,5° kapalı contalı dirsek (Ø50-Ø160 mm, TS EN 1329-1). Klozet çıkışı ve yatay dönüşlerde %2,5 akış eğimini otomatik kurar.",
+      "summary": "Tam 90° yerine 87,5° açıyla üretilerek yatay atık su borusuna kendiliğinden %2,5 akış eğimi kazandıran dudaklı contalı PVC kapalı dirsektir. Yuvarlatılmış iç dönüşü katı atıkların tabana vurup tıkanmasını azaltır.",
       "sizes": [
         "Ø50 mm 87.5°",
         "Ø75 mm 87.5°",
@@ -2366,10 +2308,9 @@
         "Ø160 mm 87.5°"
       ],
       "usageAreas": [
-        "Klozet, tuvalet taşı ve dikey kolon inişlerinde 90 dereceye yakın dik açılı dönüş sağlayan sızdırmaz contalı PVC kapalı dirsek.",
-        "Bina içi ana düşey pis su kolonları ve bodrum tavan yatay toplama hatları",
-        "Banyo, klozet, lavabo, mutfak ve yer süzgeci kat içi gider bağlantıları",
-        "Kolon tabanı ve ana hatlarda tıkanıklık müdahalesi için revizyon noktaları"
+        "Yer tipi ve asma klozet çıkışlarının kat içi gidere yönlendirilmesi",
+        "Lavabo, eviye ve süzgeç borularının duvar içi köşe dönüşleri",
+        "Kısa kat branşmanlarında eğimli yatay geçiş bağlantıları"
       ],
       "specs": {
         "structure": "uPVC Atık Su Gövdesi + Dudaklı Elastomer Conta",
@@ -2382,9 +2323,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Tam 90 derece yerine 87.5 derece olarak üretilmesi yatay hatta %2.5'lik kendiliğinden akış eğimini otomatik olarak verir.",
-        "Katı atıkların dirsek tabanına çarpıp tıkanma yapmasını önleyen yuvarlatılmış iç geçiş açısı.",
-        "TSE ve ISO kalite standardı."
+        "Kat içi kısa dönüşler için uygundur; ana düşey kolonun bodrum tavanında yataya döndüğü noktada tek 87,5° yerine iki adet 45° dirsek kullanın.",
+        "Ø50 mm'den Ø160 mm'ye 5 çapta TS EN 1329-1 ve DIN 19531 contalı borularla uyumludur."
       ],
       "relatedIds": [
         "formul-pvc-dirsek-45",
@@ -2400,10 +2340,10 @@
       "deptId": "formulPvcDrainPanel",
       "categoryLabel": "Contalı Tip 2 ve Tip 1 PVC Atık Su Boru ve Ek Parçaları",
       "badge": "PVC Dirsek Grubu",
-      "tag": "Ana kolon şaftlarında kolon kaçıklıklarını geçmek ve yatay hatlarda akıcı dönüşler oluşturmak için kullanılan 45° contalı PVC dirsek",
+      "tag": "Kolon kaçıklığı ve yumuşak taban dönüşü için 45° contalı PVC açık dirsek",
       "seoTitle": "Formül PVC 45° Açık Dirsek | İzmir Pervan Yapı",
-      "seoDescription": "Ana kolon şaftlarında kolon kaçıklıklarını geçmek ve yatay hatlarda akıcı dönüşler oluşturmak için kullanılan 45° contalı PVC dirsek.",
-      "summary": "Ana kolon şaftlarında kolon kaçıklıklarını geçmek ve yatay hatlarda akıcı dönüşler oluşturmak için kullanılan 45° contalı PVC dirsek.",
+      "seoDescription": "Formül PVC 45° açık contalı dirsek (Ø50-Ø200 mm, TS EN 1329-1). Çift 45° kolon tabanı dönüşü, kiriş geçişi ve akıcı atık su yönlendirmesi.",
+      "summary": "Ana kolon şaftlarındaki kiriş kaçıklıklarını aşmak ve düşeyden yataya akıcı geçiş kurmak için üretilen 45° contalı PVC açık dirsektir. Geniş dönüş açısı su çarpma sesini ve tıkanma riskini düşürür.",
       "sizes": [
         "Ø50 mm 45°",
         "Ø75 mm 45°",
@@ -2413,10 +2353,9 @@
         "Ø200 mm 45°"
       ],
       "usageAreas": [
-        "Ana kolon şaftlarında kolon kaçıklıklarını geçmek ve yatay hatlarda akıcı dönüşler oluşturmak için kullanılan 45° contalı PVC dirsek.",
-        "Bina içi ana düşey pis su kolonları ve bodrum tavan yatay toplama hatları",
-        "Banyo, klozet, lavabo, mutfak ve yer süzgeci kat içi gider bağlantıları",
-        "Kolon tabanı ve ana hatlarda tıkanıklık müdahalesi için revizyon noktaları"
+        "Ana düşey kolon tabanında iki adet 45° dirsekle yumuşak yatay dönüş",
+        "Şaft içinde kolon ve kiriş engellerini aşan S ofset geçişleri",
+        "45° tek çatal çıkışının yatay kat hattına paralel hizalanması"
       ],
       "specs": {
         "structure": "uPVC Atık Su Gövdesi + Dudaklı Elastomer Conta",
@@ -2429,9 +2368,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "İki adet 45° dirsek kullanılarak oluşturulan S kıvrımları, suyun akış hızını kesmeden kiriş ve hat engellerini aşar.",
-        "Geniş açı su çarpma sesini minimize eder.",
-        "TSE onaylıdır."
+        "Çok katlı binalarda kolon taban dönüşünde iki adet 45° dirsek arasına 25 cm düz parça koymak köpüklenmeyi ve sesi belirgin azaltır.",
+        "Ø50 mm'den Ø200 mm'ye 6 çapta dudaklı elastomer contalı olarak stokludur."
       ],
       "relatedIds": [
         "formul-pvc-reduksiyon",
@@ -2447,10 +2385,10 @@
       "deptId": "formulPvcDrainPanel",
       "categoryLabel": "Contalı Tip 2 ve Tip 1 PVC Atık Su Boru ve Ek Parçaları",
       "badge": "PVC Redüksiyon Grubu",
-      "tag": "Büyük çaplı PVC boru veya çatal ağzına daha küçük çaplı borunun bağlanmasını sağlayan, alt tabanı düz eksantrik tip PVC redüksiyon",
+      "tag": "Alt tabanı düz olduğu için tortu tutmayan eksantrik contalı PVC atık su redüksiyonu",
       "seoTitle": "Formül PVC Atık Su Redüksiyonu | İzmir Pervan Yapı",
-      "seoDescription": "Büyük çaplı PVC boru veya çatal ağzına daha küçük çaplı borunun bağlanmasını sağlayan, alt tabanı düz eksantrik tip PVC redüksiyon.",
-      "summary": "Büyük çaplı PVC boru veya çatal ağzına daha küçük çaplı borunun bağlanmasını sağlayan, alt tabanı düz eksantrik tip PVC redüksiyon.",
+      "seoDescription": "Formül eksantrik PVC atık su redüksiyonu (Ø75/50 - Ø200/160 mm, TS EN 1329-1). Düz alt tabanıyla basamak ve tortu oluşturmadan çap düşürür.",
+      "summary": "Büyük çaplı PVC boru veya çatal ağzına daha küçük çaplı boru bağlayan eksantrik PVC redüksiyonudur. Konsantrik modellerin aksine alt tabanı düz olduğundan yatay hatta basamak yapmaz, katı atık ve tortu biriktirmez.",
       "sizes": [
         "Ø75/50 mm",
         "Ø110/50 mm",
@@ -2460,10 +2398,9 @@
         "Ø200/160 mm"
       ],
       "usageAreas": [
-        "Büyük çaplı PVC boru veya çatal ağzına daha küçük çaplı borunun bağlanmasını sağlayan, alt tabanı düz eksantrik tip PVC redüksiyon.",
-        "Bina içi ana düşey pis su kolonları ve bodrum tavan yatay toplama hatları",
-        "Banyo, klozet, lavabo, mutfak ve yer süzgeci kat içi gider bağlantıları",
-        "Kolon tabanı ve ana hatlarda tıkanıklık müdahalesi için revizyon noktaları"
+        "Ø110 mm ana gidere Ø50 mm veya Ø75 mm banyo/mutfak kolu bağlama",
+        "Bodrum yatay toplama hatlarında Ø160/110 veya Ø200/160 çap geçişleri",
+        "Tortu birikmesi istenmeyen eğimli yatay atık su dönüşümleri"
       ],
       "specs": {
         "structure": "uPVC Atık Su Gövdesi + Dudaklı Elastomer Conta",
@@ -2476,9 +2413,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Konsantrik redüksiyonların aksine tabanı düz olduğu için su akış seviyesinde basamak oluşturmaz, tortu ve pislik birikmesini engeller.",
-        "Contalı geniş muf yuvası ile üst boruya rijit sızdırmazlık sunar.",
-        "TSE belgeli."
+        "Yatay hatlarda parçayı mutlaka düz kenarı alt tabana gelecek şekilde monte edin; ters takılırsa su göllenir ve koku yapar.",
+        "Ø75/50 mm'den Ø200/160 mm'ye 6 standart çap dönüşümü stokta hazırdır."
       ],
       "relatedIds": [
         "formul-pvc-temizleme-parcasi",
@@ -2494,10 +2430,10 @@
       "deptId": "formulPvcDrainPanel",
       "categoryLabel": "Contalı Tip 2 ve Tip 1 PVC Atık Su Boru ve Ek Parçaları",
       "badge": "PVC Revizyon Grubu",
-      "tag": "Atık su kolonlarının tabanında veya yatay ana hatlarda tıkanıklık anında tesisatı sökmeden kanal açma sustası sokulmasını sağlayan contalı vidalı temizleme parçası",
+      "tag": "Tıkanıklıkta boruyu kesmeden susta girişi sağlayan contalı vidalı PVC revizyon parçası",
       "seoTitle": "Formül PVC Vidalı Temizleme Parçası | İzmir Pervan Yapı",
-      "seoDescription": "Atık su kolonlarının tabanında veya yatay ana hatlarda tıkanıklık anında tesisatı sökmeden kanal açma sustası sokulmasını sağlayan contalı vidalı.",
-      "summary": "Atık su kolonlarının tabanında veya yatay ana hatlarda tıkanıklık anında tesisatı sökmeden kanal açma sustası sokulmasını sağlayan contalı vidalı temizleme parçası.",
+      "seoDescription": "Formül PVC contalı vidalı temizleme (revizyon) parçası (Ø50-Ø160 mm, TS EN 1329-1). Kolon tabanında kırmadan kanal açma sustası girişi verir.",
+      "summary": "Ana atık su kolonlarının tabanına veya uzun yatay hatlara konulan contalı vidalı temizleme parçasıdır. Tıkanıklık durumunda boruyu kesmeden kapağı açıp spiral susta veya basınçlı yıkama hortumu sokmanızı sağlar.",
       "sizes": [
         "Ø50 mm",
         "Ø75 mm",
@@ -2506,9 +2442,9 @@
         "Ø160 mm"
       ],
       "usageAreas": [
-        "Bina içi ana düşey pis su kolonları ve bodrum tavan yatay toplama hatları",
-        "Banyo, klozet, lavabo, mutfak ve yer süzgeci kat içi gider bağlantıları",
-        "Kolon tabanı ve ana hatlarda tıkanıklık müdahalesi için revizyon noktaları"
+        "Çok katlı binaların zemin ve bodrum kat ana kolon tabanları",
+        "Uzun bodrum tavanı yatay toplama hatlarında periyodik bakım noktaları",
+        "Yağlanma riski yüksek restoran ve apartman mutfak ana kolonları"
       ],
       "specs": {
         "structure": "uPVC Atık Su Gövdesi + Dudaklı Elastomer Conta",
@@ -2521,9 +2457,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Bina ana gideri tıkandığında vidalı kapağı açılarak spiral temizleme sustası veya basınçlı yıkama nozulu doğrudan hatta sokulabilir.",
-        "Kapak kapatıldığında koku ve basınçlı atık su sızıntısını tamamen engelleyen kauçuk conta halkası bulunur.",
-        "TSE ve EN standartlarına tam uyumludur."
+        "Kapağın açılabilmesi için şaftta erişilebilir müdahale kapağı bırakın; sıva veya duvar arkasına kör gömmeyin.",
+        "Vidalı kapak altındaki kauçuk conta halkası kapatıldığında koku ve geri basma sızıntısını keser."
       ],
       "relatedIds": [
         "formul-pvc-atik-su-borusu-tip2",
@@ -2539,10 +2474,10 @@
       "deptId": "formulUnderfloorPanel",
       "categoryLabel": "EVOH PE-RT Yerden Isıtma Borusu ve Pirinç Kollektörler",
       "badge": "PE-RT Boru Grubu",
-      "tag": "Zeminden ısıtma sistemlerinde oksijen difüzyonunu sıfırlayan 5 katmanlı EVOH Bariyerli, son derece esnek, çatlama ve kırılma yapmayan 16×2.0 mm PE-RT boru",
+      "tag": "DIN 4726 orta katman EVOH oksijen bariyerli, soğuk bükülen 5 katmanlı 16×2.0 mm PE-RT boru",
       "seoTitle": "Formül 5 Katmanlı EVOH Oksijen Bariyerli PE-RT Boru | İzmir",
-      "seoDescription": "Zeminden ısıtma sistemlerinde oksijen difüzyonunu sıfırlayan 5 katmanlı EVOH Bariyerli, son derece esnek, çatlama ve kırılma yapmayan 16×2.0 mm PE-RT boru.",
-      "summary": "Zeminden ısıtma sistemlerinde oksijen difüzyonunu sıfırlayan 5 katmanlı EVOH Bariyerli, son derece esnek, çatlama ve kırılma yapmayan 16×2.0 mm PE-RT boru.",
+      "seoDescription": "Formül 5 katmanlı EVOH oksijen bariyerli 16×2.0 mm PE-RT yerden ısıtma borusu (160/240/600 m). DIN 4726, kombi ve kollektörde çamurlaşmayı önler.",
+      "summary": "EVOH oksijen bariyerini dış sürtünmeye karşı orta katmanda koruyan 5 katmanlı Tip II PE-RT yerden ısıtma borusudur. Tesisat suyuna oksijen geçişini keserek kombi eşanjörü, pompa ve kollektörde pas ile çamurlaşmayı önler.",
       "sizes": [
         "16×2.0 mm (160 Metre Kangal)",
         "16×2.0 mm (240 Metre Kangal)",
@@ -2550,14 +2485,14 @@
         "20×2.0 mm (160 Metre Kangal)"
       ],
       "usageAreas": [
-        "Konut, villa ve ticari mekanlarda düşük sıcaklıklı sulu yerden ısıtma devreleri",
-        "Oda bazlı debi dengeleme ve aktüatör kontrollü ısıtma kollektör grupları",
-        "Şap altı ısı yalıtımı, boru sabitleme ve duvar içi kollektör gizleme uygulamaları"
+        "Konut, villa ve ticari mekanların sulu yerden ısıtma şap altı devreleri",
+        "Yoğuşmalı kombi ve ısı pompası beslemeli düşük sıcaklıklı ısıtma sistemleri",
+        "Soğuk havalarda ısıtmadan dar dönüş gerektiren mantarlı panel döşemeleri"
       ],
       "specs": {
         "structure": "5 Katmanlı EVOH Oksijen Bariyerli PE-RT Type II",
         "packaging": "16×2.0 mm (160 Metre Kangal) - 20×2.0 mm (160 Metre Kangal) (4 ölçü)",
-        "consumption": "Soğuk Bükülebilir (Maksimum Esneklik)",
+        "consumption": "Soğuk Bükülebilir (Düşük Geri Yaylanma)",
         "coverage": "5 Katmanlı EVOH / DIN 4726 / Class 4-5",
         "color": "160 m / 240 m / 600 m Rulo Kangal",
         "curing": "70°C Sürekli, 95°C Tepe (50 Yıl Ömür / 10 Bar)",
@@ -2565,9 +2500,9 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Dışarıdan gelen sürtünmelerin bariyeri yırtmasını önlemek için EVOH oksijen bariyeri orta katmana lamine edilmiştir. Havadaki oksijenin suya karışmasını sıfırlayarak kombi, boyler ve kollektörlerin paslanmasını ve çamurlaşmasını engeller.",
-        "Gelişmiş PE-RT Type II moleküler yapısı sayesinde kış koşullarında bile ısıtma gerektirmeden mantar başlıklı strafora kolayca döşenir, geri yaylanma kuvveti düşüktür.",
-        "DIN 4726 ve ISO 22391 normlarında 70°C işletme sıcaklığında 50 yıl kesintisiz ömür testlerinden başarıyla geçmiştir."
+        "EVOH katmanı borunun içinde lamine olduğu için şap küreği veya panel kenarı sürtünmesinde çizilip özelliğini kaybetmez.",
+        "Düşük geri yaylanma kuvveti sayesinde kış şantiyelerinde bile mantarlı EPS strafora rahat oturur; devre boyunu 80-100 m sınırında tutun.",
+        "DIN 4726 ve TS EN ISO 22391-2 normunda 70°C/10 bar çalışma şartında 50 yıl servis ömrüne sahiptir."
       ],
       "relatedIds": [
         "formul-pe-rt-oksijen-bariyersiz-boru",
@@ -2583,19 +2518,18 @@
       "deptId": "formulUnderfloorPanel",
       "categoryLabel": "EVOH PE-RT Yerden Isıtma Borusu ve Pirinç Kollektörler",
       "badge": "PE-RT Boru Grubu",
-      "tag": "Zemin ısıtma ve radyatör mobil dağıtım hatlarında yüksek esneklik ve ekonomik maliyet sunan saf PE-RT Type II tesisat borusu",
+      "tag": "Mobil radyatör ve ekonomik yerden ısıtma devreleri için esnek 16×2.0 mm Tip II PE-RT boru",
       "seoTitle": "Formül Standart PE-RT Yerden Isıtma Borusu | İzmir Pervan Yapı",
-      "seoDescription": "Zemin ısıtma ve radyatör mobil dağıtım hatlarında yüksek esneklik ve ekonomik maliyet sunan saf PE-RT Type II tesisat borusu.",
-      "summary": "Zemin ısıtma ve radyatör mobil dağıtım hatlarında yüksek esneklik ve ekonomik maliyet sunan saf PE-RT Type II tesisat borusu.",
+      "seoDescription": "Formül standart 16×2.0 mm Tip II PE-RT boru (160 m ve 240 m kangal, TS EN ISO 22391-2). Mobil kılıflı radyatör dağıtımı ve ekonomik yerden ısıtma.",
+      "summary": "TS EN ISO 22391-2 normunda Tip II esnek polietilenden üretilen standart 16×2.0 mm PE-RT borudur. Kılıflı mobil radyatör dağıtım hatlarında ve ekonomik zemin ısıtma projelerinde 70°C/10 bar dayanım verir.",
       "sizes": [
         "16×2.0 mm (160 Metre Kangal)",
         "16×2.0 mm (240 Metre Kangal)"
       ],
       "usageAreas": [
-        "Zemin ısıtma ve radyatör mobil dağıtım hatlarında yüksek esneklik ve ekonomik maliyet sunan saf PE-RT Type II tesisat borusu.",
-        "Konut, villa ve ticari mekanlarda düşük sıcaklıklı sulu yerden ısıtma devreleri",
-        "Oda bazlı debi dengeleme ve aktüatör kontrollü ısıtma kollektör grupları",
-        "Şap altı ısı yalıtımı, boru sabitleme ve duvar içi kollektör gizleme uygulamaları"
+        "Spiral kılıf içinde mobil kollektörlü radyatör dağıtım hatları",
+        "Kılıflı sıcak-soğuk sıva altı esnek su besleme kolları",
+        "Oksijen bariyeri şartı aranmayan ekonomik yerden ısıtma devreleri"
       ],
       "specs": {
         "structure": "PE-RT Type II Esnek Polietilen",
@@ -2608,9 +2542,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kılıflı boru içinde radyatör ve musluklara giden korumalı dağıtım hatlarında yüksek esneklik sağlar.",
-        "Elastik polimer yapısı suyun donması durumunda esneyerek borunun patlamasını engeller.",
-        "TSE ve ISO kalite belgelerine sahiptir."
+        "Elastik polimer yapısı donma genleşmesinde esneyerek borunun patlama riskini düşürür.",
+        "Çelik eşanjörlü kombi ve uzun ömürlü yerden ısıtma projelerinde oksijen difüzyonunu kesen 5 katmanlı EVOH PE-RT serisini tercih edin."
       ],
       "relatedIds": [
         "formul-pirinc-debili-kollektor",
@@ -2626,10 +2559,10 @@
       "deptId": "formulUnderfloorPanel",
       "categoryLabel": "EVOH PE-RT Yerden Isıtma Borusu ve Pirinç Kollektörler",
       "badge": "Kollektör Grubu",
-      "tag": "Yerden ısıtma sistemlerinde her odanın devresine giden su miktarını üzerindeki göstergeli debimetrelerle hassas olarak dengeleyen masif pirinç debili kollektör seti",
+      "tag": "Her odanın devre akışını 0.5-5.0 L/dk ayarlayan 2-12 ağızlı masif MS 58 pirinç kollektör",
       "seoTitle": "Formül Pirinç Gövdeli Debi Ayarlı Kollektör | İzmir Pervan Yapı",
-      "seoDescription": "Yerden ısıtma sistemlerinde her odanın devresine giden su miktarını üzerindeki göstergeli debimetrelerle hassas olarak dengeleyen masif pirinç debili.",
-      "summary": "Yerden ısıtma sistemlerinde her odanın devresine giden su miktarını üzerindeki göstergeli debimetrelerle hassas olarak dengeleyen masif pirinç debili kollektör seti.",
+      "seoDescription": "Formül 1\" masif MS 58 pirinç debi ayarlı yerden ısıtma kollektörü (2-12 ağızlı set). Cam debimetre, aktüatör uyumlu vana ve askı kelepçesi dahil.",
+      "summary": "Gidiş barasında 0.5 - 5.0 L/dk cam tüp debimetreler, dönüş barasında aktüatör uyumlu kontrol vanaları bulunan masif MS 58 pirinç kollektör setidir. Farklı uzunluktaki oda devrelerini eşitleyerek tüm odaların aynı dengede ısınmasını sağlar.",
       "sizes": [
         "2 Ağızlı Set",
         "3 Ağızlı Set",
@@ -2644,9 +2577,9 @@
         "12 Ağızlı Set"
       ],
       "usageAreas": [
-        "Konut, villa ve ticari mekanlarda düşük sıcaklıklı sulu yerden ısıtma devreleri",
-        "Oda bazlı debi dengeleme ve aktüatör kontrollü ısıtma kollektör grupları",
-        "Şap altı ısı yalıtımı, boru sabitleme ve duvar içi kollektör gizleme uygulamaları"
+        "Konut ve villa yerden ısıtma devrelerinin oda bazlı hidrolik dengelenmesi",
+        "230V veya 24V termostatik aktüatör motorlu zon kontrollü ısıtma sistemleri",
+        "2 ağızdan 12 ağıza kadar ankastre kollektör dolabı kurulumları"
       ],
       "specs": {
         "structure": "Masif MS 58 Pirinç Gövde + Cam Tüp Debimetre",
@@ -2659,9 +2592,9 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Farklı boru metrajlarına sahip odaların (örn. salon 100m, banyo 30m) eşit ısınması için her devre üzerindeki debimetreden litre/dakika cinsinden su akışı görsel olarak ayarlanır.",
-        "Dönüş hattındaki manuel vanalar sökülerek doğrudan 230V veya 24V oda termostatı aktüatör motorları takılabilir.",
-        "Korozyona dirençli pirinç gövde, paslanmaz askı kelepçeleri ve ses emici kauçuk yataklar."
+        "Kısa banyo devresi ile uzun salon devresi aynı akışta bırakılırsa salon soğuk kalır; her devreyi boyuna göre debimetreden ayarlayın.",
+        "Dönüş barasındaki manuel başlıklar sökülerek oda termostatına bağlı elektrikli aktüatör motorları doğrudan takılabilir.",
+        "Ses emici kauçuk yataklı paslanmaz askı kelepçeleri set içeriğine dahildir."
       ],
       "relatedIds": [
         "formul-kollektor-dolabi-ankastre",
@@ -2677,10 +2610,10 @@
       "deptId": "formulUnderfloorPanel",
       "categoryLabel": "EVOH PE-RT Yerden Isıtma Borusu ve Pirinç Kollektörler",
       "badge": "Kollektör Dolabı Grubu",
-      "tag": "Yerden ısıtma ve kalorifer kollektörlerini duvar içerisine gizleyen, derinlik ve yükseklik ayarlı, beyaz elektrostatik toz boyalı saç kollektör dolabı",
+      "tag": "2-12 ağızlı kollektörleri duvar içine gizleyen RAL 9016 elektrostatik boyalı gömme dolap",
       "seoTitle": "Formül Gömme Ankastre Kollektör Dolabı | İzmir Pervan Yapı",
-      "seoDescription": "Yerden ısıtma ve kalorifer kollektörlerini duvar içerisine gizleyen, derinlik ve yükseklik ayarlı, beyaz elektrostatik toz boyalı saç kollektör dolabı.",
-      "summary": "Yerden ısıtma ve kalorifer kollektörlerini duvar içerisine gizleyen, derinlik ve yükseklik ayarlı, beyaz elektrostatik toz boyalı saç kollektör dolabı.",
+      "seoDescription": "Formül ankastre gömme sac kollektör dolabı (40, 60, 80, 100 cm, RAL 9016). Derinlik ve ayak yüksekliği ayarlı galvaniz kilitli kollektör dolabı.",
+      "summary": "Yerden ısıtma ve kalorifer kollektörlerini duvar içine gizleyen galvaniz sac, RAL 9016 elektrostatik fırın boyalı ankastre dolaptır. Ayarlanabilir çerçeve derinliği ve ayak yüksekliği sıva ile şap kotuna tam oturur.",
       "sizes": [
         "40 cm (2-3 Ağız)",
         "60 cm (4-6 Ağız)",
@@ -2688,9 +2621,9 @@
         "100 cm (10-12 Ağız)"
       ],
       "usageAreas": [
-        "Konut, villa ve ticari mekanlarda düşük sıcaklıklı sulu yerden ısıtma devreleri",
-        "Oda bazlı debi dengeleme ve aktüatör kontrollü ısıtma kollektör grupları",
-        "Şap altı ısı yalıtımı, boru sabitleme ve duvar içi kollektör gizleme uygulamaları"
+        "Yerden ısıtma pirinç kollektör ve termostat aktüatör modüllerinin gizlenmesi",
+        "Mobil radyatör dağıtım kollektörleri ve vana gruplarının duvar içi montajı",
+        "40 cm'den 100 cm'ye 2-12 ağızlı konut ve villa tesisat koridorları"
       ],
       "specs": {
         "structure": "Galvaniz Sac, RAL 9016 Elektrostatik Toz Boya",
@@ -2703,9 +2636,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kollektör, vana ve elektrik bağlantılarını kilitli şık kapağın arkasında güvenle muhafaza eder.",
-        "Sıva derinliği ve şap kotu farklılıklarına göre dolap çerçevesi ve ayak yüksekliği ayarlanabilir.",
-        "Galvanizli saç üzerine fırınlanmış elektrostatik boya sayesinde rutubetten paslanmaz."
+        "Kollektör ağız sayısına göre doğru genişliği seçin: 2-3 ağız 40 cm, 4-6 ağız 60 cm, 7-9 ağız 80 cm, 10-12 ağız 100 cm dolap alır.",
+        "Şap dökümünden önce ayak yüksekliğini bitmiş döşeme kotuna ayarlayın; galvaniz sac fırın boya nemli duvarlarda paslanmaz."
       ],
       "relatedIds": [
         "formul-yerden-isitma-straforu",
@@ -2721,17 +2653,17 @@
       "deptId": "formulUnderfloorPanel",
       "categoryLabel": "EVOH PE-RT Yerden Isıtma Borusu ve Pirinç Kollektörler",
       "badge": "İzolasyon Straforu Grubu",
-      "tag": "Alt kata ısı kaçışını engelleyen ve 16 mm PE-RT boruların 5 ve 10 cm katlarında kilitli döşenmesini sağlayan, film kaplamalı yüksek dansiteli EPS zemin straforu",
+      "tag": "HIPS sert film kaplı, 30 dansite geçmeli mantar başlıklı EPS yerden ısıtma modülü",
       "seoTitle": "Formül Mantar Başlıklı Yerden Isıtma İzolasyon Modülü | İzmir",
-      "seoDescription": "Alt kata ısı kaçışını engelleyen ve 16 mm PE-RT boruların 5 ve 10 cm katlarında kilitli döşenmesini sağlayan, film kaplamalı yüksek dansiteli EPS zemin.",
-      "summary": "Alt kata ısı kaçışını engelleyen ve 16 mm PE-RT boruların 5 ve 10 cm katlarında kilitli döşenmesini sağlayan, film kaplamalı yüksek dansiteli EPS zemin straforu.",
+      "seoDescription": "Formül EPS 30 dansite HIPS film kaplı mantarlı yerden ısıtma straforu (72×120 cm, 10 plaka = 8.64 m²). 16 mm boruları 5/10 cm adımla sabitler.",
+      "summary": "Alt döşemeye ısı kaybını kesen, HIPS sert film kaplı 30 dansite geçmeli EPS yerden ısıtma modülüdür. Mantar başlıklar 16 mm PE-RT boruları kelepçesiz 5 ve 10 cm katlarında sabit tutar; 10 plaka paket 8.64 m² kaplar.",
       "sizes": [
         "72×120 cm Plaka (0.864 m² / Plaka - EPS 30 Dansite)"
       ],
       "usageAreas": [
-        "Konut, villa ve ticari mekanlarda düşük sıcaklıklı sulu yerden ısıtma devreleri",
-        "Oda bazlı debi dengeleme ve aktüatör kontrollü ısıtma kollektör grupları",
-        "Şap altı ısı yalıtımı, boru sabitleme ve duvar içi kollektör gizleme uygulamaları"
+        "16×2.0 mm PE-RT ve PE-Xa yerden ısıtma borularının şap altı döşemesi",
+        "Ara kat ve toprak temaslı döşemelerde alt kata ısı kaçağını engelleme",
+        "Ağır şap yükü altında basma dayanımı istenen konut ve villa zeminleri"
       ],
       "specs": {
         "structure": "30 Dansite EPS + HIPS Sert Film Kaplama",
@@ -2744,9 +2676,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Ağır şap ve mobilya yükleri altında ezilme yapmaz, zemin elastikiyetini korur ve çatlamaları engeller.",
-        "Üzerindeki polistiren sert film tabakası şap suyunun strafor gözeneklerine sızmasını engeller ve mantarların kırılmasını önler.",
-        "Plakalar birbirine kilitlenerek ısı köprülerini sıfırlar ve döşeme sırasında kaymaz."
+        "Üstteki HIPS sert film tabakası şap suyunun EPS gözeneklerine geçmesini önler ve işçilik sırasında mantar başlıkların kırılmasını engeller.",
+        "Plakalar kenar geçmeleriyle birbirine oturarak ısı köprüsü bırakmaz; serim öncesi tüm duvar diplerine kenar genleşme bandı çekin."
       ],
       "relatedIds": [
         "formul-pe-rt-baglanti-rakoru",
@@ -2762,18 +2693,17 @@
       "deptId": "formulUnderfloorPanel",
       "categoryLabel": "EVOH PE-RT Yerden Isıtma Borusu ve Pirinç Kollektörler",
       "badge": "Eurokonus Rakor Grubu",
-      "tag": "16×2.0 mm PE-RT boruyu debili pirinç kollektör ağızlarına sızdırmaz şekilde kilitleyen pirinç yüksüklü Eurokonus bağlantı rakoru",
+      "tag": "16×2.0 mm PE-RT boruyu 3/4\" kollektör ağzına bağlayan çift o-ringli MS 58 Eurokonus",
       "seoTitle": "Formül PE-RT Boru Bağlantı & Eurokonus Rakoru | İzmir Pervan Yapı",
-      "seoDescription": "16×2.0 mm PE-RT boruyu debili pirinç kollektör ağızlarına sızdırmaz şekilde kilitleyen pirinç yüksüklü Eurokonus bağlantı rakoru.",
-      "summary": "16×2.0 mm PE-RT boruyu debili pirinç kollektör ağızlarına sızdırmaz şekilde kilitleyen pirinç yüksüklü Eurokonus bağlantı rakoru.",
+      "seoDescription": "Formül 16×2.0 mm - 3/4\" MS 58 pirinç Eurokonus bağlantı rakoru (DIN EN 16313). Çift EPDM o-ringli yüksükle PE-RT boruyu kollektöre sızdırmaz bağlar.",
+      "summary": "16×2.0 mm PE-RT ve PE-Xa yerden ısıtma borularını 3/4\" kollektör ağızlarına kaynak gerektirmeden bağlayan DIN EN 16313 MS 58 pirinç Eurokonus rakordur. Çift EPDM o-ringli iç nipel ve yarık pirinç yüksükle 10 bar basınçta sızdırmazlık kurar.",
       "sizes": [
         "16×2.0 mm - 3/4\" Eurokonus"
       ],
       "usageAreas": [
-        "16×2.0 mm PE-RT boruyu debili pirinç kollektör ağızlarına sızdırmaz şekilde kilitleyen pirinç yüksüklü Eurokonus bağlantı rakoru.",
-        "Konut, villa ve ticari mekanlarda düşük sıcaklıklı sulu yerden ısıtma devreleri",
-        "Oda bazlı debi dengeleme ve aktüatör kontrollü ısıtma kollektör grupları",
-        "Şap altı ısı yalıtımı, boru sabitleme ve duvar içi kollektör gizleme uygulamaları"
+        "16×2.0 mm PE-RT ve PE-Xa boruların 3/4\" debili kollektör ağızlarına bağlantısı",
+        "Yerden ısıtma ve mobil radyatör devrelerinin gidiş-dönüş rakor montajı",
+        "Her devre için 2 adet (gidiş + dönüş) mekanik sıkma bağlantısı"
       ],
       "specs": {
         "structure": "MS 58 Pirinç Gövde + Çift EPDM O-Ring Yüksük",
@@ -2786,9 +2716,8 @@
         "logistics": "Balçova Mağaza ve Urla Ana Depo Stoktan Teslim"
       },
       "applicationNotes": [
-        "Kollektör konik ağzına tam oturan pirinç yüksük ve çift EPDM o-ringli iç nipel sayesinde yüksek basınç ve sıcaklıkta borudan ayrılmaz.",
-        "Boru ucu kalibre edildikten sonra somun sıkılarak mekanik kilitlenme sağlanır, kaynak gerektirmez.",
-        "Korozyonsuz ve uzun ömürlü mekanik yapı."
+        "Boru ucunu dik kesip kalibre aletiyle pahlayın; pahsız keskin boru ucu nipel üzerindeki EPDM o-ringleri kesebilir.",
+        "Yüksük ve somunu boruya geçirip nipeli tam oturttuktan sonra uygun anahtarla sıkarak mekanik bağlantıyı tamamlayın."
       ],
       "relatedIds": [
         "formul-pe-rt-oksijen-bariyerli-boru",
