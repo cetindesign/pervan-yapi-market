@@ -1973,11 +1973,11 @@ function renderBrandLandingHtml(catalog, productMap) {
   }
   if (sc.mosaic.physics === "akcali") {
     requiredAssets.push(
-      "assets/dk-akcali-sys-mobilya.jpg",
-      "assets/dk-akcali-sys-vual-ral.jpg",
-      "assets/dk-akcali-sys-carat-efekt.jpg",
-      "assets/dk-akcali-sys-oto-soba.jpg",
-      "assets/dk-akcali-sys-motip-teknik.jpg"
+      "assets/dk-akcali-sys-mobilya-v2.jpg",
+      "assets/dk-akcali-sys-vual-ral-v2.jpg",
+      "assets/dk-akcali-sys-carat-efekt-v2.jpg",
+      "assets/dk-akcali-sys-oto-soba-v2.jpg",
+      "assets/dk-akcali-sys-motip-teknik-v2.jpg"
     );
   }
   if (sc.mosaic.colorDataFile) {
@@ -3890,7 +3890,7 @@ ${hkPresetsHtml}
         secondaryRate: 0.42,
         secondaryUnitLabel: "kutu",
         specLine: "68 resmi renk / 2,5 - 3 m² tek kat / dokunma 20 dk / tam kuruma 24 saat",
-        scene: "assets/dk-akcali-sys-mobilya.jpg",
+        scene: "assets/dk-akcali-sys-mobilya-v2.jpg",
         sceneAlt: "Tasarım atölyesinde mat boyanmış ahşap sandalye, metal sehpa ayağı ve sprey boya kutuları",
         guideHash: "mobilya-ahsap-metal"
       },
@@ -3913,7 +3913,7 @@ ${hkPresetsHtml}
         secondaryRate: 0.4,
         secondaryUnitLabel: "kutu",
         specLine: "RAL 7016, 9010, 9005, 7035, 9006 / 2,5 - 3 m² / dokunma 5 - 20 dk",
-        scene: "assets/dk-akcali-sys-vual-ral.jpg",
+        scene: "assets/dk-akcali-sys-vual-ral-v2.jpg",
         sceneAlt: "Modern çalışma alanında birebir RAL 7016 antrasit ve RAL 9010 mat beyaz eşleştirilmiş raf ve objeler",
         guideHash: "vual-ral-eslestirme"
       },
@@ -3936,7 +3936,7 @@ ${hkPresetsHtml}
         secondaryRate: 0.6,
         secondaryUnitLabel: "kutu",
         specLine: "1,25 - 1,75 m² / toz tutmama 5 dk / tam kuruma 60 dk / Krom-Altın-Bakır",
-        scene: "assets/dk-akcali-sys-carat-efekt.jpg",
+        scene: "assets/dk-akcali-sys-carat-efekt-v2.jpg",
         sceneAlt: "Galeri ışığında mat 10 GU seramik vazo ile parlak, krom ve bakır efektli tasarım objeleri",
         guideHash: "carat-dekoratif-gu"
       },
@@ -3959,7 +3959,7 @@ ${hkPresetsHtml}
         secondaryRate: 0.45,
         secondaryUnitLabel: "kutu",
         specLine: "4 jant için ~2 kutu / sobada astarsız soğuk metale 2 ince kat",
-        scene: "assets/dk-akcali-sys-oto-soba.jpg",
+        scene: "assets/dk-akcali-sys-oto-soba-v2.jpg",
         sceneAlt: "Temiz atölyede taze boyanmış alüminyum otomobil jantı ve mat siyah yüksek hararet döküm soba",
         guideHash: "oto-jant-tampon-soba"
       },
@@ -3982,7 +3982,7 @@ ${hkPresetsHtml}
         secondaryRate: 0.3,
         secondaryUnitLabel: "kutu",
         specLine: "DIN 50021 çinko koruma / 360° valfli 500 ml bakım / silikonsuz kaynak",
-        scene: "assets/dk-akcali-sys-motip-teknik.jpg",
+        scene: "assets/dk-akcali-sys-motip-teknik-v2.jpg",
         sceneAlt: "Düzenli mekanik servis tezgahında çinko kaplı metal parça, fren diski ve MOTIP teknik bakım spreyleri",
         guideHash: "motip-teknik-servis"
       }
