@@ -29,6 +29,23 @@ const MAX_SEO_DESC_LEN = 160;
 const MAX_LANDING_H1_LEN = 75;
 const MAX_ASSET_BYTES = 250 * 1024;
 
+// Governed corporate, location, and contracting root pages locked under full SEO, NAP, OG, and editorial guards.
+const GOVERNED_ROOT_PAGES = new Set([
+  "index.html",
+  "hakkimizda.html",
+  "nasil-calisiriz.html",
+  "showroom.html",
+  "balcova-showroom.html",
+  "urla-lojistik-depo.html",
+  "kesif-randevusu.html",
+  "boya-bulucu.html",
+  "taahhut.html",
+  "anahtar-teslim-insaat.html",
+  "komple-villa-tadilat.html",
+  "banyo-dusakabin.html",
+  "teras-cati-yalitim.html"
+]);
+
 // Active canonical PDP data sources (add new brands here in subsequent phases)
 const DATA_FILES = [
   "data/isonem-products.json",
@@ -562,34 +579,38 @@ function assertSeoStandards(allPages, options = {}) {
     [CANONICAL_STORES.urla.id, CANONICAL_STORES.urla]
   ]);
 
-  const checkJsonLdStoreNodes = (node, label) => {
+  const checkJsonLdStoreNodes = (node, label, definedStoreIds) => {
     if (!node || typeof node !== "object") return;
     if (Array.isArray(node)) {
-      for (const item of node) checkJsonLdStoreNodes(item, label);
+      for (const item of node) checkJsonLdStoreNodes(item, label, definedStoreIds);
       return;
     }
     const exp = node["@id"] && expectedById.get(node["@id"]);
     if (exp) {
-      if (node["@type"] !== exp.type) {
-        errors.push(`[seo:entity:${label}] ${exp.id} @type must be "${exp.type}", got "${node["@type"]}"`);
-      }
-      if (node.name !== exp.name) {
-        errors.push(`[seo:entity:${label}] ${exp.id} name drift: expected "${exp.name}", got "${node.name}"`);
-      }
-      if (node.telephone !== exp.telephone) {
-        errors.push(`[seo:entity:${label}] ${exp.id} telephone drift: expected "${exp.telephone}", got "${node.telephone}"`);
-      }
-      if (node.address && node.address.streetAddress !== exp.streetAddress) {
-        errors.push(`[seo:entity:${label}] ${exp.id} streetAddress drift: expected "${exp.streetAddress}", got "${node.address.streetAddress}"`);
+      const keys = Object.keys(node);
+      if (!(keys.length === 1 && keys[0] === "@id")) {
+        if (definedStoreIds) definedStoreIds.add(exp.id);
+        if (node["@type"] !== exp.type) {
+          errors.push(`[seo:entity:${label}] ${exp.id} @type must be "${exp.type}", got "${node["@type"]}"`);
+        }
+        if (node.name !== exp.name) {
+          errors.push(`[seo:entity:${label}] ${exp.id} name drift: expected "${exp.name}", got "${node.name}"`);
+        }
+        if (node.telephone !== exp.telephone) {
+          errors.push(`[seo:entity:${label}] ${exp.id} telephone drift: expected "${exp.telephone}", got "${node.telephone}"`);
+        }
+        if (!node.address || node.address.streetAddress !== exp.streetAddress) {
+          errors.push(`[seo:entity:${label}] ${exp.id} streetAddress drift: expected "${exp.streetAddress}", got "${node.address ? node.address.streetAddress : undefined}"`);
+        }
       }
     }
     for (const child of Object.values(node)) {
-      if (child && typeof child === "object") checkJsonLdStoreNodes(child, label);
+      if (child && typeof child === "object") checkJsonLdStoreNodes(child, label, definedStoreIds);
     }
   };
 
   for (const pg of allPages) {
-    const { label, html, brand, isRootEntityOnly, isUniquenessOnly, forbidM2Heading } = pg;
+    const { label, html, brand, rootFile, isGovernedRoot, isRootEntityOnly, isUniquenessOnly, forbidM2Heading } = pg;
 
     // 0. Global <title> and <meta description> uniqueness across ALL site pages (generated + all 32 root HTMLs)
     const tmAll = html.match(/<title>([\s\S]*?)<\/title>/i);
@@ -625,12 +646,33 @@ function assertSeoStandards(allPages, options = {}) {
       }
       if (m[1].includes('"BreadcrumbList"')) hasBreadcrumbLd = true;
       if (m[1].includes('"openingHoursSpecification"')) hasOpeningHoursLd = true;
-      if (m[1].includes(CANONICAL_STORES.balcova.id)) foundStoreIds.add(CANONICAL_STORES.balcova.id);
-      if (m[1].includes(CANONICAL_STORES.urla.id)) foundStoreIds.add(CANONICAL_STORES.urla.id);
       try {
-        checkJsonLdStoreNodes(JSON.parse(m[1]), label);
+        checkJsonLdStoreNodes(JSON.parse(m[1]), label, foundStoreIds);
       } catch (e) {
         errors.push(`[seo:jsonld:${label}] Invalid JSON-LD block: ${e.message}`);
+      }
+    }
+    if (isGovernedRoot) {
+      if (ldBlocks.length === 0) {
+        errors.push(`[seo:jsonld:${label}] Missing JSON-LD block`);
+      }
+      if (!foundStoreIds.has(CANONICAL_STORES.balcova.id) || !foundStoreIds.has(CANONICAL_STORES.urla.id)) {
+        errors.push(`[seo:nap:${label}] JSON-LD must define both canonical #store-balcova and #depo-urla nodes`);
+      }
+      if (!hasOpeningHoursLd) {
+        errors.push(`[seo:nap:${label}] JSON-LD missing openingHoursSpecification`);
+      }
+      if (rootFile !== "index.html" && !hasBreadcrumbLd) {
+        errors.push(`[seo:crumb:${label}] JSON-LD missing BreadcrumbList`);
+      }
+      if (/2784340|278\s*43\s*40/.test(html)) {
+        errors.push(`[seo:phone:${label}] Legacy landline 2784340 found in HTML`);
+      }
+      const allowedPhones = new Set([CANONICAL_STORES.balcova.telephone, CANONICAL_STORES.urla.telephone]);
+      for (const telM of html.matchAll(/\bhref="tel:([^"]+)"/gi)) {
+        if (!allowedPhones.has(telM[1].trim())) {
+          errors.push(`[seo:phone:${label}] Non-canonical tel: href "${telM[1]}"`);
+        }
       }
     }
 
@@ -687,11 +729,28 @@ function assertSeoStandards(allPages, options = {}) {
     }
     if (isRootEntityOnly) continue;
 
-    // 1d-2. Disallow empty semantic text tags and forbidden editorial patterns inside <main> across all 710 generated pages
+    // 1d-2. Disallow empty semantic text tags and forbidden editorial patterns inside <main> across all 710 generated + 13 governed root pages
     const pageMainPart = (html.match(/<main\b[\s\S]*?<\/main>/i) || [""])[0];
+    if (isGovernedRoot && !pageMainPart) {
+      errors.push(`[seo:main:${label}] Missing <main> landmark`);
+    }
     const emptyMainTag = pageMainPart.match(/<(h[1-6]|p|li|dt|dd)\b[^>]*>\s*<\/\1>/i);
     if (emptyMainTag) {
       errors.push(`[seo:empty-tag:${label}] Empty <${emptyMainTag[1]}> tag in <main>: "${emptyMainTag[0]}"`);
+    }
+    if (isGovernedRoot) {
+      const emptyAnyTag = html.match(/<(h[1-6]|p|li|dt|dd)\b[^>]*>\s*<\/\1>/i);
+      if (emptyAnyTag) {
+        errors.push(`[seo:empty-tag:${label}] Empty <${emptyAnyTag[1]}> tag in HTML: "${emptyAnyTag[0]}"`);
+      }
+      const visibleRootHtml = html
+        .replace(/<script[\s\S]*?<\/script>/gi, "")
+        .replace(/<style[\s\S]*?<\/style>/gi, "")
+        .replace(/kg\/m²·h⁰·⁵/g, "");
+      if (/&middot;|&bull;|•|\s·\s/.test(visibleRootHtml)) {
+        const hit = visibleRootHtml.match(/.{0,35}(?:&middot;|&bull;|•|\s·\s).{0,35}/);
+        errors.push(`[seo:bullet:${label}] Disallowed UI bullet/middot separator: "${hit ? hit[0].trim() : ""}"`);
+      }
     }
     assertPageMainEditorialClean(label, html, errors);
 
@@ -717,6 +776,17 @@ function assertSeoStandards(allPages, options = {}) {
     if (!descText || descText.length > MAX_SEO_DESC_LEN) {
       errors.push(`[seo:desc:${label}] Meta description length ${descText.length} > ${MAX_SEO_DESC_LEN}: "${descText.slice(0, 90)}"`);
     }
+    if (isGovernedRoot) {
+      checkEditorialTextRules(titleText, `title:${label}`, errors);
+      checkEditorialTextRules(descText, `desc:${label}`, errors);
+      const canM = html.match(/<link\s+rel="canonical"\s+href="([^"]+)"/i);
+      const expectedCanonical = rootFile === "index.html"
+        ? `${SITE_ORIGIN}/`
+        : `${SITE_ORIGIN}/${String(rootFile || "").replace(/\.html$/, "")}`;
+      if (!canM || canM[1] !== expectedCanonical) {
+        errors.push(`[seo:canonical:${label}] Expected canonical "${expectedCanonical}", got "${canM ? canM[1] : "missing"}"`);
+      }
+    }
 
     // 3. Exactly one semantic H1 with real text (never bare <img>-only H1) + no m² leak on Cimentas
     const h1Matches = [...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)];
@@ -727,15 +797,15 @@ function assertSeoStandards(allPages, options = {}) {
       if (h1Text.length < 6) {
         errors.push(`[seo:h1:${label}] <h1> lacks readable semantic text (img-only H1): "${h1Text}"`);
       }
-      if (label.startsWith("landing:") && h1Text.length > MAX_LANDING_H1_LEN) {
-        errors.push(`[seo:h1:${label}] Landing <h1> length ${h1Text.length} > ${MAX_LANDING_H1_LEN}: "${h1Text}"`);
+      if ((label.startsWith("landing:") || isGovernedRoot) && h1Text.length > MAX_LANDING_H1_LEN) {
+        errors.push(`[seo:h1:${label}] <h1> length ${h1Text.length} > ${MAX_LANDING_H1_LEN}: "${h1Text}"`);
       }
       if (forbidM2Heading && /m²\s*hesabı/iu.test(h1Text)) {
         errors.push(`[seo:h1:${label}] Non-m² brand guide <h1> contains "m² Hesabı": "${h1Text}"`);
       }
     }
 
-    // 4. Complete (and non-duplicated) 1200x630 Open Graph metadata on every landing, catalog, guide and PDP
+    // 4. Complete (and non-duplicated) 1200x630 Open Graph metadata on every landing, catalog, guide, PDP, and governed root
     const ogImgMatches = [...html.matchAll(/<meta\s+property="og:image"\s+content="([^"]+)"/gi)];
     const ogWMatches = [...html.matchAll(/<meta\s+property="og:image:width"\s+content="(\d+)"/gi)];
     const ogHMatches = [...html.matchAll(/<meta\s+property="og:image:height"\s+content="(\d+)"/gi)];
@@ -748,38 +818,56 @@ function assertSeoStandards(allPages, options = {}) {
     } else if (!ogImgM || !ogWM || !ogHM || ogWM[1] !== "1200" || ogHM[1] !== "630") {
       errors.push(`[seo:og:${label}] Missing 1200x630 og:image / width / height tags`);
     } else {
+      if (isGovernedRoot) {
+        const ogTypeMatches = [...html.matchAll(/<meta\s+property="og:image:type"\s+content="([^"]+)"/gi)];
+        const twImgMatches = [...html.matchAll(/<meta\s+name="twitter:image"\s+content="([^"]+)"/gi)];
+        if (ogSecMatches[0][1] !== ogImgM[1]) {
+          errors.push(`[seo:og:${label}] og:image:secure_url does not match og:image`);
+        }
+        if (ogTypeMatches.length !== 1 || ogTypeMatches[0][1] !== "image/jpeg") {
+          errors.push(`[seo:og:${label}] Expected exactly 1 og:image:type="image/jpeg"`);
+        }
+        if (twImgMatches.length !== 1 || twImgMatches[0][1] !== ogImgM[1]) {
+          errors.push(`[seo:og:${label}] Expected exactly 1 twitter:image matching og:image`);
+        }
+      }
       const ogRel = ogImgM[1].replace(`${SITE_ORIGIN}/`, "").split("?")[0];
       if (!checkedOgImages.has(ogRel)) {
         const ogAbs = path.join(ROOT_DIR, ogRel);
         if (!fs.existsSync(ogAbs)) {
-          checkedOgImages.set(ogRel, `missing on disk`);
+          checkedOgImages.set(ogRel, { err: `missing on disk`, size: 0 });
         } else {
           const buf = fs.readFileSync(ogAbs);
           const dim = readImageDimensions(buf);
           if (dim.width !== 1200 || dim.height !== 630) {
-            checkedOgImages.set(ogRel, `expected 1200x630, got ${dim.width}x${dim.height}`);
-          } else if (buf.length > 300 * 1024) {
-            checkedOgImages.set(ogRel, `exceeds 300 KB (${(buf.length / 1024).toFixed(1)} KB)`);
+            checkedOgImages.set(ogRel, { err: `expected 1200x630, got ${dim.width}x${dim.height}`, size: buf.length });
           } else {
-            checkedOgImages.set(ogRel, null);
+            checkedOgImages.set(ogRel, { err: null, size: buf.length });
           }
         }
       }
-      const ogErr = checkedOgImages.get(ogRel);
-      if (ogErr) errors.push(`[seo:og:${label}] ${ogRel}: ${ogErr}`);
+      const ogInfo = checkedOgImages.get(ogRel);
+      const maxOgBytes = isGovernedRoot ? MAX_ASSET_BYTES : 300 * 1024;
+      if (ogInfo.err) {
+        errors.push(`[seo:og:${label}] ${ogRel}: ${ogInfo.err}`);
+      } else if (ogInfo.size > maxOgBytes) {
+        errors.push(`[seo:og:${label}] ${ogRel}: exceeds ${(maxOgBytes / 1024).toFixed(0)} KB (${(ogInfo.size / 1024).toFixed(1)} KB)`);
+      }
     }
 
-    // 5. Asset weight budget <= 250 KB for every local raster image referenced in HTML / JSON-LD
-    const assetRefs = html.matchAll(/(?:src|href|content|"(?:image|url)")[=:]\s*"(?:\.\.\/|https:\/\/pervanyapi\.com\/)?(assets\/[^"?#]+\.(?:jpe?g|png|webp))(?:\?[^"]*)?"/gi);
-    for (const am of assetRefs) {
-      const rel = am[1];
-      if (!checkedImages.has(rel)) {
-        const abs = path.join(ROOT_DIR, rel);
-        checkedImages.set(rel, fs.existsSync(abs) ? fs.statSync(abs).size : -1);
-      }
-      const sz = checkedImages.get(rel);
-      if (sz > MAX_ASSET_BYTES) {
-        errors.push(`[seo:asset:${label}] ${rel} exceeds 250 KB budget (${(sz / 1024).toFixed(1)} KB)`);
+    // 5. Asset weight budget <= 250 KB for every local raster image referenced in generated HTML / JSON-LD
+    if (!isGovernedRoot) {
+      const assetRefs = html.matchAll(/(?:src|href|content|"(?:image|url)")[=:]\s*"(?:\.\.\/|https:\/\/pervanyapi\.com\/)?(assets\/[^"?#]+\.(?:jpe?g|png|webp))(?:\?[^"]*)?"/gi);
+      for (const am of assetRefs) {
+        const rel = am[1];
+        if (!checkedImages.has(rel)) {
+          const abs = path.join(ROOT_DIR, rel);
+          checkedImages.set(rel, fs.existsSync(abs) ? fs.statSync(abs).size : -1);
+        }
+        const sz = checkedImages.get(rel);
+        if (sz > MAX_ASSET_BYTES) {
+          errors.push(`[seo:asset:${label}] ${rel} exceeds 250 KB budget (${(sz / 1024).toFixed(1)} KB)`);
+        }
       }
     }
   }
@@ -861,6 +949,15 @@ function assertSeoStandards(allPages, options = {}) {
       : [];
     if (JSON.stringify(actualFoot) !== JSON.stringify(expectedFooterLinks)) {
       errors.push(`[seo:dealers:${rf}] Footer "Yetkili Bayilikler" links out of sync with DEALERS registry`);
+    }
+  }
+
+  if (options.rootFiles && options.rootFiles.length > 0) {
+    const checkedGoverned = new Set(allPages.filter((p) => p.isGovernedRoot).map((p) => p.rootFile));
+    for (const gf of GOVERNED_ROOT_PAGES) {
+      if (!checkedGoverned.has(gf)) {
+        errors.push(`[seo:governed] Governed root page missing from SEO guard run: ${gf}`);
+      }
     }
   }
 
@@ -5350,17 +5447,21 @@ function build() {
   // Sync single-source DEALERS nav & footer across all 32 root HTML pages
   const rootSync = syncRootDealerMenus(ROOT_DIR);
 
-  // Include root store & hub pages in canonical HardwareStore entity lock + all remaining root HTMLs in global title/desc uniqueness check
+  // Include 13 governed root pages under full SEO/NAP/OG/editorial guard, yetkili-bayilikler hub under entity/hub guard, and remaining roots in global uniqueness check
   const generatedLandingFiles = new Set([...migratedBrandPages].map((bp) => `${bp.replace(/^\/+/, "")}.html`));
-  const entityLockedRoots = new Set(["index.html", "balcova-showroom.html", "urla-lojistik-depo.html", "yetkili-bayilikler.html"]);
+  const entityLockedRoots = new Set(["yetkili-bayilikler.html"]);
   for (const rootFile of rootSync.rootFiles) {
     if (generatedLandingFiles.has(rootFile)) continue;
     const abs = path.join(ROOT_DIR, rootFile);
+    const isGovernedRoot = GOVERNED_ROOT_PAGES.has(rootFile);
+    const isRootEntityOnly = !isGovernedRoot && entityLockedRoots.has(rootFile);
     allSeoCheckPages.push({
       label: `root:${rootFile}`,
+      rootFile,
       html: fs.readFileSync(abs, "utf8"),
-      isRootEntityOnly: entityLockedRoots.has(rootFile),
-      isUniquenessOnly: !entityLockedRoots.has(rootFile)
+      isGovernedRoot,
+      isRootEntityOnly,
+      isUniquenessOnly: !isGovernedRoot && !isRootEntityOnly
     });
   }
   assertSeoStandards(allSeoCheckPages, {
@@ -5368,7 +5469,7 @@ function build() {
     rootFiles: rootSync.rootFiles
   });
 
-  console.log(`Built ${totalLandings} brand showcase(s), ${totalCatalogs} full catalog(s), ${totalGuides} application guide(s), and ${totalGenerated} static PDP pages; synced ${rootSync.totalRootFiles} root HTML dealer menus (${rootSync.updatedCount} updated); updated data/pdp-manifest.json, pdp-slugs.js, and sitemap.xml.`);
+  console.log(`Built ${totalLandings} brand showcase(s), ${totalCatalogs} full catalog(s), ${totalGuides} application guide(s), and ${totalGenerated} static PDP pages; guarded ${GOVERNED_ROOT_PAGES.size} governed root pages; synced ${rootSync.totalRootFiles} root HTML dealer menus (${rootSync.updatedCount} updated); updated data/pdp-manifest.json, pdp-slugs.js, and sitemap.xml.`);
 }
 
 function syncSitemap(landingPaths, catalogPaths, slugList) {
@@ -5414,4 +5515,16 @@ function syncSitemap(landingPaths, catalogPaths, slugList) {
   fs.writeFileSync(sitemapPath, xml, "utf8");
 }
 
-build();
+if (require.main === module) {
+  build();
+}
+
+module.exports = {
+  CANONICAL_STORES,
+  GOVERNED_ROOT_PAGES,
+  EDITORIAL_FORBIDDEN_RULES,
+  assertSeoStandards,
+  assertPageMainEditorialClean,
+  checkEditorialTextRules,
+  build
+};
