@@ -373,11 +373,23 @@
 
     /* Only restore row 1 below the sticky bar if user scrolled deep into the grid */
     if (keepScrollNearTop && catalogBody) {
+      var headerEl = document.getElementById("pvHeader");
       var barH = indexBar ? indexBar.offsetHeight : 54;
+      var headerH = headerEl ? headerEl.offsetHeight : 0;
+      var currentClearance = indexBar
+        ? Math.max(indexBar.getBoundingClientRect().bottom, barH)
+        : barH;
       var bodyTop = catalogBody.getBoundingClientRect().top;
-      if (bodyTop < barH - 4) {
+      if (bodyTop < currentClearance - 4) {
+        var rawTarget = Math.max(0, window.pageYOffset + bodyTop - barH);
+        var scrollUpDist = window.pageYOffset - rawTarget;
+        var headerWillShow =
+          (headerEl && !headerEl.classList.contains("header--hidden")) ||
+          scrollUpDist >= 24 ||
+          rawTarget <= 60;
+        var clearance = barH + (headerWillShow ? headerH : 0);
         window.scrollTo({
-          top: Math.max(0, window.pageYOffset + bodyTop - barH),
+          top: Math.max(0, window.pageYOffset + bodyTop - clearance),
           behavior: "smooth"
         });
       }
@@ -2057,13 +2069,23 @@
       }
 
       if (opts.scrollIfPastTop && guideBody) {
+        var headerEl = document.getElementById("pvHeader");
+        var barH = guideBar ? guideBar.offsetHeight : 54;
+        var headerH = headerEl ? headerEl.offsetHeight : 0;
         var barBottom = guideBar
-          ? Math.max(guideBar.getBoundingClientRect().bottom, guideBar.offsetHeight)
-          : 54;
+          ? Math.max(guideBar.getBoundingClientRect().bottom, barH)
+          : barH;
         var bodyTop = guideBody.getBoundingClientRect().top;
         if (bodyTop < barBottom - 4) {
+          var rawTarget = Math.max(0, window.pageYOffset + bodyTop - barH);
+          var scrollUpDist = window.pageYOffset - rawTarget;
+          var headerWillShow =
+            (headerEl && !headerEl.classList.contains("header--hidden")) ||
+            scrollUpDist >= 24 ||
+            rawTarget <= 60;
+          var clearance = barH + (headerWillShow ? headerH : 0);
           window.scrollTo({
-            top: Math.max(0, window.pageYOffset + bodyTop - barBottom),
+            top: Math.max(0, window.pageYOffset + bodyTop - clearance),
             behavior: "smooth"
           });
         }

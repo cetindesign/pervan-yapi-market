@@ -1224,7 +1224,7 @@ a.pdp-system-step:hover .pdp-system-arrow {
   }
 
   body.pv-wa-open .pdp-mobile-bar,
-  header.header--menu-open ~ .pdp-mobile-bar {
+  #pvHeader.header--menu-open ~ .pdp-mobile-bar {
     opacity: 0;
     transform: translateY(100%);
     pointer-events: none;

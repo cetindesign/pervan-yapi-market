@@ -9,7 +9,7 @@
   function initPervan() {
 
     // REFORM CPH EXACT HEADER & MOBILE DRAWER TOGGLE
-    var headerEl = document.querySelector("header") || document.getElementById("pvHeader");
+    var headerEl = document.getElementById("pvHeader") || document.querySelector("header");
     var mobileBtn = document.getElementById("mobile-menu");
     var navbarContents = document.querySelector(".navbar-contents");
     if (mobileBtn && navbarContents) {
@@ -22,6 +22,7 @@
           navbarContents.classList.add("opened");
           if (headerEl) {
             headerEl.classList.remove("header--hidden");
+            document.body.classList.remove("header--hidden");
             headerEl.classList.add("header--menu-open");
           }
           document.body.style.overflow = "hidden";
@@ -73,7 +74,7 @@
       var accumulatedDelta = 0;
       var isTicking = false;
       var minDownThreshold = 15; // Requires 15px accumulated downward scroll to hide
-      var minUpThreshold = -2;    // Requires just 2px upward scroll to IMMEDIATELY reveal!
+      var minUpThreshold = -24;   // Requires deliberate 24px upward scroll so thumb jitter does not drop header over sticky subnav
       var topSafeZone = 60;      // Always visible when within top 60px of page
 
       function hideHeader() {

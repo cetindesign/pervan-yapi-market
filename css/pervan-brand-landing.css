@@ -89,6 +89,9 @@ body.rf-brand-page .bl-sheet-backdrop {
   color: var(--dk-ink, #0B1929);
   font-family: var(--font-editorial, 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif);
   -webkit-font-smoothing: antialiased;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 :where(.bl-main) h1,
@@ -229,6 +232,8 @@ body.rf-brand-page .bl-sheet-backdrop {
   justify-content: center;
   gap: 9px;
   height: 46px;
+  max-width: 100%;
+  box-sizing: border-box;
   padding: 0 24px;
   font-family: inherit;
   font-size: 15px;
@@ -237,6 +242,17 @@ body.rf-brand-page .bl-sheet-backdrop {
   cursor: pointer;
   white-space: nowrap;
   transition: background-color 0.18s ease, color 0.18s ease, transform 0.12s ease;
+}
+
+@media (max-width: 600px) {
+  .bl-btn {
+    height: auto;
+    min-height: 46px;
+    padding: 11px 20px;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.28;
+  }
 }
 
 .bl-btn:active {
@@ -806,6 +822,14 @@ body.rf-brand-page .bl-sheet-backdrop {
   text-decoration: underline;
   text-underline-offset: 4px;
   white-space: nowrap;
+  max-width: 100%;
+}
+
+@media (max-width: 600px) {
+  .bl-chapter-action {
+    white-space: normal;
+    line-height: 1.35;
+  }
 }
 
 .bl-chapter-action:hover {
@@ -1054,6 +1078,8 @@ body.rf-brand-page .bl-sheet-backdrop {
 .bl-index {
   position: sticky;
   top: var(--header-actual-height, 0px);
+  width: 100%;
+  max-width: 100%;
   z-index: 900;
   transition: top 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   background: rgba(255, 255, 255, 0.96);
@@ -1083,6 +1109,8 @@ body.rf-brand-page .bl-sheet-backdrop {
   align-items: stretch;
   gap: 22px;
   overflow-x: auto;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x pan-y;
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
   flex: 1 1 auto;
@@ -1213,7 +1241,7 @@ body.rf-brand-page .bl-sheet-backdrop {
   background: transparent;
   padding: 0;
   font-family: inherit;
-  font-size: 15px;
+  font-size: 16px;
   color: var(--dk-ink, #0B1929);
   outline: none;
 }
@@ -1310,6 +1338,7 @@ body.rf-brand-page .bl-sheet-backdrop {
 .bl-card {
   display: flex;
   flex-direction: column;
+  min-width: 0;
   text-decoration: none;
   color: inherit;
 }
@@ -1360,6 +1389,7 @@ body.rf-brand-page .bl-sheet-backdrop {
   color: var(--dk-ink, #0B1929);
   line-height: 1.28;
   margin: 0 0 2px 0;
+  overflow-wrap: break-word;
   transition: color 0.15s ease;
 }
 
@@ -1377,6 +1407,7 @@ body.rf-brand-page .bl-sheet-backdrop {
   font-size: 13px;
   color: var(--dk-ink-muted, #4B5D73);
   line-height: 1.35;
+  overflow-wrap: break-word;
 }
 
 /* ==========================================================================
@@ -2508,8 +2539,14 @@ body.rf-brand-page .bl-sheet-backdrop {
   background: transparent;
   color: var(--rx-ink);
   font-family: inherit;
-  font-size: 13.5px;
+  font-size: 16px;
   box-sizing: border-box;
+}
+
+@media (min-width: 960px) {
+  .rx-search-input {
+    font-size: 13.5px;
+  }
 }
 
 .rx-search-input::placeholder {

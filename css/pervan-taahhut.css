@@ -23,7 +23,6 @@
 /* ==========================================================================
    HEADER / TOP BANNER UNPINNED (STATIC ARCHITECTURAL STANDARD)
    ========================================================================== */
-header,
 #pvHeader {
   position: relative !important;
   top: auto !important;
@@ -31,7 +30,6 @@ header,
   transition: none !important;
 }
 
-header.header--hidden,
 #pvHeader.header--hidden {
   transform: none !important;
 }

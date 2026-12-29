@@ -3023,7 +3023,7 @@ html, body {
 
 /* Header hidden -> pin flush at very top (0px) */
 body.header--hidden .pv-subnav-hub,
-body:has(header.header--hidden) .pv-subnav-hub,
+body:has(#pvHeader.header--hidden) .pv-subnav-hub,
 .pv-subnav-hub.header-hidden {
   top: 0px !important;
 }
@@ -6510,7 +6510,7 @@ body:has(header.header--hidden) .pv-subnav-hub,
    ========================================================================== */
 
 /* Lock header on consultation page so it never hides or jumps */
-body.pv-cur-body header {
+body.pv-cur-body #pvHeader {
   position: fixed !important;
   top: 0 !important;
   left: 0 !important;
